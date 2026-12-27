@@ -1,2 +1,4 @@
+/* Shown by iOS the first time that the lock of the app uses the face. */
+"NSFaceIDUsageDescription" = "Para abrir a aplicação só a si, se ligar o bloqueio.";
 /* Shown by iOS when the user saves the picture of a reading to the photos. */
 "NSPhotoLibraryAddUsageDescription" = "Para guardar a imagem de uma leitura, quando o pedir.";

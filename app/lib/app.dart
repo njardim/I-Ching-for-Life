@@ -10,6 +10,7 @@ import 'app_name.dart';
 import 'device.dart';
 import 'journal.dart';
 import 'language.dart';
+import 'lock.dart';
 import 'screens/ask.dart';
 import 'screens/pages.dart';
 import 'settings.dart';
@@ -23,6 +24,7 @@ class AppScope extends InheritedNotifier<Settings> {
     required Settings settings,
     required this.device,
     required this.journal,
+    required this.lock,
     required this.languages,
     required this.loadTexts,
     required this.now,
@@ -36,6 +38,9 @@ class AppScope extends InheritedNotifier<Settings> {
 
   /// The saved readings.
   final JournalBook journal;
+
+  /// What keeps the app closed.
+  final AppLock lock;
 
   /// The languages that users may see.
   final List<Language> languages;
@@ -142,6 +147,7 @@ class IChingApp extends StatefulWidget {
 
 class _IChingAppState extends State<IChingApp> with WidgetsBindingObserver {
   late Library _library = widget.start.library;
+  late final AppLock _lock;
 
   Settings get _settings => widget.start.settings;
 
@@ -150,6 +156,11 @@ class _IChingAppState extends State<IChingApp> with WidgetsBindingObserver {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     _settings.addListener(_onSettings);
+    _lock = AppLock(
+      _settings,
+      widget.start.device,
+      () => _library.phrases(Phrase.unlockReason),
+    );
     // After the first page is there, which must not wait for it.
     WidgetsBinding.instance.addPostFrameCallback(
       (_) => widget.start.journal.tidy(Moment(widget.now())),
@@ -160,6 +171,7 @@ class _IChingAppState extends State<IChingApp> with WidgetsBindingObserver {
   void dispose() {
     WidgetsBinding.instance.removeObserver(this);
     _settings.removeListener(_onSettings);
+    _lock.dispose();
     super.dispose();
   }
 
@@ -203,6 +215,7 @@ class _IChingAppState extends State<IChingApp> with WidgetsBindingObserver {
       settings: _settings,
       device: widget.start.device,
       journal: widget.start.journal,
+      lock: _lock,
       languages: widget.start.languages,
       loadTexts: _loadTexts,
       now: widget.now,
@@ -221,7 +234,8 @@ class _IChingAppState extends State<IChingApp> with WidgetsBindingObserver {
             textStyle: ink.text(18),
             pageRouteBuilder: <T>(settings, builder) =>
                 SheetRoute<T>(builder, settings: settings),
-            builder: (context, child) => PaperMill(child: child!),
+            builder: (context, child) =>
+                PaperMill(child: LockedDoor(child: child!)),
             home: _settings.welcomed
                 ? const AskScreen()
                 : WelcomeScreen(onDone: () => _settings.welcomed = true),

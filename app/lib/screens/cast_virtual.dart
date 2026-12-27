@@ -92,7 +92,9 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
   Future<void> _throw() async {
     final route = ModalRoute.of(context);
     if (_busy || _casting.isComplete || !(route?.isCurrent ?? true)) return;
-    final settings = AppScope.of(context, listen: false).settings;
+    final AppScope(:settings, :lock) = AppScope.of(context, listen: false);
+    // Shaking the phone must not throw what nobody can see.
+    if (lock.covered) return;
     final still = MediaQuery.disableAnimationsOf(context);
 
     // The throw is decided here and now. What follows only shows it.

@@ -262,7 +262,7 @@ class _EdgeSwipeState extends State<_EdgeSwipe> {
             onHorizontalDragEnd: (drag) {
               final speed = (drag.primaryVelocity ?? 0) * onwards;
               if (_moved > _far && speed > -_fast || speed > _fast) {
-                Navigator.maybePop(context);
+                Navigator.maybeOf(context)?.maybePop();
               }
             },
           ),

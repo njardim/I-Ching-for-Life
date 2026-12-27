@@ -21,13 +21,14 @@ import java.io.IOException
 import kotlin.math.sqrt
 
 /**
- * The only door to the native code of the app: settings, the folder of the journal, sharing, two
- * sounds and the shake. The other side is `lib/device.dart`. It needs no permission.
+ * The only door to the native code of the app: settings, the folder of the journal, sharing, the
+ * lock, two sounds and the shake. The other side is `lib/device.dart`.
  */
 class MainActivity : FlutterActivity() {
     private var sounds: Sounds? = null
     private var shakes: Shakes? = null
     private var sharing: Sharing? = null
+    private val lock = Lock(this)
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
@@ -35,6 +36,7 @@ class MainActivity : FlutterActivity() {
         val sounds = Sounds(this).also { this.sounds = it }
         val shakes = Shakes(this).also { this.shakes = it }
         val sharing = Sharing(this).also { this.sharing = it }
+        lock.hidePages(settings().getBoolean("lock", false))
         MethodChannel(messenger, "com.cristallumnis.iching/device").setMethodCallHandler { call, result ->
             when (call.method) {
                 "loadSettings" -> result.success(settings().all)
@@ -46,6 +48,9 @@ class MainActivity : FlutterActivity() {
                 "journalFolder" -> result.success(File(noBackupFilesDir, "journal").apply { mkdirs() }.path)
                 "shareText" -> share(result) { sharing.text(call.arguments as String) }
                 "shareImage" -> share(result) { sharing.image(call.arguments as ByteArray) }
+                "askForOwner" -> lock.ask(call.arguments as String, result)
+                // Only iOS covers the app.
+                "uncover" -> result.success(null)
                 "play" -> {
                     sounds.play(call.arguments as String)
                     result.success(null)
@@ -97,6 +102,7 @@ class MainActivity : FlutterActivity() {
             else -> editor.remove(key)
         }
         editor.apply()
+        if (key == "lock") lock.hidePages(call.argument<Any>("value") == true)
     }
 }
 

@@ -32,6 +32,7 @@ class Settings extends ChangeNotifier {
     _sourceNotes = read('sourceNotes', true);
     _realCoins = read('realCoins', false);
     _welcomed = read('welcomed', false);
+    _lock = read('lock', false);
   }
 
   /// Reads what was saved on [device]. Anything damaged falls back to its first
@@ -44,7 +45,7 @@ class Settings extends ChangeNotifier {
   late String? _language;
   PaperChoice _paper = PaperChoice.system;
   late bool _sound, _touch, _faster, _shake, _sourceNotes;
-  late bool _realCoins, _welcomed;
+  late bool _realCoins, _welcomed, _lock;
 
   /// The code of the language chosen, or null to follow the system.
   String? get language => _language;
@@ -81,6 +82,11 @@ class Settings extends ChangeNotifier {
   /// Whether the first screens were already seen.
   bool get welcomed => _welcomed;
   set welcomed(bool value) => _save('welcomed', _welcomed = value);
+
+  /// Whether only the owner of the phone opens the app. Change it through
+  /// `AppLock`, which asks first. Kotlin and Swift read it too.
+  bool get lock => _lock;
+  set lock(bool value) => _save('lock', _lock = value);
 
   void _save(String key, Object? value) {
     unawaited(_device.saveSetting(key, value));
