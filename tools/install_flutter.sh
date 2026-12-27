@@ -28,11 +28,8 @@ if [ "$(cat "$target/flutter/version" 2>/dev/null || true)" != "$FLUTTER_VERSION
   archive="$(mktemp -d)/${file##*/}"
   curl --fail --silent --show-error --location --retry 3 -o "$archive" \
     "https://storage.googleapis.com/flutter_infra_release/releases/stable/$file"
-  if command -v sha256sum >/dev/null; then
-    echo "$sha  $archive" | sha256sum --check --quiet
-  else
-    echo "$sha  $archive" | shasum -a 256 --check --quiet
-  fi
+  # shasum and not sha256sum: macOS has its own sha256sum with other options.
+  echo "$sha  $archive" | shasum -a 256 -c -
   rm -rf "$target/flutter"
   case "$archive" in
     *.zip) unzip -q "$archive" -d "$target" ;;
