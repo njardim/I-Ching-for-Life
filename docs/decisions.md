@@ -34,3 +34,23 @@ volume 2.
 
 The repository is a Dart workspace, so one `pubspec.lock` covers the app and the packages and
 one check covers all dependencies.
+
+## 2026-12-27: who publishes
+
+Cristallumnis, the company, publishes the app on both stores. Decided by the owner.
+
+## 2026-12-27: a note where the Chinese sources differ
+
+When the old copies of a line really differ, the app shows a short note on that line. The user
+can turn these notes off in Settings. Decided by the owner. The content format needs the
+optional note from Phase 2, and the setting joins the list in section 4 of the specification.
+
+## 2026-12-27: how the engine keeps the oracle fair
+
+- `VirtualCasting()` takes no argument, so nothing outside can reach the result. If the
+  system has no secure source it fails: there is no weaker one to fall back on.
+- One constructor accepts a known source. It is `@visibleForTesting`, so `flutter analyze`
+  refuses it outside tests, and `secure_source_test.dart` refuses any other `Random` in the
+  code that ships.
+- With real coins, a coin nobody entered stays empty. It never counts as yin or yang by
+  default, so a forgotten coin cannot become a line.

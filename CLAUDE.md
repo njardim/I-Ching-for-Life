@@ -35,8 +35,9 @@ before writing the code. Never replace a requirement silently.
 tools/install_flutter.sh                              # pinned SDK in ~/flutter-sdk
 export PATH="$HOME/flutter-sdk/flutter/bin:$PATH"
 flutter pub get
-dart format app && flutter analyze
+dart format app packages && flutter analyze
 (cd app && flutter test)                              # one file: flutter test test/x_test.dart
+(cd packages/iching_core && dart test)                # the engine, section 3.5
 python3 -m unittest discover -s tools/source_compare  # checksums, table 3.4, report
 python3 tools/source_compare/compare.py               # rewrite the comparison report
 python3 -m unittest tools/test_checks.py
@@ -52,7 +53,9 @@ changes; those minutes cost about ten times the Linux ones, so push finished wor
 
 - `app/` the app. Application ID `com.cristallumnis.iching`; its name only in
   `app/lib/app_name.dart`.
-- `packages/iching_core` (Phase 1) and `packages/iching_content` (Phase 2): not there yet.
+- `packages/iching_core` the reading engine, pure Dart: `VirtualCasting` and `RealCasting`
+  give a `Reading`. It holds no text to show; `Passage` only names which text prevails.
+- `packages/iching_content` (Phase 2): not there yet.
 - `sources/` the books, never edited; provenance in `sources/README.md`.
 - `docs/source-comparison.md` **corrections the Chinese text needs before use.**
 - `docs/decisions.md`, `docs/divergences.md`, `docs/dependencies.md`, `docs/assets.md`:

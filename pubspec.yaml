@@ -5,7 +5,8 @@ publish_to: none
 environment:
   sdk: ^3.14.4
 
-# One lock file for the whole repository. packages/iching_core and
-# packages/iching_content join here when they have content (Phases 1 and 2).
+# One lock file for the whole repository. packages/iching_content joins here when
+# it has content (Phase 2).
 workspace:
   - app
+  - packages/iching_core
