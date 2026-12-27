@@ -1,0 +1,2 @@
+/* Shown by iOS when the user saves the picture of a reading to the photos. */
+"NSPhotoLibraryAddUsageDescription" = "Para guardar a imagem de uma leitura, quando o pedir.";

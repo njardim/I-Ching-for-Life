@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/widgets.dart';
@@ -7,6 +8,11 @@ import 'package:iching/device.dart';
 import 'package:iching/widgets/coin_table.dart';
 import 'package:iching_content/iching_content.dart';
 import 'package:integration_test/integration_test.dart';
+
+/// A picture of one black point.
+const _dot =
+    'iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAAAAAA6fptVAAAACklEQVR42mNgAAAAAgAB5Sfe'
+    '/AAAAABJRU5ErkJggg==';
 
 /// Runs on a phone, with its own database, chance and native code: what the
 /// other tests replace or run on Linux. See `.github/workflows/device.yml`.
@@ -64,5 +70,9 @@ void main() {
     final folder = await phone.journalFolder();
     expect(File('$folder/journal.db').existsSync(), isTrue);
     if (Platform.isAndroid) expect(folder, contains('/no_backup/'));
+
+    // Last, because the page of the system stays in front.
+    await phone.shareText(question);
+    await phone.shareImage(base64Decode(_dot));
   });
 }

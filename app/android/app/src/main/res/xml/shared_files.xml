@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The only folder that another app may read from, one file at a time and only
+     the app that the user shares with. See Sharing.kt. -->
+<paths>
+    <cache-path name="share" path="share/" />
+</paths>

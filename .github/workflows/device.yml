@@ -86,7 +86,7 @@ jobs:
           nohup "$adb" logcat > "$RUNNER_TEMP/phone.log" 2>&1 &
       # Without Impeller, which phones use: with it the emulator itself (not the
       # app) dies as soon as a page has much to draw.
-      - name: Save a reading and find it again
+      - name: Save a reading, find it again and share it
         run: flutter test integration_test -d emulator-5554 --no-enable-impeller
         working-directory: app
         timeout-minutes: 15

@@ -145,6 +145,12 @@ enum Phrase {
   dateFrom,
   dateTo,
   anyDate,
+  // Share
+  shareAsImage,
+  shareAsText,
+  shareQuestion,
+  shareNever,
+  shareFailed,
   // Contents and settings
   newQuestion,
   allHexagrams,

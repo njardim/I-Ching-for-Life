@@ -2,9 +2,9 @@ import AVFoundation
 import Flutter
 import UIKit
 
-/// The only native code of the app: settings, the folder of the journal, two
-/// sounds and the shake. The other side is `lib/device.dart`. It needs no
-/// permission.
+/// The only native code of the app: settings, the folder of the journal,
+/// sharing, two sounds and the shake. The other side is `lib/device.dart`. Only
+/// saving a shared picture to the photos asks for a permission, and iOS does it.
 final class Phone: NSObject, FlutterStreamHandler {
   private static let settingsKey = "settings"
 
@@ -29,6 +29,11 @@ final class Phone: NSObject, FlutterStreamHandler {
           } catch {
             result(FlutterError(code: "folder", message: nil, details: nil))
           }
+        case "shareText":
+          self?.share(call.arguments as? String, result)
+        case "shareImage":
+          let png = (call.arguments as? FlutterStandardTypedData)?.data
+          self?.share(png.flatMap { UIImage(data: $0) }, result)
         case "play":
           self?.play(call.arguments as? String ?? "")
           result(nil)
@@ -64,6 +69,27 @@ final class Phone: NSObject, FlutterStreamHandler {
     values.isExcludedFromBackup = true
     try folder.setResourceValues(values)
     return folder
+  }
+
+  /// Opens the share page of the system. A picture goes from memory to the app
+  /// that the user chooses, so no file is left behind.
+  private func share(_ item: Any?, _ result: FlutterResult) {
+    let windows = UIApplication.shared.connectedScenes
+      .compactMap { $0 as? UIWindowScene }
+      .flatMap { $0.windows }
+    guard let item, let page = windows.first(where: { $0.isKeyWindow })?.rootViewController else {
+      result(FlutterError(code: "share", message: nil, details: nil))
+      return
+    }
+    let sheet = UIActivityViewController(activityItems: [item], applicationActivities: nil)
+    // An iPad shows it as a bubble, which must have a place to come from.
+    if let bubble = sheet.popoverPresentationController {
+      bubble.sourceView = page.view
+      bubble.sourceRect = CGRect(x: page.view.bounds.midX, y: page.view.bounds.midY, width: 0, height: 0)
+      bubble.permittedArrowDirections = []
+    }
+    page.present(sheet, animated: true)
+    result(nil)
   }
 
   private func play(_ sound: String) {
