@@ -70,7 +70,17 @@ jobs:
       - run: flutter pub get --enforce-lockfile
       - name: Use the runner's Java 17
         run: echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"
-      - run: flutter build apk --release
+      # The version the owner tests, which also shows languages under review.
+      - run: flutter build apk --release --dart-define=PREVIEW=true
         working-directory: app
       - name: No network permission in the finished APK
         run: python3 tools/check_android_release.py app/build/app/outputs/flutter-apk/app-release.apk
+      - name: Name the test version
+        run: cp app/build/app/outputs/flutter-apk/app-release.apk i-ching-for-life-teste.apk
+      - name: Keep it a week, for a phone to download
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: i-ching-for-life-teste.apk
+          archive: false # An APK as it is, not inside a zip.
+          if-no-files-found: error
+          retention-days: 7

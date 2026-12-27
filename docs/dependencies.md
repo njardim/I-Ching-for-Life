@@ -40,4 +40,5 @@ fails in CI when a package ships without a row, direct or not.
   menus, in the exact standard of each language.
 - **`shared_preferences`, an audio player and a shake detector.** About 250 lines of our own in
   Kotlin and Swift replace the three plugins and everything they depend on.
-- **Third-party GitHub Actions.** CI uses only `actions/checkout`, pinned to a commit.
+- **Third-party GitHub Actions.** CI uses only GitHub's own `actions/checkout` and
+  `actions/upload-artifact`, each pinned to a commit.
