@@ -1,0 +1,129 @@
+{
+  "number": 2,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Yielding",
+  "judgement": "Yielding. The way is wide open; it is favourable to be firm and true as a mare is. The noble one has somewhere to go: in front, one goes astray; behind, one finds one’s lord. It is favourable to gain friends in the south-west and to lose friends in the north-east. Calm, firm and true: good fortune.",
+  "image": "The lie of the land is yielding. So the noble one, broad in virtue, carries all things.",
+  "essence": {
+    "text": "A strength that receives, as the earth does: it does not go in front, it bears and brings to completion. The way is wide open to those who follow steadily, in the manner of a mare, gentle and tireless. Whoever rushes ahead goes astray; whoever listens first finds direction. It is a time to support, to ripen, and to choose well what you serve.",
+    "basis": [
+      "zh:2.judgement",
+      "zh:2.tuan",
+      "wilhelm:2"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Six open lines and no resistance anywhere: the figure of the earth. The old commentary says that all things owe their birth to it, because it takes in what comes from heaven. This is not weakness. It is the strength that carries, feeds and gives body to what would otherwise remain an idea.",
+      "basis": [
+        "zh:2.tuan",
+        "wilhelm:2"
+      ]
+    },
+    {
+      "text": "The judgement compares it to a mare, which joins gentleness to the stamina of an animal that covers great distances. To go in front, just now, would be to lose the road; to follow is to find it. There are times for working in company and times for being alone, and each has its use. What holds them together is calm, firm and true.",
+      "basis": [
+        "zh:2.judgement",
+        "zh:2.tuan",
+        "wilhelm:2"
+      ]
+    },
+    {
+      "text": "If you are thinking about the next step, try listening before you decide. Ask what the situation wants, who already knows the ground, what unnoticed work is waiting to be done. Yielding does not mean obeying everything: the earth carries, but it has a shape of its own. Choose with care what deserves your devotion, and look after what sustains you too.",
+      "basis": [
+        "zh:2.image",
+        "zh:2.2",
+        "wilhelm:2"
+      ]
+    }
+  ],
+  "questions": [
+    "What is this situation asking of you, before you ask anything of it?",
+    "Who, or what, truly deserves your devotion?",
+    "Where would it do you good to stop going in front?"
+  ],
+  "lines": [
+    {
+      "rendering": "Frost underfoot: hard ice is on its way.",
+      "essence": {
+        "text": "A small sign, almost nothing: the first frost under your feet. The line teaches how to read it, because what begins like this grows step by step until it is as hard as ice. That is no cause for alarm. It is the advantage of having noticed early. What small thing have you already seen, and what would keep it from growing?",
+        "basis": [
+          "zh:2.1",
+          "zh:2.1.small",
+          "wilhelm:2.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Straight, square and great. Without practice, nothing that is not favourable.",
+      "essence": {
+        "text": "The earth makes no effort to be the earth. Straight, settled, spacious, it makes things grow without contrivance, and all goes well with it. The line invites you to act just as plainly: no hidden aims, no display, starting from what you already are. What would you do here if you had nothing to prove to anyone?",
+        "basis": [
+          "zh:2.2",
+          "zh:2.2.small",
+          "zhengyi:2.2",
+          "wilhelm:2.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Beauty held within: one can stay firm and true. If perhaps in the king’s service, claim no achievement, yet bring the work to its end.",
+      "essence": {
+        "text": "You have something good, and there is no need to announce it yet. The line speaks well of those who keep a talent until its time and, when called upon, care more about finishing the work properly than about the credit. What do you really want to see completed, even if someone else’s name ends up on the cover?",
+        "basis": [
+          "zh:2.3",
+          "zh:2.3.small",
+          "legge:2.3",
+          "wilhelm:2.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The sack is tied shut. No fault, no praise.",
+      "essence": {
+        "text": "Neither criticism nor applause: the sack is tied shut. There are times when saying less is the best protection, because any gesture would be misread. Reserve is not a lie, nor is it submission. It is choosing what to keep and whom to speak to. What is better left unsaid for now, and to whom could you safely say it?",
+        "basis": [
+          "zh:2.4",
+          "zh:2.4.small",
+          "wilhelm:2.4"
+        ]
+      }
+    },
+    {
+      "rendering": "A yellow skirt. The greatest good fortune.",
+      "essence": {
+        "text": "Yellow is the colour of the earth and of the centre; the skirt was the modest part of the dress. The line praises someone in a prominent place who stays simple: the worth is inside and shows without being shown off. The greatest good fortune comes from there. How would an authority with no need to impose itself act in this case?",
+        "basis": [
+          "zh:2.5",
+          "zh:2.5.small",
+          "legge:2.5",
+          "wilhelm:2.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Dragons fight in the open country. Their blood is dark and yellow.",
+      "essence": {
+        "text": "What should have received wanted to rule, and the other power answered. This is the picture of a quarrel taken to its limit, in which both sides are hurt. The line shows where that road leads so that one can leave it sooner. Which dispute already costs more than it is worth, and what could you let go of without losing yourself?",
+        "basis": [
+          "zh:2.6",
+          "zh:2.6.small",
+          "zhengyi:2.6",
+          "wilhelm:2.6"
+        ]
+      }
+    }
+  ],
+  "allLines": {
+    "rendering": "It is favourable to stay always firm and true.",
+    "essence": {
+      "text": "When every line changes, earth becomes heaven: those who knew how to receive gain the strength to last. The text asks for one thing only, constancy in what is right, and for a long time. It speaks of no rapid advance, and of no retreat. Which commitment, calmly kept, would give firmness to everything else?",
+      "basis": [
+        "zh:2.all",
+        "zh:2.all.small",
+        "wilhelm:2.all"
+      ]
+    }
+  }
+}

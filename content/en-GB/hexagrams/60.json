@@ -1,0 +1,121 @@
+{
+  "number": 60,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Measure",
+  "judgement": "Measure. The way is open. Bitter measure: one cannot stay firm and true in it.",
+  "image": "Water above the lake: measure. So the noble one sets numbers and limits, and weighs virtue and conduct.",
+  "essence": {
+    "text": "A time for giving things their measure. As the joints make a bamboo cane strong, well-placed limits give shape to what would otherwise spill over. The way is open to those who can hold back in due proportion. But restraint that has turned bitter does not last: choose limits you can live with, not a punishment.",
+    "basis": [
+      "zh:60.judgement",
+      "zh:60.tuan",
+      "legge:60",
+      "wilhelm:60"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The name comes from the joint of the bamboo, the ring that interrupts the cane and makes it strong. From there the word came to mean measure, limit, the divisions of the year. The figure shows a lake with water above it. A lake holds what its banks can hold; the rest runs over.",
+      "basis": [
+        "zh:60.image",
+        "legge:60",
+        "wilhelm:60"
+      ]
+    },
+    {
+      "text": "The judgement says two things in one breath. Measure opens the way: whoever knows how much to spend, how much to promise and where to stop has strength left for what matters. And bitter measure cannot be kept up. A limit set too hard wears out the person who keeps it and angers the people who suffer it. That road, the old commentary says, comes to an end.",
+      "basis": [
+        "zh:60.judgement",
+        "zh:60.tuan",
+        "wilhelm:60"
+      ]
+    },
+    {
+      "text": "If your situation calls for restraint, begin by telling apart the limits that protect from those that only punish. Try one that is clear, that you can keep without resentment, and that applies to you as much as to anyone else. Look at it again when circumstances change. Heaven and earth keep measure too, and that is how the four seasons are completed.",
+      "basis": [
+        "zh:60.tuan",
+        "zh:60.5",
+        "wilhelm:60.5"
+      ]
+    }
+  ],
+  "questions": [
+    "Where is a missing limit costing you more than it seems?",
+    "Which rule do you keep only out of hardness, no longer for any good it does?",
+    "What small, clear measure could you try over the next few days?"
+  ],
+  "lines": [
+    {
+      "rendering": "Not leaving the courtyard by the door. No fault.",
+      "essence": {
+        "text": "Sometimes staying in is the right decision. The way is closed for now, and the line speaks well of the person who sees it in time, keeps quiet and makes ready. This is neither fear nor giving up; it is knowing an open road from a blocked one. What might you gain by keeping this to yourself a little longer?",
+        "basis": [
+          "zh:60.1",
+          "zh:60.1.small",
+          "zhengyi:60.1",
+          "wilhelm:60.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Not leaving the courtyard by the gate. Misfortune.",
+      "essence": {
+        "text": "The same caution is now a mistake. The gate stands open and the hour for going out has come; to linger would be to let the moment pass. The line is blunt on purpose: it calls misfortune a wait that has lost its reason. What small, definite step could you take before caution hardens into habit?",
+        "basis": [
+          "zh:60.2",
+          "zh:60.2.small",
+          "zhengyi:60.2",
+          "wilhelm:60.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Without measure, then sighs. No fault.",
+      "essence": {
+        "text": "Something went past its measure, and the cost is plain to see. The line does not accuse; it lets us hear the sigh. The old commentators understood “no fault” in this way: there is nobody else to lay it on. That is also what makes it possible to put right. What has grown without a limit, and what limit could you restore today?",
+        "basis": [
+          "zh:60.3",
+          "zh:60.3.small",
+          "zhengyi:60.3",
+          "legge:60.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Measure at ease. The way is open.",
+      "essence": {
+        "text": "A limit gladly accepted is hardly felt. Water runs downhill without effort; in the same way, the strength that would have gone into fighting the rule is free for the work itself. The line describes someone who fits in with what the situation asks and is at peace there. Which of your limits has become natural and deserves to stay?",
+        "basis": [
+          "zh:60.4",
+          "zh:60.4.small",
+          "wilhelm:60.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Sweet measure. Good fortune. Going on wins esteem.",
+      "essence": {
+        "text": "Measure turns sweet when the person who proposes it begins with themselves. Example does what orders cannot: a fair limit, carried lightly by someone with responsibility, invites others to follow, and what is undertaken in that spirit is well regarded. What limit would you like to see around you, and could you be the first to keep it gladly?",
+        "basis": [
+          "zh:60.5",
+          "zh:60.5.small",
+          "zhengyi:60.5",
+          "wilhelm:60.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Bitter measure. Firm and true: misfortune. Regret vanishes.",
+      "essence": {
+        "text": "Restraint has gone too far. Holding on to it, however correct it looks, ends badly, because bodies and people rebel against a rule with no give in it. If the text adds that regret vanishes, the commentators have in mind someone who is strict only with themselves and never with others. Where could you loosen a little without letting go of the essential?",
+        "basis": [
+          "zh:60.6",
+          "zh:60.6.small",
+          "zhengyi:60.6",
+          "wilhelm:60.6"
+        ]
+      }
+    }
+  ]
+}

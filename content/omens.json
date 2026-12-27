@@ -1,0 +1,37 @@
+{
+  "_comment": "The formulas of the classic and their one approved term per language (specification 6.2). Matched longest first in both directions: every formula in the Chinese must appear in the rendering, in the same order, and nothing else may. 'stems' are words that belong to these terms: one left over after matching is an omen that the Chinese does not have.",
+  "formulas": [
+    { "zh": "利涉大川", "tone": "good", "pt-PT": "é favorável atravessar o grande rio", "en-GB": "it is favourable to cross the great river" },
+    { "zh": "利見大人", "tone": "good", "pt-PT": "é favorável ver quem é grande", "en-GB": "it is favourable to see the great person" },
+    { "zh": "利有攸往", "tone": "good", "pt-PT": "é favorável ter para onde ir", "en-GB": "it is favourable to have somewhere to go" },
+    { "zh": "无不利", "tone": "good", "pt-PT": "nada que não seja favorável", "en-GB": "nothing that is not favourable" },
+    { "zh": "无攸利", "tone": "bad", "pt-PT": "nada há de favorável", "en-GB": "nothing is favourable" },
+    { "zh": "元亨", "tone": "good", "pt-PT": "o caminho está todo aberto", "en-GB": "the way is wide open" },
+    { "zh": "亨", "tone": "good", "pt-PT": "o caminho está aberto", "en-GB": "the way is open" },
+    { "zh": "利貞", "tone": "good", "pt-PT": "é favorável manter firmeza e retidão", "en-GB": "it is favourable to stay firm and true" },
+    { "zh": "貞吉", "tone": "good", "pt-PT": "firmeza e retidão: boa fortuna", "en-GB": "firm and true: good fortune" },
+    { "zh": "元吉", "tone": "good", "pt-PT": "a melhor fortuna", "en-GB": "the greatest good fortune" },
+    { "zh": "大吉", "tone": "good", "pt-PT": "grande boa fortuna", "en-GB": "great good fortune" },
+    { "zh": "終吉", "tone": "good", "pt-PT": "no fim, boa fortuna", "en-GB": "good fortune in the end" },
+    { "zh": "吉", "tone": "good", "pt-PT": "boa fortuna", "en-GB": "good fortune" },
+    { "zh": "无咎", "tone": "neutral", "pt-PT": "sem culpa", "en-GB": "no fault" },
+    { "zh": "悔亡", "tone": "neutral", "pt-PT": "o arrependimento desaparece", "en-GB": "regret vanishes" },
+    { "zh": "无悔", "tone": "neutral", "pt-PT": "sem arrependimento", "en-GB": "no regret" },
+    { "zh": "悔", "tone": "bad", "pt-PT": "arrependimento", "en-GB": "regret" },
+    { "zh": "吝", "tone": "bad", "pt-PT": "embaraço", "en-GB": "embarrassment" },
+    { "zh": "厲", "tone": "bad", "pt-PT": "perigo", "en-GB": "danger" },
+    { "zh": "凶", "tone": "bad", "pt-PT": "infortúnio", "en-GB": "misfortune" },
+    { "zh": "有孚", "tone": "good", "pt-PT": "há sinceridade", "en-GB": "there is sincerity" },
+    { "zh": "勿用", "tone": "neutral", "pt-PT": "não agir", "en-GB": "not the time to act" },
+    { "zh": "不利", "tone": "bad", "pt-PT": "não é favorável", "en-GB": "it is not favourable", "added": "The opposite of 利, so that a reversal is caught." },
+    { "zh": "利", "tone": "good", "pt-PT": "é favorável", "en-GB": "it is favourable", "added": "利 in any other company." },
+    { "zh": "貞", "tone": "neutral", "pt-PT": "firmeza e retidão", "en-GB": "firm and true", "added": "貞 in any other company." }
+  ],
+  "stems": {
+    "pt-PT": ["favoráve\\w*", "fortuna\\w*", "infortúnio\\w*", "azar", "sorte", "culpa\\w*", "arrepend\\w*", "embaraço\\w*", "perigo\\w*", "sincer\\w*", "firmeza", "retidão", "caminho está", "não agir"],
+    "en-GB": ["\\w*favourabl\\w*", "\\w*fortun\\w*", "luck\\w*", "fault\\w*", "regret\\w*", "embarrass\\w*", "danger\\w*", "sincer\\w*", "firm", "true", "way is", "time to act"]
+  },
+  "exceptions": [
+    { "place": "11.6", "ignore": "勿用師", "reason": "'Do not use the army': 用 has an object here, so this is not the formula 勿用." }
+  ]
+}

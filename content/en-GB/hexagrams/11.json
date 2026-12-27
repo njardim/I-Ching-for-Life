@@ -1,0 +1,121 @@
+{
+  "number": 11,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Free Flow",
+  "judgement": "Free flow. The small goes, the great comes. Good fortune; the way is open.",
+  "image": "Heaven and earth commune: free flow. So the sovereign trims and completes the course of heaven and earth, helps what is fitting in them, and supports the people.",
+  "essence": {
+    "text": "What was apart is in touch again. Heaven, below, rises; earth, above, comes down; they meet, and everything between them moves. The small goes away and the great arrives. It is a good moment to bring people together and put plans into practice. Use it with care, for openness too needs someone to tend it.",
+    "basis": [
+      "zh:11.judgement",
+      "zh:11.tuan",
+      "zh:11.image",
+      "wilhelm:11"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The figure looks upside down, with earth on top and heaven underneath. That is just what makes it a happy one. What tends to rise rises, what tends to sink sinks, and the two meet. In this way, says the old commentary, all things communicate, and those above and those below share one purpose.",
+      "basis": [
+        "zh:11.tuan",
+        "wilhelm:11"
+      ]
+    },
+    {
+      "text": "The judgement puts it as a movement: the small goes, the great comes. Inside there is firmness, outside there is gentleness; those with power do not parade it, and those with less are heard. In such a time projects find helpers and people understand one another.",
+      "basis": [
+        "zh:11.judgement",
+        "zh:11.tuan",
+        "wilhelm:11"
+      ]
+    },
+    {
+      "text": "Good times are something to work with. The image speaks of a sovereign who gives measure to what grows, so that abundance supports everyone. If things are going well for you, share, organise, finish what depends on other people’s goodwill. And remember the third line, which gives its warning without drama: there is no plain without a slope. Knowing this does not spoil the joy. It helps you to live it with attention.",
+      "basis": [
+        "zh:11.image",
+        "zh:11.3",
+        "wilhelm:11.3"
+      ]
+    }
+  ],
+  "questions": [
+    "Whom is it worth talking to, now that there is an opening?",
+    "Which plan has been waiting for a moment like this one?",
+    "How could you share what is going well?"
+  ],
+  "lines": [
+    {
+      "rendering": "Pull up the reed-grass and the roots come linked, with others of its kind. Setting out: good fortune.",
+      "essence": {
+        "text": "Pull at one stem and others follow, held together by the root. So it is with someone who sets out at a good time: they do not go alone, but bring along those who share the same purpose. It is a fine moment to take a project out into the world and call your people. Who would come with you if you asked them plainly?",
+        "basis": [
+          "zh:11.1",
+          "zh:11.1.small",
+          "zhengyi:11.1",
+          "wilhelm:11.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Bearing with what is uncultivated, crossing the river on foot, not forgetting what is distant, taking no side for friends: so one wins esteem by walking the middle.",
+      "essence": {
+        "text": "Four things to do in good times: be patient with what is rough, be brave when a crossing is needed, remember what is far away, and stay independent of one’s own circle. Together they make the middle way, which is broad without being slack. Which of the four have you been missing, now that everything seems easier?",
+        "basis": [
+          "zh:11.2",
+          "zh:11.2.small",
+          "legge:11.2",
+          "wilhelm:11.2"
+        ]
+      }
+    },
+    {
+      "rendering": "There is no plain without a slope, no going without a return. In hardship, firm and true: no fault. Do not grieve over what is certain; in food there is blessing.",
+      "essence": {
+        "text": "No plain goes on without a slope. The line recalls that good times change, and says so to give calm, not fear. Someone who keeps to what is right when hardship comes makes no mistake, and can still enjoy what is on the table. What would you like to be thankful for today, without asking it to last for ever?",
+        "basis": [
+          "zh:11.3",
+          "zh:11.3.small",
+          "legge:11.3",
+          "wilhelm:11.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Fluttering down, without riches, with the neighbours; unwarned, in good faith.",
+      "essence": {
+        "text": "Someone leaves their place without any show and goes to join the neighbours. Nobody had to be summoned: trust does the work. The line speaks of the closeness that comes when self-importance is set aside and people follow what they already wanted at heart. To whom could you go simply, without waiting to be invited?",
+        "basis": [
+          "zh:11.4",
+          "zh:11.4.small",
+          "wilhelm:11.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The sovereign Yi gives his younger sister in marriage. With this, blessing and the greatest good fortune.",
+      "essence": {
+        "text": "A sovereign gives his sister in marriage to a man of lower rank, and the alliance brings a blessing. The picture honours those in high position who truly bend in order to unite instead of to rule. Nothing is lost by coming down. What alliance would become possible if nobody had to show that they were on top?",
+        "basis": [
+          "zh:11.5",
+          "zh:11.5.small",
+          "zhengyi:11.5",
+          "legge:11.5",
+          "wilhelm:11.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The wall falls back into the moat. Do not use the army. In one’s own city, make the orders known. Firm and true: embarrassment.",
+      "essence": {
+        "text": "The wall returns to the moat from which its earth was dug. A cycle is complete, and force will not hold it back: the line advises against fighting and turns to what is close at hand. Insisting that everything stay as it was brings only embarrassment. What is still within your reach, in the nearest circle, and needs your attention now?",
+        "basis": [
+          "zh:11.6",
+          "zh:11.6.small",
+          "legge:11.6",
+          "wilhelm:11.6"
+        ]
+      }
+    }
+  ]
+}

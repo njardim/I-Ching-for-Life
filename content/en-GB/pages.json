@@ -1,0 +1,28 @@
+{
+  "language": "en-GB",
+  "status": "draft",
+  "welcome": [
+    { "title": "One question, three coins", "text": ["Throw the coins six times. Each throw makes a line, from the bottom up, and the six lines make a hexagram with a text to read."] },
+    { "title": "A book to think with", "text": ["The I Ching is a book of wisdom some three thousand years old. It helps you to look at the present with fresh eyes. It does not say what is going to happen."] },
+    { "title": "Only on your phone", "text": ["The app never connects to the internet. What you write and what you read stay with you."] }
+  ],
+  "asking": [
+    { "title": "Ask openly", "text": ["“What happens if…” and “What should I see in…” leave the answer some room. A yes or no, or a choice between two things, closes it.", "If you have to choose between two paths, ask about one at a time."] },
+    { "title": "One thing at a time", "text": ["A question with others inside it gets an answer that is hard to read. Choose the one that weighs most."] },
+    { "title": "In earnest, and once", "text": ["Ask when the answer matters to you. Repeating a question until a more pleasant text turns up brings only confusion."] },
+    { "title": "You need not write it", "text": ["You can keep the question to yourself and begin at once. What you write never influences the coins."] }
+  ],
+  "learn": [
+    { "title": "How it works", "text": ["Three coins thrown six times give six lines. The first is at the bottom and the last at the top. Together they make one of the 64 hexagrams, and each hexagram has its own text.", "Whole lines are yang and open lines are yin."] },
+    { "title": "The coins", "text": ["The side with four characters is yin and counts 2. The other side is yang and counts 3. The three together give the value of the line: 6, 7, 8 or 9.", "7 and 8 are stable lines. 6 and 9 have reached their limit and change: old yin becomes yang, and old yang becomes yin.", "With virtual coins, each side is decided at the instant of the throw by the most secure source of chance on the phone. Neither the question, nor the hour, nor what came before has any influence."] },
+    { "title": "Which text counts most", "text": ["The cast hexagram describes the present. The changing lines show where the movement is. The transformed hexagram shows where the situation tends if that movement is followed.", "With no changing line, the judgement prevails. With one, that line. With two, the upper one, unless only the lower one is old yin. With three, the middle one. With four or five, the upper one of those that do not change. With six, the judgement of the transformed hexagram, to which hexagrams 1 and 2 add a text of their own."] },
+    { "title": "Where the book comes from", "text": ["The core of the I Ching, or Book of Changes, took shape in China around the ninth century BC, and it began as an oracle. Tradition gives it to King Wen and the Duke of Zhou. In the centuries that followed it gained commentaries, the Ten Wings, which tradition links to Confucius, and the oracle also became a book for reflection."] },
+    { "title": "Our sources", "text": ["The Chinese text decides. Beside it we used two translations in the public domain: James Legge’s, published in Oxford in 1882, and Richard Wilhelm’s, published in Jena in 1924.", "Each text has two parts. First, in italics, what the Chinese says, no more and no less. Then our interpretation. The Chinese original is always one tap away."] }
+  ],
+  "about": [
+    { "title": "What it is", "text": ["An edition of the I Ching to consult without hurry: a guide for reflecting on the present situation. It makes no forecasts and decides nothing for anyone."] },
+    { "title": "Privacy", "text": ["The app never connects to the internet and collects no data. It has no adverts, no accounts and no statistics.", "In this version, the question and the reading exist only in the phone’s memory while you read them. When you leave, they are gone. Only your settings are kept."] },
+    { "title": "What it cannot do", "text": ["This app cannot help with an emergency or with a health or safety problem. In those cases, turn to someone you trust, to a professional or to the emergency services where you are."] },
+    { "title": "Who publishes it", "text": ["Cristallumnis, Portugal."] }
+  ]
+}

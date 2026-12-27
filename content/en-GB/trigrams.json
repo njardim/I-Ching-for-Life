@@ -1,0 +1,100 @@
+{
+  "language": "en-GB",
+  "status": "draft",
+  "trigrams": {
+    "heaven": {
+      "name": "Heaven",
+      "image": "the sky",
+      "quality": "vigour",
+      "lower": "Below, the strength comes from within: energy and will rise from the root of the situation.",
+      "upper": "Above, the strength is in plain view: a power, a demand or an ideal fills the horizon.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.10",
+        "zh:shuogua.11"
+      ]
+    },
+    "lake": {
+      "name": "Lake",
+      "image": "the lake",
+      "quality": "gladness",
+      "lower": "Below, the gladness is within: there is pleasure, openness and a wish to talk.",
+      "upper": "Above, the gladness is in plain view: words and the pleasure of meeting set the tone all around.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.6",
+        "zh:shuogua.9"
+      ]
+    },
+    "fire": {
+      "name": "Fire",
+      "image": "fire",
+      "quality": "clarity that needs support",
+      "lower": "Below, the clarity is within: one sees well, as long as there is something to lean on.",
+      "upper": "Above, the clarity is in plain view: the surroundings light things up, and expose them too.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.5",
+        "zh:shuogua.11"
+      ]
+    },
+    "thunder": {
+      "name": "Thunder",
+      "image": "thunder",
+      "quality": "movement",
+      "lower": "Below, the movement comes from within: something wakes and wants to begin.",
+      "upper": "Above, the movement is in plain view: events shake things up and set them going.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.5",
+        "zh:shuogua.6"
+      ]
+    },
+    "wind": {
+      "name": "Wind",
+      "image": "wind, and wood",
+      "quality": "gentle entering",
+      "lower": "Below, the influence is inward: it enters slowly, like a root, and changes things without noise.",
+      "upper": "Above, the influence is all around: it spreads like the wind and reaches everywhere.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.4",
+        "zh:shuogua.11"
+      ]
+    },
+    "water": {
+      "name": "Water",
+      "image": "water",
+      "quality": "depth and danger",
+      "lower": "Below, the difficulty is within: there is an unquiet depth that asks for care.",
+      "upper": "Above, the difficulty lies ahead: the ground is uncertain and asks for measured steps.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.11"
+      ]
+    },
+    "mountain": {
+      "name": "Mountain",
+      "image": "the mountain",
+      "quality": "stopping",
+      "lower": "Below, the stopping is within: there is stillness, reserve, a limit of one’s own.",
+      "upper": "Above, the stopping is in plain view: something halts the movement and makes one pause.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.6"
+      ]
+    },
+    "earth": {
+      "name": "Earth",
+      "image": "the earth",
+      "quality": "yielding",
+      "lower": "Below, the yielding is within: there is readiness to receive and to sustain.",
+      "upper": "Above, the yielding is in plain view: the surroundings give way, take in and make room.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.4",
+        "zh:shuogua.10"
+      ]
+    }
+  }
+}
