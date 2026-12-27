@@ -57,6 +57,10 @@ jobs:
       - name: Make the phone
         run: |
           export PATH="$ANDROID_HOME/cmdline-tools/latest/bin:$PATH"
+          # The tool that makes phones and the emulator look in different places.
+          export ANDROID_AVD_HOME="$RUNNER_TEMP/avd"
+          mkdir -p "$ANDROID_AVD_HOME"
+          echo "ANDROID_AVD_HOME=$ANDROID_AVD_HOME" >> "$GITHUB_ENV"
           yes | sdkmanager emulator platform-tools "$IMAGE" > /dev/null
           echo no | avdmanager create avd --name phone --package "$IMAGE"
       - name: Turn it on
