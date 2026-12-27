@@ -1,0 +1,31 @@
+{
+  "language": "pt-PT",
+  "status": "draft",
+  "welcome": [
+    { "title": "Uma pergunta, três moedas", "text": ["Lance as moedas seis vezes. De cada lançamento nasce uma linha, de baixo para cima, e as seis linhas formam um hexagrama com um texto para ler."] },
+    { "title": "Um livro para pensar", "text": ["O I Ching é um livro de sabedoria com cerca de três mil anos. Ajuda a olhar para o presente com outros olhos. Não diz o que vai acontecer."] },
+    { "title": "Só no seu telemóvel", "text": ["A aplicação nunca se liga à internet. O que escrever e o que ler ficam consigo."] }
+  ],
+  "asking": [
+    { "title": "Pergunte com abertura", "text": ["«O que acontece se…» e «O que devo ver em…» dão espaço à resposta. Um sim ou não, ou uma escolha entre duas coisas, fecha-a.", "Se tem de escolher entre dois caminhos, pergunte por um de cada vez."] },
+    { "title": "Uma coisa de cada vez", "text": ["Uma pergunta que traz outras dentro recebe uma resposta difícil de ler. Escolha a que pesa mais."] },
+    { "title": "A sério, e uma só vez", "text": ["Pergunte quando a resposta lhe importa. Repetir a mesma pergunta até sair um texto mais agradável só traz confusão."] },
+    { "title": "Também pode não escrever", "text": ["Pode guardar a pergunta para si e começar logo. O que escrever nunca influencia as moedas."] },
+    { "title": "Depois, as moedas", "figure": "coinSides", "text": ["Cada lançamento junta três moedas. A face com quatro caracteres é yin e vale 2. A outra é yang e vale 3. A soma das três dá uma linha do hexagrama.", "O que significa cada soma está em Aprender, no Índice."] }
+  ],
+  "learn": [
+    { "title": "Como funciona", "text": ["Três moedas lançadas seis vezes dão seis linhas. A primeira fica em baixo e a última em cima. Juntas formam um dos 64 hexagramas, e cada hexagrama tem o seu texto.", "As linhas inteiras são yang e as linhas abertas são yin."] },
+    { "title": "As moedas", "figure": "coinSides", "text": ["As moedas desenhadas são de bronze, da era Qianlong, na China, de 1736 a 1795. Uma face tem quatro caracteres, 乾隆通寶, «moeda corrente de Qianlong»: é yin e vale 2. A outra tem, em manchu, o nome da casa da moeda de Pequim: é yang e vale 3.", "Contar a face escrita como yin é a regra que Richard Wilhelm descreve no seu livro. Se usar moedas suas de outro tipo, decida antes de começar qual é a face yin e não a troque a meio."] },
+    { "title": "As quatro somas", "figure": "lineValues", "text": ["A soma das três moedas dá o valor da linha. O 7 e o 8 são linhas estáveis. O 6 e o 9 estão no limite e mudam: o yin velho passa a yang e o yang velho passa a yin.", "Em cada oito lançamentos saem, em média, três 7, três 8, um 6 e um 9. A maior parte das linhas, portanto, não muda."] },
+    { "title": "O acaso", "text": ["Com moedas virtuais, cada face é decidida no instante do lançamento pela fonte de acaso mais segura do telemóvel. Nem a pergunta, nem a hora, nem o que saiu antes têm qualquer influência."] },
+    { "title": "Que texto conta mais", "text": ["O hexagrama lançado descreve o presente. As linhas que mudam mostram onde está o movimento. O hexagrama transformado indica para onde tende a situação, se esse movimento for seguido.", "Sem linhas mutáveis, prevalece o juízo. Com uma, essa linha. Com duas, a de cima, exceto se só a de baixo for yin velho. Com três, a do meio. Com quatro ou cinco, a de cima entre as que não mudam. Com seis, o juízo do hexagrama transformado, a que os hexagramas 1 e 2 juntam um texto próprio."] },
+    { "title": "De onde vem o livro", "text": ["O núcleo do I Ching, ou Livro das Mutações, formou-se na China por volta do século IX antes de Cristo e começou por ser um oráculo. A tradição atribui-o ao rei Wen e ao duque de Zhou. Nos séculos seguintes juntaram-se-lhe comentários, as Dez Asas, que a tradição liga a Confúcio, e o oráculo tornou-se também um livro de reflexão."] },
+    { "title": "As nossas fontes", "text": ["O texto chinês é o que decide. Ao lado dele usámos duas traduções em domínio público: a de James Legge, publicada em Oxford em 1882, e a de Richard Wilhelm, publicada em Jena em 1924.", "Cada texto tem duas partes. Primeiro, em itálico, o que o chinês diz, sem mais nem menos. Depois, a nossa interpretação. O original chinês está sempre a um toque."] }
+  ],
+  "about": [
+    { "title": "O que é", "text": ["Uma edição do I Ching para consultar com calma: um guia para refletir sobre a situação presente. Não diz o futuro e não decide por ninguém."] },
+    { "title": "Privacidade", "text": ["A aplicação nunca se liga à internet e não recolhe dados. Não tem anúncios, contas nem estatísticas.", "Nesta versão, a pergunta e a leitura existem apenas na memória do telemóvel enquanto as lê. Quando sai, desaparecem. Só as suas definições ficam gravadas."] },
+    { "title": "O que não pode fazer", "text": ["Esta aplicação não serve para uma emergência nem para um problema de saúde ou de segurança. Nesses casos, fale com alguém em quem confie, com um profissional ou com os serviços de emergência do local onde está."] },
+    { "title": "Quem a publica", "text": ["Cristallumnis, Portugal."] }
+  ]
+}

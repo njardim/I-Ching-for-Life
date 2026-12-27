@@ -1,0 +1,121 @@
+{
+  "number": 60,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Medida",
+  "judgement": "Medida. O caminho está aberto. Medida amarga: não é possível manter firmeza e retidão.",
+  "image": "Há água sobre o lago: medida. Assim, a pessoa nobre fixa números e limites e pondera a virtude e a conduta.",
+  "essence": {
+    "text": "Um tempo de dar medida às coisas. Como os nós do bambu, que tornam firme a cana, os limites certos dão forma ao que, sem eles, se espalha. O caminho está aberto para quem se contém com justeza. Mas a contenção que amarga não se aguenta: escolha limites que possa viver, não um castigo.",
+    "basis": [
+      "zh:60.judgement",
+      "zh:60.tuan",
+      "legge:60",
+      "wilhelm:60"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O nome desta figura vem do nó do bambu: a junta que interrompe a cana e, por isso mesmo, a torna forte. Daí passou a significar medida, limite, as divisões do ano. Em baixo está um lago, em cima a água: o lago guarda a que cabe nas suas margens, e a que vem a mais transborda.",
+      "basis": [
+        "zh:60.image",
+        "legge:60",
+        "wilhelm:60"
+      ]
+    },
+    {
+      "text": "O juízo diz duas coisas ao mesmo tempo. A medida abre caminho: quem sabe quanto gastar, quanto prometer e onde parar tem forças para o que importa. E a medida amarga não se sustenta: um limite demasiado duro cansa quem o cumpre e revolta quem o sofre. O comentário antigo explica porquê: esse caminho esgota-se.",
+      "basis": [
+        "zh:60.judgement",
+        "zh:60.tuan",
+        "wilhelm:60"
+      ]
+    },
+    {
+      "text": "Se a sua situação pede contenção, comece por distinguir os limites que protegem dos que apenas castigam. Experimente um que seja claro, que possa cumprir sem azedume e que sirva também para si, não só para os outros. Reveja-o quando as circunstâncias mudarem: até o céu e a terra têm medida, e é assim que as quatro estações se completam.",
+      "basis": [
+        "zh:60.tuan",
+        "zh:60.5",
+        "wilhelm:60.5"
+      ]
+    }
+  ],
+  "questions": [
+    "Onde é que a falta de um limite lhe está a custar mais do que parece?",
+    "Que regra mantém só por dureza, e já não por proveito?",
+    "Que medida pequena e clara poderia experimentar nos próximos dias?"
+  ],
+  "lines": [
+    {
+      "rendering": "Não sair do pátio junto à porta. Sem culpa.",
+      "essence": {
+        "text": "Há momentos em que ficar em casa é a decisão certa. O caminho, por agora, está fechado, e a linha elogia quem o percebe a tempo: recolhe-se, fala pouco e prepara-se. Não é medo nem desistência; é saber distinguir uma porta aberta de uma porta fechada. O que ganharia em guardar silêncio sobre isto mais algum tempo?",
+        "basis": [
+          "zh:60.1",
+          "zh:60.1.small",
+          "zhengyi:60.1",
+          "wilhelm:60.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Não sair do pátio junto ao portão. Infortúnio.",
+      "essence": {
+        "text": "A mesma prudência, agora, é um erro. O portão está aberto e a hora de sair chegou; continuar a hesitar seria deixar passar a ocasião. A linha é dura de propósito: chama infortúnio à espera que perdeu a razão de ser. Que passo pequeno e concreto pode dar antes que a cautela se torne hábito?",
+        "basis": [
+          "zh:60.2",
+          "zh:60.2.small",
+          "zhengyi:60.2",
+          "wilhelm:60.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Quem não guarda medida, há de lamentar-se. Sem culpa.",
+      "essence": {
+        "text": "Houve um excesso, e o seu custo está à vista. A linha não acusa: mostra o suspiro de quem deixou passar a medida. Os comentadores antigos leram assim o «sem culpa»: não há mais ninguém a quem a atribuir. É também isso que devolve a liberdade de corrigir. O que cresceu sem limite, e que limite pode hoje voltar a pôr?",
+        "basis": [
+          "zh:60.3",
+          "zh:60.3.small",
+          "zhengyi:60.3",
+          "legge:60.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Medida serena. O caminho está aberto.",
+      "essence": {
+        "text": "Um limite aceite de bom grado quase não se sente. Como a água, que corre para baixo sem esforço, a energia que se gastaria a lutar contra a regra fica livre para a obra. A linha fala de quem se ajusta ao que a situação pede e encontra aí sossego. Qual dos seus limites já se tornou natural e merece ficar?",
+        "basis": [
+          "zh:60.4",
+          "zh:60.4.small",
+          "wilhelm:60.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Medida doce. Boa fortuna. Ir adiante ganha apreço.",
+      "essence": {
+        "text": "A medida torna-se doce quando quem a propõe começa por si. O exemplo dispensa a imposição: um limite justo, vivido com leveza por quem tem responsabilidade, convida os outros a segui-lo, e o que se empreende assim é bem visto. Que limite gostaria de ver à sua volta e pode, primeiro, cumprir com gosto?",
+        "basis": [
+          "zh:60.5",
+          "zh:60.5.small",
+          "zhengyi:60.5",
+          "wilhelm:60.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Medida amarga. Firmeza e retidão: infortúnio. O arrependimento desaparece.",
+      "essence": {
+        "text": "A contenção foi longe demais. Insistir nela, por muito correta que pareça, acaba mal: o corpo e as pessoas revoltam-se contra uma regra sem folga. Se o texto diz que o arrependimento desaparece, os comentadores explicam-no por quem é severo só consigo, e não com os outros. Onde pode afrouxar sem abandonar o essencial?",
+        "basis": [
+          "zh:60.6",
+          "zh:60.6.small",
+          "zhengyi:60.6",
+          "wilhelm:60.6"
+        ]
+      }
+    }
+  ]
+}

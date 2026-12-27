@@ -7,6 +7,7 @@ on:
   pull_request:
     paths:
       - app/**
+      - content/**
       - packages/**
       - pubspec.yaml
       - pubspec.lock
@@ -31,6 +32,7 @@ jobs:
         with:
           sparse-checkout: |
             app
+            content
             packages
             tools
       - name: Install Flutter

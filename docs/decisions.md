@@ -70,3 +70,81 @@ counted it as a consultation of the day.
 
 The engine does not change. The field belongs to the real-coins screen (Phase 2) and the rule to
 the journal, whose database must allow a record without a time or a number (Phase 3).
+
+## 2026-12-27: visual direction A, "the scroll"
+
+Chosen by the owner from two mock-ups. Almost empty xuan paper, wide brush strokes and bronze
+coins: the gesture of the throw is the centre. Consequences in the code:
+
+- The colours are `Ink.day` and `Ink.night` in `app/lib/theme.dart`. Cinnabar is only for
+  changing lines and the seal. A test holds every text colour to WCAG AA on both papers.
+- Paper, ink and coins are drawn by our own code (`app/lib/paint/`), once, into an image that
+  the animation then moves. Their irregularities come from a fixed sequence of numbers
+  (`Grain`), never from `Random`, so that the oracle stays the only user of chance.
+- The Chinese is one tap away from each rendering. It shows at once only where there is no
+  rendering yet.
+
+## 2026-12-27: no Material, no plugin, our own bridge
+
+The app is made of `package:flutter/widgets.dart` alone. Material would bring its own look and
+its American and Brazilian texts, and it is leaving the framework for a package of its own.
+Settings, the two sounds and the shake take about 150 lines of Kotlin and 100 of Swift, which
+need no permission. Each would otherwise be a plugin to audit and keep up to date. The price is
+that a text field, a switch and a calendar are ours to maintain.
+
+## 2026-12-27: languages under review show only in test builds
+
+No language is released, so a normal build has nothing to show and stops at the start: this is
+invariant 5, kept by the code. The builds the owner tests are made with
+`--dart-define=PREVIEW=true`, and About says that they are test versions with draft texts.
+
+## 2026-12-27: the Chinese as it is shown
+
+- `tools/content/build_classic.py` builds `content/classic.json` from the two copies and the
+  corrections in `docs/source-comparison.md`. Nothing in it is typed by hand.
+- One form for each character: 无 as in the specification, 于 as in the classic itself (於
+  belongs to its commentaries) and 恆 as in table 3.4.
+- Six places show a note on the sources: 26.3, 48.3, 49 judgement, 49.2, 51 image and 53.6.
+
+## 2026-12-27: omens have one word per language
+
+`content/omens.json` fixes the term for each formula of the classic (吉, 凶, 无咎 and so on), and
+a test fails when a rendering leaves one out or adds one. The terms are proposals until the owner
+approves the tone at Gate A.
+
+## 2026-12-27: details of an old reading, as built
+
+The calendar starts on today, shows no day after it as available and goes back to 1900. The
+reading says its date and no time. Shown to the owner with the first Android version.
+
+## 2026-12-27: Gate A, after the owner tried 0.2.0 on a phone
+
+The owner approved the approach and asked for the next step, with rigour in the texts and
+translations. Settled with it, in 0.2.1:
+
+- **The figure in a reading opens the page of its hexagram**, and the reading waits below as it
+  was. The figure alone would be a hidden door, closed to a screen reader, so words under the name
+  do the same.
+- **The coins are drawn in "How to ask" and in Learn**, with yin or yang and what each side counts,
+  and Learn draws the four sums with their lines. A page names its drawing with `"figure"`.
+  Wilhelm gives the same rule for the written side: volume 1, PDF page 304, "Schrift gilt als Yin
+  und zählt 2, die andere Seite gilt als Yang".
+- **Learn is to grow.** The owner wants the app to be as complete and serious as it can be, also in
+  what it teaches about the book and the hexagrams. Everything there is traceable to `sources/`,
+  like the texts.
+
+The terms for the omens in `content/omens.json` stand with this approval. The texts stay drafts until
+the owner approves them all at Gate B.
+
+## 2026-12-27: after the owner tried 0.2.1
+
+- **The shadow of a coin at night** is the brown of the day, 10 points lighter, with the same
+  strength. The first one could not be seen, and a pale one, tried in 0.2.1, was too light. The
+  owner asked for 10% over the first and will adjust it from there. The colours are `Ink.shadow` and
+  `Ink.farShadow`.
+- **The colour of the lines at night and the sound of the coins stay as they are.** The three other
+  colours are kept in `docs/plan.md`.
+- **Nothing moves but the coins.** The words below a cast keep room for the longest they can be, in
+  any language and size of text (`RoomFor`), so that the coins and the hexagram stay still.
+- **On an iPhone a finger from the edge goes back**, as the system's own pages do. It goes through
+  the same door as the arrow, so it asks before a cast or a reading is lost.

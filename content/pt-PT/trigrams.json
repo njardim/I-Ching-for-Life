@@ -1,0 +1,100 @@
+{
+  "language": "pt-PT",
+  "status": "draft",
+  "trigrams": {
+    "heaven": {
+      "name": "Céu",
+      "image": "o céu",
+      "quality": "vigor",
+      "lower": "Em baixo, a força vem de dentro: há energia e vontade a subir desde a raiz da situação.",
+      "upper": "Em cima, a força está à vista: um poder, uma exigência ou um ideal domina o horizonte.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.10",
+        "zh:shuogua.11"
+      ]
+    },
+    "lake": {
+      "name": "Lago",
+      "image": "o lago",
+      "quality": "alegria",
+      "lower": "Em baixo, a alegria está dentro: há gosto, abertura e vontade de falar.",
+      "upper": "Em cima, a alegria está à vista: a palavra e o prazer do encontro dão o tom ao que rodeia.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.6",
+        "zh:shuogua.9"
+      ]
+    },
+    "fire": {
+      "name": "Fogo",
+      "image": "o fogo",
+      "quality": "clareza que se apoia",
+      "lower": "Em baixo, a clareza está dentro: vê-se bem, desde que haja em que se apoiar.",
+      "upper": "Em cima, a clareza está à vista: o que rodeia ilumina, mostra e também expõe.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.5",
+        "zh:shuogua.11"
+      ]
+    },
+    "thunder": {
+      "name": "Trovão",
+      "image": "o trovão",
+      "quality": "movimento",
+      "lower": "Em baixo, o movimento vem de dentro: algo desperta e quer começar.",
+      "upper": "Em cima, o movimento está à vista: os acontecimentos sacodem e põem tudo em marcha.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.5",
+        "zh:shuogua.6"
+      ]
+    },
+    "wind": {
+      "name": "Vento",
+      "image": "o vento, a madeira",
+      "quality": "penetração suave",
+      "lower": "Em baixo, a influência é interior: entra devagar, como a raiz, e muda sem ruído.",
+      "upper": "Em cima, a influência está à volta: espalha-se como o vento e chega a toda a parte.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.4",
+        "zh:shuogua.11"
+      ]
+    },
+    "water": {
+      "name": "Água",
+      "image": "a água",
+      "quality": "profundidade e perigo",
+      "lower": "Em baixo, a dificuldade está dentro: há um fundo inquieto que pede cuidado.",
+      "upper": "Em cima, a dificuldade está à frente: o terreno é incerto e pede passos medidos.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.11"
+      ]
+    },
+    "mountain": {
+      "name": "Montanha",
+      "image": "a montanha",
+      "quality": "paragem",
+      "lower": "Em baixo, a paragem está dentro: há calma, reserva, um limite próprio.",
+      "upper": "Em cima, a paragem está à vista: algo detém o movimento e obriga a parar.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.6"
+      ]
+    },
+    "earth": {
+      "name": "Terra",
+      "image": "a terra",
+      "quality": "entrega",
+      "lower": "Em baixo, a entrega está dentro: há disponibilidade para receber e sustentar.",
+      "upper": "Em cima, a entrega está à vista: o que rodeia cede, acolhe e dá espaço.",
+      "basis": [
+        "zh:shuogua.7",
+        "zh:shuogua.4",
+        "zh:shuogua.10"
+      ]
+    }
+  }
+}

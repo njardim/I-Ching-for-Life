@@ -1,0 +1,12 @@
+{
+  "language": "en-GB",
+  "status": "draft",
+  "notes": {
+    "26.3": "Old copies differ in one character: 日 (“daily”) or 曰 (“it is said”). We follow 日, as Legge and Wilhelm do.",
+    "48.3": "Another copy has 民 (“the people”) where this one has 心 (“the heart”). We follow 心, as Legge and Wilhelm do.",
+    "49.judgement": "Copies differ in this character: 己 (a day in the ten-day cycle), or 巳 and 已 (“already”, the day when it is done). The choice is still open.",
+    "49.2": "Copies differ in this character: 己 (a day in the ten-day cycle), or 巳 and 已 (“already”, the day when it is done). The choice is still open.",
+    "51.image": "Another copy has 身 (“one’s own person”) where this one has 省 (“to examine oneself”). We follow 省, as Wilhelm does.",
+    "53.6": "Another copy has 陸, the word of line 3, where this one has 逵. We follow 逵, which Legge and Wilhelm read as the heights."
+  }
+}

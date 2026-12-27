@@ -1,0 +1,119 @@
+{
+  "number": 12,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Blockage",
+  "judgement": "Blockage, where humanity is lacking. It is not favourable to the noble one who is firm and true. The great goes, the small comes.",
+  "image": "Heaven and earth do not commune: blockage. So the noble one draws in their virtue and keeps clear of hardship; office and income cannot bring them honour.",
+  "essence": {
+    "text": "Things have stopped reaching one another. Heaven draws away upwards, earth sinks, and nothing passes between them. The great goes, the small comes. This is no time to force matters or to put oneself on show: save your strength, keep safe what has worth, and stay true to what is right. Blockage is a season too, and seasons change.",
+    "basis": [
+      "zh:12.judgement",
+      "zh:12.tuan",
+      "zh:12.image",
+      "zh:12.6.small",
+      "wilhelm:12"
+    ]
+  },
+  "reading": [
+    {
+      "text": "This is the previous figure turned over: heaven above, earth below, each in its own place and moving away from the other. It looks like order, and it is separation. The old commentary says that things do not communicate, and that the bond between those above and those below has been lost.",
+      "basis": [
+        "zh:12.tuan",
+        "wilhelm:12"
+      ]
+    },
+    {
+      "text": "The judgement is frank: the time does not favour those who want to act rightly. There is weakness inside and hardness outside, and people busy with small things gain ground. This describes the situation. It does not measure the worth of anyone who has to live through it.",
+      "basis": [
+        "zh:12.judgement",
+        "zh:12.tuan"
+      ]
+    },
+    {
+      "text": "The image advises drawing in: keep your qualities safe, avoid pointless conflict, turn down advantages that tie you to something wrong. Drawing in does not mean putting up with everything; it may mean leaving, asking for help or changing company. The last lines show that blockage does not hold for ever. It gives way, cautiously at first and then for good, and it needs someone to help overturn it. See what you can already make ready for that day.",
+      "basis": [
+        "zh:12.image",
+        "zh:12.5",
+        "zh:12.6",
+        "wilhelm:12.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What is really blocked, and what is only slower than you would like?",
+    "Which advantage would cost you too much if you accepted it now?",
+    "With whom can you still speak openly?"
+  ],
+  "lines": [
+    {
+      "rendering": "Pull up the reed-grass and the roots come linked, with others of its kind. Firm and true: good fortune; the way is open.",
+      "essence": {
+        "text": "It is the same grass as in the figure before, but here the roots pull inwards. In a time of blockage, stepping back in good company also opens a way: those who stay true to what is right keep themselves whole for later. What could you withdraw from now, and with whom would you like to do it?",
+        "basis": [
+          "zh:12.1",
+          "zh:12.1.small",
+          "zhengyi:12.1",
+          "wilhelm:12.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Bearing and obeying. For the small person, good fortune; for the great person, blockage, and the way is open.",
+      "essence": {
+        "text": "Some people get through hard times by bowing and pleasing, and gain by it. The line does not condemn them, but it shows another road to anyone who wants to be larger: to accept the blockage without mixing with it. This costs more, and it leaves the way open. Where have you been pleasing others to avoid discomfort, and at what price?",
+        "basis": [
+          "zh:12.2",
+          "zh:12.2.small",
+          "wilhelm:12.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Shame held within.",
+      "essence": {
+        "text": "Shame held within, and nothing more: this is one of the shortest lines in the book. Someone occupies a place that is not theirs and begins to feel it, though they hide it still. The line does not point a finger, and to recognise shame is already the start of a change. What are you carrying in secret that would weigh less if you put it right or told someone?",
+        "basis": [
+          "zh:12.3",
+          "zh:12.3.small",
+          "wilhelm:12.3"
+        ]
+      }
+    },
+    {
+      "rendering": "There is a mandate: no fault. Companions share the blessing.",
+      "essence": {
+        "text": "The blockage begins to give. Whoever acts because they have been called, and not out of vanity, does nothing wrong, and the good they do reaches their companions too. The line separates taking charge on one’s own authority from answering a genuine task. What is really being asked of you, and by whom?",
+        "basis": [
+          "zh:12.4",
+          "zh:12.4.small",
+          "legge:12.4",
+          "wilhelm:12.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The blockage comes to a halt. For the great person, good fortune. It may be lost! It may be lost! It is tied to a clump of mulberry shoots.",
+      "essence": {
+        "text": "The blockage comes to a halt, and this is when attention matters most. “It may be lost”, repeats the person who tends what has been recovered, and that care is the rope that ties it to deep roots. It is not fear but diligence. What is already better, and which habit will keep it safe once relief lowers your guard?",
+        "basis": [
+          "zh:12.5",
+          "zhengyi:12.5",
+          "legge:12.5",
+          "wilhelm:12.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The blockage is overturned. First blockage, then joy.",
+      "essence": {
+        "text": "What was closed tips over and lets things through. First the blockage, then the joy, and in between there was someone who pushed: the change does not come about entirely by itself. The line invites you to give that last push. What exactly is still needed to bring down whatever is left of the obstacle?",
+        "basis": [
+          "zh:12.6",
+          "zh:12.6.small",
+          "wilhelm:12.6"
+        ]
+      }
+    }
+  ]
+}

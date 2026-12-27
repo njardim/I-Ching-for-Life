@@ -1,0 +1,22 @@
+{
+  "_comment": "Words that must not appear in the en-GB texts, as regular expressions over whole words, ignoring case. The first group are formulas of the Baynes translation, which is under copyright (specification 6.1); the second is American spelling (section 8); the third is prediction (section 6.4).",
+  "forbidden": [
+    { "pattern": "persever\\w+", "use": "firm and true" },
+    { "pattern": "furthers", "use": "favourable" },
+    { "pattern": "supreme \\w+", "use": "wide open, the greatest good fortune" },
+    { "pattern": "no blame|without blame|blame", "use": "no fault" },
+    { "pattern": "superior man", "use": "the noble one" },
+    { "pattern": "the creative|the receptive", "use": "Vigour, Yielding" },
+    { "pattern": "standstill", "use": "Blockage" },
+    { "pattern": "limitations?|galling", "use": "measure, bitter measure" },
+    { "pattern": "humiliation", "use": "embarrassment" },
+    { "pattern": "remorse", "use": "regret" },
+    { "pattern": "great water", "use": "the great river" },
+    { "pattern": "colors?|honors?|favorable|favor|center|centers|behavior|neighbors?|vigor|labor", "use": "British spelling" },
+    { "pattern": "gray", "use": "grey" },
+    { "pattern": "\\w{3,}iz(e|es|ed|ing|ation)", "use": "-ise" },
+    { "pattern": "gotten|fall season", "use": "British usage" },
+    { "pattern": "you will|you'll", "use": "speak of the situation, not of the future" },
+    { "pattern": "fortune.telling|divination|predict\\w*|psychic", "use": "a guide, a book" }
+  ]
+}

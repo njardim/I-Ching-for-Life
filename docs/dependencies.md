@@ -25,14 +25,20 @@ fails in CI when a package ships without a row, direct or not.
 |---|---|
 | `flutter_test` | Tests. Part of Flutter |
 | `flutter_lints` | Static analysis rules |
-| `lints` | The same rules without Flutter, for `iching_core` |
-| `test` | Tests of `iching_core`, which must run without Flutter. It brings about 35 packages of its own, some with network code (`shelf`, `web_socket`), and none of them ships |
+| `lints` | The same rules without Flutter, for `iching_core` and `iching_content` |
+| `test` | Tests of `iching_core` and `iching_content`, which must run without Flutter. It brings about 35 packages of its own, some with network code (`shelf`, `web_socket`), and none of them ships |
 
-`tools/` uses the Python standard library only.
+`tools/` uses the Python standard library only, except `tools/fonts/build_fonts.py`, which needs
+`fonttools` (MIT). It runs by hand, never in CI.
 
 ## Left out on purpose
 
-- **`material_ui`.** Flutter's template adds it. The app has its own look (section 7), and
-  Material brings American and Brazilian default texts that section 8 warns about. To be
-  weighed again in Phase 2, when there are real screens.
-- **Third-party GitHub Actions.** CI uses only `actions/checkout`, pinned to a commit.
+- **`material_ui` and `cupertino_ui`.** The app has its own look (section 7), and they bring
+  American and Brazilian default texts that section 8 warns about. Weighed again in Phase 2 with
+  real screens: `package:flutter/widgets.dart` was enough.
+- **`flutter_localizations` and `intl`.** Our texts give the dates and the words of the system
+  menus, in the exact standard of each language.
+- **`shared_preferences`, an audio player and a shake detector.** About 250 lines of our own in
+  Kotlin and Swift replace the three plugins and everything they depend on.
+- **Third-party GitHub Actions.** CI uses only GitHub's own `actions/checkout` and
+  `actions/upload-artifact`, each pinned to a commit.

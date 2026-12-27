@@ -1,0 +1,136 @@
+{
+  "number": 1,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Vigour",
+  "judgement": "Vigour. The way is wide open; it is favourable to stay firm and true.",
+  "image": "The movement of heaven is vigorous. So the noble one grows stronger without ceasing.",
+  "essence": {
+    "text": "Strength undivided, like that of the sky, which never stops turning. The way is wide open, and what decides is constancy: keeping to what is right while energy runs high. It is a time to begin, to make, to take the first step, knowing how far along the movement has come. Strength that ignores its hour wears itself out.",
+    "basis": [
+      "zh:1.judgement",
+      "zh:1.image",
+      "zh:1.tuan",
+      "wilhelm:1"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Six whole lines without a single gap: the figure of heaven, of all that acts and sets things going. The old commentary says that everything that exists owes its beginning to it. This is energy at its purest, setting out and never tiring.",
+      "basis": [
+        "zh:1.tuan",
+        "zh:1.image",
+        "zh:1.wenyan",
+        "wilhelm:1"
+      ]
+    },
+    {
+      "text": "The judgement speaks of a way that is wide open and attaches one condition: to stay firm and true. Strength alone does not know where it is going. The lines tell this as the story of a dragon that hides, shows itself, hesitates, flies and at last climbs too high. The dragon is the same throughout; the hour is not. Each stage asks for its own conduct, and wisdom lies in recognising which one is yours.",
+      "basis": [
+        "zh:1.judgement",
+        "zh:1.tuan",
+        "zh:1.1",
+        "zh:1.2",
+        "zh:1.4",
+        "zh:1.5",
+        "zh:1.6"
+      ]
+    },
+    {
+      "text": "If you have energy to spare, ask first where on the path you stand. It may be time to prepare quietly; it may already be time to be seen. Work with the regularity of the sky, day after day, rather than in bursts. And the higher you go, the more it matters to stay within reach of other people: strength that has lost touch with them stands without support.",
+      "basis": [
+        "zh:1.image",
+        "zh:1.wenyan",
+        "wilhelm:1.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What stage has the thing you want to begin really reached?",
+    "Which daily habit would give this energy a steady rhythm?",
+    "Who would tell you frankly that you were climbing too fast?"
+  ],
+  "lines": [
+    {
+      "rendering": "The dragon lies hidden. Not the time to act.",
+      "essence": {
+        "text": "The strength is there, but it is still under water. This is not the hour to show it: whoever moves too soon spends what will be needed later. A hidden dragon is no less a dragon. It waits, takes shape and has no need to be recognised. What could you quietly make ready while the moment has not yet come?",
+        "basis": [
+          "zh:1.1",
+          "zh:1.1.small",
+          "zh:1.wenyan",
+          "wilhelm:1.1"
+        ]
+      }
+    },
+    {
+      "rendering": "A dragon appears in the field. It is favourable to see the great person.",
+      "essence": {
+        "text": "What was hidden begins to show. There is no rank or power yet, only a field to work in, and it is everyday seriousness that tells. It is good to look for someone with the stature to teach, support or recognise what is growing. To whom could you show, today, what you have been working on?",
+        "basis": [
+          "zh:1.2",
+          "zh:1.wenyan",
+          "wilhelm:1.2"
+        ]
+      }
+    },
+    {
+      "rendering": "The noble one is all vigour the whole day long, and at evening still watchful. Danger. No fault.",
+      "essence": {
+        "text": "The days are full and the evenings still restless. Influence grows, and with it the risk of being swept along by one’s own activity. The line does not say stop. It asks for watchfulness, and says that danger seen in this way need not become a fault. At the end of the day, what truly deserves your concern, and what can wait until morning?",
+        "basis": [
+          "zh:1.3",
+          "zh:1.wenyan",
+          "legge:1.3",
+          "wilhelm:1.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Perhaps it leaps, still in the deep. No fault.",
+      "essence": {
+        "text": "A step between two worlds: up into the open, or back into the depths. The line does not choose for you, and it finds no fault in either if the choice is honest. A trial leap is also a way forward. What small experiment, one you could come back from, would show you whether the moment is right?",
+        "basis": [
+          "zh:1.4",
+          "zh:1.wenyan",
+          "wilhelm:1.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The dragon flies in the sky. It is favourable to see the great person.",
+      "essence": {
+        "text": "Strength has found its place and can be seen from far away. What ripened in silence now carries, and like seeks out like: those who sound the same note draw near. It is a time to act generously and to look for people equal to the task. What is the place you have reached good for, beyond yourself?",
+        "basis": [
+          "zh:1.5",
+          "zh:1.wenyan",
+          "wilhelm:1.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The dragon has gone too high. There is regret.",
+      "essence": {
+        "text": "To climb higher still is no longer growth. Whoever rises until they lose touch with others is left without advice or support, and it is this, more than the height itself, that brings regret. What is full does not last. There is still room to come down a step: whom have you stopped listening to, and what could you hand back?",
+        "basis": [
+          "zh:1.6",
+          "zh:1.6.small",
+          "zh:1.wenyan",
+          "wilhelm:1.6"
+        ]
+      }
+    }
+  ],
+  "allLines": {
+    "rendering": "A host of dragons is seen, none of them at the head. Good fortune.",
+    "essence": {
+      "text": "Many strengths together, and none of them insists on leading. This is vigour at its best: firm in resolve, gentle in manner. When every line changes, the figure of heaven becomes the figure of earth, and strength learns to give way without ceasing to be strong. Where could you step back from the front so that the whole can move?",
+      "basis": [
+        "zh:1.all",
+        "zh:1.all.small",
+        "zhengyi:1.all",
+        "wilhelm:1.all"
+      ]
+    }
+  }
+}

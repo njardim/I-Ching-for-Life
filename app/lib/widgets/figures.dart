@@ -1,0 +1,193 @@
+import 'package:flutter/widgets.dart';
+import 'package:iching_content/iching_content.dart';
+import 'package:iching_core/iching_core.dart';
+
+import '../language.dart';
+import '../paint/baked.dart';
+import '../paint/coin.dart';
+import '../theme.dart';
+import 'hexagram.dart';
+
+/// The two sides of the coin, each with its name and what it counts.
+class CoinSides extends StatelessWidget {
+  /// Both sides.
+  const CoinSides({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final phrases = Texts.of(context).phrases;
+    Widget side(CoinFace face, Phrase name, Phrase marks) => Expanded(
+      child: MergeSemantics(
+        child: Column(
+          children: [
+            SizedBox.square(
+              dimension: 112,
+              child: CustomPaint(
+                painter: CoinShadowPainter(ink),
+                child: Baked(painter: CoinPainter(face)),
+              ),
+            ),
+            const SizedBox(height: 12),
+            Text(
+              phrases(name),
+              textAlign: TextAlign.center,
+              style: ink.text(20, strong: true, height: 1.2),
+            ),
+            Text(
+              phrases(marks),
+              textAlign: TextAlign.center,
+              style: ink.text(17, color: ink.soft, height: 1.25),
+            ),
+          ],
+        ),
+      ),
+    );
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 14),
+      // Half a small phone holds the longest word up to this size.
+      child: MediaQuery.withClampedTextScaling(
+        maxScaleFactor: 1.8,
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            side(CoinFace.yin, Phrase.yinSide, Phrase.yinSideMarks),
+            const SizedBox(width: 14),
+            side(CoinFace.yang, Phrase.yangSide, Phrase.yangSideMarks),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// The four sums: three coins, the number and the line it gives.
+class LineValues extends StatefulWidget {
+  /// From 6 to 9.
+  const LineValues({super.key});
+
+  @override
+  State<LineValues> createState() => _LineValuesState();
+}
+
+class _LineValuesState extends State<LineValues> {
+  // Twelve coins, but only two pictures to make.
+  final Map<CoinFace, Oven> _faces = {
+    for (final face in CoinFace.values) face: Oven(),
+  };
+
+  @override
+  void dispose() {
+    for (final oven in _faces.values) {
+      oven.dispose();
+    }
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final phrases = Texts.of(context).phrases;
+    final pixelRatio = MediaQuery.devicePixelRatioOf(context);
+    return Column(
+      children: [
+        for (final value in LineValue.values)
+          Padding(
+            padding: const EdgeInsets.symmetric(vertical: 10),
+            child: _row(value, ink, phrases, pixelRatio),
+          ),
+      ],
+    );
+  }
+
+  Widget _row(LineValue value, Ink ink, Phrases phrases, double pixelRatio) {
+    // A line of value 6 has no yang coin, and each step up has one more.
+    final yang = value.number - 2 * coinsPerThrow;
+    final faces = [
+      for (var i = 0; i < coinsPerThrow; i++)
+        i < coinsPerThrow - yang ? CoinFace.yin : CoinFace.yang,
+    ];
+    final [a, b, c] = [for (final face in faces) face.points];
+    final name = Text(
+      phrases(phraseOf(value)),
+      style: ink.text(17, color: ink.soft, height: 1.25),
+    );
+    // With large letters the words need the whole width.
+    final large = MediaQuery.textScalerOf(context).scale(17) > 24;
+    return MergeSemantics(
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Row(
+            children: [
+              CustomPaint(
+                size: const Size(112, 36),
+                painter: _CoinRowPainter(faces, _faces, pixelRatio, ink),
+              ),
+              const SizedBox(width: 14),
+              Text(
+                '${value.number}',
+                semanticsLabel: phrases(Phrase.sum, {
+                  'a': a,
+                  'b': b,
+                  'c': c,
+                  'sum': value.number,
+                }),
+                style: ink.text(29, height: 1.1),
+              ),
+              const SizedBox(width: 16),
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    SizedBox(
+                      height: 26,
+                      width: 150,
+                      child: LineFigure(value, number: value.number - 5),
+                    ),
+                    if (!large) name,
+                  ],
+                ),
+              ),
+            ],
+          ),
+          if (large) name,
+        ],
+      ),
+    );
+  }
+}
+
+class _CoinRowPainter extends CustomPainter {
+  _CoinRowPainter(this.faces, this.ovens, this.pixelRatio, this.ink);
+
+  final List<CoinFace> faces;
+  final Map<CoinFace, Oven> ovens;
+  final double pixelRatio;
+  final Ink ink;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final side = size.height;
+    final step = (size.width - side) / (faces.length - 1);
+    for (final (i, face) in faces.indexed) {
+      final centre = Offset(side / 2 + step * i, side / 2);
+      paintCoinShadow(canvas, centre, side / 2, 0, 0, ink);
+      final image = ovens[face]!.bake(
+        CoinPainter(face),
+        Size.square(side),
+        pixelRatio,
+      );
+      canvas.drawImageRect(
+        image,
+        Offset.zero & Size(image.width + 0.0, image.height + 0.0),
+        Rect.fromCircle(center: centre, radius: image.width / pixelRatio / 2),
+        Paint()..filterQuality = FilterQuality.medium,
+      );
+    }
+  }
+
+  @override
+  bool shouldRepaint(_CoinRowPainter old) =>
+      old.pixelRatio != pixelRatio || old.ink != ink;
+}

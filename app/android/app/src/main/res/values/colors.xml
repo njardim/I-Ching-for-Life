@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- The same as Ink.day.paper in lib/theme.dart. -->
+    <color name="paper">#F4EEE1</color>
+    <color name="icon_paper">#F4EEE1</color>
+</resources>

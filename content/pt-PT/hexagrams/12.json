@@ -1,0 +1,119 @@
+{
+  "number": 12,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Bloqueio",
+  "judgement": "Bloqueio, onde falta humanidade. Não é favorável à firmeza e retidão da pessoa nobre. O grande parte, o pequeno chega.",
+  "image": "Céu e terra não comunicam: bloqueio. Assim, a pessoa nobre recolhe a sua virtude e evita as dificuldades; cargos e rendas não a podem honrar.",
+  "essence": {
+    "text": "As coisas deixaram de comunicar. O céu afasta-se para cima, a terra para baixo, e entre os dois nada passa. O grande parte, o pequeno chega. Não é altura de forçar nem de se exibir: poupe forças, guarde o que vale e continue fiel ao que é justo. O bloqueio também é um tempo, e os tempos mudam.",
+    "basis": [
+      "zh:12.judgement",
+      "zh:12.tuan",
+      "zh:12.image",
+      "zh:12.6.small",
+      "wilhelm:12"
+    ]
+  },
+  "reading": [
+    {
+      "text": "É a figura anterior ao contrário: o céu em cima, a terra em baixo, cada um no seu lugar e a afastar-se do outro. Parece ordem e é separação. O comentário antigo diz que as coisas não comunicam e que se perdeu a ligação entre quem está acima e quem está abaixo.",
+      "basis": [
+        "zh:12.tuan",
+        "wilhelm:12"
+      ]
+    },
+    {
+      "text": "O juízo é franco: o tempo não favorece quem quer agir com retidão. Dentro há fraqueza, fora há dureza, e ganha terreno quem se ocupa de coisas pequenas. Isto descreve a situação, não o valor de quem a atravessa.",
+      "basis": [
+        "zh:12.judgement",
+        "zh:12.tuan"
+      ]
+    },
+    {
+      "text": "A imagem aconselha a recolher: guardar as suas qualidades, evitar conflitos inúteis e recusar vantagens que prendem a algo errado. Recolher não quer dizer aguentar tudo; pode ser sair, pedir ajuda ou mudar de companhia. As últimas linhas mostram que o bloqueio não dura: cede, primeiro com cautela, depois de vez, e precisa de quem ajude a derrubá-lo. Veja o que já pode preparar para esse dia.",
+      "basis": [
+        "zh:12.image",
+        "zh:12.5",
+        "zh:12.6",
+        "wilhelm:12.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que está de facto bloqueado, e o que apenas está mais lento?",
+    "Que vantagem lhe sairia cara demais, se a aceitasse agora?",
+    "Com quem ainda consegue falar com franqueza?"
+  ],
+  "lines": [
+    {
+      "rendering": "Ao arrancar a erva, vêm as raízes enlaçadas, com as da mesma espécie. Firmeza e retidão: boa fortuna; o caminho está aberto.",
+      "essence": {
+        "text": "É a mesma erva do hexagrama anterior, mas aqui as raízes puxam para dentro. Em tempo de bloqueio, recuar em boa companhia também abre caminho: quem se mantém fiel ao que é justo guarda-se inteiro para depois. De que pode retirar-se agora, e com quem gostaria de o fazer?",
+        "basis": [
+          "zh:12.1",
+          "zh:12.1.small",
+          "zhengyi:12.1",
+          "wilhelm:12.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Suportar e obedecer. Para quem é pequeno, boa fortuna; para quem é grande, bloqueio, e o caminho está aberto.",
+      "essence": {
+        "text": "Há quem, para passar o mau tempo, se curve e agrade, e tire disso proveito. A linha não o condena, mas mostra outro caminho a quem quer ser maior: aceitar o bloqueio sem se misturar com ele. Custa mais, e deixa o caminho aberto. Onde tem procurado agradar para evitar um incómodo, e a que preço?",
+        "basis": [
+          "zh:12.2",
+          "zh:12.2.small",
+          "wilhelm:12.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Vergonha guardada.",
+      "essence": {
+        "text": "Vergonha guardada, e mais nada: é das linhas mais curtas do livro. Alguém ocupa um lugar que não é o seu e começa a senti-lo, ainda que o esconda. A linha não aponta o dedo; reconhecer a vergonha é já o princípio de uma mudança. O que anda a carregar em segredo que ficaria mais leve se o corrigisse ou contasse?",
+        "basis": [
+          "zh:12.3",
+          "zh:12.3.small",
+          "wilhelm:12.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Há um mandato: sem culpa. Os companheiros partilham da bênção.",
+      "essence": {
+        "text": "O bloqueio começa a ceder. Quem age porque foi chamado, e não por vaidade, não erra, e o bem que faz chega também aos companheiros. A linha distingue entre tomar conta das coisas por iniciativa própria e responder a uma tarefa verdadeira. O que lhe é realmente pedido, e por quem?",
+        "basis": [
+          "zh:12.4",
+          "zh:12.4.small",
+          "legge:12.4",
+          "wilhelm:12.4"
+        ]
+      }
+    },
+    {
+      "rendering": "O bloqueio detém-se. Para quem é grande, boa fortuna. Pode perder-se! Pode perder-se! Ata-se a um tufo de amoreiras.",
+      "essence": {
+        "text": "O bloqueio detém-se, e é agora que a atenção conta mais. «Pode perder-se», repete quem cuida do que recuperou, e essa cautela é a corda que o prende a raízes fundas. Não é medo, é zelo. O que já está melhor, e que hábito o manterá seguro quando o alívio fizer baixar a guarda?",
+        "basis": [
+          "zh:12.5",
+          "zhengyi:12.5",
+          "legge:12.5",
+          "wilhelm:12.5"
+        ]
+      }
+    },
+    {
+      "rendering": "O bloqueio é derrubado. Primeiro bloqueio, depois alegria.",
+      "essence": {
+        "text": "O que estava fechado vira-se e deixa passar. Primeiro o bloqueio, depois a alegria, e entre os dois houve alguém que empurrou: a mudança não se faz inteiramente sozinha. A linha convida a dar esse último impulso. O que falta, concretamente, para deitar abaixo o que ainda resta do obstáculo?",
+        "basis": [
+          "zh:12.6",
+          "zh:12.6.small",
+          "wilhelm:12.6"
+        ]
+      }
+    }
+  ]
+}

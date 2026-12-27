@@ -1,0 +1,28 @@
+{
+  "_comment": "Words that must not appear in the pt-PT texts, as regular expressions over whole words, ignoring case. Section 8 of the specification.",
+  "forbidden": [
+    { "pattern": "telas?", "use": "ecrã" },
+    { "pattern": "celular(es)?", "use": "telemóvel" },
+    { "pattern": "salv(ar|e|em|ou|a|ando|os?|as?)", "use": "guardar" },
+    { "pattern": "compartilh\\w+", "use": "partilhar" },
+    { "pattern": "arquivos?", "use": "ficheiro" },
+    { "pattern": "usuári[oa]s?", "use": "utilizador" },
+    { "pattern": "você\\w*", "use": "a terceira pessoa, sem pronome" },
+    { "pattern": "(est(ou|á|ás|amos|ão|ava|avas|ávamos|avam|eve|iver|eja|ejam|ar)) (\\w+ )?\\w+(ando|endo|indo)", "use": "estar a + infinitivo" },
+    { "pattern": "delet\\w+", "use": "apagar" },
+    { "pattern": "gerenci\\w+", "use": "gerir" },
+    { "pattern": "aplicativos?", "use": "aplicação" },
+    { "pattern": "configurações", "use": "definições" },
+    { "pattern": "senhas?", "use": "palavra-passe" },
+    { "pattern": "registros?", "use": "registo" },
+    { "pattern": "contatos?", "use": "contacto" },
+    { "pattern": "fatos?", "use": "facto" },
+    { "pattern": "controles?", "use": "controlo" },
+    { "pattern": "planej\\w+", "use": "planear" },
+    { "pattern": "equipes?", "use": "equipa" },
+    { "pattern": "\\w*ô[mn]\\w+", "use": "acento agudo: ó" },
+    { "pattern": "a gente", "use": "nós" },
+    { "pattern": "tempo todo", "use": "sempre" },
+    { "pattern": "previsões|previsão do futuro|adivinha\\w+", "use": "nada: a aplicação não prevê o futuro" }
+  ]
+}

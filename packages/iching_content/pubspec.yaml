@@ -1,0 +1,16 @@
+name: iching_content
+description: Reads and checks the texts of I Ching for Life. Pure Dart, no Flutter.
+publish_to: none
+
+resolution: workspace
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  meta: ^1.17.0
+
+dev_dependencies:
+  iching_core:
+  lints: ^6.0.0
+  test: ^1.26.0
