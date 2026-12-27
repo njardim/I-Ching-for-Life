@@ -13,7 +13,7 @@ fails in CI when a package ships without a row, direct or not.
 | `collection` | Needed by `flutter` | BSD-3-Clause | Dart team | None |
 | `listen` | Needed by `flutter` | BSD-3-Clause | Flutter team | None |
 | `material_color_utilities` | Needed by `flutter` | Apache-2.0 | Material team | None |
-| `meta` | Needed by `flutter` | BSD-3-Clause | Dart team | None |
+| `meta` | Needed by `flutter`, and by `iching_core` to keep the test-only constructor out of the app | BSD-3-Clause | Dart team | None |
 | `vector_math` | Needed by `flutter` | BSD-3-Clause | Flutter team | None |
 
 "None" was checked on 27 December 2026: the source of these versions imports neither
@@ -25,6 +25,8 @@ fails in CI when a package ships without a row, direct or not.
 |---|---|
 | `flutter_test` | Tests. Part of Flutter |
 | `flutter_lints` | Static analysis rules |
+| `lints` | The same rules without Flutter, for `iching_core` |
+| `test` | Tests of `iching_core`, which must run without Flutter. It brings about 35 packages of its own, some with network code (`shelf`, `web_socket`), and none of them ships |
 
 `tools/` uses the Python standard library only.
 
