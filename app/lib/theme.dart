@@ -52,9 +52,9 @@ final class Ink {
     soft: Color(0xFFA8A296),
     red: Color(0xFFE8705C),
     green: Color(0xFF86B79F),
-    // On dark paper a darker shadow cannot be seen, so it is a paler one.
-    shadow: Color(0x668C8475),
-    farShadow: Color(0x4A8C8475),
+    // The brown of the day, 10 points lighter, or it could not be seen.
+    shadow: Color(0x66523817),
+    farShadow: Color(0x29523817),
   );
 
   /// Light for day, dark for night.

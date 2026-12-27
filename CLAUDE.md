@@ -67,5 +67,6 @@ changes; those minutes cost about ten times the Linux ones, so push finished wor
   `tools/sounds/` make the fonts and sounds.
 - `sources/` the books, never edited; provenance in `sources/README.md`.
 - `docs/source-comparison.md` **corrections the Chinese text needs before use.**
+- `docs/plan.md` subjects to come back to, outside the phases.
 - `docs/decisions.md`, `docs/divergences.md`, `docs/dependencies.md`, `docs/assets.md`:
   keep them current in the same pull request as the change.

@@ -14,6 +14,7 @@ import '../widgets/ask_once.dart';
 import '../widgets/calendar.dart';
 import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
+import '../widgets/room.dart';
 import '../widgets/sheet.dart';
 import 'cast_virtual.dart';
 import 'reading.dart';
@@ -129,14 +130,18 @@ class _RealCastScreenState extends State<RealCastScreen> {
             ),
           ),
           const SizedBox(height: 16),
-          Semantics(
-            liveRegion: true,
-            child: done
-                ? LineSummary(number: _line, thrown: throws[_line - 1])
-                : Text(
-                    phrases(Phrase.line, {'n': _line}),
-                    style: ink.text(24, strong: true, height: 1.25),
-                  ),
+          // The coins below stay still when the words take one line more.
+          RoomFor(
+            others: const [RoomForSummary()],
+            child: Semantics(
+              liveRegion: true,
+              child: done
+                  ? LineSummary(number: _line, thrown: throws[_line - 1])
+                  : Text(
+                      phrases(Phrase.line, {'n': _line}),
+                      style: ink.text(24, strong: true, height: 1.25),
+                    ),
+            ),
           ),
           const SizedBox(height: 10),
           Row(
@@ -189,9 +194,12 @@ class _RealCastScreenState extends State<RealCastScreen> {
           ],
           Align(
             alignment: AlignmentDirectional.centerEnd,
-            child: _casting.isComplete
-                ? MainAction(phrases(Phrase.read), onPressed: _read)
-                : const SizedBox(height: touchTarget),
+            child: RoomFor(
+              others: [MainAction(phrases(Phrase.read), onPressed: _read)],
+              child: _casting.isComplete
+                  ? MainAction(phrases(Phrase.read), onPressed: _read)
+                  : const SizedBox.shrink(),
+            ),
           ),
         ],
       ),

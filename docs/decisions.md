@@ -120,11 +120,8 @@ reading says its date and no time. Shown to the owner with the first Android ver
 ## 2026-12-27: Gate A, after the owner tried 0.2.0 on a phone
 
 The owner approved the approach and asked for the next step, with rigour in the texts and
-translations. Settled with it, all in 0.2.1:
+translations. Settled with it, in 0.2.1:
 
-- **The shadow of a coin at night is paler than the paper.** A darker one could not be seen. The
-  colours are `Ink.shadow` and `Ink.farShadow`, and a test holds both papers to the same
-  visibility.
 - **The figure in a reading opens the page of its hexagram**, and the reading waits below as it
   was. The figure alone would be a hidden door, closed to a screen reader, so words under the name
   do the same.
@@ -136,5 +133,18 @@ translations. Settled with it, all in 0.2.1:
   what it teaches about the book and the hexagrams. Everything there is traceable to `sources/`,
   like the texts.
 
-Still open, with proposals shown to the owner outside the code: the colour of the lines at night and
-the sound of the coins.
+The terms for the omens in `content/omens.json` stand with this approval. The texts stay drafts until
+the owner approves them all at Gate B.
+
+## 2026-12-27: after the owner tried 0.2.1
+
+- **The shadow of a coin at night** is the brown of the day, 10 points lighter, with the same
+  strength. The first one could not be seen, and a pale one, tried in 0.2.1, was too light. The
+  owner asked for 10% over the first and will adjust it from there. The colours are `Ink.shadow` and
+  `Ink.farShadow`.
+- **The colour of the lines at night and the sound of the coins stay as they are.** The three other
+  colours are kept in `docs/plan.md`.
+- **Nothing moves but the coins.** The words below a cast keep room for the longest they can be, in
+  any language and size of text (`RoomFor`), so that the coins and the hexagram stay still.
+- **On an iPhone a finger from the edge goes back**, as the system's own pages do. It goes through
+  the same door as the arrow, so it asks before a cast or a reading is lost.

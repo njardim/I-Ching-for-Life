@@ -13,6 +13,7 @@ import '../widgets/ask_once.dart';
 import '../widgets/coin_table.dart';
 import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
+import '../widgets/room.dart';
 import '../widgets/sheet.dart';
 import 'reading.dart';
 
@@ -107,9 +108,10 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
     Duration time(int normal, int faster) => still
         ? Duration.zero
         : Duration(milliseconds: settings.faster ? faster : normal);
-    _brush.value = 0;
     await _run(_flight, time(1250, 520));
     if (!mounted) return;
+    // Only now: until here the brush still holds the line before this one.
+    _brush.value = 0;
     setState(() => _linesShown = _casting.throws.length);
     _play(Sound.brush);
     await _run(_brush, time(720, 280));
@@ -174,8 +176,14 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
     final throws = _casting.throws.take(_linesShown).toList();
     final height = MediaQuery.sizeOf(context).height;
     final ready = _casting.isComplete && !_busy;
-    final prompt = phrases(
-      Phrase.values.byName('tapThrow${(_linesShown + 1).clamp(1, 6)}'),
+    Widget quiet(Phrase phrase) =>
+        Text(phrases(phrase), style: ink.text(17, color: ink.soft));
+    Widget prompt(int number) =>
+        quiet(Phrase.values.byName('tapThrow${number.clamp(1, lineCount)}'));
+    final shake = quiet(Phrase.shakeToo);
+    final read = Align(
+      alignment: AlignmentDirectional.centerEnd,
+      child: MainAction(phrases(Phrase.read), onPressed: _read),
     );
     return PopScope(
       canPop: false,
@@ -213,8 +221,25 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
             ),
           ),
           const SizedBox(height: 10),
-          ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: 96),
+          // The coins and the hexagram above must not move when these words
+          // take a line more or a line less.
+          RoomFor(
+            others: [
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [prompt(1), shake],
+              ),
+              Column(
+                crossAxisAlignment: CrossAxisAlignment.stretch,
+                children: [
+                  const RoomForSummary(),
+                  RoomFor(
+                    others: [for (var n = 2; n <= lineCount; n++) prompt(n)],
+                    child: read,
+                  ),
+                ],
+              ),
+            ],
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
@@ -227,17 +252,10 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
                     ),
                   ),
                 if (ready)
-                  Align(
-                    alignment: AlignmentDirectional.centerEnd,
-                    child: MainAction(phrases(Phrase.read), onPressed: _read),
-                  )
+                  read
                 else if (!_busy) ...[
-                  Text(prompt, style: ink.text(17, color: ink.soft)),
-                  if (throws.isEmpty && _shakes != null)
-                    Text(
-                      phrases(Phrase.shakeToo),
-                      style: ink.text(17, color: ink.soft),
-                    ),
+                  prompt(_linesShown + 1),
+                  if (throws.isEmpty && _shakes != null) shake,
                 ],
               ],
             ),
@@ -246,6 +264,29 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
       ),
     );
   }
+}
+
+/// Shows nothing, and takes the height of the tallest [LineSummary].
+class RoomForSummary extends StatelessWidget {
+  /// Room for any line, whatever the coins say.
+  const RoomForSummary({super.key});
+
+  static const List<CoinThrow> _throws = [
+    CoinThrow(CoinFace.yin, CoinFace.yin, CoinFace.yin),
+    CoinThrow(CoinFace.yin, CoinFace.yin, CoinFace.yang),
+    CoinThrow(CoinFace.yin, CoinFace.yang, CoinFace.yang),
+    CoinThrow(CoinFace.yang, CoinFace.yang, CoinFace.yang),
+  ];
+
+  @override
+  Widget build(BuildContext context) => RoomFor(
+    others: [
+      for (var number = 1; number <= lineCount; number++)
+        for (final thrown in _throws)
+          LineSummary(number: number, thrown: thrown),
+    ],
+    child: const SizedBox.shrink(),
+  );
 }
 
 /// "Line 4   3 + 2 + 3 = 8, young yin, stable".

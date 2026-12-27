@@ -126,6 +126,77 @@ void main() {
     expect(tester.widget<HexagramFigure>(_figure).lines, hasLength(1));
   });
 
+  testWidgets('the last line stays while the next coins fly', (tester) async {
+    await openApp(tester, coins: _sixtyLine3);
+    await tester.tap(find.text('Começar'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(CoinTable));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(CoinTable));
+    for (var i = 0; i < 10; i++) {
+      await tester.pump(const Duration(milliseconds: 100));
+      final figure = tester.widget<HexagramFigure>(_figure);
+      expect(figure.lines, hasLength(1));
+      expect(figure.reveal!.value, 1, reason: 'the first line is all there');
+    }
+    // Then the second line is brushed from nothing.
+    for (var i = 0; i < 20; i++) {
+      if (tester.widget<HexagramFigure>(_figure).lines.length > 1) break;
+      await tester.pump(const Duration(milliseconds: 20));
+    }
+    final figure = tester.widget<HexagramFigure>(_figure);
+    expect(figure.lines, hasLength(2));
+    expect(figure.reveal!.value, lessThan(.1));
+    await tester.pumpAndSettle();
+  });
+
+  for (final language in const ['pt', 'en']) {
+    for (final (width, scale) in const [
+      (320.0, 1.0),
+      (360.0, 1.0),
+      (390.0, 1.0),
+      (412.0, 1.0),
+      (390.0, 1.3),
+      (360.0, 2.0),
+    ]) {
+      testWidgets('nothing moves but the coins: $language, $width, x$scale', (
+        tester,
+      ) async {
+        final phone = await openApp(
+          tester,
+          size: Size(width, 844),
+          languages: [Locale(language)],
+          textScale: scale,
+          // All four kinds of line, whose words differ in length.
+          coins: const [
+            LineValue.youngYin,
+            LineValue.oldYin,
+            LineValue.youngYang,
+            LineValue.oldYang,
+            LineValue.youngYin,
+            LineValue.oldYang,
+          ],
+        );
+        final begin = find.text(language == 'pt' ? 'Começar' : 'Begin');
+        await tester.ensureVisible(begin);
+        await tester.pumpAndSettle();
+        await tester.tap(begin);
+        await tester.pumpAndSettle();
+        (Rect, Rect) places() =>
+            (tester.getRect(_figure), tester.getRect(find.byType(CoinTable)));
+        final before = places();
+        for (var i = 0; i < 6; i++) {
+          phone.shaker.add(null);
+          for (var t = 0; t < 24; t++) {
+            await tester.pump(const Duration(milliseconds: 100));
+            expect(places(), before, reason: 'throw ${i + 1}');
+          }
+        }
+        expect(find.text(language == 'pt' ? 'Ler' : 'Read'), findsOneWidget);
+      });
+    }
+  }
+
   testWidgets('shaking throws, unless it is turned off', (tester) async {
     final phone = await openApp(tester, coins: _sixtyLine3);
     await tester.tap(find.text('Começar'));
@@ -189,6 +260,32 @@ void main() {
     expect(tester.widget<HexagramFigure>(_figure).lines, hasLength(1));
     expect(tester.hasRunningAnimations, isFalse);
   });
+
+  testWidgets('a finger from the edge goes back on an iPhone', (tester) async {
+    await openApp(tester);
+    Future<void> swipe(Offset by) async {
+      await tester.dragFrom(const Offset(4, 400), by);
+      await tester.pumpAndSettle();
+    }
+
+    final question = find.text('Qual é a sua pergunta?');
+    await swipe(const Offset(200, 0));
+    expect(question, findsOneWidget, reason: 'nowhere to go back to');
+    await tester.tap(find.text('Índice'));
+    await tester.pumpAndSettle();
+    await swipe(const Offset(30, 0));
+    expect(question, findsNothing, reason: 'too short to be meant');
+    await swipe(const Offset(200, 0));
+    expect(question, findsOneWidget);
+
+    // It asks before a cast is lost, as the arrow does.
+    await tester.tap(find.text('Começar'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byType(CoinTable));
+    await tester.pumpAndSettle();
+    await swipe(const Offset(200, 0));
+    expect(find.text('Deixar este lançamento?'), findsOneWidget);
+  }, variant: TargetPlatformVariant.only(TargetPlatform.iOS));
 
   testWidgets('real coins give the reading that they show', (tester) async {
     await openApp(

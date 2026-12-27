@@ -1,6 +1,7 @@
 import 'dart:math' as math;
 import 'dart:ui' as ui;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
@@ -147,51 +148,101 @@ class Sheet extends StatelessWidget {
       ),
       child: CustomPaint(
         painter: _PaperBackground(ink.paper, paper.image, paper.size),
-        child: Padding(
-          padding: EdgeInsets.only(
-            bottom: MediaQuery.viewInsetsOf(context).bottom,
-          ),
-          child: SafeArea(
-            child: Center(
-              child: ConstrainedBox(
-                constraints: const BoxConstraints(maxWidth: 620),
-                child: Column(
-                  children: [
-                    Padding(
-                      padding: const EdgeInsets.fromLTRB(18, 6, 18, 0),
-                      child: Row(
-                        children: [
-                          leading ?? const BackArrow(),
-                          const Spacer(),
-                          ?trailing,
-                        ],
+        child: _EdgeSwipe(
+          child: Padding(
+            padding: EdgeInsets.only(
+              bottom: MediaQuery.viewInsetsOf(context).bottom,
+            ),
+            child: SafeArea(
+              child: Center(
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 620),
+                  child: Column(
+                    children: [
+                      Padding(
+                        padding: const EdgeInsets.fromLTRB(18, 6, 18, 0),
+                        child: Row(
+                          children: [
+                            leading ?? const BackArrow(),
+                            const Spacer(),
+                            ?trailing,
+                          ],
+                        ),
                       ),
-                    ),
-                    Expanded(
-                      child: fill
-                          ? CustomScrollView(
-                              slivers: [
-                                SliverFillRemaining(
-                                  hasScrollBody: false,
-                                  child: Padding(
-                                    padding: padding,
-                                    child: column,
+                      Expanded(
+                        child: fill
+                            ? CustomScrollView(
+                                slivers: [
+                                  SliverFillRemaining(
+                                    hasScrollBody: false,
+                                    child: Padding(
+                                      padding: padding,
+                                      child: column,
+                                    ),
                                   ),
-                                ),
-                              ],
-                            )
-                          : SingleChildScrollView(
-                              padding: padding,
-                              child: column,
-                            ),
-                    ),
-                  ],
+                                ],
+                              )
+                            : SingleChildScrollView(
+                                padding: padding,
+                                child: column,
+                              ),
+                      ),
+                    ],
+                  ),
                 ),
               ),
             ),
           ),
         ),
       ),
+    );
+  }
+}
+
+/// On an iPhone, a finger drawn in from the edge goes back, as the arrow does.
+/// Android has this gesture by itself.
+class _EdgeSwipe extends StatefulWidget {
+  const _EdgeSwipe({required this.child});
+
+  final Widget child;
+
+  @override
+  State<_EdgeSwipe> createState() => _EdgeSwipeState();
+}
+
+class _EdgeSwipeState extends State<_EdgeSwipe> {
+  /// How far the finger must go, and how fast it must leave otherwise.
+  static const double _far = 80, _fast = 400;
+
+  double _moved = 0;
+
+  @override
+  Widget build(BuildContext context) {
+    if (defaultTargetPlatform != TargetPlatform.iOS) return widget.child;
+    final onwards = Directionality.of(context) == TextDirection.ltr ? 1 : -1;
+    return Stack(
+      fit: StackFit.expand,
+      children: [
+        widget.child,
+        PositionedDirectional(
+          start: 0,
+          top: 0,
+          bottom: 0,
+          width: 20,
+          child: GestureDetector(
+            behavior: HitTestBehavior.translucent,
+            excludeFromSemantics: true,
+            onHorizontalDragStart: (_) => _moved = 0,
+            onHorizontalDragUpdate: (drag) => _moved += drag.delta.dx * onwards,
+            onHorizontalDragEnd: (drag) {
+              final speed = (drag.primaryVelocity ?? 0) * onwards;
+              if (_moved > _far && speed > -_fast || speed > _fast) {
+                Navigator.maybePop(context);
+              }
+            },
+          ),
+        ),
+      ],
     );
   }
 }
