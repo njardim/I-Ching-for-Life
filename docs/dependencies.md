@@ -60,6 +60,7 @@ GitHub and refuses a file whose SHA-256 is not the one written in the package, w
 | Package | Why |
 |---|---|
 | `flutter_test` | Tests. Part of Flutter |
+| `integration_test` | The test that runs on a phone. Part of Flutter, which leaves it out of release builds |
 | `flutter_lints` | Static analysis rules |
 | `lints` | The same rules without Flutter, for the packages |
 | `test` | Tests of the packages, which must run without Flutter. It brings about 35 packages of its own, some with network code (`shelf`, `web_socket`), and none of them ships |

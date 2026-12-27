@@ -50,6 +50,9 @@ python3 tools/check_no_network.py                     # needs flutter on the PAT
 python3 tools/check_android_release.py app/build/app/outputs/flutter-apk/app-release.apk
 ```
 
+`app/integration_test/` runs on a phone: `.github/workflows/device.yml` does it on an Android
+emulator, with the real database and our Kotlin.
+
 iOS cannot be built on Linux. `.github/workflows/ios.yml` builds it on macOS when the app
 changes; those minutes cost about ten times the Linux ones, so push finished work.
 
