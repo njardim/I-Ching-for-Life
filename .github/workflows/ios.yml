@@ -1,0 +1,40 @@
+# Separate from CI because a macOS minute costs about ten times a Linux one.
+# It runs only when something that reaches the iOS build changes.
+name: iOS
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - app/**
+      - packages/**
+      - pubspec.yaml
+      - pubspec.lock
+      - tools/flutter_version.env
+      - tools/install_flutter.sh
+      - .github/workflows/ios.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ios:
+    name: iOS release, unsigned
+    runs-on: macos-26
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: |
+            app
+            packages
+            tools
+      - name: Install Flutter
+        run: tools/install_flutter.sh "$RUNNER_TEMP/flutter-sdk"
+      - run: flutter pub get --enforce-lockfile
+      - run: flutter build ios --release --no-codesign
+        working-directory: app

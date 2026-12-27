@@ -1,0 +1,11 @@
+name: iching_workspace
+description: Workspace root of I Ching for Life. The app is in app/.
+publish_to: none
+
+environment:
+  sdk: ^3.14.4
+
+# One lock file for the whole repository. packages/iching_core and
+# packages/iching_content join here when they have content (Phases 1 and 2).
+workspace:
+  - app
