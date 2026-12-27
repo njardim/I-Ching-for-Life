@@ -54,3 +54,19 @@ optional note from Phase 2, and the setting joins the list in section 4 of the s
   code that ships.
 - With real coins, a coin nobody entered stays empty. It never counts as yin or yang by
   default, so a forgotten coin cannot become a line.
+
+## 2026-12-27: old readings entered with real coins
+
+Changes sections 3.1 and 5 of the specification, which gave every reading the date of today and
+counted it as a consultation of the day.
+
+- With real coins the user can say that the reading is an old one and choose its date, in a
+  calendar field that starts on the current date. The record keeps the date chosen. Decided by
+  the owner.
+- An old reading does not count towards the number of the day, neither today nor on the date
+  chosen. Recommended to the owner, who agreed.
+- Details still to be shown to the owner in Phase 2 or 3: no future dates, and a record with no
+  time and no number of the day, because the app does not know them and must not invent them.
+
+The engine does not change. The field belongs to the real-coins screen (Phase 2) and the rule to
+the journal, whose database must allow a record without a time or a number (Phase 3).
