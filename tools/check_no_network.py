@@ -71,7 +71,8 @@ def network_calls() -> list[str]:
             relative = path.relative_to(ROOT)
             if path.suffix not in NETWORK_API or not path.is_file():
                 continue
-            if {"build", ".dart_tool", "ephemeral", "Pods"} & set(relative.parts):
+            # Tests do not ship, and one of them names HttpClient to forbid it.
+            if {"build", ".dart_tool", "ephemeral", "Pods", "test"} & set(relative.parts):
                 continue
             pattern = re.compile(NETWORK_API[path.suffix])
             for number, line in enumerate(path.read_text("utf-8").splitlines(), 1):

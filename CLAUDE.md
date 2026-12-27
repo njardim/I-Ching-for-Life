@@ -37,12 +37,15 @@ export PATH="$HOME/flutter-sdk/flutter/bin:$PATH"
 flutter pub get
 dart format app packages && flutter analyze
 (cd app && flutter test)                              # one file: flutter test test/x_test.dart
+(cd app && flutter test --update-goldens test/look_test.dart)  # after a wanted change of look
 (cd packages/iching_core && dart test)                # the engine, section 3.5
+(cd packages/iching_content && dart test)             # the texts: omens, words, basis
+python3 -m unittest discover -s tools/content         # content/classic.json is up to date
 python3 -m unittest discover -s tools/source_compare  # checksums, table 3.4, report
 python3 tools/source_compare/compare.py               # rewrite the comparison report
 python3 -m unittest tools/test_checks.py
 python3 tools/check_no_network.py                     # needs flutter on the PATH
-(cd app && flutter build apk --release)               # needs the Android SDK
+(cd app && flutter build apk --release --dart-define=PREVIEW=true)  # needs the Android SDK
 python3 tools/check_android_release.py app/build/app/outputs/flutter-apk/app-release.apk
 ```
 
@@ -55,7 +58,13 @@ changes; those minutes cost about ten times the Linux ones, so push finished wor
   `app/lib/app_name.dart`.
 - `packages/iching_core` the reading engine, pure Dart: `VirtualCasting` and `RealCasting`
   give a `Reading`. It holds no text to show; `Passage` only names which text prevails.
-- `packages/iching_content` (Phase 2): not there yet.
+- `content/` the texts, one folder per language, and what the checks need: `omens.json`,
+  `lexicon/`. `classic.json` is generated. A language is seen only when `languages.json` says
+  `released`, or in a build with `PREVIEW=true`, which never goes to a store.
+- `packages/iching_content` reads the texts; `lib/validation.dart` checks them.
+- `app/lib/paint/` draws paper, ink and coins; `app/lib/device.dart` is the only door to
+  Kotlin and Swift. `app/tool/draw_icons_test.dart` draws the icons, `tools/fonts/` and
+  `tools/sounds/` make the fonts and sounds.
 - `sources/` the books, never edited; provenance in `sources/README.md`.
 - `docs/source-comparison.md` **corrections the Chinese text needs before use.**
 - `docs/decisions.md`, `docs/divergences.md`, `docs/dependencies.md`, `docs/assets.md`:

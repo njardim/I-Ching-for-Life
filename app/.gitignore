@@ -46,3 +46,7 @@ app.*.map.json
 
 # Widget Preview related
 .widget_preview/
+
+# What a failed picture test leaves behind
+/test/pictures/failures/
+/test/failures/

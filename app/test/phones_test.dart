@@ -1,0 +1,76 @@
+import 'dart:convert';
+import 'dart:io';
+import 'dart:ui';
+
+import 'package:flutter_test/flutter_test.dart';
+import 'package:iching/screens/pages.dart';
+import 'package:iching/theme.dart';
+
+/// What Kotlin, Swift and the build files repeat from the Dart code. Nothing
+/// else would notice when one side changes.
+void main() {
+  String read(String path) => File(path).readAsStringSync();
+
+  test('both phones offer the languages that exist', () {
+    final languages = [
+      for (final language
+          in jsonDecode(read('../content/languages.json')) as List)
+        (language as Map<String, Object?>)['code'],
+    ];
+    expect([
+      for (final match in RegExp(
+        'android:name="([^"]+)"',
+      ).allMatches(read('android/app/src/main/res/xml/locales_config.xml')))
+        match[1],
+    ], languages);
+    final plist = read('ios/Runner/Info.plist');
+    final list = plist.substring(plist.indexOf('CFBundleLocalizations'));
+    expect([
+      for (final match in RegExp(
+        '<string>([^<]+)</string>',
+      ).allMatches(list.substring(0, list.indexOf('</array>'))))
+        match[1],
+    ], languages);
+  });
+
+  test('the app opens on its own paper', () {
+    String hex(Color color) =>
+        color.toARGB32().toRadixString(16).substring(2).toUpperCase();
+    const res = 'android/app/src/main/res';
+    expect(
+      read('$res/values/colors.xml'),
+      contains('<color name="paper">#${hex(Ink.day.paper)}<'),
+    );
+    expect(
+      read('$res/values-night/colors.xml'),
+      contains('<color name="paper">#${hex(Ink.night.paper)}<'),
+    );
+  });
+
+  test('both bridges know every call and every sound', () {
+    final kotlin = read(
+      'android/app/src/main/kotlin/com/cristallumnis/iching/MainActivity.kt',
+    );
+    final swift = read('ios/Runner/Phone.swift');
+    for (final word in const [
+      'com.cristallumnis.iching/device',
+      'com.cristallumnis.iching/shakes',
+      '"loadSettings"',
+      '"saveSetting"',
+      '"play"',
+      '"key"',
+      '"value"',
+    ]) {
+      expect(kotlin, contains(word));
+      expect(swift, contains(word));
+    }
+    for (final sound in const ['sounds/coins.wav', 'sounds/brush.wav']) {
+      expect(File(sound).existsSync(), isTrue);
+      expect(kotlin, contains(sound));
+    }
+  });
+
+  test('About shows the version of the app', () {
+    expect(read('pubspec.yaml'), contains('\nversion: $appVersion+'));
+  });
+}

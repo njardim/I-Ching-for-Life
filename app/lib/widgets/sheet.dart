@@ -1,0 +1,261 @@
+import 'dart:math' as math;
+import 'dart:ui' as ui;
+
+import 'package:flutter/services.dart';
+import 'package:flutter/widgets.dart';
+import 'package:iching_content/iching_content.dart';
+
+import '../language.dart';
+import '../paint/baked.dart';
+import '../paint/paper.dart';
+import '../theme.dart';
+import 'controls.dart';
+
+/// Makes the paper once and lends it to every page below.
+class PaperMill extends StatefulWidget {
+  /// Provides paper to [child].
+  const PaperMill({required this.child, super.key});
+
+  /// The app.
+  final Widget child;
+
+  @override
+  State<PaperMill> createState() => _PaperMillState();
+}
+
+class _PaperMillState extends State<PaperMill> {
+  final Oven _oven = Oven();
+  Size _size = Size.zero;
+
+  @override
+  void dispose() {
+    _oven.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final size = MediaQuery.sizeOf(context);
+    // Room for both orientations, so that turning the phone costs nothing.
+    final side = math.max(size.width, size.height);
+    if (side > _size.width) _size = Size.square(side);
+    return _Paper(
+      image: _size.isEmpty
+          ? null
+          // The fibres are fine enough at twice the size of a point.
+          : _oven.bake(
+              PaperPainter(ink.paper, ink.fibre),
+              _size,
+              math.min(2, MediaQuery.devicePixelRatioOf(context)),
+            ),
+      size: _size,
+      child: widget.child,
+    );
+  }
+}
+
+class _Paper extends InheritedWidget {
+  const _Paper({required this.image, required this.size, required super.child});
+
+  final ui.Image? image;
+  final Size size;
+
+  @override
+  bool updateShouldNotify(_Paper old) => old.image != image;
+}
+
+class _PaperBackground extends CustomPainter {
+  const _PaperBackground(this.color, this.image, this.size);
+
+  final Color color;
+  final ui.Image? image;
+  final Size size;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final area = Offset.zero & size;
+    canvas.drawRect(area, Paint()..color = color);
+    if (image case final image?) {
+      canvas
+        ..save()
+        ..clipRect(area)
+        ..drawImageRect(
+          image,
+          Offset.zero & Size(image.width + 0.0, image.height + 0.0),
+          Offset.zero & this.size,
+          Paint()..filterQuality = FilterQuality.low,
+        )
+        ..restore();
+    }
+  }
+
+  @override
+  bool shouldRepaint(_PaperBackground old) =>
+      old.image != image || old.color != color;
+}
+
+/// One page: paper, a line of controls at the top and content that scrolls.
+class Sheet extends StatelessWidget {
+  /// A page with [children] from top to bottom.
+  const Sheet({
+    required this.children,
+    this.leading,
+    this.trailing,
+    this.fill = false,
+    super.key,
+  });
+
+  /// The content.
+  final List<Widget> children;
+
+  /// At the start of the top line: the way back, when not given.
+  final Widget? leading;
+
+  /// At the end of the top line.
+  final Widget? trailing;
+
+  /// Whether the content takes at least the whole page, so that a [Spacer] can
+  /// push the last children to the foot.
+  final bool fill;
+
+  /// The margin at both sides.
+  static const double margin = 30;
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final paper = context.dependOnInheritedWidgetOfExactType<_Paper>()!;
+    final column = Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: children,
+    );
+    const padding = EdgeInsets.fromLTRB(margin, 8, margin, 32);
+    return AnnotatedRegion<SystemUiOverlayStyle>(
+      value: SystemUiOverlayStyle(
+        statusBarColor: const Color(0x00000000),
+        systemNavigationBarColor: const Color(0x00000000),
+        systemNavigationBarContrastEnforced: false,
+        // Android names the colour of the icons, iOS that of the background.
+        statusBarBrightness: ink.brightness,
+        statusBarIconBrightness: ink.brightness == Brightness.light
+            ? Brightness.dark
+            : Brightness.light,
+        systemNavigationBarIconBrightness: ink.brightness == Brightness.light
+            ? Brightness.dark
+            : Brightness.light,
+      ),
+      child: CustomPaint(
+        painter: _PaperBackground(ink.paper, paper.image, paper.size),
+        child: Padding(
+          padding: EdgeInsets.only(
+            bottom: MediaQuery.viewInsetsOf(context).bottom,
+          ),
+          child: SafeArea(
+            child: Center(
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(maxWidth: 620),
+                child: Column(
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.fromLTRB(18, 6, 18, 0),
+                      child: Row(
+                        children: [
+                          leading ?? const BackArrow(),
+                          const Spacer(),
+                          ?trailing,
+                        ],
+                      ),
+                    ),
+                    Expanded(
+                      child: fill
+                          ? CustomScrollView(
+                              slivers: [
+                                SliverFillRemaining(
+                                  hasScrollBody: false,
+                                  child: Padding(
+                                    padding: padding,
+                                    child: column,
+                                  ),
+                                ),
+                              ],
+                            )
+                          : SingleChildScrollView(
+                              padding: padding,
+                              child: column,
+                            ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// The way back.
+class BackArrow extends StatelessWidget {
+  /// Goes back when pressed.
+  const BackArrow({super.key});
+
+  @override
+  Widget build(BuildContext context) => Press(
+    label: Texts.of(context).phrases(Phrase.back),
+    onPressed: () => Navigator.maybePop(context),
+    child: Padding(
+      padding: const EdgeInsets.all(12),
+      child: InkArrow(color: Ink.of(context).ink, back: true),
+    ),
+  );
+}
+
+/// The title of a page. It grows less than the text when the user asks for
+/// large letters, because it starts large.
+class PageTitle extends StatelessWidget {
+  /// Shows [text].
+  const PageTitle(this.text, {this.size = 42, super.key});
+
+  /// The title.
+  final String text;
+
+  /// Its size.
+  final double size;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    header: true,
+    child: MediaQuery.withClampedTextScaling(
+      maxScaleFactor: 1.35,
+      child: Text(
+        unbroken(text),
+        style: Ink.of(context)
+            .text(size, height: 1.08)
+            .copyWith(letterSpacing: -.4),
+      ),
+    ),
+  );
+}
+
+/// A page that comes in by fading, as paper has no direction to slide from.
+class SheetRoute<T> extends PageRouteBuilder<T> {
+  /// A route to the page that [builder] makes.
+  SheetRoute(WidgetBuilder builder, {super.settings})
+    : super(
+        pageBuilder: (context, _, _) => builder(context),
+        transitionDuration: const Duration(milliseconds: 260),
+        reverseTransitionDuration: const Duration(milliseconds: 180),
+        transitionsBuilder: (context, animation, _, child) =>
+            MediaQuery.disableAnimationsOf(context)
+            ? child
+            : FadeTransition(
+                opacity: CurvedAnimation(
+                  parent: animation,
+                  curve: Curves.easeOut,
+                ),
+                child: child,
+              ),
+      );
+}

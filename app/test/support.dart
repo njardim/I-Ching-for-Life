@@ -1,0 +1,132 @@
+import 'dart:async';
+import 'dart:convert';
+import 'dart:io';
+import 'dart:math';
+import 'dart:ui' as ui;
+
+import 'package:flutter/rendering.dart';
+import 'package:flutter/services.dart';
+import 'package:flutter/widgets.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:iching/app.dart';
+import 'package:iching/device.dart';
+import 'package:iching_core/iching_core.dart';
+
+/// A phone that remembers what the app asked of it.
+class FakeDevice implements Device {
+  FakeDevice([this.saved = const {'welcomed': true}]) {
+    saved = {...saved};
+  }
+
+  Map<String, Object?> saved;
+  final List<Sound> played = [];
+  final StreamController<void> shaker = StreamController.broadcast();
+
+  @override
+  Future<Map<String, Object?>> loadSettings() async => saved;
+
+  @override
+  Future<void> saveSetting(String key, Object? value) async =>
+      saved[key] = value;
+
+  @override
+  void play(Sound sound) => played.add(sound);
+
+  @override
+  Stream<void> get shakes => shaker.stream;
+}
+
+/// The coins of a throw that gives each value, for a scripted casting.
+const _coins = {
+  LineValue.oldYin: '222',
+  LineValue.youngYang: '223',
+  LineValue.youngYin: '233',
+  LineValue.oldYang: '333',
+};
+
+/// Coins that fall as [values] say, bottom line first.
+VirtualCasting scripted(List<LineValue> values) => VirtualCasting.withSource(
+  _Script([
+    for (final value in values)
+      for (final coin in _coins[value]!.split('')) coin == '3',
+  ]),
+);
+
+class _Script implements Random {
+  _Script(this._faces);
+
+  final List<bool> _faces;
+  int _next = 0;
+
+  @override
+  bool nextBool() => _faces[_next++];
+
+  @override
+  int nextInt(int max) => _faces[_next++] ? 1 : 0;
+
+  @override
+  double nextDouble() => throw UnsupportedError('not used');
+}
+
+/// Loads the fonts of the app, which tests do not load by themselves.
+Future<void> loadFonts() async {
+  final manifest =
+      jsonDecode(await rootBundle.loadString('FontManifest.json')) as List;
+  for (final family in manifest.cast<Map<String, Object?>>()) {
+    final loader = FontLoader(family['family']! as String);
+    for (final font
+        in (family['fonts']! as List).cast<Map<String, Object?>>()) {
+      loader.addFont(rootBundle.load(font['asset']! as String));
+    }
+    await loader.load();
+  }
+}
+
+/// Opens the app on a phone of [size] with the texts in [languages].
+Future<FakeDevice> openApp(
+  WidgetTester tester, {
+  FakeDevice? device,
+  Size size = const Size(390, 844),
+  List<Locale> languages = const [Locale('pt', 'PT')],
+  double textScale = 1,
+  List<LineValue>? coins,
+  VirtualCasting Function()? newCasting,
+  DateTime? now,
+}) async {
+  device ??= FakeDevice();
+  tester.view
+    ..devicePixelRatio = 1
+    ..physicalSize = size;
+  tester.platformDispatcher
+    ..localesTestValue = languages
+    ..textScaleFactorTestValue = textScale;
+  addTearDown(tester.view.reset);
+  addTearDown(tester.platformDispatcher.clearAllTestValues);
+  final phone = device;
+  final start = await tester.runAsync(() => Start.load(phone, preview: true));
+  await tester.pumpWidget(
+    RepaintBoundary(
+      child: IChingApp(
+        start!,
+        now: () => now ?? DateTime(2026, 12, 27, 18),
+        newCasting:
+            newCasting ??
+            (coins == null ? VirtualCasting.new : () => scripted(coins)),
+      ),
+    ),
+  );
+  await tester.pumpAndSettle();
+  return device;
+}
+
+/// Writes what is on the screen to [path], at twice its size.
+Future<void> photograph(WidgetTester tester, String path) =>
+    tester.runAsync(() async {
+      final boundary = tester.renderObject<RenderRepaintBoundary>(
+        find.byType(RepaintBoundary).first,
+      );
+      final image = await boundary.toImage(pixelRatio: 2);
+      final data = await image.toByteData(format: ui.ImageByteFormat.png);
+      await File(path).writeAsBytes(data!.buffer.asUint8List());
+      image.dispose();
+    });

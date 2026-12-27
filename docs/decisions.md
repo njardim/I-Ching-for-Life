@@ -70,3 +70,49 @@ counted it as a consultation of the day.
 
 The engine does not change. The field belongs to the real-coins screen (Phase 2) and the rule to
 the journal, whose database must allow a record without a time or a number (Phase 3).
+
+## 2026-12-27: visual direction A, "the scroll"
+
+Chosen by the owner from two mock-ups. Almost empty xuan paper, wide brush strokes and bronze
+coins: the gesture of the throw is the centre. Consequences in the code:
+
+- The colours are `Ink.day` and `Ink.night` in `app/lib/theme.dart`. Cinnabar is only for
+  changing lines and the seal. A test holds every text colour to WCAG AA on both papers.
+- Paper, ink and coins are drawn by our own code (`app/lib/paint/`), once, into an image that
+  the animation then moves. Their irregularities come from a fixed sequence of numbers
+  (`Grain`), never from `Random`, so that the oracle stays the only user of chance.
+- The Chinese is one tap away from each rendering. It shows at once only where there is no
+  rendering yet.
+
+## 2026-12-27: no Material, no plugin, our own bridge
+
+The app is made of `package:flutter/widgets.dart` alone. Material would bring its own look and
+its American and Brazilian texts, and it is leaving the framework for a package of its own.
+Settings, the two sounds and the shake take about 150 lines of Kotlin and 100 of Swift, which
+need no permission. Each would otherwise be a plugin to audit and keep up to date. The price is
+that a text field, a switch and a calendar are ours to maintain.
+
+## 2026-12-27: languages under review show only in test builds
+
+No language is released, so a normal build has nothing to show and stops at the start: this is
+invariant 5, kept by the code. The builds the owner tests are made with
+`--dart-define=PREVIEW=true`, and About says that they are test versions with draft texts.
+
+## 2026-12-27: the Chinese as it is shown
+
+- `tools/content/build_classic.py` builds `content/classic.json` from the two copies and the
+  corrections in `docs/source-comparison.md`. Nothing in it is typed by hand.
+- One form for each character: 无 as in the specification, 于 as in the classic itself (於
+  belongs to its commentaries) and 恆 as in table 3.4.
+- Six places show a note on the sources: 26.3, 48.3, 49 judgement, 49.2, 51 image and 53.6.
+
+## 2026-12-27: omens have one word per language
+
+`content/omens.json` fixes the term for each formula of the classic (吉, 凶, 无咎 and so on), and
+a test fails when a rendering leaves one out or adds one. The terms are proposals until the owner
+approves the tone at Gate A.
+
+## 2026-12-27: details of an old reading, as built
+
+The calendar starts on today, shows no day after it as available and goes back to 1900. The
+reading says its date and no time. Shown to the owner with the first Android version.

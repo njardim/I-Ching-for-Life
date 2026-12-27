@@ -21,6 +21,8 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Checksums, canonical table and comparison report
         run: python3 -m unittest discover -s tools/source_compare
+      - name: The Chinese text of the app comes from them
+        run: python3 -m unittest discover -s tools/content
 
   dart:
     name: Format, analyse, test
@@ -32,6 +34,7 @@ jobs:
         with: # The books in sources/ are 78 MB and the app never needs them.
           sparse-checkout: |
             app
+            content
             docs
             packages
             tools
@@ -49,6 +52,9 @@ jobs:
       - name: Secure random source, compiled as in a release
         run: dart test --compiler exe test/secure_source_test.dart
         working-directory: packages/iching_core
+      - name: Texts
+        run: dart test
+        working-directory: packages/iching_content
       - name: The checks themselves
         run: python3 -m unittest tools/test_checks.py
       - name: No network code, no undocumented dependency
