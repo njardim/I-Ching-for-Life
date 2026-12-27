@@ -1,0 +1,102 @@
+{
+  "_comment": "Pairs treated as the same word in different spelling. The first form is used for alignment only; it is not a decision about which form the app shows. Slips (one real character typed for another in the Zhengyi transcription) are listed apart, because they are errors and not spellings.",
+  "graphic": [
+    "於于",
+    "恆恒",
+    "修脩",
+    "係系繫",
+    "無无",
+    "禦御",
+    "窺闚",
+    "尸屍",
+    "他它",
+    "遯遁",
+    "弒弑",
+    "寧甯",
+    "游遊",
+    "羲犧",
+    "冽洌",
+    "占佔",
+    "睿叡",
+    "懸縣",
+    "網罔",
+    "啕咷",
+    "響嚮向鄉",
+    "潔絜",
+    "敷旉",
+    "掩揜",
+    "途塗",
+    "逾踰",
+    "闢辟",
+    "佑祐",
+    "才材",
+    "惟唯",
+    "凶兇",
+    "娶取",
+    "辨辯",
+    "太大",
+    "縱從",
+    "舍捨",
+    "寘置",
+    "眈耽",
+    "預豫",
+    "邪耶",
+    "盪蕩",
+    "羸臝",
+    "禮礼",
+    "群羣",
+    "為爲",
+    "弦絃",
+    "斲斵",
+    "沒没",
+    "決决",
+    "并並"
+  ],
+  "slips": [
+    [
+      "已",
+      "巳",
+      "巳 typed for 已"
+    ],
+    [
+      "尤",
+      "尢",
+      "尢 typed for 尤"
+    ],
+    [
+      "市",
+      "巿",
+      "巿 typed for 市"
+    ],
+    [
+      "冑",
+      "胃",
+      "胃 typed for 冑"
+    ],
+    [
+      "谷",
+      "穀",
+      "simplified 谷 wrongly converted to 穀"
+    ],
+    [
+      "干",
+      "幹",
+      "simplified 干 wrongly converted to 幹"
+    ],
+    [
+      "願",
+      "原",
+      "原 typed for 願"
+    ],
+    [
+      "歷",
+      "曆",
+      "simplified 历 wrongly converted to 曆"
+    ],
+    [
+      "己",
+      "巳",
+      "巳 typed for 己"
+    ]
+  ]
+}

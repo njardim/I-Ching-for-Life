@@ -1,0 +1,810 @@
+{
+ "_comment": "One entry per place where the two Chinese copies differ in more than spelling. 'verdict' is a proposal for the owner to review, not a decision: zhengyi or gutenberg = follow that copy; open = real textual question; either = no difference of meaning; heading / arrangement / note = not a difference in the classic. 'omen' marks the ones that touch an omen formula.",
+ "reviewed_notes_sha256": "ab21d2aa846f78fdf103203554643c0b761852e68eb82cb1ba379a56205954e8",
+ "entries": [
+  {
+   "at": "48/line 6",
+   "gutenberg": "無",
+   "zhengyi": "元",
+   "verdict": "zhengyi",
+   "omen": true,
+   "why": "Reverses the omen: 無吉 is 'no good fortune', 元吉 'supreme good fortune'. The Gutenberg small image of the same line says 元吉. Kong Yingda's own quotation of the passage in the Zhengyi has this reading; Chinese Wikisource 周易 (third copy) agrees; Legge 'great good fortune', Wilhelm 'Erhabenes Heil'."
+  },
+  {
+   "at": "18/line 3",
+   "gutenberg": "小有晦",
+   "zhengyi": "之蠱小有悔",
+   "verdict": "zhengyi",
+   "omen": true,
+   "why": "Gutenberg drops 之蠱 and types 晦 (dark) for the omen 悔 (regret). Legge 'some small occasion for repentance', Wilhelm 'Ein wenig wird es Reue geben'. Kong Yingda's own quotation of the passage in the Zhengyi has this reading."
+  },
+  {
+   "at": "43/line 1",
+   "gutenberg": "吝",
+   "zhengyi": "咎",
+   "verdict": "zhengyi",
+   "omen": true,
+   "why": "Different omen: 吝 for 咎. The Gutenberg small image of the same line says 咎. Kong Yingda's own quotation of the passage in the Zhengyi has this reading; Legge 'ground for blame', Wilhelm 'macht man einen Fehler'."
+  },
+  {
+   "at": "47/line 2",
+   "gutenberg": "亨",
+   "zhengyi": "享",
+   "verdict": "zhengyi",
+   "omen": true,
+   "why": "Not the omen 亨 (success) here: the verb is 享, to offer sacrifice, of which 亨 is an old spelling. The omen check must skip this one. The same spelling stands in both copies in 14 line 3 (用亨于天子), 17 line 6 and 46 line 4."
+  },
+  {
+   "at": "24/line 1",
+   "gutenberg": "復遠",
+   "zhengyi": "遠復",
+   "verdict": "zhengyi",
+   "why": "Gutenberg inverts two characters and the sense. Its own quotation in 繫辭下 5 has 不遠復. Kong Yingda's own quotation of the passage in the Zhengyi has this reading; Legge 'returning (from an error) of no great extent', Wilhelm 'Wiederkehr aus geringer Entfernung'."
+  },
+  {
+   "at": "57/judgement",
+   "gutenberg": "",
+   "zhengyi": "有",
+   "verdict": "zhengyi",
+   "omen": true,
+   "why": "Gutenberg drops 有 from the formula 利有攸往; its own 彖 quotes it in full. Kong Yingda's own quotation of the passage in the Zhengyi has this reading."
+  },
+  {
+   "at": "22/judgement",
+   "gutenberg": "所",
+   "zhengyi": "攸",
+   "verdict": "zhengyi",
+   "omen": true,
+   "why": "Gutenberg types 所 for 攸 in the formula 利有攸往; its own 彖 has 攸."
+  },
+  {
+   "at": "4/judgement",
+   "gutenberg": "噬",
+   "zhengyi": "筮",
+   "verdict": "zhengyi",
+   "why": "筮 is to consult the stalks, 噬 is to bite. Chinese Wikisource 周易 (third copy) agrees; Wilhelm 'Beim ersten Orakel'."
+  },
+  {
+   "at": "4/tuan",
+   "gutenberg": "噬",
+   "zhengyi": "筮",
+   "verdict": "zhengyi",
+   "why": "筮 is to consult the stalks, 噬 is to bite. Chinese Wikisource 周易 (third copy) agrees; Wilhelm 'Beim ersten Orakel'."
+  },
+  {
+   "at": "3/line 3",
+   "gutenberg": "既",
+   "zhengyi": "即",
+   "verdict": "zhengyi",
+   "why": "即鹿, to go after the deer. Kong Yingda's own quotation of the passage in the Zhengyi has this reading; Chinese Wikisource 周易 (third copy) agrees; Legge 'following the deer'."
+  },
+  {
+   "at": "3/small image of line 3",
+   "gutenberg": "既",
+   "zhengyi": "即",
+   "verdict": "zhengyi",
+   "why": "即鹿, to go after the deer. Kong Yingda's own quotation of the passage in the Zhengyi has this reading; Chinese Wikisource 周易 (third copy) agrees; Legge 'following the deer'."
+  },
+  {
+   "at": "21/line 1",
+   "gutenberg": "履",
+   "zhengyi": "屨",
+   "verdict": "zhengyi",
+   "why": "屨校, feet in the stocks. Kong Yingda's own quotation of the passage in the Zhengyi has this reading; Chinese Wikisource 周易 (third copy) agrees."
+  },
+  {
+   "at": "21/small image of line 1",
+   "gutenberg": "履",
+   "zhengyi": "屨",
+   "verdict": "zhengyi",
+   "why": "屨校, feet in the stocks. Kong Yingda's own quotation of the passage in the Zhengyi has this reading; Chinese Wikisource 周易 (third copy) agrees."
+  },
+  {
+   "at": "26/line 2",
+   "gutenberg": "輻",
+   "zhengyi": "輹",
+   "verdict": "zhengyi",
+   "why": "輹 is the axle strap, 輻 the spokes (the word used in 9 line 3). Kong Yingda's own quotation of the passage in the Zhengyi has this reading; Chinese Wikisource 周易 (third copy) agrees; Legge 'the strap under it', Wilhelm 'Achsenlager'."
+  },
+  {
+   "at": "26/small image of line 2",
+   "gutenberg": "輻",
+   "zhengyi": "輹",
+   "verdict": "zhengyi",
+   "why": "輹 is the axle strap, 輻 the spokes (the word used in 9 line 3). Kong Yingda's own quotation of the passage in the Zhengyi has this reading; Chinese Wikisource 周易 (third copy) agrees; Legge 'the strap under it', Wilhelm 'Achsenlager'."
+  },
+  {
+   "at": "2/line 6",
+   "gutenberg": "戰龍",
+   "zhengyi": "龍戰",
+   "verdict": "zhengyi",
+   "why": "Gutenberg inverts the two characters. Kong Yingda's own quotation of the passage in the Zhengyi has this reading."
+  },
+  {
+   "at": "2/small image of line 6",
+   "gutenberg": "戰龍",
+   "zhengyi": "龍戰",
+   "verdict": "zhengyi",
+   "why": "Gutenberg inverts the two characters. Kong Yingda's own quotation of the passage in the Zhengyi has this reading."
+  },
+  {
+   "at": "28/line 5",
+   "gutenberg": "",
+   "zhengyi": "其",
+   "verdict": "zhengyi",
+   "why": "得其士夫 is parallel to 得其女妻 in line 2 of both copies."
+  },
+  {
+   "at": "48/line 3",
+   "gutenberg": "民",
+   "zhengyi": "心",
+   "verdict": "zhengyi",
+   "why": "為我心惻, 'my heart is grieved'. Both translators read it (Legge 'Our hearts are sorry for this', Wilhelm 'Das ist meines Herzens Leid'). The third copy has 民 in one of its two versions, so this is a real variant and not a slip."
+  },
+  {
+   "at": "51/image",
+   "gutenberg": "身",
+   "zhengyi": "省",
+   "verdict": "zhengyi",
+   "why": "脩省, to set oneself right and examine oneself. Kong Yingda's own quotation of the passage in the Zhengyi has this reading; Wilhelm 'und erforscht sich selbst'. The third copy has 身 in one of its two versions."
+  },
+  {
+   "at": "55/line 3",
+   "gutenberg": "沫",
+   "zhengyi": "沬",
+   "verdict": "zhengyi",
+   "why": "Two characters that differ by one stroke. 沬 is the faint star or light. Kong Yingda's own quotation of the passage in the Zhengyi has this reading; Legge 'Mei star'."
+  },
+  {
+   "at": "26/line 3",
+   "gutenberg": "日",
+   "zhengyi": "曰",
+   "verdict": "open",
+   "why": "Real crux. The Zhengyi and the third copy have 曰閑輿衛; Legge ('exercising himself daily') and Wilhelm ('Täglich übe dich') both translate 日. Proposal: keep 日, because both reference translators read it, and log it in docs/divergences.md."
+  },
+  {
+   "at": "53/line 6",
+   "gutenberg": "逵",
+   "zhengyi": "陸",
+   "verdict": "open",
+   "why": "Real crux. The Zhengyi has 陸, the same word as line 3. The Gutenberg and third copies have 逵, and both translators follow it (Legge 'the large heights', Wilhelm 'Wolkenhöhen'). Proposal: keep 逵 and log it in docs/divergences.md."
+  },
+  {
+   "at": "49/tuan",
+   "gutenberg": "己",
+   "zhengyi": "巳",
+   "verdict": "open",
+   "why": "Real crux. The character can be 己 (a day of the ten-day cycle), 巳 or 已 (the day it is done). The Zhengyi transcription writes 己 in the judgement and 巳 elsewhere; its commentary understands 'when the day has come'. Proposal: decide in Phase 4 with Legge and Wilhelm side by side and log it in docs/divergences.md."
+  },
+  {
+   "at": "49/line 2",
+   "gutenberg": "己",
+   "zhengyi": "巳",
+   "verdict": "open",
+   "why": "Real crux. The character can be 己 (a day of the ten-day cycle), 巳 or 已 (the day it is done). The Zhengyi transcription writes 己 in the judgement and 巳 elsewhere; its commentary understands 'when the day has come'. Proposal: decide in Phase 4 with Legge and Wilhelm side by side and log it in docs/divergences.md."
+  },
+  {
+   "at": "49/small image of line 2",
+   "gutenberg": "己",
+   "zhengyi": "巳",
+   "verdict": "open",
+   "why": "Real crux. The character can be 己 (a day of the ten-day cycle), 巳 or 已 (the day it is done). The Zhengyi transcription writes 己 in the judgement and 巳 elsewhere; its commentary understands 'when the day has come'. Proposal: decide in Phase 4 with Legge and Wilhelm side by side and log it in docs/divergences.md."
+  },
+  {
+   "at": "10/judgement",
+   "gutenberg": "履",
+   "zhengyi": "",
+   "verdict": "heading",
+   "why": "The Gutenberg copy prints the name before a statement that already begins with it."
+  },
+  {
+   "at": "12/judgement",
+   "gutenberg": "否",
+   "zhengyi": "",
+   "verdict": "heading",
+   "why": "As in hexagram 10."
+  },
+  {
+   "at": "13/judgement",
+   "gutenberg": "同人",
+   "zhengyi": "",
+   "verdict": "heading",
+   "why": "As in hexagram 10."
+  },
+  {
+   "at": "29/judgement",
+   "gutenberg": "坎",
+   "zhengyi": "",
+   "verdict": "heading",
+   "why": "As in hexagram 10; the statement itself begins 習坎."
+  },
+  {
+   "at": "8/small image of line 3",
+   "gutenberg": "象曰比之匪人不亦傷乎",
+   "zhengyi": "",
+   "verdict": "gutenberg",
+   "why": "Not missing: in the Zhengyi EPUB it was typeset inside the note above it. Chinese Wikisource 周易 (third copy) agrees."
+  },
+  {
+   "at": "18/small image of line 3",
+   "gutenberg": "象曰幹父之蠱終無咎也",
+   "zhengyi": "",
+   "verdict": "gutenberg",
+   "why": "Not missing: in the Zhengyi EPUB it was typeset inside the subcommentary paragraph above it."
+  },
+  {
+   "at": "15/small image of line 1",
+   "gutenberg": "",
+   "zhengyi": "牧養也",
+   "verdict": "note",
+   "why": "Gloss by Wang Bi without its brackets."
+  },
+  {
+   "at": "4/small image of line 4",
+   "gutenberg": "",
+   "zhengyi": "陽稱實也",
+   "verdict": "note",
+   "why": "Gloss by Wang Bi without its brackets."
+  },
+  {
+   "at": "22/tuan",
+   "gutenberg": "",
+   "zhengyi": "剛柔交錯",
+   "verdict": "open",
+   "why": "The Zhengyi transcription puts these four characters in the classic, but the note that follows explains them as if they were not there. Not shown in the app."
+  },
+  {
+   "at": "1/wenyan",
+   "gutenberg": "",
+   "zhengyi": "者",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "1/wenyan",
+   "gutenberg": "而",
+   "zhengyi": "",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app. Wang Bi's note quotes the sentence without it."
+  },
+  {
+   "at": "1/wenyan",
+   "gutenberg": "",
+   "zhengyi": "曰",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "1/wenyan",
+   "gutenberg": "",
+   "zhengyi": "位",
+   "verdict": "zhengyi",
+   "why": "在下位. Kong Yingda's own quotation of the passage in the Zhengyi has this reading."
+  },
+  {
+   "at": "1/wenyan",
+   "gutenberg": "",
+   "zhengyi": "而",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app. Chinese Wikisource 周易 (third copy) agrees."
+  },
+  {
+   "at": "1/wenyan",
+   "gutenberg": "為",
+   "zhengyi": "唯",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app. Chinese Wikisource 周易 (third copy) agrees."
+  },
+  {
+   "at": "2/wenyan",
+   "gutenberg": "其道",
+   "zhengyi": "道其",
+   "verdict": "zhengyi",
+   "why": "Gutenberg inverts two characters. Not shown in the app."
+  },
+  {
+   "at": "4/small image of line 2",
+   "gutenberg": "接",
+   "zhengyi": "節",
+   "verdict": "open",
+   "why": "The subcommentary explains 接 (剛柔相接); the Zhengyi classic and the third copy have 節. Not shown in the app."
+  },
+  {
+   "at": "5/small image of line 4",
+   "gutenberg": "",
+   "zhengyi": "命",
+   "verdict": "open",
+   "why": "Kong Yingda's own quotation of the passage in the Zhengyi has this reading. Not shown in the app."
+  },
+  {
+   "at": "6/small image of line 1",
+   "gutenberg": "有小",
+   "zhengyi": "小有",
+   "verdict": "zhengyi",
+   "why": "Quotes 小有言 of the line. Not shown in the app."
+  },
+  {
+   "at": "7/small image of line 5",
+   "gutenberg": "師",
+   "zhengyi": "屍",
+   "verdict": "zhengyi",
+   "why": "Quotes 輿尸 of the line; Gutenberg typed 師. Not shown in the app."
+  },
+  {
+   "at": "17/tuan",
+   "gutenberg": "之時",
+   "zhengyi": "時之",
+   "verdict": "open",
+   "why": "Known variant: the third copy has 隨之時義, the Zhengyi and its subcommentary 隨時之義. Not shown in the app."
+  },
+  {
+   "at": "18/small image of line 5",
+   "gutenberg": "之蠱",
+   "zhengyi": "用譽",
+   "verdict": "zhengyi",
+   "why": "Kong Yingda's own quotation of the passage in the Zhengyi has this reading. Not shown in the app."
+  },
+  {
+   "at": "27/tuan",
+   "gutenberg": "",
+   "zhengyi": "也",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "28/tuan",
+   "gutenberg": "義",
+   "zhengyi": "",
+   "verdict": "zhengyi",
+   "why": "Gutenberg adds 義. Not shown in the app."
+  },
+  {
+   "at": "40/tuan",
+   "gutenberg": "義",
+   "zhengyi": "",
+   "verdict": "zhengyi",
+   "why": "Gutenberg adds 義. Not shown in the app."
+  },
+  {
+   "at": "49/tuan",
+   "gutenberg": "義",
+   "zhengyi": "",
+   "verdict": "zhengyi",
+   "why": "Gutenberg adds 義. Not shown in the app."
+  },
+  {
+   "at": "29/tuan",
+   "gutenberg": "坎",
+   "zhengyi": "險",
+   "verdict": "zhengyi",
+   "why": "The sentence before it speaks of 險. Not shown in the app."
+  },
+  {
+   "at": "34/small image of line 6",
+   "gutenberg": "祥",
+   "zhengyi": "詳",
+   "verdict": "either",
+   "why": "The subcommentary reads 詳 as 祥, 'auspicious'. Not shown in the app."
+  },
+  {
+   "at": "49/tuan",
+   "gutenberg": "日",
+   "zhengyi": "曰",
+   "verdict": "gutenberg",
+   "why": "Slip of the Zhengyi transcription: 曰 typed for 日. Not shown in the app."
+  },
+  {
+   "at": "49/tuan",
+   "gutenberg": "也",
+   "zhengyi": "之",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "51/small image of line 6",
+   "gutenberg": "未得中",
+   "zhengyi": "中未得",
+   "verdict": "open",
+   "why": "The third copy has both orders, one in each of its versions. Not shown in the app."
+  },
+  {
+   "at": "60/small image of line 2",
+   "gutenberg": "",
+   "zhengyi": "凶",
+   "verdict": "zhengyi",
+   "why": "The quotation of the line is complete in the Zhengyi. The line itself has 凶 in both copies. Not shown in the app."
+  },
+  {
+   "at": "61/small image of line 3",
+   "gutenberg": "可",
+   "zhengyi": "或",
+   "verdict": "zhengyi",
+   "why": "Quotes 或鼓或罷 of the line. Not shown in the app."
+  },
+  {
+   "at": "62/tuan",
+   "gutenberg": "有",
+   "zhengyi": "",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第八章",
+   "gutenberg": "",
+   "zhengyi": "乘也者君子之器也",
+   "verdict": "zhengyi",
+   "why": "A whole clause of the classic is missing from the Gutenberg copy. Kong Yingda's own quotation of the passage in the Zhengyi has this reading. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第九章",
+   "gutenberg": "天一地二天三地四天五地六天七地八天九地十天數五地數五五位相得而各有合天數二十有五地數三十凡天地之數五十有五此所以成變化而行鬼神也",
+   "zhengyi": "",
+   "verdict": "arrangement",
+   "why": "Same words in another place: the Zhengyi has the first half in chapter 11 and the second half after 再扐而後掛. The Gutenberg copy follows a later rearrangement. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第八章",
+   "gutenberg": "",
+   "zhengyi": "則",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第八章",
+   "gutenberg": "席",
+   "zhengyi": "藉之",
+   "verdict": "zhengyi",
+   "why": "Kong Yingda's own quotation of the passage in the Zhengyi has this reading. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第八章",
+   "gutenberg": "白",
+   "zhengyi": "",
+   "verdict": "zhengyi",
+   "why": "Kong Yingda's own quotation of the passage in the Zhengyi has this reading. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第八章",
+   "gutenberg": "",
+   "zhengyi": "之",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第三章",
+   "gutenberg": "",
+   "zhengyi": "無",
+   "verdict": "open",
+   "why": "Kong Yingda's own quotation of the passage in the Zhengyi has this reading. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第三章",
+   "gutenberg": "也",
+   "zhengyi": "",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第十章",
+   "gutenberg": "地",
+   "zhengyi": "下",
+   "verdict": "gutenberg",
+   "why": "The subcommentary quotes 天地之文 three times. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第十章",
+   "gutenberg": "致",
+   "zhengyi": "至",
+   "verdict": "zhengyi",
+   "why": "Parallel to 至精 and 至神. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第十一章",
+   "gutenberg": "於",
+   "zhengyi": "",
+   "verdict": "zhengyi",
+   "why": "Kong Yingda's own quotation of the passage in the Zhengyi has this reading. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第十一章",
+   "gutenberg": "與",
+   "zhengyi": "興",
+   "verdict": "zhengyi",
+   "why": "Kong Yingda's own quotation of the passage in the Zhengyi has this reading. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第十二章",
+   "gutenberg": "",
+   "zhengyi": "其",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "繫辭上/第二章",
+   "gutenberg": "",
+   "zhengyi": "此總言也",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭上/第五章",
+   "gutenberg": "",
+   "zhengyi": "擬乾之象",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭上/第五章",
+   "gutenberg": "",
+   "zhengyi": "效坤之法",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭上/第六章",
+   "gutenberg": "",
+   "zhengyi": "則近而當",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭上/第九章",
+   "gutenberg": "",
+   "zhengyi": "顯明也",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭上/第十一章",
+   "gutenberg": "",
+   "zhengyi": "坤道包物",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭上/第十一章",
+   "gutenberg": "",
+   "zhengyi": "乾道施生",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭上/第十一章",
+   "gutenberg": "",
+   "zhengyi": "兆見曰象",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭上/第十一章",
+   "gutenberg": "",
+   "zhengyi": "器成形曰",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭上/第十一章",
+   "gutenberg": "",
+   "zhengyi": "卦以象之",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭上/第十二章",
+   "gutenberg": "",
+   "zhengyi": "縕淵奧也",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第二章",
+   "gutenberg": "",
+   "zhengyi": "取其豫備",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第二章",
+   "gutenberg": "",
+   "zhengyi": "取其過厚",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第六章",
+   "gutenberg": "",
+   "zhengyi": "撰數也",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第七章",
+   "gutenberg": "",
+   "zhengyi": "也基所蹈",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第七章",
+   "gutenberg": "",
+   "zhengyi": "困而益明",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第七章",
+   "gutenberg": "",
+   "zhengyi": "求諸已也",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第八章",
+   "gutenberg": "",
+   "zhengyi": "故事故也",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第九章",
+   "gutenberg": "位同功",
+   "zhengyi": "同功同陰功也",
+   "verdict": "zhengyi",
+   "why": "Gutenberg adds 位; the last four characters of the Zhengyi are a gloss without its brackets. Not shown in the app."
+  },
+  {
+   "at": "繫辭下/第九章",
+   "gutenberg": "",
+   "zhengyi": "有內外也",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第九章",
+   "gutenberg": "",
+   "zhengyi": "同陽功也",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第九章",
+   "gutenberg": "",
+   "zhengyi": "有貴賤也",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第十章",
+   "gutenberg": "",
+   "zhengyi": "說卦備矣",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第十一章",
+   "gutenberg": "",
+   "zhengyi": "易慢易也",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第十二章",
+   "gutenberg": "",
+   "zhengyi": "以象告人",
+   "verdict": "note",
+   "why": "Gloss by Han Kangbo without its brackets."
+  },
+  {
+   "at": "繫辭下/第二章",
+   "gutenberg": "斲",
+   "zhengyi": "斫",
+   "verdict": "either",
+   "why": "Two words for hewing wood. Not shown in the app."
+  },
+  {
+   "at": "繫辭下/第三章",
+   "gutenberg": "",
+   "zhengyi": "者",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "繫辭下/第五章",
+   "gutenberg": "而",
+   "zhengyi": "為",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "繫辭下/第五章",
+   "gutenberg": "履",
+   "zhengyi": "何",
+   "verdict": "zhengyi",
+   "why": "Quotes 21 line 6, 何校滅耳 in both copies. Not shown in the app."
+  },
+  {
+   "at": "繫辭下/第十二章",
+   "gutenberg": "未",
+   "zhengyi": "知",
+   "verdict": "zhengyi",
+   "why": "Kong Yingda's own quotation of the passage in the Zhengyi has this reading. Not shown in the app."
+  },
+  {
+   "at": "說卦/第一章",
+   "gutenberg": "",
+   "zhengyi": "於",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "說卦/第十章",
+   "gutenberg": "",
+   "zhengyi": "乎",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "說卦/第十一章",
+   "gutenberg": "",
+   "zhengyi": "足為作",
+   "verdict": "zhengyi",
+   "why": "Gutenberg drops the phrase 為作足. Not shown in the app."
+  },
+  {
+   "at": "序卦/序卦",
+   "gutenberg": "也",
+   "zhengyi": "",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "序卦/序卦",
+   "gutenberg": "善",
+   "zhengyi": "喜",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "序卦/序卦",
+   "gutenberg": "",
+   "zhengyi": "所",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "序卦/序卦",
+   "gutenberg": "儀",
+   "zhengyi": "義",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "序卦/序卦",
+   "gutenberg": "其",
+   "zhengyi": "於",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "序卦/序卦",
+   "gutenberg": "",
+   "zhengyi": "以",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "序卦/序卦",
+   "gutenberg": "所",
+   "zhengyi": "",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  },
+  {
+   "at": "雜卦/雜卦",
+   "gutenberg": "",
+   "zhengyi": "也",
+   "verdict": "zhengyi",
+   "why": "Small word. Not shown in the app."
+  }
+ ]
+}
