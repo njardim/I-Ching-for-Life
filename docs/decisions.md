@@ -148,3 +148,30 @@ the owner approves them all at Gate B.
   any language and size of text (`RoomFor`), so that the coins and the hexagram stay still.
 - **On an iPhone a finger from the edge goes back**, as the system's own pages do. It goes through
   the same door as the arrow, so it asks before a cast or a reading is lost.
+
+## 2026-12-27: the journal, as built (Phase 3, first part)
+
+- **`package:sqlite3`, not a bridge of our own to the SQLite of each phone.** A journal cannot be
+  made again, so the code that the tests run on Linux must be the code of the phones, with one
+  version of SQLite and not the one that each system happens to have. The price is four packages in
+  the app and 17 more on the machine that builds it (`docs/dependencies.md`).
+- **The texts of the time are kept once each.** A record points to the texts it was read in, and a
+  text is stored again only when its words differ, whatever the version number says. The record
+  offers "the text as it was then" only when it differs from the text of today.
+- **The number of the day** is counted when Read is pressed, once, even with two quick taps. It is
+  one more than the highest known for that date, in the counts or in the saved readings. An old
+  reading neither has a number nor counts.
+- **Known gap in that number.** Counts of more than two days ago are deleted, as section 5 asks. If
+  the clock of the phone jumps forward by more than two days and then back, the numbers of readings
+  *not* saved on that date can come again. Those of saved readings cannot.
+- **What is deleted is overwritten** in the file (`secure_delete`), not only marked as free.
+- **A journal from a newer app, or a file that is damaged, is left as it is.** The app says so and
+  goes on giving readings. It never deletes or replaces a file that it cannot read.
+- **The file stays out of the backups of the phone**: `noBackupFilesDir` on Android, and on iOS a
+  folder marked to be left out, with complete file protection. The iOS side was written on Linux:
+  CI compiles it, and nobody has seen it run yet.
+- **Search runs in Dart.** SQLite ignores case only in ASCII, and "decisao" must find "decisão". By
+  tag, a reading is found when it has any of the tags chosen.
+- **A reading that changes nothing has no transformed hexagram** in a search.
+- The specification changes nowhere, except that the question, the notes and the tags are edited on
+  one page, the same that saves them.

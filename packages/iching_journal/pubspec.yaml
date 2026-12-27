@@ -1,0 +1,17 @@
+name: iching_journal
+description: Keeps the readings the user saves in I Ching for Life. Pure Dart, no Flutter.
+publish_to: none
+
+resolution: workspace
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  iching_core:
+  meta: ^1.17.0
+  sqlite3: ^3.9.4
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.26.0

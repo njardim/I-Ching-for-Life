@@ -10,6 +10,7 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/app.dart';
 import 'package:iching/device.dart';
+import 'package:iching/widgets/coin_table.dart';
 import 'package:iching_core/iching_core.dart';
 
 /// A phone that remembers what the app asked of it.
@@ -28,6 +29,16 @@ class FakeDevice implements Device {
   @override
   Future<void> saveSetting(String key, Object? value) async =>
       saved[key] = value;
+
+  /// Where the journal is. The test deletes it at the end.
+  late final Directory folder = () {
+    final folder = Directory.systemTemp.createTempSync('iching');
+    addTearDown(() => folder.deleteSync(recursive: true));
+    return folder;
+  }();
+
+  @override
+  Future<String> journalFolder() async => folder.path;
 
   @override
   void play(Sound sound) => played.add(sound);
@@ -117,6 +128,48 @@ Future<FakeDevice> openApp(
   );
   await tester.pumpAndSettle();
   return device;
+}
+
+/// Brings [finder] into view and touches it.
+Future<void> press(WidgetTester tester, Finder finder) async {
+  await tester.ensureVisible(finder);
+  await tester.pumpAndSettle();
+  await tester.tap(finder);
+  await tester.pumpAndSettle();
+}
+
+/// Goes back as the button of the phone does.
+Future<void> goBack(WidgetTester tester) async {
+  await tester.binding.handlePopRoute();
+  await tester.pumpAndSettle();
+}
+
+/// Throws the virtual coins six times.
+Future<void> throwAll(WidgetTester tester) async {
+  for (var i = 0; i < 6; i++) {
+    await press(tester, find.byType(CoinTable));
+  }
+}
+
+/// Turns the coins on the screen until each line shows [lines]: 2 is reached
+/// with one tap and 3 with two.
+Future<void> enterRealCoins(WidgetTester tester, List<String> lines) async {
+  for (final (index, line) in lines.indexed) {
+    for (final face in line.split('')) {
+      await tester.tap(find.bySemanticsLabel('Moeda por indicar').first);
+      await tester.pumpAndSettle();
+      if (face == '3') {
+        await tester.tap(
+          find.bySemanticsLabel('Face com caracteres, yin, 2').last,
+        );
+        await tester.pumpAndSettle();
+      }
+    }
+    if (index < lines.length - 1) {
+      await tester.tap(find.text('Linha seguinte'));
+      await tester.pumpAndSettle();
+    }
+  }
 }
 
 /// Writes what is on the screen to [path], at twice its size.

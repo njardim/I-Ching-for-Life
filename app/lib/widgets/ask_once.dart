@@ -11,12 +11,30 @@ Future<bool> askOnce(
   required String text,
   required String yes,
   required String no,
-}) async {
+}) async =>
+    await askAmong(
+      context,
+      title: title,
+      text: text,
+      stay: no,
+      others: {true: yes},
+    ) ??
+    false;
+
+/// Asks one question at the foot of the page and gives the answer: one of
+/// [others], or null for [stay], which changes nothing.
+Future<T?> askAmong<T>(
+  BuildContext context, {
+  required String title,
+  required String text,
+  required String stay,
+  required Map<T, String> others,
+}) {
   final ink = Ink.of(context);
-  final answer = await showGeneralDialog<bool>(
+  return showGeneralDialog<T>(
     context: context,
     barrierDismissible: true,
-    barrierLabel: no,
+    barrierLabel: stay,
     barrierColor: const Color(0x66000000),
     transitionDuration: const Duration(milliseconds: 160),
     transitionBuilder: (_, animation, _, child) =>
@@ -46,20 +64,23 @@ Future<bool> askOnce(
                     const SizedBox(height: 12),
                     Wrap(
                       alignment: WrapAlignment.spaceBetween,
+                      spacing: 18,
                       children: [
                         TextAction(
-                          no,
+                          stay,
                           size: 20,
                           strong: true,
                           color: ink.ink,
-                          onPressed: () => Navigator.pop(context, false),
+                          onPressed: () => Navigator.pop(context),
                         ),
-                        TextAction(
-                          yes,
-                          size: 20,
-                          color: ink.soft,
-                          onPressed: () => Navigator.pop(context, true),
-                        ),
+                        for (final MapEntry(key: answer, value: words)
+                            in others.entries)
+                          TextAction(
+                            words,
+                            size: 20,
+                            color: ink.soft,
+                            onPressed: () => Navigator.pop(context, answer),
+                          ),
                       ],
                     ),
                   ],
@@ -71,5 +92,4 @@ Future<bool> askOnce(
       ),
     ),
   );
-  return answer ?? false;
 }

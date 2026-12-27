@@ -40,6 +40,7 @@ dart format app packages && flutter analyze
 (cd app && flutter test --update-goldens test/look_test.dart)  # after a wanted change of look
 (cd packages/iching_core && dart test)                # the engine, section 3.5
 (cd packages/iching_content && dart test)             # the texts: omens, words, basis
+(cd packages/iching_journal && dart test)             # the journal: records, day count, search
 python3 -m unittest discover -s tools/content         # content/classic.json is up to date
 python3 -m unittest discover -s tools/source_compare  # checksums, table 3.4, report
 python3 tools/source_compare/compare.py               # rewrite the comparison report
@@ -62,6 +63,9 @@ changes; those minutes cost about ten times the Linux ones, so push finished wor
   `lexicon/`. `classic.json` is generated. A language is seen only when `languages.json` says
   `released`, or in a build with `PREVIEW=true`, which never goes to a store.
 - `packages/iching_content` reads the texts; `lib/validation.dart` checks them.
+- `packages/iching_journal` the saved readings, in SQLite. A published schema never changes: add
+  a step to `lib/src/schema.dart` and a test file with `tool/write_test_file.dart`.
+  `app/lib/journal.dart` is the only way the pages reach it.
 - `app/lib/paint/` draws paper, ink and coins; `app/lib/device.dart` is the only door to
   Kotlin and Swift. `app/tool/draw_icons_test.dart` draws the icons, `tools/fonts/` and
   `tools/sounds/` make the fonts and sounds.

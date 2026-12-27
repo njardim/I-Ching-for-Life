@@ -42,6 +42,16 @@ class AndroidRelease(unittest.TestCase):
     def test_rejects_another_application_id(self):
         self.assertTrue(android.problems(GOOD_PERMISSIONS.replace("package: com.", "package: org."), GOOD_MANIFEST))
 
+    def test_wants_the_database_for_every_processor(self):
+        names = ("libapp.so", "libflutter.so", "libsqlite3.so")
+        files = [f"lib/{abi}/{name}" for abi in ("arm64-v8a", "x86_64") for name in names]
+        self.assertEqual(android.missing_libraries([*files, "classes.dex"]), [])
+        files.remove("lib/x86_64/libsqlite3.so")
+        self.assertEqual(
+            android.missing_libraries(files), ["libsqlite3.so is missing for x86_64"]
+        )
+        self.assertTrue(android.missing_libraries(["classes.dex"]))
+
 
 class NetworkCode(unittest.TestCase):
     def test_finds_network_code(self):
@@ -54,6 +64,13 @@ class NetworkCode(unittest.TestCase):
         ):
             with self.subTest(line):
                 self.assertTrue(re.search(network.NETWORK_API[suffix], line))
+
+    def test_reads_what_was_compiled(self):
+        files = (
+            "app.dill: /root/.pub-cache/hosted/pub.dev/sqlite3-3.9.4/lib/sqlite3.dart "
+            "/root/.pub-cache/hosted/pub.dev/path-1.9.1/lib/path.dart /home/me/app/lib/main.dart"
+        )
+        self.assertEqual(network.compiled_packages(files), {"sqlite3", "path"})
 
     def test_ignores_ordinary_code(self):
         self.assertFalse(re.search(network.NETWORK_API[".dart"], "Image.asset('coin.png')"))

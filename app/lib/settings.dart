@@ -16,7 +16,7 @@ enum PaperChoice {
   night,
 }
 
-/// What the user chose. It is all the app writes on the phone in this phase.
+/// What the user chose.
 class Settings extends ChangeNotifier {
   Settings._(this._device, Map<String, Object?> saved) {
     T read<T>(String key, T otherwise) => switch (saved[key]) {

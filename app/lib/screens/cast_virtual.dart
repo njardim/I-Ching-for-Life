@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
 import 'package:iching_core/iching_core.dart';
+import 'package:iching_journal/iching_journal.dart';
 
 import '../app.dart';
 import '../device.dart';
@@ -161,13 +162,28 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
     if (mounted) Navigator.pop(context, false);
   }
 
-  void _read() => Navigator.pushReplacement(
-    context,
-    SheetRoute<bool>(
-      (_) => ReadingScreen(reading: _casting.read(), question: widget.question),
-    ),
-    result: true,
-  );
+  void _read() {
+    // A second tap while the page changes must not count twice.
+    if (_casting.isRead) return;
+    final scope = AppScope.of(context, listen: false);
+    final moment = Moment(scope.now());
+    final consultation = Consultation(
+      reading: _casting.read(),
+      coins: Coins.virtual,
+      moment: moment,
+      number: scope.journal.count(moment),
+    );
+    Navigator.pushReplacement(
+      context,
+      SheetRoute<bool>(
+        (_) => ReadingScreen(
+          consultation: consultation,
+          question: widget.question,
+        ),
+      ),
+      result: true,
+    );
+  }
 
   @override
   Widget build(BuildContext context) {

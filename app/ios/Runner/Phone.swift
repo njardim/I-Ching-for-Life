@@ -2,8 +2,9 @@ import AVFoundation
 import Flutter
 import UIKit
 
-/// The only native code of the app: settings, two sounds and the shake. The
-/// other side is `lib/device.dart`. It needs no permission.
+/// The only native code of the app: settings, the folder of the journal, two
+/// sounds and the shake. The other side is `lib/device.dart`. It needs no
+/// permission.
 final class Phone: NSObject, FlutterStreamHandler {
   private static let settingsKey = "settings"
 
@@ -22,6 +23,12 @@ final class Phone: NSObject, FlutterStreamHandler {
         case "saveSetting":
           self?.save(call.arguments as? [String: Any] ?? [:])
           result(nil)
+        case "journalFolder":
+          do {
+            result(try Phone.journalFolder().path)
+          } catch {
+            result(FlutterError(code: "folder", message: nil, details: nil))
+          }
         case "play":
           self?.play(call.arguments as? String ?? "")
           result(nil)
@@ -42,6 +49,21 @@ final class Phone: NSObject, FlutterStreamHandler {
     default: settings[key] = nil
     }
     UserDefaults.standard.set(settings, forKey: Phone.settingsKey)
+  }
+
+  /// A folder that iCloud and a computer never copy, and that cannot be read
+  /// while the phone is locked. New files in it are protected like the folder.
+  private static func journalFolder() throws -> URL {
+    let files = FileManager.default
+    let support = try files.url(
+      for: .applicationSupportDirectory, in: .userDomainMask, appropriateFor: nil, create: true)
+    var folder = support.appendingPathComponent("journal", isDirectory: true)
+    try files.createDirectory(at: folder, withIntermediateDirectories: true)
+    try files.setAttributes([.protectionKey: FileProtectionType.complete], ofItemAtPath: folder.path)
+    var values = URLResourceValues()
+    values.isExcludedFromBackup = true
+    try folder.setResourceValues(values)
+    return folder
   }
 
   private func play(_ sound: String) {

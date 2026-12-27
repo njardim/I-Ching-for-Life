@@ -7,7 +7,7 @@ import '../language.dart';
 import '../theme.dart';
 import '../widgets/coin_table.dart';
 import '../widgets/controls.dart';
-import '../widgets/question_field.dart';
+import '../widgets/ink_field.dart';
 import '../widgets/sheet.dart';
 import 'cast_real.dart';
 import 'cast_virtual.dart';
@@ -87,7 +87,10 @@ class _AskScreenState extends State<AskScreen> {
         const SizedBox(height: 22),
         PageTitle(phrases(Phrase.askTitle), size: 46),
         const SizedBox(height: 24),
-        QuestionField(controller: _question),
+        InkField.question(
+          controller: _question,
+          hint: phrases(Phrase.askField),
+        ),
         const Rule(seed: 5),
         const SizedBox(height: 8),
         Text(

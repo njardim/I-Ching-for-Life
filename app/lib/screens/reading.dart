@@ -3,6 +3,7 @@ import 'dart:async';
 import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
 import 'package:iching_core/iching_core.dart';
+import 'package:iching_journal/iching_journal.dart';
 
 import '../language.dart';
 import '../theme.dart';
@@ -12,40 +13,141 @@ import '../widgets/hexagram.dart';
 import '../widgets/passage.dart';
 import '../widgets/sheet.dart';
 import 'hexagrams.dart';
+import 'record.dart';
+import 'save.dart';
 
-/// The answer: first the text that prevails, and below it everything else for
-/// who wants to go deeper.
+/// What a consultation gave, until the user saves it or lets it go.
 ///
-/// It exists only while this page is open. Nothing is written on the phone.
+/// While it is not saved it exists only here, in memory.
 class ReadingScreen extends StatelessWidget {
-  /// Shows [reading] for [question], made on [oldDay] if it is an old one.
+  /// Shows [consultation] for [question].
   const ReadingScreen({
-    required this.reading,
+    required this.consultation,
     required this.question,
-    this.oldDay,
     super.key,
   });
 
-  /// What the coins said.
-  final Reading reading;
+  /// What the coins said, and when.
+  final Consultation consultation;
 
   /// The question, which may be empty.
   final String question;
 
-  /// The day the user gave to an old reading.
-  final DateTime? oldDay;
-
   Future<void> _leave(BuildContext context) async {
     final phrases = Texts.of(context).phrases;
-    final leave = await askOnce(
+    final answer = await askAmong(
       context,
       title: phrases(Phrase.leaveTitle),
       text: phrases(Phrase.leaveText),
-      yes: phrases(Phrase.leaveYes),
-      no: phrases(Phrase.leaveNo),
+      stay: phrases(Phrase.leaveNo),
+      others: {
+        _Leaving.save: phrases(Phrase.save),
+        _Leaving.leave: phrases(Phrase.leaveYes),
+      },
     );
-    if (leave && context.mounted) Navigator.pop(context);
+    if (!context.mounted) return;
+    switch (answer) {
+      case null:
+        break;
+      case _Leaving.save:
+        await _save(context);
+      case _Leaving.leave:
+        Navigator.pop(context);
+    }
   }
+
+  Future<void> _save(BuildContext context) async {
+    final record = await Navigator.push(
+      context,
+      SheetRoute<ReadingRecord>(
+        (_) => SaveScreen(consultation: consultation, question: question),
+      ),
+    );
+    if (record == null || !context.mounted) return;
+    await Navigator.pushReplacement(
+      context,
+      SheetRoute<void>((_) => RecordScreen(record.id, justSaved: true)),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final phrases = Texts.of(context).phrases;
+    return PopScope(
+      canPop: false,
+      onPopInvokedWithResult: (didPop, _) {
+        if (!didPop) unawaited(_leave(context));
+      },
+      child: Sheet(
+        children: [
+          if (consultation.isOld)
+            Text(
+              phrases(Phrase.dateOfReading, {
+                'date': phrases.date(consultation.day.asDateTime),
+              }),
+              style: ink.text(17, color: ink.soft),
+            ),
+          if (question.isNotEmpty) QuestionAbove(question),
+          ReadingBody(consultation.reading),
+          const SizedBox(height: 18),
+          Wrap(
+            alignment: WrapAlignment.spaceBetween,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            spacing: 18,
+            children: [
+              TextAction(
+                phrases(Phrase.finish),
+                size: 20,
+                color: ink.soft,
+                onPressed: () => unawaited(_leave(context)),
+              ),
+              MainAction(
+                phrases(Phrase.save),
+                onPressed: () => unawaited(_save(context)),
+              ),
+            ],
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+enum _Leaving { save, leave }
+
+/// The question of a reading, above it.
+class QuestionAbove extends StatelessWidget {
+  /// Shows [question].
+  const QuestionAbove(this.question, {super.key});
+
+  /// The question.
+  final String question;
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 18),
+      child: Text(
+        question,
+        style: ink.text(18, color: ink.soft, italic: true, height: 1.3),
+      ),
+    );
+  }
+}
+
+/// The answer: first the text that prevails, and below it everything else for
+/// who wants to go deeper.
+class ReadingBody extends StatelessWidget {
+  /// Shows [reading], with [remarks] between the answer and the rest.
+  const ReadingBody(this.reading, {this.remarks, super.key});
+
+  /// What the coins said.
+  final Reading reading;
+
+  /// What the user wrote about it.
+  final Widget? remarks;
 
   /// The page of [hexagram] on top of this one, which waits as it is.
   void _open(BuildContext context, Hexagram hexagram) => unawaited(
@@ -61,89 +163,64 @@ class ReadingScreen extends StatelessWidget {
     final transformed = reading.transformed;
     final changing = reading.changingLines;
     final questions = texts.hexagrams[cast.number]?.questions;
-    return PopScope(
-      canPop: false,
-      onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) unawaited(_leave(context));
-      },
-      child: Sheet(
-        children: [
-          if (oldDay case final day?)
-            Text(
-              phrases(Phrase.dateOfReading, {'date': phrases.date(day)}),
-              style: ink.text(17, color: ink.soft),
-            ),
-          if (question.isNotEmpty)
-            Padding(
-              padding: const EdgeInsets.only(bottom: 18),
-              child: Text(
-                question,
-                style: ink.text(18, color: ink.soft, italic: true, height: 1.3),
-              ),
-            ),
-          HexagramHeading(
-            hexagram: cast,
-            lines: reading.lines,
-            onOpen: () => _open(context, cast),
-          ),
-          const SizedBox(height: 24),
-          for (final passage in reading.prevailing) ...[
-            _Prevailing(passage: passage, reading: reading),
-            const SizedBox(height: 18),
-          ],
-          const Rule(),
-          const SizedBox(height: 10),
-          FoldingSection(
-            title: phrases(Phrase.castHexagram),
-            summary: nameOf(cast, texts),
-            children: [HexagramBody(cast)],
-          ),
-          FoldingSection(
-            title: phrases(Phrase.changingLines),
-            summary: changing.isEmpty ? '' : phrases.list(changing),
-            children: [
-              if (changing.isEmpty)
-                Text(phrases(Phrase.stable), style: ink.text(18.5))
-              else
-                for (final line in changing) LinePassage(cast, line),
-              if (reading.prevailing.any((p) => p is AllLinesStatement))
-                LinePassage(cast, null),
-            ],
-          ),
-          FoldingSection(
-            title: phrases(Phrase.transformedHexagram),
-            summary: reading.isStable ? '' : nameOf(transformed, texts),
-            children: [
-              if (reading.isStable)
-                Text(phrases(Phrase.stable), style: ink.text(18.5))
-              else ...[
-                HexagramHeading(
-                  hexagram: transformed,
-                  lines: stableLines(transformed),
-                  small: true,
-                  onOpen: () => _open(context, transformed),
-                ),
-                const SizedBox(height: 16),
-                HexagramBody(transformed),
-              ],
-            ],
-          ),
-          FoldingSection(
-            title: phrases(Phrase.trigrams),
-            children: [TrigramPair(cast)],
-          ),
-          const SizedBox(height: 10),
-          if (questions != null) ReflectionQuestions(questions),
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        HexagramHeading(
+          hexagram: cast,
+          lines: reading.lines,
+          onOpen: () => _open(context, cast),
+        ),
+        const SizedBox(height: 24),
+        for (final passage in reading.prevailing) ...[
+          _Prevailing(passage: passage, reading: reading),
           const SizedBox(height: 18),
-          Align(
-            alignment: AlignmentDirectional.centerEnd,
-            child: MainAction(
-              phrases(Phrase.finish),
-              onPressed: () => unawaited(_leave(context)),
-            ),
-          ),
         ],
-      ),
+        ?remarks,
+        const Rule(),
+        const SizedBox(height: 10),
+        FoldingSection(
+          title: phrases(Phrase.castHexagram),
+          summary: nameOf(cast, texts),
+          children: [HexagramBody(cast)],
+        ),
+        FoldingSection(
+          title: phrases(Phrase.changingLines),
+          summary: changing.isEmpty ? '' : phrases.list(changing),
+          children: [
+            if (changing.isEmpty)
+              Text(phrases(Phrase.stable), style: ink.text(18.5))
+            else
+              for (final line in changing) LinePassage(cast, line),
+            if (reading.prevailing.any((p) => p is AllLinesStatement))
+              LinePassage(cast, null),
+          ],
+        ),
+        FoldingSection(
+          title: phrases(Phrase.transformedHexagram),
+          summary: reading.isStable ? '' : nameOf(transformed, texts),
+          children: [
+            if (reading.isStable)
+              Text(phrases(Phrase.stable), style: ink.text(18.5))
+            else ...[
+              HexagramHeading(
+                hexagram: transformed,
+                lines: stableLines(transformed),
+                small: true,
+                onOpen: () => _open(context, transformed),
+              ),
+              const SizedBox(height: 16),
+              HexagramBody(transformed),
+            ],
+          ],
+        ),
+        FoldingSection(
+          title: phrases(Phrase.trigrams),
+          children: [TrigramPair(cast)],
+        ),
+        const SizedBox(height: 10),
+        if (questions != null) ReflectionQuestions(questions),
+      ],
     );
   }
 }
