@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  sources:
+    name: Source texts
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Checksums, canonical table and comparison report
+        run: python3 -m unittest discover -s tools/source_compare
+
+  dart:
+    name: Format, analyse, test
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - &checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: # The books in sources/ are 78 MB and the app never needs them.
+          sparse-checkout: |
+            app
+            docs
+            packages
+            tools
+      - &flutter
+        name: Install Flutter
+        run: tools/install_flutter.sh "$RUNNER_TEMP/flutter-sdk"
+      - run: flutter pub get --enforce-lockfile
+      - run: dart format --output=none --set-exit-if-changed app
+      - run: flutter analyze
+      - run: flutter test
+        working-directory: app
+      - name: The checks themselves
+        run: python3 -m unittest tools/test_checks.py
+      - name: No network code, no undocumented dependency
+        run: python3 tools/check_no_network.py
+
+  android:
+    name: Android release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - *checkout
+      - *flutter
+      - run: flutter pub get --enforce-lockfile
+      - name: Use the runner's Java 17
+        run: echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"
+      - run: flutter build apk --release
+        working-directory: app
+      - name: No network permission in the finished APK
+        run: python3 tools/check_android_release.py app/build/app/outputs/flutter-apk/app-release.apk
