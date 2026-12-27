@@ -212,21 +212,10 @@ class _RealCastScreenState extends State<RealCastScreen> {
         child: face == null
             ? CustomPaint(painter: EmptyCoinPainter(ink.soft))
             : CustomPaint(
-                painter: const _Shadow(),
+                painter: CoinShadowPainter(ink),
                 child: Baked(key: ValueKey(face), painter: CoinPainter(face)),
               ),
       ),
     );
   }
-}
-
-class _Shadow extends CustomPainter {
-  const _Shadow();
-
-  @override
-  void paint(Canvas canvas, Size size) =>
-      paintCoinShadow(canvas, size.center(Offset.zero), size.width / 2, 0, 0);
-
-  @override
-  bool shouldRepaint(_Shadow old) => false;
 }

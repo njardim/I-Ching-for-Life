@@ -116,3 +116,25 @@ approves the tone at Gate A.
 
 The calendar starts on today, shows no day after it as available and goes back to 1900. The
 reading says its date and no time. Shown to the owner with the first Android version.
+
+## 2026-12-27: Gate A, after the owner tried 0.2.0 on a phone
+
+The owner approved the approach and asked for the next step, with rigour in the texts and
+translations. Settled with it, all in 0.2.1:
+
+- **The shadow of a coin at night is paler than the paper.** A darker one could not be seen. The
+  colours are `Ink.shadow` and `Ink.farShadow`, and a test holds both papers to the same
+  visibility.
+- **The figure in a reading opens the page of its hexagram**, and the reading waits below as it
+  was. The figure alone would be a hidden door, closed to a screen reader, so words under the name
+  do the same.
+- **The coins are drawn in "How to ask" and in Learn**, with yin or yang and what each side counts,
+  and Learn draws the four sums with their lines. A page names its drawing with `"figure"`.
+  Wilhelm gives the same rule for the written side: volume 1, PDF page 304, "Schrift gilt als Yin
+  und zählt 2, die andere Seite gilt als Yang".
+- **Learn is to grow.** The owner wants the app to be as complete and serious as it can be, also in
+  what it teaches about the book and the hexagrams. Everything there is traceable to `sources/`,
+  like the texts.
+
+Still open, with proposals shown to the owner outside the code: the colour of the lines at night and
+the sound of the coins.

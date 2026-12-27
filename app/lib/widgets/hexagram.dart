@@ -44,7 +44,6 @@ class HexagramFigure extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final phrases = Texts.of(context).phrases;
-    final ink = Ink.of(context);
     final figure = Directionality(
       textDirection: TextDirection.ltr,
       child: Column(
@@ -58,10 +57,10 @@ class HexagramFigure extends StatelessWidget {
                           '${phrases(Phrase.line, {'n': n})}, '
                           '${phrases(phraseOf(lines[n - 1]))}',
                       child: SizedBox.expand(
-                        child: Baked(
-                          margin: 8,
+                        child: LineFigure(
+                          lines[n - 1],
+                          number: n,
                           reveal: n == lines.length ? reveal : null,
-                          painter: _LinePainter(lines[n - 1], n, ink),
                         ),
                       ),
                     ),
@@ -73,6 +72,28 @@ class HexagramFigure extends StatelessWidget {
         ? figure
         : Semantics(label: label, excludeSemantics: true, child: figure);
   }
+}
+
+/// One brushed line, with its mark if it changes.
+class LineFigure extends StatelessWidget {
+  /// A line of [value], brushed as number [number].
+  const LineFigure(this.value, {this.number = 1, this.reveal, super.key});
+
+  /// What the coins gave.
+  final LineValue value;
+
+  /// Its place in the hexagram: each one is brushed a little differently.
+  final int number;
+
+  /// Brushes it, from 0 to 1.
+  final Animation<double>? reveal;
+
+  @override
+  Widget build(BuildContext context) => Baked(
+    margin: 8,
+    reveal: reveal,
+    painter: _LinePainter(value, number, Ink.of(context)),
+  );
 }
 
 class _LinePainter extends CustomPainter {

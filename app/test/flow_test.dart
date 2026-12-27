@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/device.dart';
+import 'package:iching/screens/hexagrams.dart';
 import 'package:iching/widgets/coin_table.dart';
 import 'package:iching/widgets/hexagram.dart';
 import 'package:iching_core/iching_core.dart';
@@ -68,6 +69,40 @@ void main() {
     expect(find.text('Qual é a sua pergunta?'), findsOneWidget);
     expect(find.text(question), findsNothing);
     expect(phone.saved, {'welcomed': true}, reason: 'nothing else is written');
+  });
+
+  testWidgets('the figure opens its hexagram and the reading waits', (
+    tester,
+  ) async {
+    await openApp(tester, coins: _sixtyLine3);
+    const question = 'O que devo ver no meu trabalho?';
+    await tester.enterText(find.byType(EditableText), question);
+    await tester.tap(find.text('Começar'));
+    await tester.pumpAndSettle();
+    await throwAll(tester);
+    await tester.tap(find.text('Ler'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Ver o original chinês'));
+    await tester.pumpAndSettle();
+
+    // By the figure, and by the words, which a screen reader can reach.
+    for (final way in [_figure, find.text('Ver este hexagrama')]) {
+      await tester.tap(way);
+      await tester.pumpAndSettle();
+      expect(find.byType(HexagramScreen), findsOneWidget);
+      expect(find.text(question), findsNothing);
+      // Here the lines are stable, and there is nothing more to open.
+      expect(
+        tester.widget<HexagramFigure>(_figure).lines.any((l) => l.isChanging),
+        isFalse,
+      );
+      expect(find.text('Ver este hexagrama'), findsNothing);
+      await tester.binding.handlePopRoute();
+      await tester.pumpAndSettle();
+      expect(find.text(question), findsOneWidget);
+      expect(find.text('Prevalece a linha 3'), findsOneWidget);
+      expect(find.textContaining('不節若'), findsOneWidget);
+    }
   });
 
   testWidgets('each throw is decided at the tap, before it is shown', (

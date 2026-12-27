@@ -163,13 +163,15 @@ class CoinPainter extends CustomPainter {
   bool shouldRepaint(CoinPainter old) => old.face != face;
 }
 
-/// The shadow of a coin of radius [r] lying at [at], or [lift] above it.
+/// The shadow on [ink]'s paper of a coin of radius [r] lying at [at], or [lift]
+/// above it.
 void paintCoinShadow(
   Canvas canvas,
   Offset at,
   double r,
   double angle,
   double lift,
+  Ink ink,
 ) {
   final centre = at + Offset(r * (.05 + .30 * lift), r * (.09 + .55 * lift));
   final hole = Path()
@@ -180,9 +182,31 @@ void paintCoinShadow(
       ..addOval(Rect.fromCircle(center: centre, radius: r * .99))
       ..addPath(hole.transform(Matrix4.rotationZ(angle).storage), centre),
     Paint()
-      ..color = const Color(0xFF2A1D0C).withValues(alpha: .40 - .24 * lift)
+      ..color = Color.lerp(ink.shadow, ink.farShadow, lift)!
       ..maskFilter = MaskFilter.blur(BlurStyle.normal, r * (.06 + .20 * lift)),
   );
+}
+
+/// The shadow of a coin at rest that fills the box.
+class CoinShadowPainter extends CustomPainter {
+  /// A shadow on [ink]'s paper.
+  const CoinShadowPainter(this.ink);
+
+  /// The colours of the sheet.
+  final Ink ink;
+
+  @override
+  void paint(Canvas canvas, Size size) => paintCoinShadow(
+    canvas,
+    size.center(Offset.zero),
+    size.width / 2,
+    0,
+    0,
+    ink,
+  );
+
+  @override
+  bool shouldRepaint(CoinShadowPainter old) => old.ink != ink;
 }
 
 /// The outline of a coin that has no side yet.

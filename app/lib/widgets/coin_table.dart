@@ -6,6 +6,7 @@ import 'package:iching_core/iching_core.dart';
 import '../paint/baked.dart';
 import '../paint/coin.dart';
 import '../paint/grain.dart';
+import '../theme.dart';
 
 /// Where one coin lies: its place, as parts of the table, and its turn.
 @immutable
@@ -89,18 +90,26 @@ class _CoinTableState extends State<CoinTable> {
       widget.to,
       widget.flight,
       MediaQuery.devicePixelRatioOf(context),
+      Ink.of(context),
     ),
   );
 }
 
 class _TablePainter extends CustomPainter {
-  _TablePainter(this.faces, this.from, this.to, this.flight, this.pixelRatio)
-    : super(repaint: flight);
+  _TablePainter(
+    this.faces,
+    this.from,
+    this.to,
+    this.flight,
+    this.pixelRatio,
+    this.ink,
+  ) : super(repaint: flight);
 
   final Map<CoinFace, Oven> faces;
   final List<CoinPose> from, to;
   final Animation<double> flight;
   final double pixelRatio;
+  final Ink ink;
 
   @override
   void paint(Canvas canvas, Size size) {
@@ -113,7 +122,7 @@ class _TablePainter extends CustomPainter {
         Offset(coin.x * size.width, coin.y * size.height);
     for (final coin in coins) {
       if (coin.lift < 1) {
-        paintCoinShadow(canvas, place(coin), r, coin.angle, coin.lift);
+        paintCoinShadow(canvas, place(coin), r, coin.angle, coin.lift, ink);
       }
     }
     // The highest is the nearest to the eye.
@@ -165,7 +174,8 @@ class _TablePainter extends CustomPainter {
       old.from != from ||
       old.to != to ||
       old.flight != flight ||
-      old.pixelRatio != pixelRatio;
+      old.pixelRatio != pixelRatio ||
+      old.ink != ink;
 }
 
 /// One coin at one moment of its flight.

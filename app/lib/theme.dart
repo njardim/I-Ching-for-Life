@@ -26,6 +26,8 @@ final class Ink {
     required this.soft,
     required this.red,
     required this.green,
+    required this.shadow,
+    required this.farShadow,
   });
 
   /// Day paper, black ink.
@@ -37,6 +39,8 @@ final class Ink {
     soft: Color(0xFF665D50),
     red: Color(0xFFA62B1F),
     green: Color(0xFF3F6B57),
+    shadow: Color(0x662A1D0C),
+    farShadow: Color(0x292A1D0C),
   );
 
   /// Night paper, pale ink.
@@ -48,6 +52,9 @@ final class Ink {
     soft: Color(0xFFA8A296),
     red: Color(0xFFE8705C),
     green: Color(0xFF86B79F),
+    // On dark paper a darker shadow cannot be seen, so it is a paler one.
+    shadow: Color(0x668C8475),
+    farShadow: Color(0x4A8C8475),
   );
 
   /// Light for day, dark for night.
@@ -70,6 +77,12 @@ final class Ink {
 
   /// Mineral green: quiet accents.
   final Color green;
+
+  /// The shadow of a coin on the paper.
+  final Color shadow;
+
+  /// The shadow of a coin high above the paper.
+  final Color farShadow;
 
   /// The colours of the sheet around [context].
   static Ink of(BuildContext context) =>

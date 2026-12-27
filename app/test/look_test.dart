@@ -66,6 +66,15 @@ void main() {
     }
   });
 
+  test('a coin in the air has a shadow that is seen on both papers', () {
+    for (final ink in const [Ink.day, Ink.night]) {
+      for (final shadow in [ink.shadow, ink.farShadow]) {
+        final seen = Color.alphaBlend(shadow, ink.paper);
+        expect(contrast(seen, ink.paper), greaterThan(1.25));
+      }
+    }
+  });
+
   test('the fonts have every character that is shown', () {
     final latin = [
       for (final style in const ['Regular', 'Italic', 'SemiBold'])

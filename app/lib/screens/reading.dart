@@ -11,6 +11,7 @@ import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
 import '../widgets/passage.dart';
 import '../widgets/sheet.dart';
+import 'hexagrams.dart';
 
 /// The answer: first the text that prevails, and below it everything else for
 /// who wants to go deeper.
@@ -46,6 +47,11 @@ class ReadingScreen extends StatelessWidget {
     if (leave && context.mounted) Navigator.pop(context);
   }
 
+  /// The page of [hexagram] on top of this one, which waits as it is.
+  void _open(BuildContext context, Hexagram hexagram) => unawaited(
+    Navigator.push(context, SheetRoute<void>((_) => HexagramScreen(hexagram))),
+  );
+
   @override
   Widget build(BuildContext context) {
     final ink = Ink.of(context);
@@ -75,7 +81,11 @@ class ReadingScreen extends StatelessWidget {
                 style: ink.text(18, color: ink.soft, italic: true, height: 1.3),
               ),
             ),
-          HexagramHeading(hexagram: cast, lines: reading.lines),
+          HexagramHeading(
+            hexagram: cast,
+            lines: reading.lines,
+            onOpen: () => _open(context, cast),
+          ),
           const SizedBox(height: 24),
           for (final passage in reading.prevailing) ...[
             _Prevailing(passage: passage, reading: reading),
@@ -111,6 +121,7 @@ class ReadingScreen extends StatelessWidget {
                   hexagram: transformed,
                   lines: stableLines(transformed),
                   small: true,
+                  onOpen: () => _open(context, transformed),
                 ),
                 const SizedBox(height: 16),
                 HexagramBody(transformed),

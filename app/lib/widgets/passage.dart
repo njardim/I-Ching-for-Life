@@ -149,6 +149,7 @@ class HexagramHeading extends StatelessWidget {
     required this.hexagram,
     required this.lines,
     this.small = false,
+    this.onOpen,
     super.key,
   });
 
@@ -160,6 +161,9 @@ class HexagramHeading extends StatelessWidget {
 
   /// Whether it stands inside another page.
   final bool small;
+
+  /// Opens the page of the hexagram, by the figure or by words below its name.
+  final VoidCallback? onOpen;
 
   @override
   Widget build(BuildContext context) {
@@ -175,46 +179,67 @@ class HexagramHeading extends StatelessWidget {
         children: [
           Expanded(
             flex: small ? 9 : 11,
-            child: AspectRatio(
-              aspectRatio: .92,
-              child: HexagramFigure(
-                lines: lines,
-                label: changing
-                    ? null
-                    : texts.phrases(Phrase.hexagram, {'n': hexagram.number}),
+            // For a screen reader the figure is something to read, line by line.
+            // The words below the name are what opens the page.
+            child: GestureDetector(
+              behavior: HitTestBehavior.opaque,
+              excludeFromSemantics: true,
+              onTap: onOpen,
+              child: AspectRatio(
+                aspectRatio: .92,
+                child: HexagramFigure(
+                  lines: lines,
+                  label: changing
+                      ? null
+                      : texts.phrases(Phrase.hexagram, {'n': hexagram.number}),
+                ),
               ),
             ),
           ),
           const SizedBox(width: 22),
           Expanded(
             flex: 13,
-            child: Semantics(
-              header: true,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  ExcludeSemantics(
-                    child: MediaQuery.withNoTextScaling(
-                      child: Text(
-                        hexagram.chinese,
-                        maxLines: 1,
-                        softWrap: false,
-                        style: ink.chinese(
-                          (hexagram.chinese.length > 1 ? 66 : 88) * scale,
-                          height: 1.1,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Semantics(
+                  header: true,
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      ExcludeSemantics(
+                        child: MediaQuery.withNoTextScaling(
+                          child: Text(
+                            hexagram.chinese,
+                            maxLines: 1,
+                            softWrap: false,
+                            style: ink.chinese(
+                              (hexagram.chinese.length > 1 ? 66 : 88) * scale,
+                              height: 1.1,
+                            ),
+                          ),
                         ),
                       ),
-                    ),
+                      SizedBox(height: 8 * scale),
+                      if (text != null)
+                        _WholeWords(
+                          text.name,
+                          ink.text(37 * scale, height: 1.1),
+                        ),
+                      Text(
+                        '${hexagram.number}, ${hexagram.pinyin}',
+                        style: ink.text(18, color: ink.soft),
+                      ),
+                    ],
                   ),
-                  SizedBox(height: 8 * scale),
-                  if (text != null)
-                    _WholeWords(text.name, ink.text(37 * scale, height: 1.1)),
-                  Text(
-                    '${hexagram.number}, ${hexagram.pinyin}',
-                    style: ink.text(18, color: ink.soft),
+                ),
+                if (onOpen != null)
+                  TextAction(
+                    texts.phrases(Phrase.openHexagram),
+                    size: 16.5,
+                    onPressed: onOpen,
                   ),
-                ],
-              ),
+              ],
             ),
           ),
         ],

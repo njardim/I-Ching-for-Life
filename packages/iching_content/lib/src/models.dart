@@ -199,14 +199,30 @@ final class TrigramText {
 /// A titled part of a page such as Learn or About.
 @immutable
 final class PageSection {
-  /// Reads `{"title": …, "text": […]}`.
+  /// Reads `{"title": …, "text": […]}`, with a `"figure"` if it has one.
   PageSection.fromJson(Json json)
     : title = json['title']! as String,
-      paragraphs = List.unmodifiable((json['text']! as List).cast<String>());
+      paragraphs = List.unmodifiable((json['text']! as List).cast<String>()),
+      figure = switch (json['figure']) {
+        null => null,
+        final name => PageFigure.values.byName(name as String),
+      };
 
   /// Its title.
   final String title;
 
   /// Its paragraphs.
   final List<String> paragraphs;
+
+  /// What the app draws after them.
+  final PageFigure? figure;
+}
+
+/// A drawing that explains a [PageSection].
+enum PageFigure {
+  /// The two sides of a coin, with what each one counts.
+  coinSides,
+
+  /// The four sums of three coins and the line that each one gives.
+  lineValues,
 }

@@ -13,6 +13,7 @@ final _longest = List.filled(6, LineValue.oldYang);
 const _words = {
   'pt': [
     'Saltar',
+    'Como perguntar',
     'Índice',
     'Os 64 hexagramas',
     'Aprender',
@@ -26,6 +27,7 @@ const _words = {
   ],
   'en': [
     'Skip',
+    'How to ask',
     'Contents',
     'The 64 hexagrams',
     'Learn',
@@ -50,6 +52,7 @@ void main() {
   ) async {
     final [
       skip,
+      asking,
       contents,
       hexagrams,
       learn,
@@ -76,6 +79,9 @@ void main() {
     await look('welcome');
     await press(find.text(skip));
     await look('ask');
+    await press(find.text(asking));
+    await look('asking');
+    await back();
     await press(find.text(contents));
     await look('contents');
     await press(find.text(hexagrams));

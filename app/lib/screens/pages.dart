@@ -6,6 +6,7 @@ import '../app_name.dart';
 import '../language.dart';
 import '../theme.dart';
 import '../widgets/controls.dart';
+import '../widgets/figures.dart';
 import '../widgets/passage.dart';
 import '../widgets/sheet.dart';
 
@@ -45,11 +46,16 @@ List<Widget> _sections(BuildContext context, List<PageSection> sections) => [
     ),
     const SizedBox(height: 2),
     for (final paragraph in section.paragraphs) Paragraph(paragraph),
+    ...switch (section.figure) {
+      null => const [],
+      PageFigure.coinSides => const [CoinSides()],
+      PageFigure.lineValues => const [LineValues()],
+    },
   ],
 ];
 
 /// The version in `pubspec.yaml`. A test keeps them equal.
-const String appVersion = '0.2.0';
+const String appVersion = '0.2.1';
 
 /// What the app is, privacy, safety, version and licences.
 class AboutScreen extends StatelessWidget {
