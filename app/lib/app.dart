@@ -4,9 +4,11 @@ import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
 import 'package:iching_core/iching_core.dart';
+import 'package:iching_journal/iching_journal.dart';
 
 import 'app_name.dart';
 import 'device.dart';
+import 'journal.dart';
 import 'language.dart';
 import 'screens/ask.dart';
 import 'screens/pages.dart';
@@ -20,7 +22,9 @@ class AppScope extends InheritedNotifier<Settings> {
   const AppScope({
     required Settings settings,
     required this.device,
+    required this.journal,
     required this.languages,
+    required this.loadTexts,
     required this.now,
     required this.newCasting,
     required super.child,
@@ -30,8 +34,14 @@ class AppScope extends InheritedNotifier<Settings> {
   /// The phone.
   final Device device;
 
+  /// The saved readings.
+  final JournalBook journal;
+
   /// The languages that users may see.
   final List<Language> languages;
+
+  /// Reads the texts of one of the [languages].
+  final Future<Library> Function(Language language) loadTexts;
 
   /// The clock.
   final DateTime Function() now;
@@ -51,7 +61,13 @@ class AppScope extends InheritedNotifier<Settings> {
 
 /// Everything read from the phone before the first page.
 final class Start {
-  Start._(this.device, this.settings, this.languages, this.library);
+  Start._(
+    this.device,
+    this.settings,
+    this.journal,
+    this.languages,
+    this.library,
+  );
 
   /// Reads the settings and the texts of the language to use.
   static Future<Start> load(
@@ -76,6 +92,7 @@ final class Start {
     return Start._(
       device,
       settings,
+      await JournalBook.on(device),
       languages,
       await Library.load(read, language),
     ).._read = read;
@@ -86,6 +103,9 @@ final class Start {
 
   /// What the user chose.
   final Settings settings;
+
+  /// The saved readings.
+  final JournalBook journal;
 
   /// The languages that users may see.
   final List<Language> languages;
@@ -130,6 +150,10 @@ class _IChingAppState extends State<IChingApp> with WidgetsBindingObserver {
     super.initState();
     WidgetsBinding.instance.addObserver(this);
     _settings.addListener(_onSettings);
+    // After the first page is there, which must not wait for it.
+    WidgetsBinding.instance.addPostFrameCallback(
+      (_) => widget.start.journal.tidy(Moment(widget.now())),
+    );
   }
 
   @override
@@ -155,12 +179,15 @@ class _IChingAppState extends State<IChingApp> with WidgetsBindingObserver {
     );
     final language = wanted();
     if (language.code == _library.language.code) return;
-    final library = await Library.load(widget.start._read, language);
+    final library = await _loadTexts(language);
     // Only if nobody changed it again meanwhile.
     if (mounted && wanted().code == language.code) {
       setState(() => _library = library);
     }
   }
+
+  Future<Library> _loadTexts(Language language) =>
+      Library.load(widget.start._read, language);
 
   @override
   Widget build(BuildContext context) {
@@ -175,7 +202,9 @@ class _IChingAppState extends State<IChingApp> with WidgetsBindingObserver {
     return AppScope(
       settings: _settings,
       device: widget.start.device,
+      journal: widget.start.journal,
       languages: widget.start.languages,
+      loadTexts: _loadTexts,
       now: widget.now,
       newCasting: widget.newCasting,
       child: Texts(

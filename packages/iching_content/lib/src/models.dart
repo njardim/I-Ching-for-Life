@@ -51,11 +51,14 @@ final class Language {
 @immutable
 final class ClassicHexagram {
   /// Reads one entry of `classic.json`.
-  ClassicHexagram.fromJson(Json json)
+  ClassicHexagram.fromJson(this.json)
     : judgement = json['judgement']! as String,
       image = json['image']! as String,
       lines = List.unmodifiable((json['lines']! as List).cast<String>()),
       allLines = json['allLines'] as String?;
+
+  /// What it was read from.
+  final Json json;
 
   /// 卦辭.
   final String judgement;
@@ -107,7 +110,7 @@ final class LineText {
 @immutable
 final class HexagramText {
   /// Reads a file of `hexagrams/`.
-  HexagramText.fromJson(Json json)
+  HexagramText.fromJson(this.json)
     : number = json['number']! as int,
       language = json['language']! as String,
       status = ContentStatus.values.byName(json['status']! as String),
@@ -130,6 +133,9 @@ final class HexagramText {
         final Json all => LineText.fromJson(all),
         _ => null,
       };
+
+  /// What it was read from.
+  final Json json;
 
   /// 1 to 64.
   final int number;
@@ -169,13 +175,16 @@ final class HexagramText {
 @immutable
 final class TrigramText {
   /// Reads one entry of `trigrams.json`.
-  TrigramText.fromJson(Json json)
+  TrigramText.fromJson(this.json)
     : name = json['name']! as String,
       image = json['image']! as String,
       quality = json['quality']! as String,
       lower = json['lower']! as String,
       upper = json['upper']! as String,
       basis = List.unmodifiable((json['basis']! as List).cast<String>());
+
+  /// What it was read from.
+  final Json json;
 
   /// Its name.
   final String name;

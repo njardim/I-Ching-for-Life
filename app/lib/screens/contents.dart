@@ -6,6 +6,7 @@ import '../theme.dart';
 import '../widgets/controls.dart';
 import '../widgets/sheet.dart';
 import 'hexagrams.dart';
+import 'journal.dart';
 import 'pages.dart';
 import 'settings.dart';
 
@@ -37,6 +38,7 @@ class ContentsScreen extends StatelessWidget {
         const SizedBox(height: 14),
         PageTitle(phrases(Phrase.contents)),
         const SizedBox(height: 26),
+        entry(Phrase.journal, (_) => const JournalScreen()),
         entry(Phrase.allHexagrams, (_) => const HexagramsScreen()),
         entry(
           Phrase.learn,

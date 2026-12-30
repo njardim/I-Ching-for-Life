@@ -24,6 +24,16 @@ const _words = {
     'Ler',
     'As minhas moedas',
     'É uma leitura antiga',
+    'Guardar',
+    'Relacionamentos',
+    'Continuar a escrever',
+    'Editar pergunta, temas e notas',
+    'Apagar',
+    'Manter',
+    'Diário',
+    'Filtros',
+    'Desde',
+    'Qualquer hexagrama',
   ],
   'en': [
     'Skip',
@@ -38,8 +48,22 @@ const _words = {
     'Read',
     'My own coins',
     'This is an old reading',
+    'Save',
+    'Relationships',
+    'Keep writing',
+    'Edit question, topics and notes',
+    'Delete',
+    'Keep',
+    'Journal',
+    'Filters',
+    'From',
+    'Any hexagram',
   ],
 };
+
+const _notes =
+    'Falei com a Ana antes de lançar as moedas.\n'
+    'Voltar a ler em março, quando o projeto acabar.';
 
 void main() {
   setUpAll(loadFonts);
@@ -63,38 +87,39 @@ void main() {
       read,
       myCoins,
       old,
+      save,
+      topic,
+      writeOn,
+      edit,
+      delete,
+      keep,
+      journal,
+      filters,
+      from,
+      anyHexagram,
     ] = words;
-    Future<void> press(Finder finder) async {
-      await tester.ensureVisible(finder);
-      await tester.pumpAndSettle();
-      await tester.tap(finder);
-      await tester.pumpAndSettle();
-    }
-
-    Future<void> back() async {
-      await tester.binding.handlePopRoute();
-      await tester.pumpAndSettle();
-    }
+    Future<void> touch(Finder finder) => press(tester, finder);
+    Future<void> back() => goBack(tester);
 
     await look('welcome');
-    await press(find.text(skip));
+    await touch(find.text(skip));
     await look('ask');
-    await press(find.text(asking));
+    await touch(find.text(asking));
     await look('asking');
     await back();
-    await press(find.text(contents));
+    await touch(find.text(contents));
     await look('contents');
-    await press(find.text(hexagrams));
+    await touch(find.text(hexagrams));
     await look('hexagrams');
-    await press(find.textContaining('60, '));
+    await touch(find.textContaining('60, '));
     await look('hexagram');
     await back();
     await back();
     for (final page in [learn, settings, about]) {
-      await press(find.text(page));
+      await touch(find.text(page));
       await look(page);
       if (page == about) {
-        await press(find.text(licences));
+        await touch(find.text(licences));
         await look('licences');
         await back();
       }
@@ -102,22 +127,51 @@ void main() {
     }
     await back();
 
-    await press(find.text(begin));
+    await touch(find.text(begin));
     await look('cast');
     for (var i = 0; i < 6; i++) {
-      await press(find.byType(CoinTable));
+      await touch(find.byType(CoinTable));
     }
     await look('cast, six lines');
-    await press(find.text(read));
+    await touch(find.text(read));
     await look('reading');
     await back();
     await look('leave?');
-    await tester.tap(find.textContaining(RegExp(r'^(Deixar|Leave)$')));
+    // From here to the journal, and all that can be done there.
+    await touch(find.text(save).last);
+    await look('save');
+    await touch(find.text(topic));
+    await tester.enterText(find.byType(EditableText).last, _notes);
     await tester.pumpAndSettle();
+    await look('save, with notes');
+    await back();
+    await look('leave without saving?');
+    await touch(find.text(writeOn));
+    await touch(find.text(save));
+    await look('record');
+    await touch(find.text(edit));
+    await look('edit');
+    await back();
+    await touch(find.text(delete));
+    await look('delete?');
+    await touch(find.text(keep));
+    await back();
+    await touch(find.text(contents));
+    await touch(find.text(journal));
+    await look('journal');
+    await touch(find.text(filters));
+    await touch(find.text(topic));
+    await touch(find.text(from));
+    await look('filters');
+    await touch(find.text(anyHexagram).first);
+    await look('choose');
+    await back();
+    await back();
+    await back();
 
-    await press(find.text(myCoins));
-    await press(find.text(begin));
-    await press(find.text(old));
+    await touch(find.text(myCoins));
+    await touch(find.text(begin));
+    await touch(find.text(old));
     await look('real coins');
   }
 

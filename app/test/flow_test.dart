@@ -30,13 +30,6 @@ const _sixtyLine3 = [
 void main() {
   setUpAll(loadFonts);
 
-  Future<void> throwAll(WidgetTester tester) async {
-    for (var i = 0; i < 6; i++) {
-      await tester.tap(find.byType(CoinTable));
-      await tester.pumpAndSettle();
-    }
-  }
-
   testWidgets('a whole consultation, without network', (tester) async {
     HttpOverrides.global = _NoNetwork();
     addTearDown(() => HttpOverrides.global = null);
@@ -294,7 +287,7 @@ void main() {
     );
     await tester.tap(find.text('Começar'));
     await tester.pumpAndSettle();
-    await _enterRealCoins(tester, const [
+    await enterRealCoins(tester, const [
       '223',
       '322',
       '222',
@@ -342,7 +335,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.text('30'));
     await tester.pumpAndSettle();
-    await _enterRealCoins(tester, List.filled(6, '222'));
+    await enterRealCoins(tester, List.filled(6, '222'));
     await tester.tap(find.text('Ler'));
     await tester.pumpAndSettle();
     expect(find.text('Leitura de 30 de novembro de 2016'), findsOneWidget);
@@ -369,24 +362,3 @@ void main() {
 }
 
 final Finder _figure = find.byType(HexagramFigure);
-
-/// Turns the coins on the screen until each line shows [lines]: 2 is reached
-/// with one tap and 3 with two.
-Future<void> _enterRealCoins(WidgetTester tester, List<String> lines) async {
-  for (final (index, line) in lines.indexed) {
-    for (final face in line.split('')) {
-      await tester.tap(find.bySemanticsLabel('Moeda por indicar').first);
-      await tester.pumpAndSettle();
-      if (face == '3') {
-        await tester.tap(
-          find.bySemanticsLabel('Face com caracteres, yin, 2').last,
-        );
-        await tester.pumpAndSettle();
-      }
-    }
-    if (index < lines.length - 1) {
-      await tester.tap(find.text('Linha seguinte'));
-      await tester.pumpAndSettle();
-    }
-  }
-}

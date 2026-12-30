@@ -6,24 +6,57 @@ import '../language.dart';
 import '../theme.dart';
 import 'controls.dart';
 
-/// The longest question, in characters as a person counts them.
-const int questionLength = 500;
-
-/// Where the question is written.
-///
-/// The keyboard is asked not to learn from it, and nothing of it is stored.
-class QuestionField extends StatefulWidget {
+/// Where the user writes. The keyboard is asked not to learn from it.
+class InkField extends StatefulWidget {
   /// Edits [controller].
-  const QuestionField({required this.controller, super.key});
+  const InkField({
+    required this.controller,
+    required this.hint,
+    required this.longest,
+    this.label,
+    this.size = 20,
+    this.italic = false,
+    this.oneLine = false,
+    super.key,
+  });
+
+  /// The question of a consultation.
+  const InkField.question({
+    required this.controller,
+    required this.hint,
+    this.label,
+    this.size = 23,
+    super.key,
+  }) : longest = 500,
+       italic = true,
+       oneLine = false;
 
   /// Holds the text.
   final TextEditingController controller;
 
+  /// What stands there while it is empty.
+  final String hint;
+
+  /// What a screen reader calls it: the [hint], unless given.
+  final String? label;
+
+  /// How many characters it takes, as a person counts them.
+  final int longest;
+
+  /// The size of the text.
+  final double size;
+
+  /// Whether the text is in italics.
+  final bool italic;
+
+  /// Whether it has only one line, to search with.
+  final bool oneLine;
+
   @override
-  State<QuestionField> createState() => _QuestionFieldState();
+  State<InkField> createState() => _InkFieldState();
 }
 
-class _QuestionFieldState extends State<QuestionField>
+class _InkFieldState extends State<InkField>
     implements TextSelectionGestureDetectorBuilderDelegate {
   @override
   final GlobalKey<EditableTextState> editableTextKey = GlobalKey();
@@ -45,13 +78,13 @@ class _QuestionFieldState extends State<QuestionField>
   Widget build(BuildContext context) {
     final ink = Ink.of(context);
     final phrases = Texts.of(context).phrases;
-    final style = ink.text(23, italic: true, height: 1.34);
+    final style = ink.text(widget.size, italic: widget.italic, height: 1.34);
     return ValueListenableBuilder(
       valueListenable: widget.controller,
       builder: (context, value, field) {
         final length = value.text.characters.length;
         return Semantics(
-          label: phrases(Phrase.askField),
+          label: widget.label ?? widget.hint,
           textField: true,
           onTap: _focus.requestFocus,
           child: Column(
@@ -62,7 +95,7 @@ class _QuestionFieldState extends State<QuestionField>
                   if (value.text.isEmpty)
                     ExcludeSemantics(
                       child: Text(
-                        phrases(Phrase.askField),
+                        widget.hint,
                         style: style.copyWith(color: ink.soft),
                       ),
                     ),
@@ -70,9 +103,12 @@ class _QuestionFieldState extends State<QuestionField>
                 ],
               ),
               // Only when it starts to matter.
-              if (length > questionLength - 100)
+              if (length > widget.longest - 100)
                 Text(
-                  phrases(Phrase.askLength, {'n': length}),
+                  phrases(Phrase.askLength, {
+                    'n': length,
+                    'max': widget.longest,
+                  }),
                   textAlign: TextAlign.end,
                   style: ink.text(15, color: ink.soft),
                 ),
@@ -93,14 +129,18 @@ class _QuestionFieldState extends State<QuestionField>
             cursorColor: ink.green,
             backgroundCursorColor: ink.soft,
             selectionColor: ink.green.withValues(alpha: .28),
-            maxLines: null,
-            keyboardType: TextInputType.multiline,
-            textInputAction: TextInputAction.newline,
+            maxLines: widget.oneLine ? 1 : null,
+            keyboardType: widget.oneLine
+                ? TextInputType.text
+                : TextInputType.multiline,
+            textInputAction: widget.oneLine
+                ? TextInputAction.search
+                : TextInputAction.newline,
             textCapitalization: TextCapitalization.sentences,
             keyboardAppearance: ink.brightness,
             enableIMEPersonalizedLearning: false,
             autofillHints: null,
-            inputFormatters: [LengthLimitingTextInputFormatter(questionLength)],
+            inputFormatters: [LengthLimitingTextInputFormatter(widget.longest)],
             rendererIgnoresPointer: true,
             showSelectionHandles: true,
             selectionControls: _DropHandles(ink.green),

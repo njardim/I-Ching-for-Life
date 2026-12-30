@@ -88,6 +88,63 @@ enum Phrase {
   leaveText,
   leaveYes,
   leaveNo,
+  // Journal
+  journal,
+  save,
+  saveTitle,
+  saved,
+  saveFailed,
+  journalClosed,
+  journalNewer,
+  journalEmpty,
+  timeFormat,
+  dateAndTime,
+  numberOfDay,
+  question,
+  notes,
+  notesField,
+  topics,
+  topicsHelp,
+  tagFamily,
+  tagLove,
+  tagFriendship,
+  tagCareer,
+  tagFinance,
+  tagBusiness,
+  tagStudies,
+  tagHome,
+  tagWellbeing,
+  tagGrowth,
+  tagDecisions,
+  tagChange,
+  tagConflict,
+  tagTravel,
+  tagCreativity,
+  tagSpirituality,
+  noQuestion,
+  edit,
+  editTitle,
+  delete,
+  deleteTitle,
+  deleteText,
+  deleteNo,
+  leaveEditTitle,
+  leaveEditText,
+  leaveEditYes,
+  leaveEditNo,
+  textThen,
+  textThenNote,
+  textNow,
+  searchField,
+  filters,
+  clearFilters,
+  found,
+  nothingFound,
+  anyHexagram,
+  chooseHexagram,
+  dateFrom,
+  dateTo,
+  anyDate,
   // Contents and settings
   newQuestion,
   allHexagrams,
@@ -166,6 +223,16 @@ final class Phrases {
     'month': months[day.month - 1],
     'year': day.year,
   });
+
+  /// A time of the day, on a clock of 24 hours.
+  String time(DateTime time) => this(Phrase.timeFormat, {
+    'hour': '${time.hour}'.padLeft(2, '0'),
+    'minute': '${time.minute}'.padLeft(2, '0'),
+  });
+
+  /// A date in words and its time.
+  String dateAndTime(DateTime time) =>
+      this(Phrase.dateAndTime, {'date': date(time), 'time': this.time(time)});
 
   /// `3`, `3 and 5`, `1, 3 and 5`.
   String list(List<Object> items) => items.length < 2

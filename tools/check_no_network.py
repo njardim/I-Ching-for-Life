@@ -1,11 +1,14 @@
 """Fail when something that could open a connection reaches the app.
 
     python3 tools/check_no_network.py
+    python3 tools/check_no_network.py --built    # after an Android build
 
-1. Every package that ships in the app must be listed in ``docs/dependencies.md``.
-   A new one, direct or not, stops CI until somebody writes down its licence and
-   its network behaviour.
+1. Every package that ships in the app, or that runs while it is built, must be
+   listed in ``docs/dependencies.md``. A new one, direct or not, stops CI until
+   somebody writes down its licence and its network behaviour.
 2. Our own Dart, Kotlin, Java and Swift code must not name a network API.
+3. With ``--built``: what the compiler put in the app must be in the table of what
+   ships, so that nothing that only runs in the build got in.
 
 The permission check on the finished Android build is in
 ``check_android_release.py``: that is the proof, this is the early warning.
@@ -21,6 +24,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DOC = ROOT / "docs" / "dependencies.md"
+SHIPS, BUILDS = "Ships in the app", "Runs only while the app is built"
 
 # Workspace members are ours; the root package only holds the workspace.
 OURS_DIRS = ("app", "packages")
@@ -39,7 +43,10 @@ NETWORK_API[".m"] = NETWORK_API[".swift"]
 
 
 def shipped_packages() -> set[str]:
-    """Names of all packages in the app, without development dependencies."""
+    """Names of all packages of the app, without development dependencies.
+
+    The list of Flutter does not tell those that only run in the build apart.
+    """
     result = subprocess.run(
         ["flutter", "pub", "deps", "--json"],
         cwd=ROOT, check=True, capture_output=True, text=True,
@@ -58,10 +65,32 @@ def shipped_packages() -> set[str]:
     return found - ours
 
 
-def documented_packages() -> set[str]:
-    section = DOC.read_text(encoding="utf-8").split("## Ships in the app")[1]
-    section = section.split("\n## ")[0]
-    return set(re.findall(r"^\| `([a-z0-9_]+)`", section, flags=re.M))
+def compiled_packages(dependencies: str) -> set[str]:
+    """Names of the packages in the list of files that the compiler read."""
+    return set(re.findall(r"/hosted/[^/]+/([a-z0-9_]+)-\d[^/]*/", dependencies))
+
+
+def check_built() -> int:
+    lists = list((ROOT / "app/.dart_tool/flutter_build").glob("*/kernel_snapshot_program.d"))
+    if not lists:
+        print("No build found: run flutter build apk first", file=sys.stderr)
+        return 1
+    newest = max(lists, key=lambda path: path.stat().st_mtime)
+    compiled = compiled_packages(newest.read_text(encoding="utf-8"))
+    if extra := compiled - documented_packages(SHIPS):
+        print(f"compiled into the app: {', '.join(sorted(extra))}", file=sys.stderr)
+        return 1
+    print(f"Compiled into the app: {', '.join(sorted(compiled))}.")
+    return 0
+
+
+def documented_packages(*titles: str) -> set[str]:
+    text = DOC.read_text(encoding="utf-8")
+    found: set[str] = set()
+    for title in titles:
+        section = text.split(f"\n## {title}\n")[1].split("\n## ")[0]
+        found |= set(re.findall(r"^\| `([a-z0-9_]+)`", section, flags=re.M))
+    return found
 
 
 def network_calls() -> list[str]:
@@ -82,20 +111,23 @@ def network_calls() -> list[str]:
 
 
 def main() -> int:
-    shipped, documented = shipped_packages(), documented_packages()
+    if "--built" in sys.argv:
+        return check_built()
+    shipped = shipped_packages()
+    documented = documented_packages(SHIPS, BUILDS)
     problems = [
-        f"{name} ships in the app but is not in docs/dependencies.md"
+        f"{name} comes with the app but is not in docs/dependencies.md"
         for name in sorted(shipped - documented)
     ]
     problems += [
-        f"{name} is in docs/dependencies.md but no longer ships in the app"
+        f"{name} is in docs/dependencies.md but no longer comes with the app"
         for name in sorted(documented - shipped)
     ]
     problems += [f"network API in our code: {place}" for place in network_calls()]
     if problems:
         print("\n".join(problems), file=sys.stderr)
         return 1
-    print(f"No network API in our code. {len(shipped)} documented packages ship.")
+    print(f"No network API in our code. {len(shipped)} documented packages.")
     return 0
 
 

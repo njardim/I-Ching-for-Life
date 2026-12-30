@@ -7,11 +7,6 @@ import 'support.dart';
 void main() {
   setUpAll(loadFonts);
 
-  Future<void> press(WidgetTester tester, Finder finder) async {
-    await tester.tap(finder);
-    await tester.pumpAndSettle();
-  }
-
   testWidgets('the first start shows three pages, once', (tester) async {
     final phone = await openApp(tester, device: FakeDevice(const {}));
     await press(tester, find.text('Seguinte'));

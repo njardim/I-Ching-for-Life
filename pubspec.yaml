@@ -11,3 +11,4 @@ workspace:
   - content
   - packages/iching_content
   - packages/iching_core
+  - packages/iching_journal

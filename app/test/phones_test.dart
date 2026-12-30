@@ -57,6 +57,7 @@ void main() {
       'com.cristallumnis.iching/shakes',
       '"loadSettings"',
       '"saveSetting"',
+      '"journalFolder"',
       '"play"',
       '"key"',
       '"value"',

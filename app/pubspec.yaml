@@ -1,7 +1,7 @@
 name: iching
 description: I Ching for Life, an offline I Ching app for Android and iOS.
 publish_to: none
-version: 0.2.2+4
+version: 0.3.0+5
 
 resolution: workspace
 
@@ -15,10 +15,13 @@ dependencies:
     sdk: flutter
   iching_content:
   iching_core:
+  iching_journal:
   iching_texts:
 
 dev_dependencies:
   flutter_test:
+    sdk: flutter
+  integration_test:
     sdk: flutter
   flutter_lints: ^6.0.0
 

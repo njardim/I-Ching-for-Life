@@ -5,6 +5,9 @@
 Reads the manifest that is really inside the APK, after every merge, with aapt2
 from the Android SDK. The list of permissions is closed: anything not named here
 fails, not only the network ones.
+
+It also checks that the database of the journal is there for every processor:
+without it the app would open and never save.
 """
 
 from __future__ import annotations
@@ -14,6 +17,7 @@ import re
 import shutil
 import subprocess
 import sys
+import zipfile
 from pathlib import Path
 
 APPLICATION_ID = "com.cristallumnis.iching"
@@ -53,6 +57,20 @@ def problems(permissions: str, manifest: str) -> list[str]:
     return found
 
 
+def missing_libraries(files: list[str]) -> list[str]:
+    """Check the names of the files inside the APK."""
+    libraries = {tuple(name.split("/")[1:]) for name in files if name.startswith("lib/")}
+    processors = {processor for processor, _ in libraries}
+    if not processors:
+        return ["no native library at all"]
+    return [
+        f"{name} is missing for {processor}"
+        for processor in sorted(processors)
+        for name in ("libapp.so", "libflutter.so", "libsqlite3.so")
+        if (processor, name) not in libraries
+    ]
+
+
 def main() -> int:
     apk = sys.argv[1]
     tool = aapt2()
@@ -65,10 +83,12 @@ def main() -> int:
     permissions = dump("permissions", apk)
     print(permissions.strip())
     found = problems(permissions, dump("xmltree", "--file", "AndroidManifest.xml", apk))
+    with zipfile.ZipFile(apk) as archive:
+        found += missing_libraries(archive.namelist())
     if found:
         print("\n".join(found), file=sys.stderr)
         return 1
-    print("No network permission, no unknown permission, no automatic backup.")
+    print("No network permission, no unknown permission, no automatic backup, a database.")
     return 0
 
 

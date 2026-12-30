@@ -4,7 +4,6 @@ import 'dart:typed_data';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/theme.dart';
-import 'package:iching/widgets/coin_table.dart';
 import 'package:iching_core/iching_core.dart';
 
 import 'support.dart';
@@ -134,15 +133,18 @@ void main() {
           ],
         );
         await expectPicture('ask-$paper');
-        await tester.tap(find.text('Começar'));
-        await tester.pumpAndSettle();
-        for (var i = 0; i < 6; i++) {
-          await tester.tap(find.byType(CoinTable));
-          await tester.pumpAndSettle();
-        }
-        await tester.tap(find.text('Ler'));
-        await tester.pumpAndSettle();
+        await press(tester, find.text('Começar'));
+        await throwAll(tester);
+        await press(tester, find.text('Ler'));
         await expectPicture('reading-$paper');
+        await press(tester, find.text('Guardar'));
+        await press(tester, find.text('Decisões'));
+        await expectPicture('save-$paper');
+        await press(tester, find.text('Guardar'));
+        await goBack(tester);
+        await press(tester, find.text('Índice'));
+        await press(tester, find.text('Diário'));
+        await expectPicture('journal-$paper');
       });
     }
   });

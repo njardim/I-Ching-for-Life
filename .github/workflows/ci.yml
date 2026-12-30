@@ -55,6 +55,9 @@ jobs:
       - name: Texts
         run: dart test
         working-directory: packages/iching_content
+      - name: The journal
+        run: dart test
+        working-directory: packages/iching_journal
       - name: The checks themselves
         run: python3 -m unittest tools/test_checks.py
       - name: No network code, no undocumented dependency
@@ -73,8 +76,10 @@ jobs:
       # The version the owner tests, which also shows languages under review.
       - run: flutter build apk --release --dart-define=PREVIEW=true
         working-directory: app
-      - name: No network permission in the finished APK
+      - name: No network permission in the finished APK, and the database in it
         run: python3 tools/check_android_release.py app/build/app/outputs/flutter-apk/app-release.apk
+      - name: Only documented packages in it
+        run: python3 tools/check_no_network.py --built
       - name: Name the test version
         run: cp app/build/app/outputs/flutter-apk/app-release.apk i-ching-for-life-teste.apk
       - name: Keep it a week, for a phone to download

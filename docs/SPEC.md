@@ -380,6 +380,7 @@ If the owner waives step 3 for a language, record it in `docs/languages.md` and 
 - Structure: `packages/iching_core` (engine), `packages/iching_content` (schemas, loading, validators), `app/` (interface), `content/`, `sources/`, `tools/`, `docs/`.
 - Local SQLite database with tested migrations. Load content per language on demand.
 - As few dependencies as possible. Justify each one in `docs/dependencies.md` with its licence, maintenance state and network behaviour.
+- **Android 11 (API 30) and later**, as long as no function of the app is lost for it. Decided by the owner on 30 December 2026.
 - Targets: opens in under 2 seconds on a mid-range phone, 60 fps during the cast, and a download under 80 MB with all languages. If a target proves unrealistic, show the measurements and propose another.
  
 **Your environment.** Cloud sessions run on Ubuntu, so you **cannot build iOS there**. Build and test iOS on a GitHub Actions macOS runner in every PR that touches the app. Install the Flutter and Android SDKs through the environment's setup script. This environment has full network access, so you can install tools and fetch the source texts directly. If something is still blocked, say exactly what; never work around it.

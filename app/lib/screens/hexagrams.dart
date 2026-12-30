@@ -11,8 +11,17 @@ import '../widgets/sheet.dart';
 
 /// The 64 hexagrams in the order of King Wen.
 class HexagramsScreen extends StatelessWidget {
-  /// The list.
-  const HexagramsScreen({super.key});
+  /// The list, to read.
+  const HexagramsScreen({super.key}) : _choosing = false;
+
+  /// The list, to choose one: the page closes with its number, or with
+  /// [anyHexagram].
+  const HexagramsScreen.choose({super.key}) : _choosing = true;
+
+  /// The answer of who wants no hexagram in particular.
+  static const int anyHexagram = 0;
+
+  final bool _choosing;
 
   @override
   Widget build(BuildContext context) {
@@ -21,14 +30,26 @@ class HexagramsScreen extends StatelessWidget {
     return Sheet(
       children: [
         const SizedBox(height: 14),
-        PageTitle(texts.phrases(Phrase.allHexagrams)),
+        PageTitle(
+          texts.phrases(
+            _choosing ? Phrase.chooseHexagram : Phrase.allHexagrams,
+          ),
+        ),
         const SizedBox(height: 20),
+        if (_choosing)
+          TextAction(
+            texts.phrases(Phrase.anyHexagram),
+            size: 21,
+            onPressed: () => Navigator.pop(context, anyHexagram),
+          ),
         for (final hexagram in Hexagram.all)
           Press(
-            onPressed: () => Navigator.push(
-              context,
-              SheetRoute<void>((_) => HexagramScreen(hexagram)),
-            ),
+            onPressed: () => _choosing
+                ? Navigator.pop(context, hexagram.number)
+                : Navigator.push(
+                    context,
+                    SheetRoute<void>((_) => HexagramScreen(hexagram)),
+                  ),
             child: Padding(
               padding: const EdgeInsets.symmetric(vertical: 8),
               child: Row(

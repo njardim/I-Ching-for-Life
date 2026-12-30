@@ -15,11 +15,12 @@ import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.EventChannel
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
+import java.io.File
 import kotlin.math.sqrt
 
 /**
- * The only native code of the app: settings, two sounds and the shake. The other side is
- * `lib/device.dart`. It needs no permission.
+ * The only native code of the app: settings, the folder of the journal, two sounds and the
+ * shake. The other side is `lib/device.dart`. It needs no permission.
  */
 class MainActivity : FlutterActivity() {
     private var sounds: Sounds? = null
@@ -37,6 +38,8 @@ class MainActivity : FlutterActivity() {
                     save(call)
                     result.success(null)
                 }
+                // The system never copies this folder to a cloud or to another phone.
+                "journalFolder" -> result.success(File(noBackupFilesDir, "journal").apply { mkdirs() }.path)
                 "play" -> {
                     sounds.play(call.arguments as String)
                     result.success(null)

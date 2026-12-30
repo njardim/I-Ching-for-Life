@@ -17,6 +17,9 @@ abstract interface class Device {
   /// Saves one setting: a [bool] or a [String], or null to forget it.
   Future<void> saveSetting(String key, Object? value);
 
+  /// A folder that only the app can read and that no automatic backup copies.
+  Future<String> journalFolder();
+
   /// Plays a sound, unless the phone is silenced.
   void play(Sound sound);
 
@@ -37,6 +40,10 @@ final class PhoneDevice implements Device {
   @override
   Future<void> saveSetting(String key, Object? value) =>
       _calls.invokeMethod('saveSetting', {'key': key, 'value': value});
+
+  @override
+  Future<String> journalFolder() async =>
+      (await _calls.invokeMethod<String>('journalFolder'))!;
 
   @override
   void play(Sound sound) => _calls

@@ -104,6 +104,8 @@ class Sheet extends StatelessWidget {
     this.leading,
     this.trailing,
     this.fill = false,
+    this.rowCount = 0,
+    this.row,
     super.key,
   });
 
@@ -119,6 +121,13 @@ class Sheet extends StatelessWidget {
   /// Whether the content takes at least the whole page, so that a [Spacer] can
   /// push the last children to the foot.
   final bool fill;
+
+  /// How many times [row] is built.
+  final int rowCount;
+
+  /// Builds the rows of a long list below [children], only when they come into
+  /// sight.
+  final IndexedWidgetBuilder? row;
 
   /// The margin at both sides.
   static const double margin = 30;
@@ -170,7 +179,23 @@ class Sheet extends StatelessWidget {
                         ),
                       ),
                       Expanded(
-                        child: fill
+                        child: row != null
+                            ? CustomScrollView(
+                                slivers: [
+                                  SliverPadding(
+                                    padding: padding.copyWith(bottom: 0),
+                                    sliver: SliverToBoxAdapter(child: column),
+                                  ),
+                                  SliverPadding(
+                                    padding: padding.copyWith(top: 0),
+                                    sliver: SliverList.builder(
+                                      itemCount: rowCount,
+                                      itemBuilder: row!,
+                                    ),
+                                  ),
+                                ],
+                              )
+                            : fill
                             ? CustomScrollView(
                                 slivers: [
                                   SliverFillRemaining(
