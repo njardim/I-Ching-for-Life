@@ -23,6 +23,10 @@ const _dot =
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
 
+  // The key is slow to make on purpose: one took 17 seconds on the Android 11 of
+  // CI, and the test makes two. Tests have 30 seconds unless they ask for more.
+  const slowKeys = Timeout(Duration(minutes: 3));
+
   test('the phone opens and makes the example backup', () async {
     final phone = PhoneDevice();
     final file = base64Decode(backupExample);
@@ -48,7 +52,7 @@ void main() {
     // Seen in the output of the test: how long a user waits.
     debugPrint('A backup took ${watch.elapsedMilliseconds} ms to encrypt.');
     expect(await phone.unseal(fresh, passphrase, own), content);
-  });
+  }, timeout: slowKeys);
 
   testWidgets('a saved reading is there when the app opens again', (
     tester,
