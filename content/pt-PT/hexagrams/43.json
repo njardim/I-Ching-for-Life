@@ -1,0 +1,131 @@
+{
+  "number": 43,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Resolução",
+  "judgement": "Resolução. Dá-se a conhecer na corte do rei. Sinceridade no grito; há perigo. Avisar a própria cidade. Não é favorável pegar em armas. É favorável ter para onde ir.",
+  "image": "O lago subiu ao céu: resolução. Assim, a pessoa nobre faz chegar a riqueza a quem está em baixo, e receia instalar-se na sua virtude.",
+  "essence": {
+    "text": "Só falta resolver uma coisa, e está bem no alto. A força está do seu lado, e é por isso mesmo que não a deve usar às cegas. Diga abertamente o que está errado, comece por si, e não pegue em armas. O que é mau não cai quando se luta no seu terreno. Cai quando o que é bom continua a crescer.",
+    "basis": [
+      "zh:43.judgement",
+      "zh:43.tuan",
+      "zh:43.image",
+      "wilhelm:43"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Cinco linhas inteiras empurram para cima, e no topo resta uma só linha partida. O comentário antigo quer uma resolução forte e contudo alegre, decidida e contudo em paz com os outros. Legge nota que aqui o caráter faz mais do que as armas. Wilhelm dá a última regra: a melhor maneira de combater o mal é progredir com vigor no que é bom.",
+      "basis": [
+        "zh:43.judgement",
+        "zh:43.tuan",
+        "legge:43",
+        "wilhelm:43.judgement"
+      ]
+    },
+    {
+      "text": "Um lago que subiu ao céu tem de descer, como chuva ou como tromba de água. Por isso a pessoa nobre reparte enquanto ainda junta, e receia instalar-se a admirar uma virtude já ganha. Este aviso tem destinatário. Quem luta pelo que está certo anda sempre perto de julgar que tem razão em tudo.",
+      "basis": [
+        "zh:43.image",
+        "zhengyi:43.image",
+        "wilhelm:43.image"
+      ]
+    },
+    {
+      "text": "As linhas mostram como a resolução corre mal: nos dedos dos pés, antes de medida a força; no rosto, que conta tudo cedo demais; na teimosia, que não ouve; no alívio, que deixa ficar uma raiz. O que corre bem faz menos barulho. Vigie sem medo. Caminhe a sós à chuva por um tempo, se tiver de ser. Fique no meio.",
+      "basis": [
+        "zh:43.1",
+        "zh:43.2",
+        "zh:43.3",
+        "zh:43.4",
+        "zh:43.5",
+        "zh:43.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que precisa de ser dito às claras?",
+    "Onde trago em mim um pouco daquilo que combato?",
+    "Que coisa boa poderia crescer em seu lugar?"
+  ],
+  "lines": [
+    {
+      "rendering": "Força nos dedos dos pés que vão à frente. Ir adiante sem estar à altura é culpa.",
+      "essence": {
+        "text": "O entusiasmo é bom, e falta a conta. A imagem pequena é direta: ir, quando não se está à altura, é aí que está o erro. Um revés logo no começo pode custar a causa inteira. Contar primeiro as forças não é cobardia. O que precisa ainda de ter na mão antes de dizer a primeira palavra?",
+        "basis": [
+          "zh:43.1",
+          "zh:43.1.small",
+          "zhengyi:43.1",
+          "legge:43.1",
+          "wilhelm:43.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Um grito de alarme. Ao anoitecer e de noite, armas. Não se aflija.",
+      "essence": {
+        "text": "Quem se preparou não precisa de ter medo. Há gritos, pode haver um ataque de noite, e a linha diz com calma que não há de que se afligir, porque a guarda está posta. A imagem pequena dá a razão: o caminho do meio. Uma coisa é vigiar, outra é viver em alarme. O que poderia deixar pronto hoje, para dormir em paz?",
+        "basis": [
+          "zh:43.2",
+          "zh:43.2.small",
+          "zhengyi:43.2",
+          "legge:43.2",
+          "wilhelm:43.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Força nas maçãs do rosto: há infortúnio. A pessoa nobre, resolução sobre resolução, caminha a sós e encontra chuva, molha-se, e há ressentimento. Sem culpa.",
+      "essence": {
+        "text": "Mostrar tudo no rosto, cedo demais, estraga as coisas. A pessoa nobre decidiu por dentro, e ainda tem de lidar com alguém que os outros rejeitam. Por isso há salpicos, e os do seu lado resmungam. A imagem pequena diz que no fim não há culpa. Custa ser mal julgado pelos amigos. O que sabe sobre isto, e ainda não se pode explicar a todos?",
+        "basis": [
+          "zh:43.3",
+          "zh:43.3.small",
+          "legge:43.3",
+          "wilhelm:43.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Sem pele nas nádegas, e custa andar. Deixar-se levar como uma ovelha: o arrependimento desaparece. Ouvem-se estas palavras, e não se acredita nelas.",
+      "essence": {
+        "text": "Dói estar sentado, dói andar, e mesmo assim insiste-se. O conselho é dado, e é bom: deixe que outra pessoa vá à frente por um tempo. E a linha já sabe a resposta, com algum humor: ouvimos estas palavras, e não acreditamos. A imagem pequena diz que o ouvido não está claro. Que conselho já lhe deram mais do que uma vez, pessoas diferentes?",
+        "basis": [
+          "zh:43.4",
+          "zh:43.4.small",
+          "zhengyi:43.4",
+          "legge:43.4",
+          "wilhelm:43.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Beldroegas: resolução sobre resolução. Andar no meio: sem culpa.",
+      "essence": {
+        "text": "A beldroega é tenra e fácil de arrancar, e volta sempre. Também voltam certos hábitos, e certas cedências. O que falta não é força, é vontade de continuar sem ódio até à raiz. A imagem pequena acrescenta que o meio ainda não brilha: resta algum apego. O que arranca todos os anos, deixando sempre a raiz na terra?",
+        "basis": [
+          "zh:43.5",
+          "zh:43.5.small",
+          "zhengyi:43.5",
+          "legge:43.5",
+          "wilhelm:43.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Nenhum grito. No fim, há infortúnio.",
+      "essence": {
+        "text": "As fontes leem este silêncio de duas maneiras. Para Wilhelm ninguém dá o alarme, porque tudo parece ganho, e da raiz que ficou o mal volta a crescer. Para Legge é o último que resta, sem ninguém a quem chamar. De uma maneira ou de outra, diz a imagem pequena, não pode durar. Que pequeno resto está a deixar, por já não lhe parecer importante?",
+        "basis": [
+          "zh:43.6",
+          "zh:43.6.small",
+          "zhengyi:43.6",
+          "legge:43.6",
+          "wilhelm:43.6"
+        ]
+      }
+    }
+  ]
+}

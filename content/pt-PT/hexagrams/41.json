@@ -1,0 +1,132 @@
+{
+  "number": 41,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Diminuição",
+  "judgement": "Diminuição. Há sinceridade. A melhor fortuna, sem culpa. É possível manter firmeza e retidão. É favorável ter para onde ir. Com que se há de fazer? Duas tigelas podem servir para a oferenda.",
+  "image": "No sopé da montanha há um lago: diminuição. Assim, a pessoa nobre refreia a ira e contém o desejo.",
+  "essence": {
+    "text": "Há um tempo de ter menos, e não é um castigo. Onde há sinceridade, duas tigelas de comida simples são um banquete inteiro. Tire o que está a mais, a começar pela ira e por querer sempre mais, e veja o que fica de pé. Não esconda a simplicidade, e não dê aquilo de que precisa para viver.",
+    "basis": [
+      "zh:41.judgement",
+      "zh:41.tuan",
+      "zh:41.image",
+      "wilhelm:41"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O que está em baixo dá ao que está em cima. O comentário antigo não afirma que isto seja sempre certo: a oferenda simples tem o seu tempo, e também o tem tirar ao duro para dar ao brando. Encher e esvaziar vão com a hora. O que faz a diferença é a sinceridade. Com ela, diz Wilhelm, ninguém precisa de ter vergonha das coisas simples.",
+      "basis": [
+        "zh:41.judgement",
+        "zh:41.tuan",
+        "zhengyi:41.judgement",
+        "wilhelm:41.judgement"
+      ]
+    },
+    {
+      "text": "O lago evapora-se, e a montanha por cima ganha verdura. A imagem vira isto para nós, e só nomeia duas coisas a diminuir: a ira e o desejo. Legge lê assim toda a figura, como o desbaste do que temos em excesso. Não se trata de ficar pequeno. Trata-se de deixar de gastar força onde nada rende.",
+      "basis": [
+        "zh:41.image",
+        "zhengyi:41.image",
+        "legge:41",
+        "wilhelm:41.image"
+      ]
+    },
+    {
+      "text": "Nas linhas, as contas são mais finas do que parecem. Ajude, mas depois do seu trabalho, e pesando quanto. Sirva sem se rebaixar. Deixe ir o terceiro, para que dois se encontrem. Afrouxe o mau hábito, e a alegria chega mais cedo. No fim, alguém dá muito e não fica com menos: é essa a dádiva que esta figura procura.",
+      "basis": [
+        "zh:41.1",
+        "zh:41.2",
+        "zh:41.3",
+        "zh:41.4",
+        "zh:41.5",
+        "zh:41.6"
+      ]
+    }
+  ],
+  "questions": [
+    "De que é que tenho a mais?",
+    "O que ando a dar, e me faz falta?",
+    "Quais seriam as minhas duas tigelas, o mínimo que chega?"
+  ],
+  "lines": [
+    {
+      "rendering": "Feito o seu trabalho, vai-se depressa. Sem culpa. Pesar quanto se diminui.",
+      "essence": {
+        "text": "Alguém precisa de ajuda, e pode dá-la: vá depressa, quando as suas coisas estiverem feitas. Mas pese. Quem dá tem de saber quanto pode tirar de si, e quem recebe tem de saber quanto é justo aceitar. A imagem pequena fala de duas vontades que concordam. Quanto pode dar, desta vez, sem ficar em falta?",
+        "basis": [
+          "zh:41.1",
+          "zh:41.1.small",
+          "zhengyi:41.1",
+          "legge:41.1",
+          "wilhelm:41.1"
+        ]
+      }
+    },
+    {
+      "rendering": "É favorável manter firmeza e retidão. Avançar: infortúnio. Sem se diminuir, traz-se aumento.",
+      "essence": {
+        "text": "Há uma maneira de servir que gasta quem serve e não ajuda deveras o outro. Aqui dá-se por se estar inteiro: com dignidade e constância, e sem se dobrar para agradar. A imagem pequena põe o propósito no meio. Wilhelm diz que deitar-se a perder não traz a ninguém proveito que dure. O que pode oferecer aqui sem ficar menos do que é?",
+        "basis": [
+          "zh:41.2",
+          "zh:41.2.small",
+          "zhengyi:41.2",
+          "legge:41.2",
+          "wilhelm:41.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Três pessoas caminham juntas, e diminuem de uma. Uma pessoa caminha a sós, e encontra companhia.",
+      "essence": {
+        "text": "Onde há três, diz a imagem pequena, instala-se a dúvida. Alguém tem de ceder o lugar, e isso dói, quer se vá, quer se fique. Mas a mesma linha vê quem parte a sós encontrar companhia na estrada. Pode dizer-se de pessoas, e também de planos. O que teria de sair, para que o que fica pudesse ser inteiro?",
+        "basis": [
+          "zh:41.3",
+          "zh:41.3.small",
+          "zhengyi:41.3",
+          "wilhelm:41.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Diminuir o seu mal faz chegar depressa a alegria. Sem culpa.",
+      "essence": {
+        "text": "Às vezes, o que mantém longe as pessoas boas é um defeito nosso que conhecemos muito bem. Mal se diminui, diz Wilhelm, elas chegam mais depressa, e há alegria dos dois lados. Esta linha não fala de doença do corpo, que precisa de cuidados a sério. Fala desse hábito. Qual deles, se o afrouxasse um pouco, deixaria alguém chegar mais perto?",
+        "basis": [
+          "zh:41.4",
+          "zh:41.4.small",
+          "zhengyi:41.4",
+          "legge:41.4",
+          "wilhelm:41.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Alguém, talvez, traz aumento. Dez pares de tartarugas não se lhe poderiam opor. A melhor fortuna.",
+      "essence": {
+        "text": "Consultavam-se as carapaças de tartaruga para saber o que aí vinha, e aqui nem dez pares delas poderiam dizer que não. É um bem que não se procurou. O Zhengyi pensa no mar, que recebe os rios porque está em baixo, e a imagem pequena diz que a ajuda vem do alto. Que coisa boa está a tentar chegar, e o que lhe daria lugar?",
+        "basis": [
+          "zh:41.5",
+          "zh:41.5.small",
+          "zhengyi:41.5",
+          "legge:41.5",
+          "wilhelm:41.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Sem diminuir, traz-se aumento. Sem culpa. Firmeza e retidão: boa fortuna. É favorável ter para onde ir. Ganham-se ajudantes, e não se tem casa própria.",
+      "essence": {
+        "text": "Depois de tanto desbaste, alguma coisa vira: dá-se, e não há menos do que havia. Acontece com o que se sabe, com a alegria, com a confiança. Uma dádiva assim não é de uma casa só, e quem a leva encontra ajudantes em toda a parte. A imagem pequena fala de um grande propósito cumprido. O que tem que cresce quando é partilhado?",
+        "basis": [
+          "zh:41.6",
+          "zh:41.6.small",
+          "zhengyi:41.6",
+          "legge:41.6",
+          "wilhelm:41.6"
+        ]
+      }
+    }
+  ]
+}

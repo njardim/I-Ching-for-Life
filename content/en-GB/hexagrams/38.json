@@ -1,0 +1,131 @@
+{
+  "number": 38,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Divergence",
+  "judgement": "Divergence. In small matters, good fortune.",
+  "image": "Fire above, the lake below: divergence. So the noble one shares with others and remains different.",
+  "essence": {
+    "text": "Fire goes up, water goes down. Two people can live in the same house and want opposite things, and neither of them need be wrong. This is no time for great works in common: begin with something small that both can do. Do not force agreement. A difference that is respected still leaves a thread, and for now the thread is enough.",
+    "basis": [
+      "zh:38.judgement",
+      "zh:38.tuan",
+      "zh:38.image",
+      "wilhelm:38"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The old commentary looks at two sisters under one roof, whose wills do not go the same way. Then it turns the matter round. Heaven and earth are apart, and their work is one. Man and woman are different, and their wills communicate. All beings are unlike, and yet they belong together. Being apart has its time, and in that time it is of great use.",
+      "basis": [
+        "zh:38.judgement",
+        "zh:38.tuan",
+        "zhengyi:38.judgement",
+        "wilhelm:38.judgement"
+      ]
+    },
+    {
+      "text": "The image says how to be with others: in what is shared, remain different. Fire and water can stand side by side, says Wilhelm, without ever mixing. This is not coldness. It is what allows people to sit at the same table without pretending, and without asking anyone else to pretend. An agreement that costs someone their own nature does not last.",
+      "basis": [
+        "zh:38.image",
+        "zhengyi:38.image",
+        "wilhelm:38.image"
+      ]
+    },
+    {
+      "text": "The lines tell how people find their way back: let the horse return by itself, accept a meeting in a lane, go through a bad beginning, find one person of the same mind, and at last lower the bow, because the monster in the mud was a friend. Much divergence feeds on what we imagine. It ends, says the last line, in rain.",
+      "basis": [
+        "zh:38.1",
+        "zh:38.2",
+        "zh:38.3",
+        "zh:38.4",
+        "zh:38.5",
+        "zh:38.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What small thing could we still do together?",
+    "What am I imagining about this person, and have never checked?",
+    "Can I remain different without going away?"
+  ],
+  "lines": [
+    {
+      "rendering": "Regret vanishes. The horse is lost: do not run after it, it comes back by itself. Seeing bad people: no fault.",
+      "essence": {
+        "text": "Running after a horse only makes it run further. What is yours comes back when it is left in peace. As for people who wish you ill, the small image prefers a civil meeting to an open quarrel, so as to avoid worse, and without becoming one of them. If someone threatens you, that is another matter: ask for help. Where would it be wiser not to insist?",
+        "basis": [
+          "zh:38.1",
+          "zh:38.1.small",
+          "zhengyi:38.1",
+          "wilhelm:38.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Meeting one’s lord in a narrow lane. No fault.",
+      "essence": {
+        "text": "The proper doors are shut, and so the meeting happens in a lane, with no appointment and no ceremony. The small image says that the path has not been lost. When things are tense, a chance word in a corridor can be worth more than a formal meeting. With whom would it be good to cross paths this week, as if by chance?",
+        "basis": [
+          "zh:38.2",
+          "zh:38.2.small",
+          "zhengyi:38.2",
+          "legge:38.2",
+          "wilhelm:38.2"
+        ]
+      }
+    },
+    {
+      "rendering": "One sees the carriage dragged back and the ox held; the person has a shaven head and the nose cut off. It does not begin well, but it ends well.",
+      "essence": {
+        "text": "Everything seems to be in league: the carriage goes backwards, the ox cannot move, and on top of it comes disgrace, since these were marks of punishment. The line does not soften any of it. But it looks further on and sees an end that is better than the beginning, and the small image says that this comes from meeting someone strong. Who could that be?",
+        "basis": [
+          "zh:38.3",
+          "zh:38.3.small",
+          "zhengyi:38.3",
+          "legge:38.3",
+          "wilhelm:38.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Alone in divergence, one meets a person of worth. Sincerity on both sides. Danger, no fault.",
+      "essence": {
+        "text": "Among people who all think differently, loneliness weighs. Then someone appears to whom not everything has to be explained. There is trust on both sides, and it is this that takes the sting out of the danger: the purpose goes forward, says the small image. One person is enough. Who has been that person for you, and when did you last speak?",
+        "basis": [
+          "zh:38.4",
+          "zh:38.4.small",
+          "zhengyi:38.4",
+          "legge:38.4",
+          "wilhelm:38.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Regret vanishes. The kinsman bites through the soft flesh. Going on: what fault could there be?",
+      "essence": {
+        "text": "What separates you is thinner than it looks: soft flesh, and one bite goes through it. Someone close is already working at it from the other side, says Wilhelm, and what is missing is to go and meet them. The small image speaks of blessing for whoever goes. What gesture would show that you have noticed their effort?",
+        "basis": [
+          "zh:38.5",
+          "zh:38.5.small",
+          "zhengyi:38.5",
+          "legge:38.5",
+          "wilhelm:38.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Alone in divergence, one sees a pig covered in mud, a carriage full of ghosts. First the bow is drawn, then it is put down. Not a robber: a suitor. Going on and meeting rain: good fortune.",
+      "essence": {
+        "text": "Suspicion sees pigs and ghosts where there was only someone arriving, tired and dirty from the road. The good moment in this line is when the bow is put down. Then it rains, and the doubts vanish all together, says the small image, as the air clears after a storm. Against whom are you holding a drawn bow, and what would you see if you lowered it?",
+        "basis": [
+          "zh:38.6",
+          "zh:38.6.small",
+          "zhengyi:38.6",
+          "legge:38.6",
+          "wilhelm:38.6"
+        ]
+      }
+    }
+  ]
+}
