@@ -43,6 +43,13 @@ jobs:
             content
             packages
             tools
+      # The emulator dies without a word when the disk or the memory is full.
+      - name: Make room
+        run: |
+          sudo rm -rf /usr/share/dotnet /opt/hostedtoolcache/CodeQL /usr/local/.ghcup
+          mkdir -p ~/.gradle
+          echo 'org.gradle.jvmargs=-Xmx3G -XX:MaxMetaspaceSize=1G' > ~/.gradle/gradle.properties
+          df -h / | tail -1
       - name: Install Flutter
         run: tools/install_flutter.sh "$RUNNER_TEMP/flutter-sdk"
       - run: flutter pub get --enforce-lockfile
@@ -63,6 +70,12 @@ jobs:
           echo "ANDROID_AVD_HOME=$ANDROID_AVD_HOME" >> "$GITHUB_ENV"
           yes | sdkmanager emulator platform-tools "$IMAGE" > /dev/null
           echo no | avdmanager create avd --name phone --package "$IMAGE"
+          sed -i '/^disk.dataPartition.size/d' "$ANDROID_AVD_HOME/phone.avd/config.ini"
+          echo 'disk.dataPartition.size=2G' >> "$ANDROID_AVD_HOME/phone.avd/config.ini"
+      # Now, so that the phone does not wait and share the memory meanwhile.
+      - name: Build the app
+        run: flutter build apk --debug --target integration_test/phone_test.dart --target-platform android-x64
+        working-directory: app
       - name: Turn it on
         run: |
           nohup "$ANDROID_HOME/emulator/emulator" -avd phone -no-window -no-audio \
@@ -70,10 +83,17 @@ jobs:
           adb="$ANDROID_HOME/platform-tools/adb"
           timeout 60 "$adb" wait-for-device
           timeout 300 bash -c "until [ \"\$('$adb' shell getprop sys.boot_completed | tr -d '\r')\" = 1 ]; do sleep 2; done"
+          nohup "$adb" logcat > "$RUNNER_TEMP/phone.log" 2>&1 &
       - name: Save a reading and find it again
         run: flutter test integration_test -d emulator-5554
         working-directory: app
         timeout-minutes: 15
       - name: What the emulator said
         if: failure()
-        run: tail -50 "$RUNNER_TEMP/emulator.log"
+        run: |
+          pgrep -f qemu-system > /dev/null || echo 'The emulator is gone.'
+          df -h / | tail -1
+          free -m
+          sudo dmesg | grep -i -E 'killed|out of memory|segfault|qemu' | tail -20 || true
+          tail -30 "$RUNNER_TEMP/emulator.log"
+          grep -i -E 'flutter|FATAL|AndroidRuntime|DEBUG  |com.cristallumnis' "$RUNNER_TEMP/phone.log" | tail -80
