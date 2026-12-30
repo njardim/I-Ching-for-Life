@@ -99,6 +99,7 @@ void main() {
         'Está sempre mudando',
         'o usuário',
         'econômico',
+        'A gente vai',
       ]) {
         expect(pt.check(text), isNotEmpty, reason: text);
       }
@@ -111,6 +112,8 @@ void main() {
         'Atrás do estrela', // «tela» inside a word
         'Está ainda longe',
         'Quando está bem',
+        'Está lá quando a chamam',
+        'A gente da terra', // the people of the town, not «nós»
       ]) {
         expect(pt.check(text), isEmpty, reason: text);
       }

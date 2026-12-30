@@ -255,7 +255,7 @@ class _Row extends StatelessWidget {
                       color: asked ? ink.ink : ink.soft,
                     ),
                   ),
-                  Text(nameOf(cast, texts), style: ink.text(17, height: 1.35)),
+                  WholeWords(nameOf(cast, texts), ink.text(17, height: 1.35)),
                   Text(
                     phrases.date(consultation.day.asDateTime),
                     style: ink.text(17, color: ink.soft, height: 1.35),

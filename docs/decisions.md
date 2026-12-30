@@ -260,3 +260,20 @@ seeing how many people each choice reaches.
   pictures, and shows the first page again. It also deletes a journal that the app cannot open, which
   nothing else in the app does. Backups elsewhere are out of its reach, and it says so.
 - **The page where the user chooses a file closes the app lock**, like any other way out of the app.
+
+## 2026-12-30: how the texts of the 64 hexagrams are written (Phase 4)
+
+- **The books are read for every hexagram, not remembered**: the Chinese, the Zhengyi, Legge and
+  Wilhelm. Where they part, `docs/divergences.md` has what each says and why we chose.
+- **The same Chinese is the same word in the whole book.** The omens are in `content/omens.json`,
+  the names of the 64 and the other words that come back are in `docs/glossary.md`.
+- **The names were chosen for all 64 before writing**, so that no two are alike and pairs answer
+  each other: 9 and 26, 28 and 62, 41 and 42, 63 and 64.
+- **Three terms join the omen table**: 无大咎, 咎 and 孚. Before, a rendering could leave out a
+  question such as 何咎 and no test would see it.
+- **An omen term counts only as a whole word**: "culpado" is not "culpa".
+- **The Chinese is cut where the rendering is cut.** The punctuation of the Gutenberg copy is
+  modern. Where it goes against the reading we follow, `CUTS` in `tools/content/build_classic.py`
+  moves it, and the script checks that no character changes.
+- **11, line 4: 不戒以孚 is now "unwarned, in sincerity"** (it was "in good faith"), so that 孚 has
+  one word. The owner had read the earlier wording at Gate A.

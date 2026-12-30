@@ -1,0 +1,125 @@
+{
+  "number": 8,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Alliance",
+  "judgement": "Alliance. Good fortune. Go back to the source and consult: is there something great, lasting, firm and true? No fault. Those who have no rest are coming; for whoever comes late, misfortune.",
+  "image": "Water upon the earth: alliance. So the kings of old founded the myriad states and held the feudal lords close.",
+  "essence": {
+    "text": "People draw together as water does on the ground, filling every gap. To unite is good; but first ask yourself, seriously, whether there is something lasting at the centre, in you or in the one you wish to join. If there is, do not hang back. Closeness has its hour, and those who come too late find the circle already made.",
+    "basis": [
+      "zh:8.judgement",
+      "zh:8.tuan",
+      "zh:8.image",
+      "wilhelm:8"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Five open lines gather round a single whole one, which stands in the place of the ruler. The old commentary explains the name in two words: it is to help, it is to stand beside. Water on the ground does the same; it clings to the earth, runs into its hollows and leaves nothing between.",
+      "basis": [
+        "zh:8.tuan",
+        "zh:8.image",
+        "wilhelm:8"
+      ]
+    },
+    {
+      "text": "The judgement begins with good fortune and at once asks for an examination. To be the one round whom others gather is a heavy task: it takes greatness, constancy and uprightness. To join someone else asks the same question from the other side. Whoever finds an honest answer has nothing to fear, and those who hesitated begin to come.",
+      "basis": [
+        "zh:8.judgement",
+        "zhengyi:8.judgement",
+        "wilhelm:8.judgement"
+      ]
+    },
+    {
+      "text": "The only warning is about delay. Ties are made of things lived through together, and one cannot arrive after all of them and expect the same place. If there is somebody you want to be close to, or a group you would like to belong to, take a clear step now. And if you are unsure of the company, look at it again before you give yourself.",
+      "basis": [
+        "zh:8.judgement",
+        "wilhelm:8.judgement",
+        "zh:8.1",
+        "zh:8.3"
+      ]
+    }
+  ],
+  "questions": [
+    "What lasting thing would this union be built on?",
+    "Whom are you keeping waiting, and what for?",
+    "Among which people do you stay yourself?"
+  ],
+  "lines": [
+    {
+      "rendering": "There is sincerity in the alliance: no fault. There is sincerity, like an earthen bowl full to the brim: in the end something more comes. Good fortune.",
+      "essence": {
+        "text": "A plain clay bowl, full to the brim: that is how sincerity looks here. All content, no ornament. A tie that starts like this has nothing to hide, and it draws in more than was asked for, from places where nobody was looking. What could you offer in all simplicity, without dressing it up?",
+        "basis": [
+          "zh:8.1",
+          "zh:8.1.small",
+          "zhengyi:8.1",
+          "wilhelm:8.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Allied from within. Firm and true: good fortune.",
+      "essence": {
+        "text": "The bond grows from an inner agreement, and not from a wish to please or to climb. The old commentary puts it simply: this is how one does not lose oneself. There is no need to run after anybody; it is enough to answer what is truly called for. In which relationship do you feel closer to others without being further from yourself?",
+        "basis": [
+          "zh:8.2",
+          "zh:8.2.small",
+          "zhengyi:8.2",
+          "wilhelm:8.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Allied with the wrong people.",
+      "essence": {
+        "text": "The line passes no sentence; it only names what it sees, and the old commentary asks whether that is not painful. Habit, fear of being alone or convenience can keep us among people with whom we do not fit. One can be courteous without giving one’s trust, and one can also leave. Whose company leaves you smaller than you were?",
+        "basis": [
+          "zh:8.3",
+          "zh:8.3.small",
+          "zhengyi:8.3",
+          "wilhelm:8.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Allied outwardly. Firm and true: good fortune.",
+      "essence": {
+        "text": "What is felt within can now be shown. The commentary speaks of someone worthy, higher up, whom it is right to support in the open. Loyalty of this kind is not flattery, because it is given to a person’s worth and stays firm when it stops being convenient. Whom do you respect, and have not yet told?",
+        "basis": [
+          "zh:8.4",
+          "zh:8.4.small",
+          "zhengyi:8.4",
+          "wilhelm:8.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Alliance in the open. The king has the game driven from three sides, and lets go what escapes in front. The people of the town need no warning. Good fortune.",
+      "essence": {
+        "text": "In the king’s hunt one side was always left open, and whatever ran out that way was free to go. So it is with someone who gathers people without forcing them: those who come, come because they want to, and nobody lives on guard. Where could you leave the door open instead of insisting?",
+        "basis": [
+          "zh:8.5",
+          "zh:8.5.small",
+          "zhengyi:8.5",
+          "legge:8.5",
+          "wilhelm:8.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Allied without a head. Misfortune.",
+      "essence": {
+        "text": "What has no beginning, say the commentators, finds no end either. Someone waited so long to commit that the moment passed, or wanted the closeness without ever taking the first step. The line is severe about the pattern, and it is a pattern that can be broken. To whom do you owe a first step that you have been putting off?",
+        "basis": [
+          "zh:8.6",
+          "zh:8.6.small",
+          "zhengyi:8.6",
+          "legge:8.6",
+          "wilhelm:8.6"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "number": 3,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Breaking Ground",
+  "judgement": "Breaking ground. The way is wide open; it is favourable to stay firm and true. Not the time to act, even with somewhere to go. It is favourable to establish feudal lords.",
+  "image": "Clouds and thunder: breaking ground. So the noble one sorts the threads and weaves them.",
+  "essence": {
+    "text": "A shoot pushes against hard earth: everything wants to begin and nothing runs smoothly yet. The difficulty belongs to the birth; it is no sign of a mistake. The way is wide open for those who hold their course without rushing off. Before setting out, put some order into what lies around you, and find people who can help.",
+    "basis": [
+      "zh:3.judgement",
+      "zh:3.tuan",
+      "legge:3",
+      "wilhelm:3"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The old commentary explains the figure by its two halves: thunder stirs below, water and danger lie above. Movement begins in the middle of peril, and so birth is hard. The name was first a picture of a plant struggling up through the soil, as Legge and Wilhelm both recall.",
+      "basis": [
+        "zh:3.tuan",
+        "legge:3",
+        "wilhelm:3"
+      ]
+    },
+    {
+      "text": "The judgement joins two things that seem to pull apart: the way is wide open, and it is not the time to set out. The strength is real, but the ground is still dark and tangled. Instead of leaving, it advises establishing feudal lords. In the language of its day, that means finding people who will each take charge of a part.",
+      "basis": [
+        "zh:3.judgement",
+        "zh:3.tuan",
+        "wilhelm:3"
+      ]
+    },
+    {
+      "text": "Clouds and thunder fill the air before the rain, and the image answers with the work of a weaver: separate the threads, then join them. If you are at the start of something, do the same. See what is mixed up and what belongs with what, ask for help early, and be content with small advances. A beginning that is slow to take shape may still be a good one.",
+      "basis": [
+        "zh:3.image",
+        "wilhelm:3.image",
+        "zh:3.5"
+      ]
+    }
+  ],
+  "questions": [
+    "What is tangled here, and which thread could you pull first?",
+    "Who could take charge of a part, so that you do not carry it all?",
+    "What are you forcing that only needs time?"
+  ],
+  "lines": [
+    {
+      "rendering": "Halting, going round. It is favourable to stay in place, firm and true; it is favourable to establish feudal lords.",
+      "essence": {
+        "text": "At the very first step, something holds you back. Going round the obstacle is not time lost if the aim stays clear. The line trusts those who keep their place and gather helpers, and the old commentary adds how: by putting oneself below the others, not above them. Whose support could you win by listening first?",
+        "basis": [
+          "zh:3.1",
+          "zh:3.1.small",
+          "wilhelm:3.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Held back, turning about; on horseback, circling on the spot. Not a robber: a suitor. The young woman, firm and true, does not give her hand. Ten years, and then she gives it.",
+      "essence": {
+        "text": "In the middle of the confusion someone arrives, and what looked like a threat is an offer. Even so, the young woman does not accept: the help comes from the wrong side and would bind her. She waits for things to return to their natural course. Which offer would solve today’s problem and create a longer one?",
+        "basis": [
+          "zh:3.2",
+          "zh:3.2.small",
+          "zhengyi:3.2",
+          "wilhelm:3.2"
+        ]
+      }
+    },
+    {
+      "rendering": "After the deer with no forester, one only goes deeper into the forest. The noble one sees the signs: better to let go. Going on: embarrassment.",
+      "essence": {
+        "text": "Without someone who knows the woods, the deer only leads its pursuer further in among the trees. Giving up here is not weakness. It is noticing in time that desire has taken the place of knowledge, and the line would rather lose the prey than end in embarrassment. What are you chasing without anyone who knows the ground?",
+        "basis": [
+          "zh:3.3",
+          "zh:3.3.small",
+          "zhengyi:3.3",
+          "legge:3.3",
+          "wilhelm:3.3"
+        ]
+      }
+    },
+    {
+      "rendering": "On horseback, circling on the spot. Seeking marriage, going on: good fortune; nothing that is not favourable.",
+      "essence": {
+        "text": "The horses still circle, but this time there is someone to turn to. The old commentary calls it clear-sighted to seek and then go. The first step costs a little pride, and the line says that it is worth the price. To whom could you say, quite simply, that you cannot manage this alone?",
+        "basis": [
+          "zh:3.4",
+          "zh:3.4.small",
+          "wilhelm:3.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Its richness is held back. In small things, firm and true: good fortune; in great things, firm and true: misfortune.",
+      "essence": {
+        "text": "There is much to give, and it does not get through. Good intentions are misread, or stay inside too small a circle. In such a position small and steady steps are believed, while a grand gesture is not. What modest thing, done well and without noise, would show better than any speech what you mean?",
+        "basis": [
+          "zh:3.5",
+          "zh:3.5.small",
+          "zhengyi:3.5",
+          "legge:3.5",
+          "wilhelm:3.5"
+        ]
+      }
+    },
+    {
+      "rendering": "On horseback, circling on the spot. Weeping blood, stream upon stream.",
+      "essence": {
+        "text": "The beginning was too hard, and someone has stopped, in tears. The line hides nothing of that sadness. But the old commentary adds a question that lets in some air: how could this last? Tears may be what the moment asks for, without being the whole road. What rest, or what help, would let you turn the horses round?",
+        "basis": [
+          "zh:3.6",
+          "zh:3.6.small",
+          "wilhelm:3.6"
+        ]
+      }
+    }
+  ]
+}

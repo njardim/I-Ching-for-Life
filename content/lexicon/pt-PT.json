@@ -8,7 +8,7 @@
     { "pattern": "arquivos?", "use": "ficheiro" },
     { "pattern": "usuári[oa]s?", "use": "utilizador" },
     { "pattern": "você\\w*", "use": "a terceira pessoa, sem pronome" },
-    { "pattern": "(est(ou|á|ás|amos|ão|ava|avas|ávamos|avam|eve|iver|eja|ejam|ar)) (\\w+ )?\\w+(ando|endo|indo)", "use": "estar a + infinitivo" },
+    { "pattern": "(est(ou|á|ás|amos|ão|ava|avas|ávamos|avam|eve|iver|eja|ejam|ar)) (\\w+ )?(?!quando)\\w+(ando|endo|indo)", "use": "estar a + infinitivo" },
     { "pattern": "delet\\w+", "use": "apagar" },
     { "pattern": "gerenci\\w+", "use": "gerir" },
     { "pattern": "aplicativos?", "use": "aplicação" },
@@ -21,7 +21,7 @@
     { "pattern": "planej\\w+", "use": "planear" },
     { "pattern": "equipes?", "use": "equipa" },
     { "pattern": "\\w*ô[mn]\\w+", "use": "acento agudo: ó" },
-    { "pattern": "a gente", "use": "nós" },
+    { "pattern": "a gente(?! d[aeo])", "use": "nós" },
     { "pattern": "tempo todo", "use": "sempre" },
     { "pattern": "previsões|previsão do futuro|adivinha\\w+", "use": "nada: a aplicação não prevê o futuro" }
   ]

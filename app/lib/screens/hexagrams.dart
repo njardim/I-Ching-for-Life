@@ -57,9 +57,9 @@ class HexagramsScreen extends StatelessWidget {
                   ExcludeSemantics(child: SmallHexagram(hexagram.pattern)),
                   const SizedBox(width: 18),
                   Expanded(
-                    child: Text(
+                    child: WholeWords(
                       nameOf(hexagram, texts),
-                      style: ink.text(
+                      ink.text(
                         21,
                         height: 1.2,
                         // Until Phase 4, those with a text stand out.

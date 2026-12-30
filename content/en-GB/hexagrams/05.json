@@ -1,0 +1,122 @@
+{
+  "number": 5,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Waiting",
+  "judgement": "Waiting. There is sincerity; with light, the way is open. Firm and true: good fortune. It is favourable to cross the great river.",
+  "image": "Clouds rise up to heaven: waiting. So the noble one eats and drinks, at ease and glad.",
+  "essence": {
+    "text": "The clouds have gathered and the rain has not come yet. Nothing can be hurried, and yet this is not an empty time: it is waiting with strength and with an aim. Look at things as they are, without deceiving yourself, and gather energy meanwhile. The way is open, and the great crossing will be possible when its moment comes.",
+    "basis": [
+      "zh:5.judgement",
+      "zh:5.tuan",
+      "zh:5.image",
+      "wilhelm:5"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Danger lies ahead, and behind it stands the full strength of heaven. The old commentary makes the point: whoever is strong does not throw themselves in, and so does not sink. Weakness grows restless in front of an obstacle, while strength can afford to wait. That is what separates waiting from giving up.",
+      "basis": [
+        "zh:5.tuan",
+        "wilhelm:5"
+      ]
+    },
+    {
+      "text": "The judgement asks first of all for sincerity. Someone who waits while telling themselves stories loses the time; someone who sees how things stand finds light in them, and with the light, the way. Then it speaks of crossing the great river, the image of a serious undertaking. Waiting has a purpose, and it ends in a decision.",
+      "basis": [
+        "zh:5.judgement",
+        "zhengyi:5.judgement",
+        "wilhelm:5.judgement"
+      ]
+    },
+    {
+      "text": "What is there to do until then? The image answers with a table: eat, drink, be glad. It is not carelessness. Rest, company and ordinary habits keep up the strength that worry eats away. If the matter does not depend on you today, see to what does, and leave the rest its time to ripen.",
+      "basis": [
+        "zh:5.image",
+        "wilhelm:5.image",
+        "zh:5.1",
+        "zh:5.5"
+      ]
+    }
+  ],
+  "questions": [
+    "What are you really waiting for, and how would you know that it had arrived?",
+    "Which part of this depends on you today?",
+    "What would give you strength while you wait?"
+  ],
+  "lines": [
+    {
+      "rendering": "Waiting in the outskirts. It is favourable to keep to what lasts. No fault.",
+      "essence": {
+        "text": "The difficulty is still far away; there is only something in the air. The line advises neither running towards it nor living as if it were already here, but keeping to the usual order of the days. Steady habits save strength that may be needed later. Which routine is worth protecting while nothing has been settled?",
+        "basis": [
+          "zh:5.1",
+          "zh:5.1.small",
+          "zhengyi:5.1",
+          "wilhelm:5.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Waiting on the sand. There is a little talk. Good fortune in the end.",
+      "essence": {
+        "text": "The water is closer, and tempers are shorter. People talk, someone lays the responsibility on someone else. The line gives this little weight: the words pass, and those who stay calm in the middle come out well. Answering every remark would only feed the talk. What can you leave unanswered, without harm to anyone?",
+        "basis": [
+          "zh:5.2",
+          "zh:5.2.small",
+          "zhengyi:5.2",
+          "wilhelm:5.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Waiting in the mud. It brings the robbers on.",
+      "essence": {
+        "text": "One step too many, and the feet are stuck at the water’s edge. The old commentary is frank: we drew this trouble upon ourselves by moving too soon. It also says that respect and care are enough not to be beaten by it. What would you change now, if you stopped looking for who began it?",
+        "basis": [
+          "zh:5.3",
+          "zh:5.3.small",
+          "zhengyi:5.3",
+          "wilhelm:5.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Waiting in blood. Out of the cave.",
+      "essence": {
+        "text": "This is the hardest place to wait: conflict all around, no way forward and none back. The line looks for the way out, and the old commentary finds it in listening and giving way instead of struggling. If someone’s safety is at stake, getting out comes first, and so does asking for help. What would make this situation less dangerous today?",
+        "basis": [
+          "zh:5.4",
+          "zh:5.4.small",
+          "zhengyi:5.4",
+          "wilhelm:5.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Waiting with wine and food. Firm and true: good fortune.",
+      "essence": {
+        "text": "In the midst of a long effort there is a table laid. The line does not see it as a distraction: to rest well, in good company, is part of the work, as long as the aim is not forgotten. Joy taken in this way gives back strength. When was the last time you stopped without feeling guilty about it?",
+        "basis": [
+          "zh:5.5",
+          "zh:5.5.small",
+          "zhengyi:5.5",
+          "wilhelm:5.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Entering the cave. Three guests come whom nobody called. Treat them with respect: good fortune in the end.",
+      "essence": {
+        "text": "The waiting is over and things have not turned out as expected. It is then that something unforeseen arrives, and at first it is hard to tell whether it brings trouble or help. The line advises receiving it with respect before judging it. What has turned up in your life uninvited, and may deserve a chair at the table?",
+        "basis": [
+          "zh:5.6",
+          "zh:5.6.small",
+          "zhengyi:5.6",
+          "wilhelm:5.6"
+        ]
+      }
+    }
+  ]
+}

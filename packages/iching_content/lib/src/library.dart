@@ -8,7 +8,10 @@ typedef ReadContent = Future<String> Function(String path);
 
 /// The hexagrams that already have texts, in every language. Phase 4 writes the
 /// other 59 and removes this list.
-const List<int> writtenHexagrams = [1, 2, 11, 12, 60];
+const List<int> writtenHexagrams = [
+  ...[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
+  ...[60],
+];
 
 /// Everything the app shows in one language, with the Chinese beside it.
 final class Library {

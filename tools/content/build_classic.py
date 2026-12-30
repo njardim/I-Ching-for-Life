@@ -6,8 +6,9 @@
 The text is the Gutenberg copy with the corrections of
 ``tools/source_compare/adjudications.json``, and nothing else. No Chinese of the
 classic is typed here except the punctuation of the few places where a
-correction changes how a sentence is cut (``PUNCTUATION``), and the script
-checks that those have the same characters as the correction.
+correction changes how a sentence is cut (``PUNCTUATION``) or where the copy
+cuts one against the reading we follow (``CUTS``), and the script checks that
+those have the same characters.
 
 Standard library only: offline tooling that never ships in the app.
 """
@@ -34,6 +35,14 @@ SPELLING = str.maketrans({"無": "无", "於": "于", "恒": "恆"})
 
 # Correction, and how it reads with punctuation.
 PUNCTUATION = {("18/line 3", "之蠱小有悔"): "之蠱，小有悔"}
+
+# Places where the punctuation of the copy, which is modern, cuts a sentence
+# against the reading that the renderings follow (docs/divergences.md). The
+# characters stay the same, and the script checks that they do.
+CUTS = {
+    ("3", "judgement"): ("貞，勿用，有攸往", "貞。勿用有攸往"),
+    ("9", "line 6"): ("尚德載婦，貞厲", "尚德載，婦貞厲"),
+}
 
 _LABEL = re.compile(r"^(?:初[九六]|[九六][二三四五]|上[九六]|用[九六])\s*：")
 
@@ -132,12 +141,21 @@ def build() -> dict[str, object]:
         text = re.sub(r"^象曰：", "", _LABEL.sub("", text))
         return re.sub(r"[ 　]+", "", text).translate(SPELLING)
 
+    def cut(n: str, label: str) -> str:
+        text = clean(segments[n][label])
+        if (n, label) not in CUTS:
+            return text
+        old, new = CUTS[n, label]
+        if texts.han(old) != texts.han(new) or text.count(old) != 1:
+            raise ValueError(f"{n} {label}: a cut that changes the text")
+        return text.replace(old, new)
+
     hexagrams = {}
     for n, group in segments.items():
         entry: dict[str, object] = {
-            "judgement": clean(group["judgement"]),
-            "image": clean(group["image"]),
-            "lines": [clean(group[f"line {k}"]) for k in range(1, 7)],
+            "judgement": cut(n, "judgement"),
+            "image": cut(n, "image"),
+            "lines": [cut(n, f"line {k}") for k in range(1, 7)],
         }
         if all_lines := group.get("用九") or group.get("用六"):
             entry["allLines"] = clean(all_lines)

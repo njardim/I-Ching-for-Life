@@ -1,0 +1,122 @@
+{
+  "number": 10,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Treading",
+  "judgement": "Treading on the tiger’s tail. It does not bite. The way is open.",
+  "image": "Heaven above, the lake below: treading. So the noble one distinguishes high from low and settles the will of the people.",
+  "essence": {
+    "text": "You are walking close behind something far stronger than you. It can be done, and without a scratch, if each step is courteous, attentive and good-humoured. It is no time for bravado, nor for running away. Know your place, respect the place of the other, and put your foot down with care: the way is open.",
+    "basis": [
+      "zh:10.judgement",
+      "zh:10.tuan",
+      "wilhelm:10"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The joyful lake walks behind the vigour of heaven: the weakest right behind the strongest. The old commentary gives the reason why the tiger does not bite. It is met with gladness that answers to its strength, without provoking it and without cringing. Manners here are more than polish; they are what makes closeness possible between unequals.",
+      "basis": [
+        "zh:10.tuan",
+        "wilhelm:10"
+      ]
+    },
+    {
+      "text": "The name of the figure is a verb, to tread, and the judgement uses it at once: a foot, a tail, a tiger. The danger is not made smaller. What changes the outcome is the way of walking. Legge recalls that the old appendices link this figure with propriety, the rules of courtesy that serve as stepping stones through dangerous ground.",
+      "basis": [
+        "zh:10.judgement",
+        "legge:10",
+        "zhengyi:10.judgement"
+      ]
+    },
+    {
+      "text": "If you deal with someone powerful, touchy or simply very different from you, do not look for the clash and do not make yourself invisible. Prepare what you want to say, choose the moment, keep your good humour. The image adds something for those who hold authority: people are at peace with differences of rank only when merit and place go together.",
+      "basis": [
+        "zh:10.image",
+        "wilhelm:10.image",
+        "zh:10.4"
+      ]
+    }
+  ],
+  "questions": [
+    "Who or what is the tiger in this matter?",
+    "What would a courteous and unafraid step look like?",
+    "Where are you provoking without need, and where are you making yourself too small?"
+  ],
+  "lines": [
+    {
+      "rendering": "Plain treading. Going on: no fault.",
+      "essence": {
+        "text": "Someone walks without decoration, following what they truly wish and owing nothing to anyone. In this simplicity there is freedom: whoever does not need to impress can go forward without fear of losing face. The commentary calls it walking alone with one’s own wish. What would you do here, if nobody were going to admire it?",
+        "basis": [
+          "zh:10.1",
+          "zh:10.1.small",
+          "zhengyi:10.1",
+          "wilhelm:10.1"
+        ]
+      }
+    },
+    {
+      "rendering": "The path one treads is level and smooth. For one who lives apart, firm and true: good fortune.",
+      "essence": {
+        "text": "A quiet path, without witnesses. The person who walks it does not seek the noise of the world nor let shining goals lead them astray; inside, says the commentary, there is no confusion. It is not isolation, but knowing what is enough. In which part of your life could you do with less, and walk better?",
+        "basis": [
+          "zh:10.2",
+          "zh:10.2.small",
+          "zhengyi:10.2",
+          "wilhelm:10.2"
+        ]
+      }
+    },
+    {
+      "rendering": "With one eye one can see, with a lame foot one can tread. Treading on the tiger’s tail: it bites. Misfortune. A man of arms acts as the great sovereign.",
+      "essence": {
+        "text": "Seeing a little is not seeing clearly, and walking with a limp is not enough to go with others. The harm does not come from the weakness, but from pretending that it is not there. The line shows somebody who takes on more than their strength allows, and shows it in time to stop. What help would make this step a safe one?",
+        "basis": [
+          "zh:10.3",
+          "zh:10.3.small",
+          "zhengyi:10.3",
+          "legge:10.3",
+          "wilhelm:10.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Treading on the tiger’s tail, wary, wary. Good fortune in the end.",
+      "essence": {
+        "text": "The same tail, the same tiger, and another outcome. What is different is the wariness: someone has the strength to go through with it and does not trust to that strength alone. Each foot tests the ground before it takes the weight. So the intention is fulfilled. Which precaution would let you go on with a quieter mind?",
+        "basis": [
+          "zh:10.4",
+          "zh:10.4.small",
+          "zhengyi:10.4",
+          "wilhelm:10.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Resolute treading. Firm and true: danger.",
+      "essence": {
+        "text": "The right person, in the right place, and still there is danger. To decide with a firm hand is sometimes necessary; the risk lies in getting used to it and no longer hearing those who disagree. The line does not forbid the decision, it asks for open eyes. Who can still tell you, without fear, that you are mistaken?",
+        "basis": [
+          "zh:10.5",
+          "zh:10.5.small",
+          "zhengyi:10.5",
+          "wilhelm:10.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Look at the path trodden and examine its signs. When it comes full circle: the greatest good fortune.",
+      "essence": {
+        "text": "At the end of the road one turns round and looks. Nobody knows themselves by thinking alone; what our steps have left behind tells us more than our intentions. If the marks are good and the circle closes, there is great cause for rejoicing. What would your last year say about you, judged only by its footprints?",
+        "basis": [
+          "zh:10.6",
+          "zh:10.6.small",
+          "zhengyi:10.6",
+          "legge:10.6",
+          "wilhelm:10.6"
+        ]
+      }
+    }
+  ]
+}
