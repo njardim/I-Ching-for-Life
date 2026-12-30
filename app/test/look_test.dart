@@ -153,6 +153,12 @@ void main() {
         await press(tester, find.text('Definições'));
         await press(tester, find.text('Bloquear a aplicação'));
         await expectPicture('settings-$paper');
+        await press(tester, find.text('Cópia de segurança'));
+        await expectPicture('backup-$paper');
+        await press(tester, find.text('Fazer uma cópia'));
+        await expectPicture('passphrase-$paper');
+        await goBack(tester);
+        await goBack(tester);
         device.owner = () => Owner.notHere;
         await leaveApp(tester);
         await returnToApp(tester);

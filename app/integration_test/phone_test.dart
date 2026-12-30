@@ -1,13 +1,17 @@
 import 'dart:convert';
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/app.dart';
 import 'package:iching/device.dart';
 import 'package:iching/widgets/coin_table.dart';
 import 'package:iching_content/iching_content.dart';
+import 'package:iching_journal/iching_journal.dart';
 import 'package:integration_test/integration_test.dart';
+
+import '../test/backup_example.dart';
 
 /// A picture of one black point.
 const _dot =
@@ -18,6 +22,33 @@ const _dot =
 /// other tests replace or run on Linux. See `.github/workflows/device.yml`.
 void main() {
   IntegrationTestWidgetsFlutterBinding.ensureInitialized();
+
+  test('the phone opens and makes the example backup', () async {
+    final phone = PhoneDevice();
+    final file = base64Decode(backupExample);
+    final content = utf8.encode(backupExampleContent);
+    final header = BackupHeader.read(file);
+    final sealed = header.sealedIn(file);
+    const passphrase = backupExamplePassphrase;
+    expect(await phone.unseal(header, passphrase, sealed), content);
+    expect(await phone.seal(header, passphrase, content), sealed);
+    // The same letters, with the accent apart.
+    final apart = passphrase.replaceAll('ã', 'a\u0303');
+    expect(await phone.unseal(header, apart, sealed), content);
+    expect(await phone.unseal(header, 'a montanha', sealed), isNull);
+    final damaged = Uint8List.fromList(sealed)..[3] ^= 1;
+    expect(await phone.unseal(header, passphrase, damaged), isNull);
+
+    // As the app does it, with a header of its own.
+    final random = await phone.randomBytes(BackupHeader.randomLength);
+    expect(random, isNot(await phone.randomBytes(random.length)));
+    final fresh = BackupHeader.fresh(random);
+    final watch = Stopwatch()..start();
+    final own = await phone.seal(fresh, passphrase, content);
+    // Seen in the output of the test: how long a user waits.
+    debugPrint('A backup took ${watch.elapsedMilliseconds} ms to encrypt.');
+    expect(await phone.unseal(fresh, passphrase, own), content);
+  });
 
   testWidgets('a saved reading is there when the app opens again', (
     tester,

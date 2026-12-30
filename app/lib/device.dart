@@ -1,4 +1,5 @@
 import 'package:flutter/services.dart';
+import 'package:iching_journal/iching_journal.dart' show BackupHeader;
 
 /// The two sounds of the app.
 enum Sound {
@@ -47,6 +48,37 @@ abstract interface class Device {
   /// lock on. Call it when what is under it may be seen.
   Future<void> uncover();
 
+  /// This many bytes from the secure source of the phone.
+  Future<Uint8List> randomBytes(int length);
+
+  /// Encrypts [content] as [header] and [passphrase] say.
+  Future<Uint8List> seal(
+    BackupHeader header,
+    String passphrase,
+    Uint8List content,
+  );
+
+  /// What [seal] was given, or null if [passphrase] is another or if anything
+  /// was changed since.
+  Future<Uint8List?> unseal(
+    BackupHeader header,
+    String passphrase,
+    Uint8List sealed,
+  );
+
+  /// Opens the page of the system where the user chooses a place for [file],
+  /// with [name] as a first name. False if they gave up.
+  Future<bool> keepFile(String name, Uint8List file);
+
+  /// Opens the page of the system where the user chooses a file, and reads it.
+  /// Null if they gave up. A file of more than [most] bytes fails with the code
+  /// `large`.
+  Future<Uint8List?> pickFile(int most);
+
+  /// Forgets the settings and all else that the phone keeps for the app, but
+  /// not the folder of the journal.
+  Future<void> forgetEverything();
+
   /// Plays a sound, unless the phone is silenced.
   void play(Sound sound);
 
@@ -86,6 +118,49 @@ final class PhoneDevice implements Device {
 
   @override
   Future<void> uncover() => _calls.invokeMethod('uncover');
+
+  @override
+  Future<Uint8List> randomBytes(int length) async =>
+      (await _calls.invokeMethod<Uint8List>('randomBytes', length))!;
+
+  @override
+  Future<Uint8List> seal(
+    BackupHeader header,
+    String passphrase,
+    Uint8List content,
+  ) async => (await _cipher('seal', header, passphrase, content))!;
+
+  @override
+  Future<Uint8List?> unseal(
+    BackupHeader header,
+    String passphrase,
+    Uint8List sealed,
+  ) => _cipher('unseal', header, passphrase, sealed);
+
+  static Future<Uint8List?> _cipher(
+    String work,
+    BackupHeader header,
+    String passphrase,
+    Uint8List content,
+  ) => _calls.invokeMethod(work, {
+    'passphrase': passphrase,
+    'salt': header.salt,
+    'iterations': header.iterations,
+    'nonce': header.nonce,
+    'header': header.bytes,
+    'content': content,
+  });
+
+  @override
+  Future<bool> keepFile(String name, Uint8List file) async => (await _calls
+      .invokeMethod<bool>('keepFile', {'name': name, 'file': file}))!;
+
+  @override
+  Future<Uint8List?> pickFile(int most) =>
+      _calls.invokeMethod('pickFile', most);
+
+  @override
+  Future<void> forgetEverything() => _calls.invokeMethod('forgetEverything');
 
   @override
   void play(Sound sound) => _calls

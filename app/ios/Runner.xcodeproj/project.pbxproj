@@ -12,6 +12,8 @@
 		3B3967161E833CAA004F5970 /* AppFrameworkInfo.plist in Resources */ = {isa = PBXBuildFile; fileRef = 3B3967151E833CAA004F5970 /* AppFrameworkInfo.plist */; };
 		74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 74858FAE1ED2DC5600515810 /* AppDelegate.swift */; };
 		A1C000000000000000000001 /* Phone.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C000000000000000000002 /* Phone.swift */; };
+		A1C00000000000000000000A /* BackupCipher.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C00000000000000000000B /* BackupCipher.swift */; };
+		A1C00000000000000000000C /* Files.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C00000000000000000000D /* Files.swift */; };
 		A1C000000000000000000003 /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A1C000000000000000000004 /* PrivacyInfo.xcprivacy */; };
 		A1C000000000000000000005 /* InfoPlist.strings in Resources */ = {isa = PBXBuildFile; fileRef = A1C000000000000000000006 /* InfoPlist.strings */; };
 		7884E8682EC3CC0700C636F2 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7884E8672EC3CC0400C636F2 /* SceneDelegate.swift */; };
@@ -53,6 +55,8 @@
 		74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = "Runner-Bridging-Header.h"; sourceTree = "<group>"; };
 		74858FAE1ED2DC5600515810 /* AppDelegate.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		A1C000000000000000000002 /* Phone.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Phone.swift; sourceTree = "<group>"; };
+		A1C00000000000000000000B /* BackupCipher.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BackupCipher.swift; sourceTree = "<group>"; };
+		A1C00000000000000000000D /* Files.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Files.swift; sourceTree = "<group>"; };
 		A1C000000000000000000004 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 		A1C000000000000000000007 /* en-GB */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "en-GB"; path = "en-GB.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
 		A1C000000000000000000008 /* pt-PT */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = "pt-PT"; path = "pt-PT.lproj/InfoPlist.strings"; sourceTree = "<group>"; };
@@ -130,6 +134,8 @@
 				1498D2331E8E89220040F4C2 /* GeneratedPluginRegistrant.m */,
 				74858FAE1ED2DC5600515810 /* AppDelegate.swift */,
 				A1C000000000000000000002 /* Phone.swift */,
+				A1C00000000000000000000B /* BackupCipher.swift */,
+				A1C00000000000000000000D /* Files.swift */,
 				A1C000000000000000000004 /* PrivacyInfo.xcprivacy */,
 				A1C000000000000000000006 /* InfoPlist.strings */,
 				7884E8672EC3CC0400C636F2 /* SceneDelegate.swift */,
@@ -297,6 +303,8 @@
 			files = (
 				74858FAF1ED2DC5600515810 /* AppDelegate.swift in Sources */,
 				A1C000000000000000000001 /* Phone.swift in Sources */,
+				A1C00000000000000000000A /* BackupCipher.swift in Sources */,
+				A1C00000000000000000000C /* Files.swift in Sources */,
 				1498D2341E8E89220040F4C2 /* GeneratedPluginRegistrant.m in Sources */,
 				7884E8682EC3CC0700C636F2 /* SceneDelegate.swift in Sources */,
 			);

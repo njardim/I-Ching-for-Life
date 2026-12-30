@@ -1,6 +1,7 @@
 import 'dart:async';
 
 import 'package:flutter/widgets.dart';
+import 'package:iching_journal/iching_journal.dart' show Day;
 
 import 'device.dart';
 
@@ -19,12 +20,17 @@ enum PaperChoice {
 /// What the user chose.
 class Settings extends ChangeNotifier {
   Settings._(this._device, Map<String, Object?> saved) {
+    _use(saved);
+  }
+
+  void _use(Map<String, Object?> saved) {
     T read<T>(String key, T otherwise) => switch (saved[key]) {
       final T value => value,
       _ => otherwise,
     };
     _language = read<String?>('language', null);
-    _paper = PaperChoice.values.asNameMap()[saved['paper']] ?? _paper;
+    _paper =
+        PaperChoice.values.asNameMap()[saved['paper']] ?? PaperChoice.system;
     _sound = read('sound', true);
     _touch = read('touch', true);
     _faster = read('faster', false);
@@ -33,6 +39,16 @@ class Settings extends ChangeNotifier {
     _realCoins = read('realCoins', false);
     _welcomed = read('welcomed', false);
     _lock = read('lock', false);
+    _lastBackup = _dayIn(read('lastBackup', ''));
+    _backupExplained = read('backupExplained', false);
+  }
+
+  static Day? _dayIn(String text) {
+    try {
+      return Day.parse(text);
+    } on FormatException {
+      return null;
+    }
   }
 
   /// Reads what was saved on [device]. Anything damaged falls back to its first
@@ -43,9 +59,10 @@ class Settings extends ChangeNotifier {
   final Device _device;
 
   late String? _language;
-  PaperChoice _paper = PaperChoice.system;
+  late PaperChoice _paper;
   late bool _sound, _touch, _faster, _shake, _sourceNotes;
-  late bool _realCoins, _welcomed, _lock;
+  late bool _realCoins, _welcomed, _lock, _backupExplained;
+  late Day? _lastBackup;
 
   /// The code of the language chosen, or null to follow the system.
   String? get language => _language;
@@ -87,6 +104,23 @@ class Settings extends ChangeNotifier {
   /// `AppLock`, which asks first. Kotlin and Swift read it too.
   bool get lock => _lock;
   set lock(bool value) => _save('lock', _lock = value);
+
+  /// When the user last kept a backup of the journal, or null if never.
+  Day? get lastBackup => _lastBackup;
+  set lastBackup(Day? value) =>
+      _save('lastBackup', (_lastBackup = value)?.toString());
+
+  /// Whether the user was told what losing the phone without a backup means.
+  bool get backupExplained => _backupExplained;
+  set backupExplained(bool value) =>
+      _save('backupExplained', _backupExplained = value);
+
+  /// Forgets everything, as if the app had just been installed.
+  Future<void> forget() async {
+    await _device.forgetEverything();
+    _use(const {});
+    notifyListeners();
+  }
 
   void _save(String key, Object? value) {
     unawaited(_device.saveSetting(key, value));

@@ -4,6 +4,7 @@ import 'dart:io';
 import 'dart:math';
 import 'dart:ui' as ui;
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
@@ -12,6 +13,7 @@ import 'package:iching/app.dart';
 import 'package:iching/device.dart';
 import 'package:iching/widgets/coin_table.dart';
 import 'package:iching_core/iching_core.dart';
+import 'package:iching_journal/iching_journal.dart' show BackupHeader;
 
 /// A phone that remembers what the app asked of it.
 class FakeDevice implements Device {
@@ -63,6 +65,74 @@ class FakeDevice implements Device {
 
   @override
   Future<void> uncover() async => uncovered++;
+
+  @override
+  Future<Uint8List> randomBytes(int length) async =>
+      Uint8List.fromList(List.generate(length, (i) => i));
+
+  /// Waits for this before each seal and unseal.
+  Future<void> cipher = Future.value();
+
+  /// No cipher, but it keeps what the test needs: another passphrase or header
+  /// does not open it, nor does a changed byte.
+  @override
+  Future<Uint8List> seal(
+    BackupHeader header,
+    String passphrase,
+    Uint8List content,
+  ) async {
+    await cipher;
+    return Uint8List.fromList([
+      ...content,
+      ..._seal(header, passphrase, content),
+    ]);
+  }
+
+  @override
+  Future<Uint8List?> unseal(
+    BackupHeader header,
+    String passphrase,
+    Uint8List sealed,
+  ) async {
+    await cipher;
+    final content = Uint8List.sublistView(sealed, 0, sealed.length - 16);
+    return listEquals(
+          sealed.sublist(content.length),
+          _seal(header, passphrase, content),
+        )
+        ? content
+        : null;
+  }
+
+  static List<int> _seal(BackupHeader header, String passphrase, List<int> of) {
+    var sum = 7;
+    for (final byte in [...header.bytes, ...utf8.encode(passphrase), ...of]) {
+      sum = (sum * 31 + byte) & 0xffffffff;
+    }
+    return ascii.encode('$sum'.padLeft(16, '0'));
+  }
+
+  /// The files that the user has elsewhere, by name.
+  final Map<String, Uint8List> files = {};
+
+  /// Whether the user chooses a place when asked, or what goes wrong.
+  bool Function() keeps = () => true;
+
+  /// The file that the user chooses when asked.
+  Uint8List? Function() picks = () => null;
+
+  @override
+  Future<bool> keepFile(String name, Uint8List file) async {
+    final kept = keeps();
+    if (kept) files[name] = file;
+    return kept;
+  }
+
+  @override
+  Future<Uint8List?> pickFile(int most) async => picks();
+
+  @override
+  Future<void> forgetEverything() async => saved = {};
 
   @override
   void play(Sound sound) => played.add(sound);

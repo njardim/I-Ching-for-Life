@@ -21,8 +21,11 @@ internal class Sharing(private val activity: Activity) {
     private val forget = Runnable { folder.deleteRecursively() }
 
     init {
-        forget.run()
+        forget()
     }
+
+    /** Deletes the pictures given before. */
+    fun forget() = forget.run()
 
     fun text(text: String) =
         open(Intent(Intent.ACTION_SEND).setType("text/plain").putExtra(Intent.EXTRA_TEXT, text))

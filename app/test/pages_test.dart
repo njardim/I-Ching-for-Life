@@ -40,6 +40,12 @@ const _words = {
     'Qualquer hexagrama',
     'Bloquear a aplicação',
     'Desbloquear',
+    'Cópia de segurança',
+    'Fazer uma cópia',
+    'Criar a cópia',
+    'Restaurar uma cópia',
+    'Restaurar',
+    'Apagar tudo',
   ],
   'en': [
     'Skip',
@@ -69,12 +75,20 @@ const _words = {
     'Any hexagram',
     'Lock the app',
     'Unlock',
+    'Backup',
+    'Make a backup',
+    'Create the backup',
+    'Restore a backup',
+    'Restore',
+    'Delete everything',
   ],
 };
 
 const _notes =
     'Falei com a Ana antes de lançar as moedas.\n'
     'Voltar a ler em março, quando o projeto acabar.';
+
+const _passphrase = 'rio lento vento norte';
 
 void main() {
   setUpAll(loadFonts);
@@ -114,6 +128,12 @@ void main() {
       anyHexagram,
       lock,
       unlock,
+      backup,
+      makeBackup,
+      create,
+      restoreBackup,
+      restore,
+      erase,
     ] = words;
     Future<void> touch(Finder finder) => press(tester, finder);
     Future<void> back() => goBack(tester);
@@ -214,6 +234,31 @@ void main() {
     await look('locked');
     device.owner = () => Owner.here;
     await touch(find.text(unlock));
+
+    await touch(find.text(backup));
+    await look('backup');
+    await touch(find.text(makeBackup));
+    await touch(find.text(create));
+    await look('a new passphrase');
+    for (final field in [0, 1]) {
+      await tester.enterText(find.byType(EditableText).at(field), _passphrase);
+    }
+    await touch(find.text(create));
+    await look('backup made');
+    device.picks = () => device.files.values.single;
+    await touch(find.text(restoreBackup));
+    await tester.enterText(find.byType(EditableText), 'x');
+    await tester.pumpAndSettle();
+    await touch(find.text(restore));
+    await look('restore');
+    await tester.enterText(find.byType(EditableText), _passphrase);
+    await tester.pumpAndSettle();
+    await touch(find.text(restore));
+    await look('restored');
+    await back();
+    await touch(find.text(erase));
+    await look('delete everything?');
+    await touch(find.text(keep));
   }
 
   for (final MapEntry(key: language, value: words) in _words.entries) {
@@ -270,6 +315,11 @@ void main() {
           meetsGuideline(labeledTapTargetGuideline),
           reason: page,
         );
+        // A field is one stop with a name, not two of which one has none.
+        for (final field
+            in find.semantics.byFlag(SemanticsFlag.isTextField).evaluate()) {
+          expect(field.label, isNotEmpty, reason: page);
+        }
       });
       semantics.dispose();
     });

@@ -11,6 +11,7 @@ on:
       - packages/**
       - pubspec.yaml
       - pubspec.lock
+      - tools/backup/**
       - tools/flutter_version.env
       - tools/install_flutter.sh
       - .github/workflows/ios.yml
@@ -35,6 +36,12 @@ jobs:
             content
             packages
             tools
+      # First, because it takes seconds: iOS opens what Android wrote.
+      - name: Open a backup with the cipher of the app
+        run: |
+          swiftc ../../app/ios/Runner/BackupCipher.swift check.swift -o "$RUNNER_TEMP/check"
+          "$RUNNER_TEMP/check"
+        working-directory: tools/backup
       - name: Install Flutter
         run: tools/install_flutter.sh "$RUNNER_TEMP/flutter-sdk"
       - run: flutter pub get --enforce-lockfile

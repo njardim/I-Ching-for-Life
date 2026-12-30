@@ -18,7 +18,7 @@ class InkField extends StatefulWidget {
     this.italic = false,
     this.oneLine = false,
     super.key,
-  });
+  }) : hidden = null;
 
   /// The question of a consultation.
   const InkField.question({
@@ -29,7 +29,20 @@ class InkField extends StatefulWidget {
     super.key,
   }) : longest = 500,
        italic = true,
-       oneLine = false;
+       oneLine = false,
+       hidden = null;
+
+  /// A passphrase, seen only when it is not [hidden].
+  const InkField.passphrase({
+    required this.controller,
+    required this.hint,
+    required bool this.hidden,
+    super.key,
+  }) : label = null,
+       longest = 500,
+       size = 20,
+       italic = false,
+       oneLine = true;
 
   /// Holds the text.
   final TextEditingController controller;
@@ -51,6 +64,10 @@ class InkField extends StatefulWidget {
 
   /// Whether it has only one line, to search with.
   final bool oneLine;
+
+  /// For a passphrase, whether it shows dots instead of letters. The keyboard
+  /// never corrects one, and never learns it.
+  final bool? hidden;
 
   @override
   State<InkField> createState() => _InkFieldState();
@@ -79,13 +96,13 @@ class _InkFieldState extends State<InkField>
     final ink = Ink.of(context);
     final phrases = Texts.of(context).phrases;
     final style = ink.text(widget.size, italic: widget.italic, height: 1.34);
+    final isPassphrase = widget.hidden != null;
     return ValueListenableBuilder(
       valueListenable: widget.controller,
       builder: (context, value, field) {
         final length = value.text.characters.length;
         return Semantics(
           label: widget.label ?? widget.hint,
-          textField: true,
           onTap: _focus.requestFocus,
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -130,13 +147,22 @@ class _InkFieldState extends State<InkField>
             backgroundCursorColor: ink.soft,
             selectionColor: ink.green.withValues(alpha: .28),
             maxLines: widget.oneLine ? 1 : null,
-            keyboardType: widget.oneLine
+            obscureText: widget.hidden ?? false,
+            autocorrect: !isPassphrase,
+            enableSuggestions: !isPassphrase,
+            keyboardType: isPassphrase
+                ? TextInputType.visiblePassword
+                : widget.oneLine
                 ? TextInputType.text
                 : TextInputType.multiline,
-            textInputAction: widget.oneLine
+            textInputAction: isPassphrase
+                ? TextInputAction.done
+                : widget.oneLine
                 ? TextInputAction.search
                 : TextInputAction.newline,
-            textCapitalization: TextCapitalization.sentences,
+            textCapitalization: isPassphrase
+                ? TextCapitalization.none
+                : TextCapitalization.sentences,
             keyboardAppearance: ink.brightness,
             enableIMEPersonalizedLearning: false,
             autofillHints: null,

@@ -4,7 +4,7 @@ import LocalAuthentication
 import UIKit
 
 /// The only native code of the app: settings, the folder of the journal,
-/// sharing, the lock, two sounds and the shake. The other side is
+/// sharing, the lock, backups, two sounds and the shake. The other side is
 /// `lib/device.dart`. iOS itself asks the user before the first use of the face
 /// and before it saves a shared picture to the photos.
 final class Phone: NSObject, FlutterStreamHandler {
@@ -13,6 +13,7 @@ final class Phone: NSObject, FlutterStreamHandler {
   private var players: [String: AVAudioPlayer] = [:]
   private var observer: NSObjectProtocol?
   private var cover: UIView?
+  private let files = Files()
 
   init(messenger: FlutterBinaryMessenger) {
     super.init()
@@ -39,6 +40,25 @@ final class Phone: NSObject, FlutterStreamHandler {
           self?.share(png.flatMap { UIImage(data: $0) }, result)
         case "askForOwner":
           Phone.askForOwner(call.arguments as? String ?? "", result)
+        case "randomBytes":
+          result(FlutterStandardTypedData(bytes: BackupCipher.random(call.arguments as? Int ?? 0)))
+        case "seal":
+          Phone.cipher(call, result) { try $0.seal($1) }
+        case "unseal":
+          Phone.cipher(call, result) { try $0.open($1) }
+        case "keepFile":
+          let asked = call.arguments as? [String: Any]
+          guard let name = asked?["name"] as? String,
+            let file = asked?["file"] as? FlutterStandardTypedData, let page = Phone.page
+          else { return result(FlutterError(code: "files", message: nil, details: nil)) }
+          self?.files.keep(name, file.data, on: page, result)
+        case "pickFile":
+          guard let most = call.arguments as? Int, let page = Phone.page
+          else { return result(FlutterError(code: "files", message: nil, details: nil)) }
+          self?.files.pick(most, on: page, result)
+        case "forgetEverything":
+          UserDefaults.standard.removeObject(forKey: Phone.settingsKey)
+          result(nil)
         case "uncover":
           self?.cover?.removeFromSuperview()
           self?.cover = nil
@@ -87,10 +107,7 @@ final class Phone: NSObject, FlutterStreamHandler {
   /// Opens the share page of the system. A picture goes from memory to the app
   /// that the user chooses, so no file is left behind.
   private func share(_ item: Any?, _ result: FlutterResult) {
-    let windows = UIApplication.shared.connectedScenes
-      .compactMap { $0 as? UIWindowScene }
-      .flatMap { $0.windows }
-    guard let item, let page = windows.first(where: { $0.isKeyWindow })?.rootViewController else {
+    guard let item, let page = Phone.page else {
       result(FlutterError(code: "share", message: nil, details: nil))
       return
     }
@@ -103,6 +120,38 @@ final class Phone: NSObject, FlutterStreamHandler {
     }
     page.present(sheet, animated: true)
     result(nil)
+  }
+
+  /// Where the pages of the system open.
+  private static var page: UIViewController? {
+    UIApplication.shared.connectedScenes
+      .compactMap { $0 as? UIWindowScene }
+      .flatMap { $0.windows }
+      .first { $0.isKeyWindow }?.rootViewController
+  }
+
+  /// Away from the pages: the key alone takes a moment.
+  private static func cipher(
+    _ call: FlutterMethodCall, _ result: @escaping FlutterResult,
+    _ work: @escaping (BackupCipher, Data) throws -> Data?
+  ) {
+    let asked = call.arguments as? [String: Any]
+    func bytes(_ key: String) -> Data? { (asked?[key] as? FlutterStandardTypedData)?.data }
+    guard let passphrase = asked?["passphrase"] as? String, let salt = bytes("salt"),
+      let iterations = asked?["iterations"] as? Int, let nonce = bytes("nonce"),
+      let header = bytes("header"), let content = bytes("content")
+    else { return result(FlutterError(code: "cipher", message: nil, details: nil)) }
+    let cipher = BackupCipher(
+      passphrase: passphrase, salt: salt, iterations: UInt32(iterations), nonce: nonce, header: header)
+    DispatchQueue.global(qos: .userInitiated).async {
+      let answer: Any?
+      do {
+        answer = try work(cipher, content).map { FlutterStandardTypedData(bytes: $0) }
+      } catch {
+        answer = FlutterError(code: "cipher", message: nil, details: nil)
+      }
+      DispatchQueue.main.async { result(answer) }
+    }
   }
 
   /// Asks for the face, the finger or the code of the phone. The answers are the

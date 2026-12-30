@@ -17,14 +17,19 @@ enum JournalProblem {
   newer,
 }
 
+/// The phone cannot read or write the journal now. Nothing in it has changed.
+final class JournalClosedException implements Exception {
+  /// It could not be read or written.
+  const JournalClosedException();
+}
+
 /// The journal as the pages use it.
 ///
 /// It opens the file when it is first needed and tries again the next time if
 /// that fails. A failure never stops a reading and never deletes anything: the
 /// methods say that they failed, and the page tells the user.
 class JournalBook extends ChangeNotifier {
-  /// A journal that [open] opens.
-  JournalBook(this._open);
+  JournalBook._(this._folder);
 
   /// The journal in the private folder of the app on [device].
   static Future<JournalBook> on(Device device) async {
@@ -34,18 +39,17 @@ class JournalBook extends ChangeNotifier {
     } on PlatformException {
       // The app opens all the same, and the journal page says what happened.
     }
-    return JournalBook(
-      () => folder == null
-          ? throw const FileSystemException('No folder for the journal')
-          : Journal.open('$folder/journal.db'),
-    );
+    return JournalBook._(folder == null ? null : Directory(folder));
   }
 
-  final Journal Function() _open;
+  final Directory? _folder;
   Journal? _journal;
   List<ReadingRecord>? _records;
 
-  Journal get _opened => _journal ??= _open();
+  Directory get _place =>
+      _folder ?? (throw const FileSystemException('No folder for the journal'));
+
+  Journal get _opened => _journal ??= Journal.open('${_place.path}/journal.db');
 
   /// Every saved reading, the latest first, or why they cannot be shown.
   (List<ReadingRecord>, JournalProblem?) get records {
@@ -102,6 +106,38 @@ class JournalBook extends ChangeNotifier {
   /// The texts that were shown with a reading, or null if they cannot be read.
   Map<String, String>? textsOf(String id) => _try(() => _opened.textsOf(id));
 
+  /// Everything that a backup keeps.
+  ///
+  /// Throws a [JournalClosedException] if it cannot be read.
+  BackupContent backUp() =>
+      _try(() => _opened.backUp()) ?? (throw const JournalClosedException());
+
+  /// Adds the readings of [content] that are not here, and says how many there
+  /// were of each kind.
+  ///
+  /// Throws a [BackupException] if it makes no sense, and a
+  /// [JournalClosedException] if the phone cannot write it.
+  ({int added, int known}) restore(BackupContent content) =>
+      _changed(() => _opened.restore(content)) ??
+      (throw const JournalClosedException());
+
+  /// Deletes the readings, the counts and the file itself, even one that this
+  /// version of the app cannot read. False if it failed.
+  bool deleteAll() {
+    // While it opens, what it held is overwritten first.
+    _try(() => _opened.deleteAll());
+    return _changed(() {
+          _journal?.close();
+          _journal = null;
+          _records = null;
+          for (final file in _place.listSync()) {
+            file.deleteSync(recursive: true);
+          }
+          return true;
+        }) ??
+        false;
+  }
+
   T? _changed<T>(T Function() work) {
     final result = _try(work);
     if (result != null) {
@@ -114,6 +150,9 @@ class JournalBook extends ChangeNotifier {
   static T? _try<T>(T Function() work) {
     try {
       return work();
+    } on BackupException {
+      // It is the file that is wrong, not the journal.
+      rethrow;
     } on Exception {
       return null;
     }
