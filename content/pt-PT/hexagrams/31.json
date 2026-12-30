@@ -1,0 +1,131 @@
+{
+  "number": 31,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Sentimento Partilhado",
+  "judgement": "Sentimento partilhado. O caminho está aberto. É favorável manter firmeza e retidão. Tomar esposa: boa fortuna.",
+  "image": "Sobre a montanha há um lago: sentimento partilhado. Assim, a pessoa nobre faz espaço dentro de si e acolhe os outros.",
+  "essence": {
+    "text": "Dois aproximam-se, e cada um é tocado pelo outro. A montanha fica quieta e, no cimo, abre lugar a um lago. Ninguém empurra e ninguém se exibe: o que toca as pessoas é uma presença aberta. Pergunte-se se quer convencer alguém ou encontrar alguém. A diferença sente-se.",
+    "basis": [
+      "zh:31.judgement",
+      "zh:31.tuan",
+      "zh:31.image",
+      "wilhelm:31"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O comentário antigo explica o nome por outra palavra, que quer dizer sentir e ser tocado. Legge nota que as duas se escrevem da mesma maneira, só que a segunda tem lá um coração, e pergunta-se se não o terão tirado de propósito: a verdadeira influência não tem cálculo. Aqui, quem é forte está em baixo, e desce primeiro ao encontro do outro.",
+      "basis": [
+        "zh:31.tuan",
+        "legge:31",
+        "wilhelm:31"
+      ]
+    },
+    {
+      "text": "O julgamento fala de casamento, onde a atração se vê melhor. O comentário alarga-o logo: o céu e a terra sentem-se um ao outro, e nascem todos os seres; os sábios tocam o coração das pessoas, e há paz no mundo. Veja o que move um ser, e verá o que ele é. Vale para um casal, para uma amizade, para uma equipa.",
+      "basis": [
+        "zh:31.judgement",
+        "zh:31.tuan",
+        "zhengyi:31.judgement",
+        "wilhelm:31.judgement"
+      ]
+    },
+    {
+      "text": "As linhas sobem pelo corpo: o dedo do pé, a barriga das pernas, as coxas, depois o coração, as costas, a boca. Em baixo há impulso, em cima há conversa. Só no meio está a pessoa inteira, e aí o conselho é de calma: não ande para cá e para lá a contar quem vem atrás. Faça a pergunta também ao corpo. Onde é que a sente?",
+      "basis": [
+        "zh:31.1",
+        "zh:31.2",
+        "zh:31.3",
+        "zh:31.4",
+        "zh:31.5",
+        "zh:31.6",
+        "zhengyi:31.4"
+      ]
+    }
+  ],
+  "questions": [
+    "O que é que aqui me toca de verdade?",
+    "Estou a deixar espaço para a outra pessoa entrar?",
+    "O que diria, se não quisesse convencer ninguém?"
+  ],
+  "lines": [
+    {
+      "rendering": "Sentir no dedo grande do pé.",
+      "essence": {
+        "text": "É só um começo: um dedo que mexe antes de o pé ter ido a lado nenhum. A intenção já lá está, virada para fora, como diz a imagem pequena, e ninguém a vê ainda. Nisso não há nada de bom nem de mau. Tem tempo para descobrir o que quer. O que começa a mexer em si, e ainda não tem nome?",
+        "basis": [
+          "zh:31.1",
+          "zh:31.1.small",
+          "zhengyi:31.1",
+          "wilhelm:31.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Sentir na barriga das pernas. Infortúnio. Ficar onde se está: boa fortuna.",
+      "essence": {
+        "text": "A barriga da perna mexe porque o pé mexe: não decide nada. Agir agora seria ir atrás de um desassossego que não é seu. A mesma linha que avisa do infortúnio diz como evitá-lo: ficar, e deixar que chegue o que for real. O que está prestes a fazer só porque tudo mexe à sua volta?",
+        "basis": [
+          "zh:31.2",
+          "zh:31.2.small",
+          "zhengyi:31.2",
+          "legge:31.2",
+          "wilhelm:31.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Sentir nas coxas, agarrar-se ao que se segue. Ir adiante: embaraço.",
+      "essence": {
+        "text": "As coxas correm atrás de uma disposição passageira, ou atrás de quem vai à frente. Não há mal em seguir, quando se escolheu. O que embaraça é correr por reflexo, e a imagem pequena diz que é baixo aquilo a que se agarra. Wilhelm vê a liberdade humana em poder conter-se. A quem, ou a quê, anda a seguir sem o ter escolhido?",
+        "basis": [
+          "zh:31.3",
+          "zh:31.3.small",
+          "zhengyi:31.3",
+          "wilhelm:31.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Firmeza e retidão: boa fortuna. O arrependimento desaparece. Num vaivém inquieto: os amigos seguem o que lhe vai no pensamento.",
+      "essence": {
+        "text": "Aqui está o coração. Quando é calmo e honesto, chega longe sem esforço. Quando anda num vaivém, a querer que este ou aquele pense como ele, só chega a quem já concordava. A imagem pequena diz que essa luz ainda não é larga. O que mudaria se, por um dia, deixasse de conduzir o que os outros pensam?",
+        "basis": [
+          "zh:31.4",
+          "zh:31.4.small",
+          "zhengyi:31.4",
+          "legge:31.4",
+          "wilhelm:31.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Sentir no alto das costas. Sem arrependimento.",
+      "essence": {
+        "text": "As costas são uma parte de nós que mal se mexe e que nunca vemos. O que lá se sente não se pode exibir nem forçar. Não há nada a lamentar, mas a imagem pequena acha pouco o propósito: quem não se deixa abalar também não toca muito os outros. Onde é que se protege tão bem que nada consegue chegar a si?",
+        "basis": [
+          "zh:31.5",
+          "zh:31.5.small",
+          "zhengyi:31.5",
+          "legge:31.5",
+          "wilhelm:31.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Sentir nos maxilares, nas faces, na língua.",
+      "essence": {
+        "text": "O sentimento foi todo para a boca. A imagem pequena fala de palavras que saem em jorro. Podem ser brilhantes e mesmo assim pesar pouco, se nada lhes corresponder por trás. A linha não dá presságio, nem bom nem mau: mostra apenas onde o sentimento foi parar. O que anda a dizer muitas vezes, e seria melhor fazer uma vez?",
+        "basis": [
+          "zh:31.6",
+          "zh:31.6.small",
+          "zhengyi:31.6",
+          "legge:31.6",
+          "wilhelm:31.6"
+        ]
+      }
+    }
+  ]
+}

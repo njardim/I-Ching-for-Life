@@ -1,0 +1,132 @@
+{
+  "number": 30,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Radiance",
+  "judgement": "Radiance. It is favourable to stay firm and true: the way is open. Rearing the cow: good fortune.",
+  "image": "Brightness rises twice: radiance. So the great person carries the light on, and shines upon the four quarters.",
+  "essence": {
+    "text": "Fire has no shape of its own: it shines because it holds on to something that burns. People are like that too. Ask what you hold on to, for that is what gives you light, and also what may use you up. Rear the cow: gentleness, patience, daily care. A brightness that is looked after passes from one day to the next.",
+    "basis": [
+      "zh:30.judgement",
+      "zh:30.tuan",
+      "wilhelm:30"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The name of this figure means brightness, and it also means to cling. The old commentary joins the two: sun and moon cling to heaven, grain and trees to the soil. Legge admits that it is hard to say which meaning the authors had in mind. Perhaps both are needed. Nothing shines by itself, and there is no shame in that.",
+      "basis": [
+        "zh:30.tuan",
+        "zh:shuogua.7",
+        "legge:30",
+        "wilhelm:30.judgement"
+      ]
+    },
+    {
+      "text": "That is why the judgement speaks of a cow, strong on the outside and gentle within, as the Zhengyi has it. Gentleness here is not weakness: it is what keeps the flame from burning everything at once. Wilhelm adds that whoever accepts what they depend on gains clarity without sharpness. The image asks for the rest: that the light be carried on.",
+      "basis": [
+        "zh:30.judgement",
+        "zh:30.image",
+        "zhengyi:30.judgement",
+        "wilhelm:30.judgement"
+      ]
+    },
+    {
+      "text": "The lines can be read as a day. In the morning the steps criss-cross; at noon the light is yellow, the colour of the middle; at sunset one sings or one laments. Then come the blaze that dies at once, the tears that wash the eyes, the king who goes to the root. Ask what time of day it is in your question.",
+      "basis": [
+        "zh:30.1",
+        "zh:30.2",
+        "zh:30.3",
+        "zh:30.4",
+        "zh:30.5",
+        "zh:30.6",
+        "wilhelm:30.1",
+        "wilhelm:30.2",
+        "wilhelm:30.3"
+      ]
+    }
+  ],
+  "questions": [
+    "What do I hold on to, and does it give me light?",
+    "What am I burning too fast?",
+    "How could I carry this clarity on into tomorrow?"
+  ],
+  "lines": [
+    {
+      "rendering": "Steps that criss-cross. Treat them with respect: no fault.",
+      "essence": {
+        "text": "The day begins and everything arrives at once: news, requests, other people’s hurry. The Zhengyi sees here someone who treads with care; Legge and Wilhelm see the bustle. On the remedy they agree: respect, which is to be wholly present in what one is doing. What deserves your first attention today, before all the rest starts pulling at you?",
+        "basis": [
+          "zh:30.1",
+          "zh:30.1.small",
+          "zhengyi:30.1",
+          "legge:30.1",
+          "wilhelm:30.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Yellow radiance. The greatest good fortune.",
+      "essence": {
+        "text": "Yellow is the colour of the middle. This is the light of noon, which shows everything and dazzles nobody. The small image says that the way of the middle has been found, and there is nothing to add to that and nothing to prove. Where in your life is the light like this, just right, and how do you take care of it?",
+        "basis": [
+          "zh:30.2",
+          "zh:30.2.small",
+          "zhengyi:30.2",
+          "wilhelm:30.2"
+        ]
+      }
+    },
+    {
+      "rendering": "The radiance of the setting sun. Without beating the clay pot and singing, there is only the lament of great age. Misfortune.",
+      "essence": {
+        "text": "The sun is going down, as it does on every day and in every life. One can take an old pot, beat time on it and sing, or one can spend the evening complaining. Wilhelm also warns against the noise that only covers up fear. How could it last, asks the small image. What would you sing tonight, knowing that the light is leaving?",
+        "basis": [
+          "zh:30.3",
+          "zh:30.3.small",
+          "zhengyi:30.3",
+          "legge:30.3",
+          "wilhelm:30.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Sudden, its coming. It blazes up, it dies, it is thrown away.",
+      "essence": {
+        "text": "It flares like straw: a great blaze, much light, and a moment later nothing. The small image says that no place will take it in. It happens with enthusiasm, with anger, with whoever arrives wanting everything at once. A fire that is to last needs wood that burns slowly. What would you do more slowly, so that it still gives warmth a year from now?",
+        "basis": [
+          "zh:30.4",
+          "zh:30.4.small",
+          "zhengyi:30.4",
+          "wilhelm:30.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Tears pouring down, sorrow and lament. Good fortune.",
+      "essence": {
+        "text": "At the height of the light someone weeps, and the line calls it good fortune. This is not the complaining of the sunset. It is seeing what weighs, admitting it, and finding that others come to help. If the sadness stays and does not pass, it deserves company and care. What have you not yet allowed yourself to weep for?",
+        "basis": [
+          "zh:30.5",
+          "zh:30.5.small",
+          "zhengyi:30.5",
+          "wilhelm:30.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The king sets out on campaign. There is praise in breaking the leaders; those who are taken are not the crowd that follows. No fault.",
+      "essence": {
+        "text": "Something has to be put right, and clear sight shows where: at the root. The small image says that the purpose is to set the country straight, not to punish for its own sake. With habits it is the same. Go to the one that commands the others, and be lenient with the small ones that only follow. Which one is in command?",
+        "basis": [
+          "zh:30.6",
+          "zh:30.6.small",
+          "zhengyi:30.6",
+          "legge:30.6",
+          "wilhelm:30.6"
+        ]
+      }
+    }
+  ]
+}

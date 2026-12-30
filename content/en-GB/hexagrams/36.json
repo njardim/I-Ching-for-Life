@@ -1,0 +1,128 @@
+{
+  "number": 36,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "The Light Wounded",
+  "judgement": "The light wounded. It is favourable, in hardship, to stay firm and true.",
+  "image": "Light goes into the earth: the light wounded. So the noble one, in leading the many, uses darkness and stays bright.",
+  "essence": {
+    "text": "The sun has gone below the earth. It has not gone out. When those who rule cannot bear clarity, covering the lamp is not lying: it is a way to keep the flame. Hold on to what you know, choose to whom you show it, and stay upright within. And if someone is hurting you, look for help, and for the way out.",
+    "basis": [
+      "zh:36.judgement",
+      "zh:36.tuan",
+      "zh:36.image",
+      "legge:36",
+      "wilhelm:36"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The name speaks of a wound: the light has been hurt. The old commentary recalls two people who lived through this. King Wen was bright within and yielding without, and so came through great hardship; Prince Ji kept his will upright in trouble that was inside his own family. Neither of them put out the light. They covered it, and it lasted longer than the night.",
+      "basis": [
+        "zh:36.tuan",
+        "legge:36",
+        "wilhelm:36.judgement"
+      ]
+    },
+    {
+      "text": "There is a lesson here for whoever leads as well. The noble one uses darkness and stays bright, and does not need to show everything that they see. In such times, says Wilhelm, one neither joins in with the habits of others nor drags them into the light. Much can be left as it is, without letting oneself be fooled.",
+      "basis": [
+        "zh:36.image",
+        "zhengyi:36.image",
+        "wilhelm:36.image"
+      ]
+    },
+    {
+      "text": "The lines are ways of getting through a night: flying low and going hungry, accepting a strong horse, catching the cause without hurrying the rest, understanding and leaving, staying and keeping quiet. None of them is cowardly. The last line belongs to the darkness itself, which rose to heaven and then fell. Nights end too.",
+      "basis": [
+        "zh:36.1",
+        "zh:36.2",
+        "zh:36.3",
+        "zh:36.4",
+        "zh:36.5",
+        "zh:36.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What light do I need to protect just now?",
+    "With whom can I still be completely clear?",
+    "Is it time to stay under cover, or time to leave?"
+  ],
+  "lines": [
+    {
+      "rendering": "The light wounded, in flight, lets its wings droop. The noble one on the way: three days without eating. There is somewhere to go, and the host has things to say.",
+      "essence": {
+        "text": "Whoever sees early that it is getting dark leaves early, and flies low. It has a price: one goes hungry, and those who give shelter pass remarks. The small image says that it is right, on this road, not to eat. Not everyone needs to understand. What price are you willing to pay so as not to live against yourself?",
+        "basis": [
+          "zh:36.1",
+          "zh:36.1.small",
+          "zhengyi:36.1",
+          "legge:36.1",
+          "wilhelm:36.1"
+        ]
+      }
+    },
+    {
+      "rendering": "The light wounded, hurt in the left thigh. Help comes with a strong horse. Good fortune.",
+      "essence": {
+        "text": "It hurts, and it slows the step, but it is not the end. There is a strong horse at hand: someone, or something, that carries while the leg heals. The good fortune lies in accepting it in time, and nobody is asked to be a hero about a wound. What help is already there, saddled and waiting, that you have not yet accepted?",
+        "basis": [
+          "zh:36.2",
+          "zh:36.2.small",
+          "zhengyi:36.2",
+          "legge:36.2",
+          "wilhelm:36.2"
+        ]
+      }
+    },
+    {
+      "rendering": "The light wounded, hunting in the south. The great head is taken. What is firm and true cannot be hurried.",
+      "essence": {
+        "text": "In the south, where the light is strongest, the cause of the night is found and caught. It is a great success, says the small image. And at once the line asks for calm: old habits do not fall together with their chief, and to set things right takes longer than to win. What needs time to mend, even now that the main thing is solved?",
+        "basis": [
+          "zh:36.3",
+          "zh:36.3.small",
+          "zhengyi:36.3",
+          "legge:36.3",
+          "wilhelm:36.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Entering the left side of the belly, one reaches the heart of the light wounded, and goes out by gate and courtyard.",
+      "essence": {
+        "text": "You have been close enough to see the matter from inside, and now you know what moves it. Wilhelm and the Zhengyi both take it that whoever has seen this can leave in time, by the front door. Going is no betrayal when there is no more to hope for. What did you understand, from so near, that you can no longer pretend not to know?",
+        "basis": [
+          "zh:36.4",
+          "zh:36.4.small",
+          "zhengyi:36.4",
+          "wilhelm:36.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Prince Ji’s light wounded. It is favourable to stay firm and true.",
+      "essence": {
+        "text": "Prince Ji belonged to the tyrant’s own family, and could not leave. He hid his good sense, feigned madness, and never gave way within. Such brightness cannot be put out, says the small image. There are situations one cannot leave today, and one can live through them without becoming like them. Where do you keep the part of you that nobody can reach?",
+        "basis": [
+          "zh:36.5",
+          "zh:36.5.small",
+          "wilhelm:36.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Not light: darkness. First it rose to heaven, afterwards it went into the earth.",
+      "essence": {
+        "text": "This is the lot of the one who wounds. It climbed so high that it could have lit the lands on every side, says the small image, and it fell because it had lost the rule. Wilhelm adds that darkness lives off the good it covers, and has nothing left to stand on once it has won. What seems invincible to you now, and may be near its end?",
+        "basis": [
+          "zh:36.6",
+          "zh:36.6.small",
+          "zhengyi:36.6",
+          "wilhelm:36.6"
+        ]
+      }
+    }
+  ]
+}

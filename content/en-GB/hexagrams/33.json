@@ -1,0 +1,131 @@
+{
+  "number": 33,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Withdrawal",
+  "judgement": "Withdrawal. The way is open. In small things, it is favourable to stay firm and true.",
+  "image": "Beneath heaven there is a mountain: withdrawal. So the noble one keeps small people at a distance, without hatred and with gravity.",
+  "essence": {
+    "text": "There are times when what is small advances, and standing in its way would only waste you. To withdraw then is not to run away: it is to leave with your strength whole, at the right moment and on your own feet. The mountain climbs, and heaven is simply out of its reach. Choose what to leave, and go without hatred.",
+    "basis": [
+      "zh:33.judgement",
+      "zh:33.tuan",
+      "zh:33.image",
+      "wilhelm:33"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Two broken lines are rising from below: the small gains ground. The old commentary says that it is by withdrawing that the way stays open, and that everything depends on moving with the time. Wilhelm tells it apart from flight, which wants only to save itself. Whoever withdraws chooses the hour and the manner, and goes on doing right in small things.",
+      "basis": [
+        "zh:33.judgement",
+        "zh:33.tuan",
+        "zhengyi:33.judgement",
+        "legge:33",
+        "wilhelm:33.judgement"
+      ]
+    },
+    {
+      "text": "The image shows how it is done. The mountain climbs towards heaven, and heaven is not angry: it is only far away. So the noble one keeps small people at a distance, without hatred. To hate, says Wilhelm, is still to be involved, and it ties us to the very thing we hate. Distance can be courteous and complete.",
+      "basis": [
+        "zh:33.image",
+        "zhengyi:33.image",
+        "wilhelm:33.image"
+      ]
+    },
+    {
+      "text": "The lines go from those who leave late to those who leave lightly. At the tail there is danger. In the middle there are ties, some that sustain and some that wear out. Higher up, someone leaves what is dear, someone leaves well, and someone leaves with room to spare. If you are thinking of going, see at which point you stand.",
+      "basis": [
+        "zh:33.1",
+        "zh:33.2",
+        "zh:33.3",
+        "zh:33.4",
+        "zh:33.5",
+        "zh:33.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What am I still defending that no longer needs me there?",
+    "What would it mean to leave well?",
+    "Can I go without anger?"
+  ],
+  "lines": [
+    {
+      "rendering": "The tail of the withdrawal. Danger. Not the time to act, even with somewhere to go.",
+      "essence": {
+        "text": "The others have already left, and you are at the end of the line with the pursuit close behind. It is too late to leave with ease, and to run now would only draw attention. The small image is reassuring: if one does not go, what disaster can there be? Would it not be calmer, this once, to stay quiet and let it pass?",
+        "basis": [
+          "zh:33.1",
+          "zh:33.1.small",
+          "zhengyi:33.1",
+          "legge:33.1",
+          "wilhelm:33.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Held with the hide of a yellow ox. No one can work it loose.",
+      "essence": {
+        "text": "Yellow is the colour of the middle, and ox hide does not tear. While everything withdraws, something holds: a purpose, a loyalty, someone who will not let go of what is right. The sources differ on who is holding whom, but they agree that the hold is good and strong. What do you want to keep hold of, even if you leave?",
+        "basis": [
+          "zh:33.2",
+          "zh:33.2.small",
+          "zhengyi:33.2",
+          "legge:33.2",
+          "wilhelm:33.2"
+        ]
+      }
+    },
+    {
+      "rendering": "A withdrawal tied back: affliction, danger. Looking after servants, men and women: good fortune.",
+      "essence": {
+        "text": "You want to go, and something has you by the sleeve. The small image speaks of exhaustion, and says that this is no moment for great matters. What can be done is to look after those who depend on you, kindly. It is not freedom yet, but it is a way to stop being pulled. What small responsibility could you carry out well while you cannot leave?",
+        "basis": [
+          "zh:33.3",
+          "zh:33.3.small",
+          "zhengyi:33.3",
+          "legge:33.3",
+          "wilhelm:33.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Withdrawing from what is dear. For the noble one, good fortune; for the small person, no.",
+      "essence": {
+        "text": "It is easy to leave what one dislikes. Here what is dear is left, because it is time, and the line knows how much that takes. A large heart does it without bitterness. Whoever clings stays on, and is the worse for it. The point is not to stop feeling, but not to be held captive by the feeling. What do you love that you may have to let go?",
+        "basis": [
+          "zh:33.4",
+          "zh:33.4.small",
+          "zhengyi:33.4",
+          "legge:33.4",
+          "wilhelm:33.4"
+        ]
+      }
+    },
+    {
+      "rendering": "A fine withdrawal. Firm and true: good fortune.",
+      "essence": {
+        "text": "To leave at the right time, on good terms and without a scene: there is beauty in that. The small image says that the will is upright. Courtesy does not mean hesitation, and one can be friendly in manner and quite clear about going. Few explanations are needed. How would you like this departure to be remembered, by you and by those who stay?",
+        "basis": [
+          "zh:33.5",
+          "zh:33.5.small",
+          "zhengyi:33.5",
+          "wilhelm:33.5"
+        ]
+      }
+    },
+    {
+      "rendering": "A withdrawal with room to spare. Nothing that is not favourable.",
+      "essence": {
+        "text": "Nothing ties you any longer, and there is no doubt left, says the small image. One goes as one goes out for a walk, lightly, with the whole day ahead. This ease cannot be forced: it comes when the parting has already been done within. If it has come, enjoy it. Where do you want to go, now that you are free to?",
+        "basis": [
+          "zh:33.6",
+          "zh:33.6.small",
+          "zhengyi:33.6",
+          "wilhelm:33.6"
+        ]
+      }
+    }
+  ]
+}

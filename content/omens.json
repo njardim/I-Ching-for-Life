@@ -41,6 +41,7 @@
     { "place": "11.6", "ignore": "勿用師", "reason": "'Do not use the army': 用 has an object here." },
     { "place": "14.3", "ignore": "亨", "reason": "Here 亨 is 享, 'to make an offering', and not the way that is open." },
     { "place": "15.3", "ignore": "有終", "reason": "'Carries it through to the end', as in the judgement, and then 吉: this is not the formula 終吉." },
-    { "place": "17.6", "ignore": "亨", "reason": "Here 亨 is 享, 'to make an offering', as in 14.3." }
+    { "place": "17.6", "ignore": "亨", "reason": "Here 亨 is 享, 'to make an offering', as in 14.3." },
+    { "place": "34.1", "ignore": "有孚", "reason": "Here 有孚 says that the misfortune is certain, for the Zhengyi and both translators, and not that somebody is sincere." }
   ]
 }

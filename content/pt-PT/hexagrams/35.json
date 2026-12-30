@@ -1,0 +1,130 @@
+{
+  "number": 35,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Avanço",
+  "judgement": "Avanço. O nobre senhor é honrado com cavalos em grande número e, num só dia, é recebido três vezes.",
+  "image": "A luz sai de cima da terra: avanço. Assim, a pessoa nobre faz brilhar por si a sua clara virtude.",
+  "essence": {
+    "text": "O sol sobe sobre a terra, e não precisa que o empurrem. É um tempo em que o bom trabalho é visto e as portas se abrem. Aproveite-o sem pressa, e sem esconder o contentamento. Lembre-se só de onde vem o avanço: não vem dos aplausos, vem da luz que está a tornar mais clara em si.",
+    "basis": [
+      "zh:35.judgement",
+      "zh:35.tuan",
+      "zh:35.image",
+      "wilhelm:35"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Um senhor serviu bem o país. Dão-lhe mais cavalos do que se podem contar, e num só dia o rei recebe-o três vezes. O comentário antigo vê alguém gentil, que sobe porque se prende a uma grande luz. Wilhelm mostra os dois lados de um avanço assim: quem tem influência e não abusa dela, e um superior sem inveja.",
+      "basis": [
+        "zh:35.judgement",
+        "zh:35.tuan",
+        "legge:35",
+        "wilhelm:35.judgement"
+      ]
+    },
+    {
+      "text": "A imagem vira tudo isto para dentro. O sol não recebe a luz da terra sobre a qual se ergue: apenas se vai libertando das névoas. Assim a pessoa nobre torna clara uma virtude que já lá está. Ninguém o pode fazer por nós, e nenhum prémio o substitui. O que cresce assim não se perde num dia mau.",
+      "basis": [
+        "zh:35.image",
+        "wilhelm:35.image"
+      ]
+    },
+    {
+      "text": "Nem todos acreditam logo. A primeira linha é empurrada para trás, a segunda está triste, a terceira tem por fim companhia. A quarta avança com um olho na porta, e é a que corre perigo. A quinta deixou de contar ganhos e perdas. No cimo só restam os cornos, e servem para uma coisa: pôr em ordem a própria casa.",
+      "basis": [
+        "zh:35.1",
+        "zh:35.2",
+        "zh:35.3",
+        "zh:35.4",
+        "zh:35.5",
+        "zh:35.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que há em mim a pedir mais luz?",
+    "A confiança de quem me ajudou a avançar, e será que essa pessoa o sabe?",
+    "Se ninguém estivesse a ver, continuaria a fazer isto?"
+  ],
+  "lines": [
+    {
+      "rendering": "Avançar, e ser empurrado para trás. Firmeza e retidão: boa fortuna. A sinceridade passa sem ser vista: com largueza de espírito, sem culpa.",
+      "essence": {
+        "text": "O começo é irregular: vai-se em frente e é-se mandado para trás, e quem decide ainda não lhe conhece o valor. A imagem pequena diz que se anda a sós pelo que é reto, antes de haver qualquer encargo. Não há nada a provar à força, nem com zanga. Como continuaria, se soubesse que a confiança só vem atrasada?",
+        "basis": [
+          "zh:35.1",
+          "zh:35.1.small",
+          "zhengyi:35.1",
+          "legge:35.1",
+          "wilhelm:35.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Avançar, e sentir tristeza. Firmeza e retidão: boa fortuna. É da avó que se recebe esta grande bênção.",
+      "essence": {
+        "text": "O trabalho é bom, e ninguém com poder reparou. Há tristeza nisso, e a linha não a esconde. Mas a ajuda vem de um lado para onde não se olhava: alguém com mais idade e bondade, que viu mais do que disse. A imagem pequena dá a razão, que é ter ficado no meio. Quem tem estado sempre, em silêncio, do seu lado?",
+        "basis": [
+          "zh:35.2",
+          "zh:35.2.small",
+          "zhengyi:35.2",
+          "legge:35.2",
+          "wilhelm:35.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Todos estão de acordo. O arrependimento desaparece.",
+      "essence": {
+        "text": "Já não se vai sem companhia. As pessoas à volta querem o mesmo e confiam, e o que era fraco por si só deixa de importar. A imagem pequena diz que a vontade vai para cima. Não se perde mérito em ser levado pelos outros: é assim que se vai longe. Com quem poderia dar o próximo passo, em vez de o dar a sós?",
+        "basis": [
+          "zh:35.3",
+          "zh:35.3.small",
+          "zhengyi:35.3",
+          "legge:35.3",
+          "wilhelm:35.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Avançar como um rato do campo. Firmeza e retidão: perigo.",
+      "essence": {
+        "text": "Este animal tem cinco talentos e não domina nenhum, diz o Zhengyi; Wilhelm vê-o a encher a despensa onde a luz não chega. Avança, é certo, mas nunca está à vontade. Quando o sol sobe, o que se fez às escuras fica à vista. O que anda a juntar que preferia que ninguém visse, e quanto custaria mostrá-lo?",
+        "basis": [
+          "zh:35.4",
+          "zh:35.4.small",
+          "zhengyi:35.4",
+          "legge:35.4",
+          "wilhelm:35.4"
+        ]
+      }
+    },
+    {
+      "rendering": "O arrependimento desaparece. Não se aflija com perdas nem ganhos. Ir adiante: boa fortuna. Nada que não seja favorável.",
+      "essence": {
+        "text": "No ponto alto do avanço deixa-se de fazer contas. Podia ter ganhado mais, podia ter ido mais depressa: deixe lá. O Zhengyi pensa em alguém que confia o trabalho a outros e não se inquieta com cada resultado. A imagem pequena fala de bênção para quem continua assim. O que faria esta semana, se não o estivesse a medir?",
+        "basis": [
+          "zh:35.5",
+          "zh:35.5.small",
+          "zhengyi:35.5",
+          "wilhelm:35.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Avançar com os cornos. Só para castigar a própria cidade. Perigo, boa fortuna, sem culpa. Firmeza e retidão: embaraço.",
+      "essence": {
+        "text": "Os cornos são a última coisa a usar num avanço. Se tiverem mesmo de ser usados, diz a linha, que seja em casa: nos próprios defeitos, e naquilo por que se responde de verdade. Com cuidado, acaba bem. Como hábito, envergonha. Haverá alguma coisa a endireitar em si, antes de corrigir outra pessoa?",
+        "basis": [
+          "zh:35.6",
+          "zh:35.6.small",
+          "zhengyi:35.6",
+          "legge:35.6",
+          "wilhelm:35.6"
+        ]
+      }
+    }
+  ]
+}

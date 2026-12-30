@@ -1,0 +1,129 @@
+{
+  "number": 32,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Constancy",
+  "judgement": "Constancy. The way is open. No fault. It is favourable to stay firm and true. It is favourable to have somewhere to go.",
+  "image": "Thunder and wind: constancy. So the noble one takes a stand and does not change direction.",
+  "essence": {
+    "text": "What lasts is not what stands still. Thunder and wind never stop moving, and their company is as old as the world. A living constancy begins again every day, in the same direction. Plans can change, and pace, and even opinions, without the direction being lost. Look for what you want to go on doing when the novelty has worn off.",
+    "basis": [
+      "zh:32.judgement",
+      "zh:32.tuan",
+      "zh:32.image",
+      "wilhelm:32"
+    ]
+  },
+  "reading": [
+    {
+      "text": "From outside, thunder and wind look like the opposite of what lasts. The old commentary sees further: they go together, each calls up the other, and wherever something ends something begins, as with the seasons. The Zhengyi says it plainly: only what adapts to the time can last long. Mere standing still, adds Wilhelm, is already going back.",
+      "basis": [
+        "zh:32.tuan",
+        "zhengyi:32.judgement",
+        "wilhelm:32.judgement"
+      ]
+    },
+    {
+      "text": "In the figure before this one, two people were drawn to each other. In this one they stay together, and what counts is what each does every day. The image gives the measure: the noble one does not change direction. The pace may change, and the road, and the weather. The direction is what one recognises in a person after many years.",
+      "basis": [
+        "zh:32.image",
+        "legge:32",
+        "wilhelm:32.image"
+      ]
+    },
+    {
+      "text": "Almost all the lines show constancy going wrong: wanting it deep on the first day, dropping it with every mood, waiting where there is no game, obeying when it was time to decide, making a habit of agitation. Only the second has nothing to correct. It is in the middle, and it goes on. That may be the whole teaching.",
+      "basis": [
+        "zh:32.1",
+        "zh:32.2",
+        "zh:32.2.small",
+        "zh:32.3",
+        "zh:32.4",
+        "zh:32.5",
+        "zh:32.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What do I want to be still doing ten years from now?",
+    "What can change without my losing the direction?",
+    "Is this constancy, or only stubbornness?"
+  ],
+  "lines": [
+    {
+      "rendering": "Digging deep for constancy. Firm and true: misfortune. Nothing is favourable.",
+      "essence": {
+        "text": "It is the first day, and someone already wants the depth that only years can give. Looking for the depths at the very beginning, says the small image. However good the intention, to ask for everything at once wears out the well and the people around it. What could you ask a little less of, today, so that it lives longer?",
+        "basis": [
+          "zh:32.1",
+          "zh:32.1.small",
+          "zhengyi:32.1",
+          "legge:32.1",
+          "wilhelm:32.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Regret vanishes.",
+      "essence": {
+        "text": "The place is not ideal, and even so there is nothing to regret. The small image gives the reason: the middle has been kept for a long time. No feats and no excess, only the same balance on a good day and on a bad one. Few people notice it. Where do you already have, almost without knowing it, this quiet constancy?",
+        "basis": [
+          "zh:32.2",
+          "zh:32.2.small",
+          "zhengyi:32.2",
+          "wilhelm:32.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Virtue that is not constant: perhaps shame is offered in return. Firm and true: embarrassment.",
+      "essence": {
+        "text": "Today one thing, tomorrow another, as fear or hope happens to blow. The shame comes from some side one was not watching, and it is less a punishment than a consequence: nobody knows what to count on. The small image speaks of someone who finds no place anywhere. Which promise, however small, could you keep every day this week?",
+        "basis": [
+          "zh:32.3",
+          "zh:32.3.small",
+          "zhengyi:32.3",
+          "wilhelm:32.3"
+        ]
+      }
+    },
+    {
+      "rendering": "No game in the field.",
+      "essence": {
+        "text": "The patience is great, and the field is empty. After so long in a place that is not one’s own, asks the small image, how could there be game? Some efforts fail for want of persistence, and others for want of the right place. This is the second kind. What have you been waiting for where it is not, and where else might it be?",
+        "basis": [
+          "zh:32.4",
+          "zh:32.4.small",
+          "zhengyi:32.4",
+          "legge:32.4",
+          "wilhelm:32.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Virtue kept constant, firm and true. For a wife, good fortune; for a husband, misfortune.",
+      "essence": {
+        "text": "The old text speaks of wife and husband as its own time saw them: one followed, the other had to decide. Read them today as two positions that anyone may hold. When your part is to accompany, faithfulness is enough. When the decision falls to you, it is not enough to follow along. In this matter, which of the two is your place?",
+        "basis": [
+          "zh:32.5",
+          "zh:32.5.small",
+          "zhengyi:32.5",
+          "legge:32.5",
+          "wilhelm:32.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Constant agitation. Misfortune.",
+      "essence": {
+        "text": "The only thing that never changes here is the hurry. At the top, where calm is expected, someone is shaking, and so everything shakes below. The small image says that nothing great is achieved in this way. Rest is not a prize for having finished: it is part of what lasts. What is in motion in you only because it never learned to stop?",
+        "basis": [
+          "zh:32.6",
+          "zh:32.6.small",
+          "zhengyi:32.6",
+          "wilhelm:32.6"
+        ]
+      }
+    }
+  ]
+}

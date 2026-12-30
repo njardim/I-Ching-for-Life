@@ -1,0 +1,130 @@
+{
+  "number": 35,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Advance",
+  "judgement": "Advance. The worthy lord is honoured with horses in great number, and in a single day he is received three times.",
+  "image": "Light comes out over the earth: advance. So the noble one brings to light their own bright virtue.",
+  "essence": {
+    "text": "The sun comes up over the earth, and it needs nobody to push it. This is a time when good work is seen and doors open. Make use of it without haste, and without hiding your gladness. Only remember where the advance comes from: not from the applause, but from the light that you are making brighter in yourself.",
+    "basis": [
+      "zh:35.judgement",
+      "zh:35.tuan",
+      "zh:35.image",
+      "wilhelm:35"
+    ]
+  },
+  "reading": [
+    {
+      "text": "A lord has served the country well. He is given more horses than one can count, and in a single day the king receives him three times. The old commentary sees someone gentle who rises by holding on to a great light. Wilhelm shows both sides of such an advance: one who has influence and does not abuse it, and a master without envy.",
+      "basis": [
+        "zh:35.judgement",
+        "zh:35.tuan",
+        "legge:35",
+        "wilhelm:35.judgement"
+      ]
+    },
+    {
+      "text": "The image turns all this inwards. The sun does not get its light from the earth over which it rises: it only climbs clear of the mists. So the noble one makes bright a virtue that is already there. Nobody can do this for us, and no reward replaces it. What grows in this way is not taken away by one bad day.",
+      "basis": [
+        "zh:35.image",
+        "wilhelm:35.image"
+      ]
+    },
+    {
+      "text": "Not everyone believes at first. The first line is pushed back, the second is sad, the third at last has company. The fourth advances with one eye on the door, and it is the one in danger. The fifth has stopped counting gains and losses. At the top only the horns are left, and they are good for one thing: putting one’s own house in order.",
+      "basis": [
+        "zh:35.1",
+        "zh:35.2",
+        "zh:35.3",
+        "zh:35.4",
+        "zh:35.5",
+        "zh:35.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What in me is asking to be made brighter?",
+    "Whose trust has helped me to advance, and do they know it?",
+    "If nobody were watching, would I go on doing this?"
+  ],
+  "lines": [
+    {
+      "rendering": "Advancing, and pushed back. Firm and true: good fortune. The sincerity goes unseen: with breadth of mind, no fault.",
+      "essence": {
+        "text": "The beginning is uneven: one goes forward and is turned back, and those who decide do not know you yet. The small image says that one walks alone in what is right, before any task has been given. There is nothing to prove by force, or in anger. How would you go on if you knew that the trust was only late in coming?",
+        "basis": [
+          "zh:35.1",
+          "zh:35.1.small",
+          "zhengyi:35.1",
+          "legge:35.1",
+          "wilhelm:35.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Advancing, and sorrowing. Firm and true: good fortune. This great blessing is received from the grandmother.",
+      "essence": {
+        "text": "The work is good, and nobody in charge has noticed. There is sadness in that, and the line does not hide it. But help comes from a side one was not watching: someone older and kind, who saw more than they said. The small image gives the reason, which is to have kept to the middle. Who has been quietly on your side all this time?",
+        "basis": [
+          "zh:35.2",
+          "zh:35.2.small",
+          "zhengyi:35.2",
+          "legge:35.2",
+          "wilhelm:35.2"
+        ]
+      }
+    },
+    {
+      "rendering": "All agree. Regret vanishes.",
+      "essence": {
+        "text": "You are no longer going alone. The people around you want the same thing and trust you, and what was weak on its own stops mattering. The small image says that the will goes upwards. There is no loss of merit in being carried by others: it is how one goes far. With whom could you take the next step, instead of taking it alone?",
+        "basis": [
+          "zh:35.3",
+          "zh:35.3.small",
+          "zhengyi:35.3",
+          "legge:35.3",
+          "wilhelm:35.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Advancing like a field rat. Firm and true: danger.",
+      "essence": {
+        "text": "This animal has five skills and masters none of them, says the Zhengyi; Wilhelm sees it filling its store where the light does not reach. It does advance, but never looks at ease. When the sun is rising, what was done in the dark comes into view. What have you been gathering that you would rather nobody saw, and what would it cost to show it?",
+        "basis": [
+          "zh:35.4",
+          "zh:35.4.small",
+          "zhengyi:35.4",
+          "legge:35.4",
+          "wilhelm:35.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Regret vanishes. Do not grieve over loss or gain. Going on: good fortune. Nothing that is not favourable.",
+      "essence": {
+        "text": "At the height of the advance one stops keeping accounts. You might have gained more, you might have been quicker: let it go. The Zhengyi thinks of someone who trusts others with the work and does not worry over each result. The small image speaks of blessing for whoever goes on like this. What would you do this week if you were not measuring it?",
+        "basis": [
+          "zh:35.5",
+          "zh:35.5.small",
+          "zhengyi:35.5",
+          "wilhelm:35.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Advancing with the horns. Only to chastise one’s own town. Danger, good fortune, no fault. Firm and true: embarrassment.",
+      "essence": {
+        "text": "The horns are the last thing an advance should use. If they are to be used at all, says the line, let it be at home: on one’s own faults, and on what one truly answers for. With care, it turns out well. As a habit, it shames. Is there something to put right in yourself before you correct anyone else?",
+        "basis": [
+          "zh:35.6",
+          "zh:35.6.small",
+          "zhengyi:35.6",
+          "legge:35.6",
+          "wilhelm:35.6"
+        ]
+      }
+    }
+  ]
+}
