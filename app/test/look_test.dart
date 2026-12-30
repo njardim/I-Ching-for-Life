@@ -3,6 +3,7 @@ import 'dart:typed_data';
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:iching/device.dart';
 import 'package:iching/theme.dart';
 import 'package:iching_core/iching_core.dart';
 
@@ -120,7 +121,7 @@ void main() {
 
     for (final paper in const ['day', 'night']) {
       testWidgets(paper, (tester) async {
-        await openApp(
+        final device = await openApp(
           tester,
           device: FakeDevice({'welcomed': true, 'paper': paper}),
           coins: const [
@@ -148,6 +149,14 @@ void main() {
         await press(tester, find.text('Índice'));
         await press(tester, find.text('Diário'));
         await expectPicture('journal-$paper');
+        await goBack(tester);
+        await press(tester, find.text('Definições'));
+        await press(tester, find.text('Bloquear a aplicação'));
+        await expectPicture('settings-$paper');
+        device.owner = () => Owner.notHere;
+        await leaveApp(tester);
+        await returnToApp(tester);
+        await expectPicture('locked-$paper');
       });
     }
   });

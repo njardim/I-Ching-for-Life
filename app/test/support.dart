@@ -49,6 +49,21 @@ class FakeDevice implements Device {
   @override
   Future<void> shareImage(Uint8List png) async => shared.add(png);
 
+  /// What the phone answers when asked for its owner, and the reasons given.
+  FutureOr<Owner> Function() owner = () => Owner.here;
+  final List<String> asked = [];
+
+  @override
+  Future<Owner> askForOwner(String reason) async {
+    asked.add(reason);
+    return owner();
+  }
+
+  int uncovered = 0;
+
+  @override
+  Future<void> uncover() async => uncovered++;
+
   @override
   void play(Sound sound) => played.add(sound);
 
@@ -152,6 +167,32 @@ Future<void> goBack(WidgetTester tester) async {
   await tester.binding.handlePopRoute();
   await tester.pumpAndSettle();
 }
+
+/// Tells the app that it goes through [states], as Flutter does.
+Future<void> changeLife(
+  WidgetTester tester,
+  List<AppLifecycleState> states,
+) async {
+  for (final state in states) {
+    tester.binding.handleAppLifecycleStateChanged(state);
+    await tester.pump();
+  }
+  await tester.pumpAndSettle();
+}
+
+/// Puts the app out of sight.
+Future<void> leaveApp(WidgetTester tester) => changeLife(tester, const [
+  AppLifecycleState.inactive,
+  AppLifecycleState.hidden,
+  AppLifecycleState.paused,
+]);
+
+/// Brings the app back in front.
+Future<void> returnToApp(WidgetTester tester) => changeLife(tester, const [
+  AppLifecycleState.hidden,
+  AppLifecycleState.inactive,
+  AppLifecycleState.resumed,
+]);
 
 /// Throws the virtual coins six times.
 Future<void> throwAll(WidgetTester tester) async {

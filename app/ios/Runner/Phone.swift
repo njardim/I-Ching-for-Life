@@ -1,15 +1,18 @@
 import AVFoundation
 import Flutter
+import LocalAuthentication
 import UIKit
 
 /// The only native code of the app: settings, the folder of the journal,
-/// sharing, two sounds and the shake. The other side is `lib/device.dart`. Only
-/// saving a shared picture to the photos asks for a permission, and iOS does it.
+/// sharing, the lock, two sounds and the shake. The other side is
+/// `lib/device.dart`. iOS itself asks the user before the first use of the face
+/// and before it saves a shared picture to the photos.
 final class Phone: NSObject, FlutterStreamHandler {
   private static let settingsKey = "settings"
 
   private var players: [String: AVAudioPlayer] = [:]
   private var observer: NSObjectProtocol?
+  private var cover: UIView?
 
   init(messenger: FlutterBinaryMessenger) {
     super.init()
@@ -34,6 +37,12 @@ final class Phone: NSObject, FlutterStreamHandler {
         case "shareImage":
           let png = (call.arguments as? FlutterStandardTypedData)?.data
           self?.share(png.flatMap { UIImage(data: $0) }, result)
+        case "askForOwner":
+          Phone.askForOwner(call.arguments as? String ?? "", result)
+        case "uncover":
+          self?.cover?.removeFromSuperview()
+          self?.cover = nil
+          result(nil)
         case "play":
           self?.play(call.arguments as? String ?? "")
           result(nil)
@@ -43,6 +52,10 @@ final class Phone: NSObject, FlutterStreamHandler {
       }
     FlutterEventChannel(name: "com.cristallumnis.iching/shakes", binaryMessenger: messenger)
       .setStreamHandler(self)
+    // Before iOS takes the picture for the list of open apps.
+    NotificationCenter.default.addObserver(
+      forName: UIScene.willDeactivateNotification, object: nil, queue: nil
+    ) { [weak self] note in self?.hidePages(of: note.object as? UIWindowScene) }
   }
 
   private func save(_ setting: [String: Any]) {
@@ -90,6 +103,34 @@ final class Phone: NSObject, FlutterStreamHandler {
     }
     page.present(sheet, animated: true)
     result(nil)
+  }
+
+  /// Asks for the face, the finger or the code of the phone. The answers are the
+  /// names of `Owner` in `lib/device.dart`.
+  private static func askForOwner(_ reason: String, _ result: @escaping FlutterResult) {
+    let lock = LAContext()
+    var problem: NSError?
+    guard lock.canEvaluatePolicy(.deviceOwnerAuthentication, error: &problem) else {
+      result(problem?.code == LAError.Code.passcodeNotSet.rawValue ? "noCode" : "notHere")
+      return
+    }
+    lock.evaluatePolicy(.deviceOwnerAuthentication, localizedReason: reason) { here, _ in
+      DispatchQueue.main.async { result(here ? "here" : "notHere") }
+    }
+  }
+
+  /// Puts the first page of the app, which is only paper, over everything. The
+  /// Dart side takes it away when it has drawn what may be seen.
+  private func hidePages(of scene: UIWindowScene?) {
+    let settings = UserDefaults.standard.dictionary(forKey: Phone.settingsKey)
+    guard settings?["lock"] as? Bool == true, cover == nil,
+      let window = scene?.windows.first(where: { $0.isKeyWindow }) ?? scene?.windows.first,
+      let paper = UIStoryboard(name: "LaunchScreen", bundle: nil).instantiateInitialViewController()?.view
+    else { return }
+    paper.frame = window.bounds
+    paper.autoresizingMask = [.flexibleWidth, .flexibleHeight]
+    window.addSubview(paper)
+    cover = paper
   }
 
   private func play(_ sound: String) {

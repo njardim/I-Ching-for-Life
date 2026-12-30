@@ -9,6 +9,18 @@ enum Sound {
   brush,
 }
 
+/// What the phone says when asked whether its owner is there.
+enum Owner {
+  /// A finger, a face or the code proved it.
+  here,
+
+  /// Nobody proved it.
+  notHere,
+
+  /// The phone has no code to ask for.
+  noCode,
+}
+
 /// What the app asks of the phone. It never goes beyond it.
 abstract interface class Device {
   /// The settings saved before.
@@ -26,6 +38,14 @@ abstract interface class Device {
   /// The same with a picture, the bytes of a PNG file. Nothing of it stays on
   /// the phone afterwards.
   Future<void> shareImage(Uint8List png);
+
+  /// Asks for a finger, a face or the code of the phone, on a page of the
+  /// system that says [reason].
+  Future<Owner> askForOwner(String reason);
+
+  /// Takes away what iOS puts over the app when it goes out of sight with the
+  /// lock on. Call it when what is under it may be seen.
+  Future<void> uncover();
 
   /// Plays a sound, unless the phone is silenced.
   void play(Sound sound);
@@ -58,6 +78,14 @@ final class PhoneDevice implements Device {
   @override
   Future<void> shareImage(Uint8List png) =>
       _calls.invokeMethod('shareImage', png);
+
+  @override
+  Future<Owner> askForOwner(String reason) async => Owner.values.byName(
+    (await _calls.invokeMethod<String>('askForOwner', reason))!,
+  );
+
+  @override
+  Future<void> uncover() => _calls.invokeMethod('uncover');
 
   @override
   void play(Sound sound) => _calls

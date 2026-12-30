@@ -1,6 +1,7 @@
 import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:iching/device.dart';
 import 'package:iching/widgets/coin_table.dart';
 import 'package:iching_core/iching_core.dart';
 
@@ -37,6 +38,8 @@ const _words = {
     'Filtros',
     'Desde',
     'Qualquer hexagrama',
+    'Bloquear a aplicação',
+    'Desbloquear',
   ],
   'en': [
     'Skip',
@@ -64,6 +67,8 @@ const _words = {
     'Filters',
     'From',
     'Any hexagram',
+    'Lock the app',
+    'Unlock',
   ],
 };
 
@@ -77,6 +82,7 @@ void main() {
   /// Opens every page and calls [look] on each.
   Future<void> visit(
     WidgetTester tester,
+    FakeDevice device,
     List<String> words,
     Future<void> Function(String page) look,
   ) async {
@@ -106,6 +112,8 @@ void main() {
       filters,
       from,
       anyHexagram,
+      lock,
+      unlock,
     ] = words;
     Future<void> touch(Finder finder) => press(tester, finder);
     Future<void> back() => goBack(tester);
@@ -191,13 +199,28 @@ void main() {
     await touch(find.text(begin));
     await touch(find.text(old));
     await look('real coins');
+    await back();
+
+    await touch(find.text(contents));
+    await touch(find.text(settings));
+    device.owner = () => Owner.noCode;
+    await touch(find.text(lock));
+    await look('lock without a code');
+    device.owner = () => Owner.here;
+    await touch(find.text(lock));
+    device.owner = () => Owner.notHere;
+    await leaveApp(tester);
+    await returnToApp(tester);
+    await look('locked');
+    device.owner = () => Owner.here;
+    await touch(find.text(unlock));
   }
 
   for (final MapEntry(key: language, value: words) in _words.entries) {
     testWidgets('$language: every page fits a small phone at 200%', (
       tester,
     ) async {
-      await openApp(
+      final device = await openApp(
         tester,
         device: FakeDevice(const {}),
         size: const Size(320, 568),
@@ -205,7 +228,7 @@ void main() {
         textScale: 2,
         coins: _longest,
       );
-      await visit(tester, words, (page) async {
+      await visit(tester, device, words, (page) async {
         expect(tester.takeException(), isNull, reason: page);
         // Nothing is cut at the sides and no word is broken in two.
         for (final text in find.byType(RichText).evaluate()) {
@@ -230,13 +253,13 @@ void main() {
       tester,
     ) async {
       final semantics = tester.ensureSemantics();
-      await openApp(
+      final device = await openApp(
         tester,
         device: FakeDevice(const {}),
         languages: [Locale(language)],
         coins: _longest,
       );
-      await visit(tester, words, (page) async {
+      await visit(tester, device, words, (page) async {
         await expectLater(
           tester,
           meetsGuideline(androidTapTargetGuideline),
@@ -254,7 +277,7 @@ void main() {
 
   testWidgets('fits a phone on its side and a tablet', (tester) async {
     for (final size in const [Size(844, 390), Size(1024, 1366)]) {
-      await openApp(
+      final device = await openApp(
         tester,
         device: FakeDevice(const {}),
         size: size,
@@ -262,6 +285,7 @@ void main() {
       );
       await visit(
         tester,
+        device,
         _words['pt']!,
         (page) async => expect(tester.takeException(), isNull, reason: page),
       );

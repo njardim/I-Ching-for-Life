@@ -194,6 +194,29 @@ the owner approves them all at Gate B.
 - On Android the file is given by `FileProvider`, from `androidx.core`, which Flutter already
   brings. It adds no permission and no network.
 
+## 2026-12-27: the app lock, as built (Phase 3, third part)
+
+- **Off until the user turns it on**, and only the owner of the phone turns it on or off. The phone
+  decides who the owner is, by finger, face or code. The app only hears yes or no.
+- **It closes when the app starts and whenever it goes out of sight**, with no time of grace. This
+  includes going to another app to share a reading. What was open stays as it was behind the closed
+  page, also a consultation half made.
+- **It is a door, not a cipher.** It keeps out somebody who holds the unlocked phone, which is the
+  threat of section 9. The journal file is protected by the phone's own encryption, as before.
+- **A phone that lost its code opens the app.** To remove the code one must know it, so whoever did
+  it could open the app anyway, and the user would otherwise lose the journal.
+- **While it is closed nothing behind it moves**: not with the back button, the keyboard, a shake of
+  the phone or a screen reader.
+- **The list of open apps shows no page.** Android 13 and later have a way to say only that. On
+  Android 11 and 12 the only way is `FLAG_SECURE`, which also stops the user's own pictures of the
+  screen while the lock is on. On iOS our paper covers the app as it leaves, and goes away only when
+  the closed page is drawn.
+- **`BiometricPrompt` asks on Android**: finger, face or code, in one page of the system. It takes
+  the code from Android 11 on.
+- **One new permission, `USE_BIOMETRIC`**, which Android gives without asking the user. iOS asks
+  before the first use of Face ID, in the words of `InfoPlist.strings`.
+- No plugin: `local_auth` would do the asking, and we would still have to write the rest.
+
 ## 2026-12-30: Android 11 and later
 
 Decided by the owner, on one condition: that no function of the app is lost for it. The same day the

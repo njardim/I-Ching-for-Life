@@ -3,6 +3,7 @@ import 'dart:io';
 import 'dart:ui';
 
 import 'package:flutter_test/flutter_test.dart';
+import 'package:iching/device.dart';
 import 'package:iching/screens/pages.dart';
 import 'package:iching/theme.dart';
 
@@ -67,11 +68,14 @@ void main() {
   });
 
   test('both bridges know every call and every sound', () {
-    final kotlin = read(
-      'android/app/src/main/kotlin/com/cristallumnis/iching/MainActivity.kt',
-    );
+    final kotlin = [
+      for (final file in Directory(
+        'android/app/src/main/kotlin/com/cristallumnis/iching',
+      ).listSync())
+        read(file.path),
+    ].join();
     final swift = read('ios/Runner/Phone.swift');
-    for (final word in const [
+    for (final word in [
       'com.cristallumnis.iching/device',
       'com.cristallumnis.iching/shakes',
       '"loadSettings"',
@@ -79,6 +83,10 @@ void main() {
       '"journalFolder"',
       '"shareText"',
       '"shareImage"',
+      '"askForOwner"',
+      '"uncover"',
+      '"lock"',
+      for (final owner in Owner.values) '"${owner.name}"',
       '"play"',
       '"key"',
       '"value"',

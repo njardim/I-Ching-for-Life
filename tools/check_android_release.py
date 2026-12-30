@@ -23,6 +23,9 @@ from pathlib import Path
 APPLICATION_ID = "com.cristallumnis.iching"
 
 ALLOWED = {
+    # The lock of the app asks for a finger or a face through the system. The user
+    # is never asked for this permission, and it gives access to nothing else.
+    "android.permission.USE_BIOMETRIC",
     # Added by androidx.core. It belongs to this app, protects its own
     # broadcasts and gives access to nothing.
     f"{APPLICATION_ID}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",

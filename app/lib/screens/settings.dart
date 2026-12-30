@@ -1,7 +1,10 @@
+import 'dart:async';
+
 import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
 
 import '../app.dart';
+import '../device.dart';
 import '../language.dart';
 import '../settings.dart';
 import '../theme.dart';
@@ -88,6 +91,50 @@ class SettingsScreen extends StatelessWidget {
           value: settings.sourceNotes,
           onChanged: (value) => settings.sourceNotes = value,
         ),
+        const SizedBox(height: 8),
+        const Rule(seed: 15),
+        const SizedBox(height: 4),
+        const _LockLine(),
+      ],
+    );
+  }
+}
+
+/// Turns the lock on or off, once the owner of the phone is there.
+class _LockLine extends StatefulWidget {
+  const _LockLine();
+
+  @override
+  State<_LockLine> createState() => _LockLineState();
+}
+
+class _LockLineState extends State<_LockLine> {
+  bool _noCode = false;
+
+  Future<void> _turn(AppScope scope, {required bool on}) async {
+    final owner = await scope.lock.turn(on: on);
+    if (mounted) setState(() => _noCode = on && owner == Owner.noCode);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final phrases = Texts.of(context).phrases;
+    final scope = AppScope.of(context);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        SwitchLine(
+          phrases(Phrase.lock),
+          help: phrases(Phrase.lockHelp),
+          value: scope.settings.lock,
+          onChanged: (on) => unawaited(_turn(scope, on: on)),
+        ),
+        if (_noCode)
+          Semantics(
+            liveRegion: true,
+            child: Text(phrases(Phrase.lockNoCode), style: ink.text(18)),
+          ),
       ],
     );
   }
