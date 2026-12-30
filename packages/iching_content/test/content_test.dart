@@ -69,6 +69,49 @@ Future<void> main() async {
     }
   });
 
+  test('what Learn says that we counted in the Chinese is so', () {
+    final classic = libraries.values.first.classic;
+    // How many lines at each place, from 1 to 6, have the word.
+    List<int> places(String word) => [
+      for (var line = 0; line < 6; line++)
+        classic.values.where((text) => text.lines[line].contains(word)).length,
+    ];
+    // The places from the one that has the word most often.
+    List<int> order(String word) {
+      final counts = places(word);
+      return [1, 2, 3, 4, 5, 6]
+        ..sort((a, b) => counts[b - 1].compareTo(counts[a - 1]));
+    }
+
+    expect(order('吉').take(2), [5, 2]);
+    expect(order('厲').first, 3);
+    expect(order('凶').take(2), [6, 3]);
+
+    final lines = [for (final text in classic.values) ...text.lines];
+    final danger = lines.where((line) => line.contains('厲'));
+    final both = danger.where((line) => line.contains('无咎'));
+    expect(both.length / danger.length, inInclusiveRange(.28, 1 / 3));
+
+    final yin = [
+      for (final MapEntry(key: number, value: text) in classic.entries) ...[
+        if ((text.judgement + (text.allLines ?? '')).contains('陰')) '$number',
+        for (final (index, line) in text.lines.indexed)
+          if (line.contains('陰')) '$number.${index + 1}',
+      ],
+    ];
+    expect(yin, ['61.2']);
+
+    expect(
+      Hexagram.all.where(
+        (hexagram) => [
+          for (var line = 1; line <= 6; line++)
+            hexagram.isYang(line) == line.isOdd,
+        ].every((inPlace) => inPlace),
+      ),
+      [Hexagram.byNumber(63)],
+    );
+  });
+
   for (final language in languages) {
     group(language.code, () {
       final library = libraries[language.code]!;
@@ -78,7 +121,7 @@ Future<void> main() async {
         final files = Directory('$_root/${language.code}/hexagrams')
             .listSync()
             .map((file) => file.uri.pathSegments.last);
-        expect(files.toSet(), writtenHexagrams.map(hexagramFile).toSet());
+        expect(files.toSet(), library.classic.keys.map(hexagramFile).toSet());
         for (final MapEntry(key: number, value: text)
             in library.hexagrams.entries) {
           final file = json(
@@ -99,7 +142,7 @@ Future<void> main() async {
         }
       });
 
-      for (final number in writtenHexagrams) {
+      for (final number in library.classic.keys) {
         test('hexagram $number: omens, lengths and sources', () {
           final problems = checkHexagram(
             library.hexagrams[number]!,
@@ -161,6 +204,18 @@ Future<void> main() async {
           library.pages[ContentPage.about]!.expand((s) => s.paragraphs),
           contains(contains(RegExp('emergência|emergency'))),
         );
+      });
+
+      test('all that Learn teaches has a source', () {
+        final learn = library.pages[ContentPage.learn]!;
+        final first = libraries.values.first.pages[ContentPage.learn]!;
+        expect(learn.first.part, isNotNull);
+        for (final (index, section) in learn.indexed) {
+          expect(checkPageBasis(section.basis, section.title), isEmpty);
+          expect(section.basis, first[index].basis, reason: section.title);
+          expect(section.figure, first[index].figure, reason: section.title);
+          expect(section.paragraphs, hasLength(first[index].paragraphs.length));
+        }
       });
 
       test('no forbidden word and no careless typing', () {

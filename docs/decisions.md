@@ -275,5 +275,17 @@ seeing how many people each choice reaches.
 - **The Chinese is cut where the rendering is cut.** The punctuation of the Gutenberg copy is
   modern. Where it goes against the reading we follow, `CUTS` in `tools/content/build_classic.py`
   moves it, and the script checks that no character changes.
+- **The line of yin is "broken" and "partida"** in every text. Before it was "open" and "aberta" in
+  some and "broken" in others.
+- **Learn has three parts and sixteen sections**: consulting, reading a hexagram, and the book. Each
+  section opens on its own, so the page is also its index. Two new drawings: the eight trigrams,
+  and hexagram 63 with the places numbered. Every section has a `basis`, as the hexagrams do, and a
+  test keeps true what Learn says that we counted in the Chinese.
+- **Learn says that the rule of the prevailing text is a help and not the book's**: Wilhelm reads
+  every line that changes (volume 1, PDF page 303). The rule stands, as section 3.3 gives it.
+- **Learn does not touch the modern readings by philologists.** Section 6.2 would allow them, with a
+  label, but no book in `sources/` holds them.
+- **A reading saved when its hexagram had only the Chinese** still shows that as "the text then",
+  and says why. The page of the reading shows the texts of today.
 - **11, line 4: 不戒以孚 is now "unwarned, in sincerity"** (it was "in good faith"), so that 孚 has
   one word. The owner had read the earlier wording at Gate A.

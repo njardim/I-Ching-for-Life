@@ -381,16 +381,31 @@ class TrigramPair extends StatelessWidget {
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
-      _trigram(context, hexagram.upper, Phrase.upperTrigram),
+      TrigramEntry(hexagram.upper, place: Phrase.upperTrigram),
       const SizedBox(height: 14),
-      _trigram(context, hexagram.lower, Phrase.lowerTrigram),
+      TrigramEntry(hexagram.lower, place: Phrase.lowerTrigram),
     ],
   );
+}
 
-  Widget _trigram(BuildContext context, Trigram trigram, Phrase place) {
+/// A trigram: its figure, its names, what it stands for and what it means.
+class TrigramEntry extends StatelessWidget {
+  /// [trigram] as the lower or the upper one, or in both places if [place] is
+  /// null.
+  const TrigramEntry(this.trigram, {this.place, super.key});
+
+  /// Which one.
+  final Trigram trigram;
+
+  /// [Phrase.lowerTrigram], [Phrase.upperTrigram] or null.
+  final Phrase? place;
+
+  @override
+  Widget build(BuildContext context) {
     final ink = Ink.of(context);
     final texts = Texts.of(context);
     final text = texts.trigrams[trigram.name]!;
+    final place = this.place;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -399,14 +414,24 @@ class TrigramPair extends StatelessWidget {
             ExcludeSemantics(child: SmallHexagram(trigram.pattern, size: 40)),
             const SizedBox(width: 16),
             Expanded(
-              child: Text(
-                texts.phrases(place, {'name': text.name}),
-                style: ink.text(21, height: 1.25),
+              // With large letters the Chinese goes below the name.
+              child: Wrap(
+                spacing: 14,
+                alignment: WrapAlignment.spaceBetween,
+                crossAxisAlignment: WrapCrossAlignment.center,
+                children: [
+                  Text(
+                    place == null
+                        ? text.name
+                        : texts.phrases(place, {'name': text.name}),
+                    style: ink.text(21, height: 1.25),
+                  ),
+                  Text(
+                    '${trigram.chinese} ${trigram.pinyin}',
+                    style: ink.text(18, color: ink.soft),
+                  ),
+                ],
               ),
-            ),
-            Text(
-              '${trigram.chinese} ${trigram.pinyin}',
-              style: ink.text(18, color: ink.soft),
             ),
           ],
         ),
@@ -415,7 +440,8 @@ class TrigramPair extends StatelessWidget {
           '${text.image}; ${text.quality}',
           style: ink.text(18, color: ink.soft, italic: true),
         ),
-        Paragraph(place == Phrase.lowerTrigram ? text.lower : text.upper),
+        if (place != Phrase.upperTrigram) Paragraph(text.lower),
+        if (place != Phrase.lowerTrigram) Paragraph(text.upper),
       ],
     );
   }

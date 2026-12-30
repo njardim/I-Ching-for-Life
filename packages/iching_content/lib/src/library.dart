@@ -6,17 +6,6 @@ import 'phrases.dart';
 /// Gives the text of the file at a path inside `content/`.
 typedef ReadContent = Future<String> Function(String path);
 
-/// The hexagrams that already have texts, in every language. Phase 4 writes the
-/// other 59 and removes this list.
-const List<int> writtenHexagrams = [
-  ...[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-  ...[13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24],
-  ...[25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36],
-  ...[37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48],
-  ...[49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60],
-  ...[61, 62, 63, 64],
-];
-
 /// Everything the app shows in one language, with the Chinese beside it.
 final class Library {
   Library._({
@@ -35,21 +24,24 @@ final class Library {
     Future<Json> json(String path) async =>
         jsonDecode(await read(path)) as Json;
 
-    final classic = (await json('classic.json'))['hexagrams']! as Json;
+    final classic = {
+      for (final MapEntry(:key, :value)
+          in ((await json('classic.json'))['hexagrams']! as Json).entries)
+        int.parse(key): ClassicHexagram.fromJson(value! as Json),
+    };
     final trigrams = (await json('$code/trigrams.json'))['trigrams']! as Json;
     final notes = (await json('$code/source-notes.json'))['notes']! as Json;
     final pages = await json('$code/pages.json');
+    final hexagrams = await Future.wait([
+      for (final number in classic.keys)
+        json('$code/hexagrams/${hexagramFile(number)}'),
+    ]);
     return Library._(
       language: language,
-      classic: {
-        for (final MapEntry(:key, :value) in classic.entries)
-          int.parse(key): ClassicHexagram.fromJson(value! as Json),
-      },
+      classic: classic,
       hexagrams: {
-        for (final number in writtenHexagrams)
-          number: HexagramText.fromJson(
-            await json('$code/hexagrams/${hexagramFile(number)}'),
-          ),
+        for (final text in hexagrams.map(HexagramText.fromJson))
+          text.number: text,
       },
       trigrams: {
         for (final MapEntry(:key, :value) in trigrams.entries)
@@ -79,7 +71,9 @@ final class Library {
   /// The Chinese of the 64 hexagrams, by number.
   final Map<int, ClassicHexagram> classic;
 
-  /// The hexagrams with texts, by number. See [writtenHexagrams].
+  /// The texts of the 64 hexagrams, by number. In a library made
+  /// [withSnapshot] some may be missing: readings saved in the versions before
+  /// all were written have only the Chinese.
   final Map<int, HexagramText> hexagrams;
 
   /// The eight trigrams, by the name of the engine's `Trigram`.

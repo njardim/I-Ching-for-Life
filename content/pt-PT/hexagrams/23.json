@@ -6,7 +6,7 @@
   "judgement": "Despojamento. Não é favorável ter para onde ir.",
   "image": "A montanha assenta na terra: despojamento. Assim, quem está em cima é generoso com quem está em baixo, e mantém segura a casa.",
   "essence": {
-    "text": "O que sustentava as coisas vai-se desfazendo, peça a peça, a partir de baixo. Cinco linhas abertas subiram e só uma inteira resta no alto. Não é altura de lançar nada. É altura de estar quieto, reforçar a base, cuidar de quem está lá em baixo, e guardar o único fruto que ficou.",
+    "text": "O que sustentava as coisas vai-se desfazendo, peça a peça, a partir de baixo. Cinco linhas partidas subiram e só uma inteira resta no alto. Não é altura de lançar nada. É altura de estar quieto, reforçar a base, cuidar de quem está lá em baixo, e guardar o único fruto que ficou.",
     "basis": [
       "zh:23.judgement",
       "zh:23.tuan",
@@ -97,7 +97,7 @@
     {
       "rendering": "Uma enfiada de peixes: com o favor que se dá à gente do palácio. Nada que não seja favorável.",
       "essence": {
-        "text": "O que empurrava para cima contra a última linha inteira muda de direção. As linhas abertas alinham-se atrás desta como peixes numa enfiada e viram-se para o alto como amigas. Ninguém teve de ser vencido. A imagem pequena diz que no fim não há queixa. Quem, dos que trabalham contra si, se poderia ganhar dando-lhe um lugar?",
+        "text": "O que empurrava para cima contra a última linha inteira muda de direção. As linhas partidas alinham-se atrás desta como peixes numa enfiada e viram-se para o alto como amigas. Ninguém teve de ser vencido. A imagem pequena diz que no fim não há queixa. Quem, dos que trabalham contra si, se poderia ganhar dando-lhe um lugar?",
         "basis": [
           "zh:23.5",
           "zh:23.5.small",
