@@ -69,6 +69,8 @@ changes; those minutes cost about ten times the Linux ones, so push finished wor
 - `packages/iching_journal` the saved readings, in SQLite. A published schema never changes: add
   a step to `lib/src/schema.dart` and a test file with `tool/write_test_file.dart`.
   `app/lib/journal.dart` is the only way the pages reach it.
+- `docs/backup-format.md` the backup file, which Kotlin and Swift must make alike;
+  `tools/backup/` has the example that both are tried with.
 - `app/lib/paint/` draws paper, ink and coins; `app/lib/device.dart` is the only door to
   Kotlin and Swift. `app/tool/draw_icons_test.dart` draws the icons, `tools/fonts/` and
   `tools/sounds/` make the fonts and sounds.

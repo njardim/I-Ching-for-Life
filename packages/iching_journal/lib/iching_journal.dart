@@ -5,6 +5,7 @@
 /// because a question or a note must never appear in one.
 library;
 
+export 'src/backup.dart';
 export 'src/day.dart';
 export 'src/journal.dart';
 export 'src/reading_record.dart';

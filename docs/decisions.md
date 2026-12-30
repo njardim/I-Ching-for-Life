@@ -236,3 +236,27 @@ seeing how many people each choice reaches.
 - Raising the minimum later leaves people who already have the app without new versions, though what
   they have goes on working.
 - The emulators in CI are Android 11, the oldest, and Android 16, which the app is made for.
+
+## 2026-12-30: the backup, as built (Phase 3, fourth part)
+
+`docs/backup-format.md` describes the file.
+
+- **The phone does the cipher**, as the specification asks: `javax.crypto` on Android, CryptoKit and
+  CommonCrypto on iOS. A file made with other libraries is the judge on both systems.
+- **A passphrase has at least 12 characters**, and the page advises four or five random words. The
+  specification gives no number. The file may end up in a cloud and be attacked without limit of
+  tries, and 8 characters that a person chose do not last there.
+- **A wrong passphrase and a damaged file give the same message**, because the cipher cannot tell
+  them apart. A file that is not ours, or from a newer app, is refused before asking for anything.
+- **A restore only adds.** A reading that is already on the phone stays as it is, even when the file
+  has other notes for it. It happens whole or not at all.
+- **The counts of the days, the settings and the language stay out of the file.** A count matters for
+  two days on one phone.
+- **The date in Settings is that of the last file that the phone said was written.** Whether a cloud
+  has sent it is something the app cannot know, having no network.
+- **The notice after the fifth reading** stands once on the page of the reading just saved, with a way
+  to the backup, and never comes back. It does not show for who already has a backup.
+- **"Delete everything"** deletes the journal, the counts, the settings, the lock and the shared
+  pictures, and shows the first page again. It also deletes a journal that the app cannot open, which
+  nothing else in the app does. Backups elsewhere are out of its reach, and it says so.
+- **The page where the user chooses a file closes the app lock**, like any other way out of the app.

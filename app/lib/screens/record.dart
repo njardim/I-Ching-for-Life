@@ -13,6 +13,7 @@ import '../widgets/ask_once.dart';
 import '../widgets/controls.dart';
 import '../widgets/sheet.dart';
 import '../widgets/tags.dart';
+import 'backup.dart';
 import 'reading.dart';
 import 'save.dart';
 import 'share.dart';
@@ -50,6 +51,28 @@ class _RecordScreenState extends State<RecordScreen> {
   ReadingRecord? _record;
 
   bool _failed = false;
+
+  /// Whether to say what losing the phone means: once, when the user has just
+  /// saved the fifth reading and has no backup.
+  late final bool _explains;
+
+  static const int _worthABackup = 5;
+
+  @override
+  void initState() {
+    super.initState();
+    final settings = AppScope.of(context, listen: false).settings;
+    _explains =
+        widget.justSaved &&
+        !settings.backupExplained &&
+        settings.lastBackup == null &&
+        _journal.records.$1.length >= _worthABackup;
+    if (_explains) {
+      WidgetsBinding.instance.addPostFrameCallback(
+        (_) => settings.backupExplained = true,
+      );
+    }
+  }
 
   Future<void> _showThen(ReadingRecord record) async {
     final scope = AppScope.of(context, listen: false);
@@ -119,6 +142,7 @@ class _RecordScreenState extends State<RecordScreen> {
             style: ink.text(17, color: ink.green, strong: true),
           ),
         ),
+      if (_explains) const _AboutBackup(),
       WhenItWas(consultation),
       if (remarks.tags.isNotEmpty)
         Text(
@@ -185,6 +209,34 @@ class _RecordScreenState extends State<RecordScreen> {
       ),
       if (_failed) const ProblemText(JournalProblem.closed),
     ];
+  }
+}
+
+/// Says once what losing the phone without a backup means.
+class _AboutBackup extends StatelessWidget {
+  const _AboutBackup();
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final phrases = Texts.of(context).phrases;
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 10),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Text(phrases(Phrase.backupNotice), style: ink.text(18, height: 1.4)),
+          TextAction(
+            phrases(Phrase.backup),
+            onPressed: () => Navigator.push(
+              context,
+              SheetRoute<void>((_) => const BackupScreen()),
+            ),
+          ),
+          const Rule(seed: 24),
+        ],
+      ),
+    );
   }
 }
 

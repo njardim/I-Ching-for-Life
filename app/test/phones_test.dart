@@ -68,13 +68,15 @@ void main() {
   });
 
   test('both bridges know every call and every sound', () {
-    final kotlin = [
-      for (final file in Directory(
-        'android/app/src/main/kotlin/com/cristallumnis/iching',
-      ).listSync())
-        read(file.path),
+    String all(String folder, String kind) => [
+      for (final file in Directory(folder).listSync())
+        if (file.path.endsWith(kind)) read(file.path),
     ].join();
-    final swift = read('ios/Runner/Phone.swift');
+    final kotlin = all(
+      'android/app/src/main/kotlin/com/cristallumnis/iching',
+      '.kt',
+    );
+    final swift = all('ios/Runner', '.swift');
     for (final word in [
       'com.cristallumnis.iching/device',
       'com.cristallumnis.iching/shakes',
@@ -87,6 +89,24 @@ void main() {
       '"uncover"',
       '"lock"',
       for (final owner in Owner.values) '"${owner.name}"',
+      '"randomBytes"',
+      '"seal"',
+      '"unseal"',
+      for (final part in const [
+        'passphrase',
+        'salt',
+        'iterations',
+        'nonce',
+        'header',
+        'content',
+      ])
+        '"$part"',
+      '"keepFile"',
+      '"name"',
+      '"file"',
+      '"pickFile"',
+      '"large"',
+      '"forgetEverything"',
       '"play"',
       '"key"',
       '"value"',

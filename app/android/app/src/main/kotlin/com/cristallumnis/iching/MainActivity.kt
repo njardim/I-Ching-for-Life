@@ -2,6 +2,7 @@ package com.cristallumnis.iching
 
 import android.content.ActivityNotFoundException
 import android.content.Context
+import android.content.Intent
 import android.hardware.Sensor
 import android.hardware.SensorEvent
 import android.hardware.SensorEventListener
@@ -22,13 +23,14 @@ import kotlin.math.sqrt
 
 /**
  * The only door to the native code of the app: settings, the folder of the journal, sharing, the
- * lock, two sounds and the shake. The other side is `lib/device.dart`.
+ * lock, backups, two sounds and the shake. The other side is `lib/device.dart`.
  */
 class MainActivity : FlutterActivity() {
     private var sounds: Sounds? = null
     private var shakes: Shakes? = null
     private var sharing: Sharing? = null
     private val lock = Lock(this)
+    private val files = Files(this)
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
@@ -49,6 +51,17 @@ class MainActivity : FlutterActivity() {
                 "shareText" -> share(result) { sharing.text(call.arguments as String) }
                 "shareImage" -> share(result) { sharing.image(call.arguments as ByteArray) }
                 "askForOwner" -> lock.ask(call.arguments as String, result)
+                "randomBytes" -> result.success(BackupCipher.random(call.arguments as Int))
+                "seal" -> cipher(call, result) { seal(it) }
+                "unseal" -> cipher(call, result) { open(it) }
+                "keepFile" -> files.keep(call.argument("name")!!, call.argument("file")!!, result)
+                "pickFile" -> files.pick(call.arguments as Int, result)
+                "forgetEverything" -> {
+                    settings().edit().clear().apply()
+                    lock.hidePages(false)
+                    sharing.forget()
+                    result.success(null)
+                }
                 // Only iOS covers the app.
                 "uncover" -> result.success(null)
                 "play" -> {
@@ -80,6 +93,13 @@ class MainActivity : FlutterActivity() {
         super.onPause()
     }
 
+    @Deprecated("Deprecated in Java")
+    override fun onActivityResult(requestCode: Int, resultCode: Int, data: Intent?) {
+        @Suppress("DEPRECATION")
+        super.onActivityResult(requestCode, resultCode, data)
+        files.answered(requestCode, resultCode, data?.data)
+    }
+
     /** Only the kind of failure is said: a message could hold the name of a file. */
     private fun share(result: MethodChannel.Result, open: () -> Unit) =
         try {
@@ -90,6 +110,24 @@ class MainActivity : FlutterActivity() {
         } catch (_: ActivityNotFoundException) {
             result.error("share", null, null)
         }
+
+    /** Away from the pages: the key alone takes a second or more. */
+    private fun cipher(call: MethodCall, result: MethodChannel.Result, work: BackupCipher.(ByteArray) -> ByteArray?) {
+        val cipher = BackupCipher(
+            passphrase = call.argument("passphrase")!!,
+            salt = call.argument("salt")!!,
+            iterations = call.argument("iterations")!!,
+            nonce = call.argument("nonce")!!,
+            header = call.argument("header")!!,
+        )
+        val content = call.argument<ByteArray>("content")!!
+        Thread {
+            val answer = runCatching { cipher.work(content) }
+            runOnUiThread {
+                answer.fold({ result.success(it) }, { result.error("cipher", null, null) })
+            }
+        }.start()
+    }
 
     private fun settings() = getSharedPreferences("settings", Context.MODE_PRIVATE)
 
