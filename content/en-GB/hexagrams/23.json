@@ -3,8 +3,8 @@
   "language": "en-GB",
   "status": "draft",
   "name": "Stripping Away",
-  "judgement": "Stripping away. It is not favourable to have somewhere to go.",
-  "image": "The mountain rests upon the earth: stripping away. So those above give generously to those below, and keep the house secure.",
+  "judgement": "Stripping away. It is not favourable to go towards a goal.",
+  "image": "The mountain leans on the earth: stripping away. So those above enrich those below, and make the dwelling secure.",
   "essence": {
     "text": "What held things up is coming apart, piece by piece, from below. Five broken lines have climbed and one whole line is left at the top. This is not the moment to launch anything. It is the moment to be still, to strengthen the base, to care for those who are down there, and to keep safe the one fruit that remains.",
     "basis": [
@@ -47,7 +47,7 @@
   ],
   "lines": [
     {
-      "rendering": "The bed is stripped at the legs. What is firm and true is destroyed: misfortune.",
+      "rendering": "The stripping away reaches the legs of the bed. What is firm and true is wiped out: misfortune.",
       "essence": {
         "text": "It begins where nobody looks. The bed is still in its place and the sleeper is asleep, but the legs are giving way. The small image says that the ruin starts from below: small disloyalties, repairs put off, a remark behind someone’s back. Little can be done by force. Which leg of the bed have you heard creak?",
         "basis": [
@@ -59,7 +59,7 @@
       }
     },
     {
-      "rendering": "The bed is stripped at the frame. What is firm and true is destroyed: misfortune.",
+      "rendering": "The stripping away reaches the frame of the bed. What is firm and true is wiped out: misfortune.",
       "essence": {
         "text": "The damage has reached the frame and it is harder to look away. What is worst here is being alone: the small image says that there is nobody on one’s side. Insisting on being right, with no one near, only breaks one sooner. It is time to step aside and look for company. Whom could you talk to about this before the end of the day?",
         "basis": [
@@ -71,7 +71,7 @@
       }
     },
     {
-      "rendering": "Stripping oneself of it. No fault.",
+      "rendering": "Stripping away. No fault.",
       "essence": {
         "text": "In the middle of a company that is tearing things down, someone is tied by a different bond to what is still standing above. They step out of the game. It costs them the goodwill of those around them, says the small image, and there is no fault in that. Which circle would you have to leave in order to be true to someone who matters?",
         "basis": [
@@ -83,7 +83,7 @@
       }
     },
     {
-      "rendering": "The bed is stripped to the skin. Misfortune.",
+      "rendering": "The stripping away passes from the bed to the skin. Misfortune.",
       "essence": {
         "text": "It is no longer the bed, it is the body. The line adds neither advice nor consolation, and it is more honest so: there are days when what was feared is here. What can be done is to stop pretending, seek shelter and let oneself be helped. If this is where you are, who should know about it today?",
         "basis": [
@@ -95,7 +95,7 @@
       }
     },
     {
-      "rendering": "A string of fish: with the favour shown to the people of the palace. Nothing that is not favourable.",
+      "rendering": "A string of fish: favour, as it is shown to the ladies of the palace. There is nothing unfavourable.",
       "essence": {
         "text": "What was pushing upwards against the last whole line changes its direction. The broken lines line up behind this one like fish on a string and turn to what is above as friends. Nobody had to be beaten. The small image says that in the end there is no reproach. Who, among those working against you, could be won over by being given a place?",
         "basis": [

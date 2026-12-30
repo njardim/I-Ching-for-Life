@@ -3,8 +3,8 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Estrago",
-  "judgement": "Estrago. O caminho está todo aberto. É favorável atravessar o grande rio. Três dias antes do primeiro dia, três dias depois do primeiro dia.",
-  "image": "Ao pé da montanha há vento: estrago. Assim, a pessoa nobre sacode o povo e alimenta a virtude.",
+  "judgement": "Estrago. O caminho está todo aberto. É favorável atravessar o grande rio. Três dias antes do primeiro dia da semana de dez dias, três dias depois.",
+  "image": "Ao pé da montanha há vento: estrago. Assim, a pessoa nobre desperta o povo e alimenta a virtude.",
   "essence": {
     "text": "Alguma coisa se estragou por desleixo. O carácter antigo mostra vermes numa tigela. E, contudo, o caminho está todo aberto, porque o que as pessoas deixaram estragar também as pessoas podem reparar. É trabalho: perceber como se chegou aqui, começar, e cuidar depois do que se começou. O grande rio tem de ser atravessado.",
     "basis": [
@@ -60,7 +60,7 @@
       }
     },
     {
-      "rendering": "Reparar o estrago deixado pela mãe. Não é possível manter firmeza e retidão.",
+      "rendering": "Reparar o estrago deixado pela mãe. Aqui não se deve insistir na firmeza e retidão.",
       "essence": {
         "text": "Aqui o estrago veio da fraqueza ou do afeto, e o remédio tem de ser brando. Quem entra com princípios rígidos parte o que queria proteger. Os comentadores falam de se dobrar e de ficar no meio. Pode-se ser claro quanto ao assunto e cuidadoso com a pessoa. Como diria isto a alguém de quem gosta?",
         "basis": [
@@ -75,7 +75,7 @@
     {
       "rendering": "Reparar o estrago deixado pelo pai. Há algum arrependimento; sem grande culpa.",
       "essence": {
-        "text": "A reparação está a ser feita com mais energia do que tato. Vai dizer-se alguma coisa que não era precisa, alguém vai sentir-se. A linha conta com isso e aprova na mesma: antes ir um pouco longe de mais do que deixar como estava. Depois pede-se desculpa pelo modo e mantém-se o essencial. Onde teve razão, e foi áspero?",
+        "text": "A reparação está a ser feita com mais energia do que tato. Vai dizer-se alguma coisa que não era precisa, alguém vai sentir-se. A linha conta com isso e aprova na mesma: antes ir um pouco longe de mais do que deixar como estava. Depois pede-se desculpa pelo modo e mantém-se o essencial. Onde teve razão, e lhe faltou o modo?",
         "basis": [
           "zh:18.3",
           "zh:18.3.small",
@@ -99,7 +99,7 @@
     {
       "rendering": "Reparar o estrago deixado pelo pai. Merece louvor.",
       "essence": {
-        "text": "Uma pessoa sozinha não o conseguiria, e sabe-o. Procura ajuda capaz, reparte a tarefa, e o que estava estragado começa a pôr-se de pé. O louvor é para a maneira como foi feito: pela virtude, diz a imagem pequena, e não pela força. A quem poderia pedir ajuda sem se sentir mais pequeno por isso?",
+        "text": "Uma pessoa sozinha não o conseguiria, e sabe-o. Procura ajuda capaz, reparte a tarefa, e o que estava estragado começa a pôr-se de pé. O louvor é para a maneira como foi feito: pela virtude, diz a imagem pequena, e não pela força. A quem poderia pedir ajuda sem sentir que perde valor por isso?",
         "basis": [
           "zh:18.5",
           "zh:18.5.small",

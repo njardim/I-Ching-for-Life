@@ -34,7 +34,7 @@
       ]
     },
     {
-      "text": "Cada linha tem a sua prisão: um cepo nu, uma mesa cheia, uma rocha, um carro de metal, um avental de cerimónia, trepadeiras. Umas são duras e outras quase confortáveis. A última é a mais fraca de todas, e o que nela prende é sobretudo uma frase que se repete por dentro.",
+      "text": "Cada linha tem a sua prisão: um cepo nu, uma mesa cheia, uma rocha, uma carruagem de metal, um avental de cerimónia, trepadeiras. Umas são duras e outras quase confortáveis. A última é a mais fraca de todas, e o que nela prende é sobretudo uma frase que se repete por dentro.",
       "basis": [
         "zh:47.1",
         "zh:47.2",
@@ -64,7 +64,7 @@
       }
     },
     {
-      "rendering": "Em aperto entre vinho e comida. O avental escarlate vem a chegar. É favorável fazer oferendas. Avançar: infortúnio. Sem culpa.",
+      "rendering": "Em aperto entre vinho e comida. O avental de cerimónia, escarlate, vem a chegar. É favorável fazer oferendas. Avançar: infortúnio. Sem culpa.",
       "essence": {
         "text": "Por fora não falta nada: há mesa, há vinho. O aperto é por dentro, em dias todos iguais que parecem não dar para lado nenhum. E a ajuda já vem: o avental escarlate era o traje de cerimónia de quem chega de cima. Não é altura de correr ao seu encontro, mas de se preparar em silêncio. O que lhe falta no meio de tanto?",
         "basis": [
@@ -89,9 +89,9 @@
       }
     },
     {
-      "rendering": "Vir devagar, devagar, em aperto por causa de um carro de metal. Embaraço, mas acaba bem.",
+      "rendering": "Vir devagar, devagar, em aperto por causa de uma carruagem de metal. Embaraço, mas acaba bem.",
       "essence": {
-        "text": "Alguém quer ajudar quem está em baixo, e demora a chegar. O carro rico mete-se no caminho: as companhias, o conforto, aquilo a que não se pode dizer que não. Não fica bem, e a linha não o esconde. Mas a vontade era boa, e a imagem pequena diz que por fim os dois se juntam. Que belo carro lhe está a causar o atraso?",
+        "text": "Alguém quer ajudar quem está em baixo, e demora a chegar. A carruagem rica mete-se no caminho: as companhias, o conforto, aquilo a que não se pode dizer que não. Não fica bem, e a linha não o esconde. Mas a vontade era boa, e a imagem pequena diz que por fim os dois se juntam. Que bela carruagem lhe está a causar o atraso?",
         "basis": [
           "zh:47.4",
           "zh:47.4.small",
@@ -101,7 +101,7 @@
       }
     },
     {
-      "rendering": "Nariz e pés cortados. Em aperto por causa do avental vermelho. Depois, a pouco e pouco, há alegria. É favorável fazer oferendas.",
+      "rendering": "Nariz e pés cortados. Em aperto por causa do avental de cerimónia, vermelho. Depois, a pouco e pouco, há alegria. É favorável fazer oferendas.",
       "essence": {
         "text": "O nariz e os pés: ferido em cima e em baixo, diz Wilhelm, sem ajuda justamente de quem tinha o dever de a dar. O Zhengyi lê a linha de outra maneira: foi a própria dureza que afastou os outros. Em ambos, a saída é lenta e passa pelo silêncio e pela paciência. Onde poderia deixar de forçar, e esperar que as coisas se soltem?",
         "basis": [

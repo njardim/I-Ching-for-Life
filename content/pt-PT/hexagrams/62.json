@@ -75,7 +75,7 @@
       }
     },
     {
-      "rendering": "Se não se tiver mais cuidado do que é costume, alguém, talvez, vem por trás e fere. Infortúnio.",
+      "rendering": "Se não se tiver mais cuidado do que é costume, talvez alguém venha por trás e nos abata. Infortúnio.",
       "essence": {
         "text": "Ter razão e ter força não protegem as costas. A linha fala a quem acha mesquinho tomar precauções, e Wilhelm é claro: é um perigo que se pode evitar. Não lhe pede que viva em suspeita, só que verifique a fechadura, guarde uma cópia, diga a alguém para onde vai. Que pequena precaução tem andado a adiar?",
         "basis": [
@@ -88,9 +88,9 @@
       }
     },
     {
-      "rendering": "Sem culpa. Sem ir além, encontra-se. Ir adiante é perigo: é preciso estar alerta. Não agir; sempre firmeza e retidão.",
+      "rendering": "Sem culpa. Sem ir além, dá-se o encontro. Ir adiante é perigo: é preciso estar alerta. Não se deve insistir para sempre na firmeza e retidão.",
       "essence": {
-        "text": "Aqui o difícil é ter força e não a usar. O que procura vem ao seu encontro se ficar na sua medida; se for atrás disso à força, começa o perigo. Legge lê o fim de outra maneira: não é preciso ser firme para sempre. Nas duas leituras, isto é uma pausa, e não uma sentença. O que viria até si se deixasse de puxar?",
+        "text": "Aqui o difícil é ter força e não a usar. O que procura vem ao seu encontro se ficar na sua medida; se for atrás disso à força, começa o perigo. O fim alivia a mão, para Legge; Wilhelm ouve só o conselho de não agir. Nas duas leituras, isto é uma pausa, e não uma sentença. O que viria até si se deixasse de puxar?",
         "basis": [
           "zh:62.4",
           "zh:62.4.small",
@@ -101,7 +101,7 @@
       }
     },
     {
-      "rendering": "Nuvens densas, sem chuva, dos nossos arredores a oeste. O duque atira, e apanha quem está na gruta.",
+      "rendering": "Nuvens densas, sem chuva, dos nossos arredores a oeste. O duque dispara uma flecha, e apanha o que está na gruta.",
       "essence": {
         "text": "Está tudo pronto e nada cai. Tem as ideias e tem o lugar, e contudo não consegue fazer isto sem ninguém. Wilhelm sugere procurar ajuda onde não é costume: na gruta, em quem se retirou, não tem nome famoso e sabe trabalhar. É preciso lá ir em pessoa, e com modéstia. Quem conhece a quem ninguém se lembrou de pedir?",
         "basis": [

@@ -3,8 +3,8 @@
   "language": "en-GB",
   "status": "draft",
   "name": "Gentle Entering",
-  "judgement": "Gentle entering. In small things, the way is open. It is favourable to have somewhere to go. It is favourable to see the great person.",
-  "image": "Wind following upon wind: gentle entering. So the noble one makes the mandate known again and again, and carries out the work.",
+  "judgement": "Gentle entering. In small things, the way is open. It is favourable to go towards a goal. It is favourable to see the great person.",
+  "image": "Wind after wind: gentle entering. So the noble one repeats the mandate and carries the work through.",
   "essence": {
     "text": "Do as the wind does: it does not push the door, it finds the crack. What you want to change will change little by little, by being told, shown and told again, always in the same direction. The effect is hardly noticed at first, and it lasts longer than a blow. But you need to know where you are going, and to listen to someone who sees further.",
     "basis": [
@@ -63,7 +63,7 @@
       }
     },
     {
-      "rendering": "Entering beneath the bed. Making use of diviners and shamans in great number: good fortune, no fault.",
+      "rendering": "Entering beneath the bed. A whole throng of diviners and shamans is called on: good fortune, no fault.",
       "essence": {
         "text": "Something is working in the dark: a rumour, an old resentment, an influence that nobody names. The line goes to look for it in the place where children think that monsters live. The diviners say what it is, and the shamans send it away. Once brought into the light, says Wilhelm, such things lose their power. What have you never dared to look for under the bed?",
         "basis": [
@@ -88,7 +88,7 @@
       }
     },
     {
-      "rendering": "Regret vanishes. The hunt brings in three kinds of game.",
+      "rendering": "Regret vanishes. The hunt brings in game of all three grades.",
       "essence": {
         "text": "One part for the offering, one for the guests, one for the kitchen: a hunt that gave enough for all three was a good one. Gentleness has learned to act, and there is merit in it. What you bring back can be shared in the same way, between what is greater than you, the others, and your own table. How would you divide what this has brought you?",
         "basis": [
@@ -101,7 +101,7 @@
       }
     },
     {
-      "rendering": "Firm and true: good fortune. Regret vanishes. Nothing that is not favourable. It does not begin well, but it ends well. Three days before the seventh day, three days after the seventh day. Good fortune.",
+      "rendering": "Firm and true: good fortune. Regret vanishes. There is nothing unfavourable. It does not begin well, but it ends well. Three days before the seventh day of the ten-day week, three days after it. Good fortune.",
       "essence": {
         "text": "What began badly can still be put right, without tearing everything down. In the old week of ten days, the seventh is the one of change. Three days before it, to think and to give notice; three days after it, to see how the correction is doing. The haste goes, and the regret with it. What would you like to correct, and whom should you tell first?",
         "basis": [
@@ -114,7 +114,7 @@
       }
     },
     {
-      "rendering": "Entering beneath the bed, and losing belongings and axe. Firm and true: misfortune.",
+      "rendering": "Entering beneath the bed, and losing means and axe. Firm and true: misfortune.",
       "essence": {
         "text": "One has gone down into every dark corner, understood everything, followed every thread, and now there is no strength left to decide. The axe was that, says the Zhengyi: the power to cut. To insist on digging further would only harm. It may be time to come out from under the bed, eat something, and sleep. What are you still investigating that no longer needs an answer?",
         "basis": [

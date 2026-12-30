@@ -4,7 +4,7 @@
   "status": "draft",
   "name": "Adorno",
   "judgement": "Adorno. O caminho está aberto. Nas pequenas coisas, é favorável ter para onde ir.",
-  "image": "Ao pé da montanha há fogo: adorno. Assim, a pessoa nobre esclarece os assuntos correntes, e não ousa decidir processos.",
+  "image": "Ao pé da montanha há fogo: adorno. Assim, a pessoa nobre esclarece os muitos assuntos do governo, e não ousa decidir processos.",
   "essence": {
     "text": "Um fogo ao pé da montanha ilumina as encostas e torna-as belas, e não chega muito longe. A forma tem o seu valor: aproxima as pessoas, torna as coisas agradáveis, dá rosto ao que é bom. Ajuda nos assuntos pequenos. Para os grandes é preciso outra coisa, que nenhum enfeite substitui.",
     "basis": [
@@ -49,9 +49,9 @@
   ],
   "lines": [
     {
-      "rendering": "Adorna os dedos dos pés: deixa o carro e vai a pé.",
+      "rendering": "Adorna os dedos dos pés: deixa a carruagem e vai a pé.",
       "essence": {
-        "text": "Alguém podia ir de carro e prefere andar, porque o carro não teria sido obtido com justiça. É mais lento, e chega-se com pó. A imagem pequena diz que não era justo subir. Há nisto uma beleza, daquelas que ninguém vê da estrada. Que conforto recusaria para se sentir em paz consigo?",
+        "text": "Alguém podia ir de carruagem e prefere andar, porque a carruagem não teria sido obtida com justiça. É mais lento, e chega-se com pó. A imagem pequena diz que não era justo subir. Há nisto uma beleza, daquelas que ninguém vê da estrada. Que conforto recusaria para se sentir em paz consigo?",
         "basis": [
           "zh:22.1",
           "zh:22.1.small",

@@ -3,8 +3,8 @@
   "language": "en-GB",
   "status": "draft",
   "name": "Constancy",
-  "judgement": "Constancy. The way is open. No fault. It is favourable to stay firm and true. It is favourable to have somewhere to go.",
-  "image": "Thunder and wind: constancy. So the noble one takes a stand and does not change direction.",
+  "judgement": "Constancy. The way is open. No fault. It is favourable to stay firm and true. It is favourable to go towards a goal.",
+  "image": "Thunder and wind: constancy. So the noble one takes a stand and keeps to the same course.",
   "essence": {
     "text": "What lasts is not what stands still. Thunder and wind never stop moving, and their company is as old as the world. A living constancy begins again every day, in the same direction. Plans can change, and pace, and even opinions, without the direction being lost. Look for what you want to go on doing when the novelty has worn off.",
     "basis": [
@@ -88,7 +88,7 @@
       }
     },
     {
-      "rendering": "No game in the field.",
+      "rendering": "The field holds no game.",
       "essence": {
         "text": "The patience is great, and the field is empty. After so long in a place that is not one’s own, asks the small image, how could there be game? Some efforts fail for want of persistence, and others for want of the right place. This is the second kind. What have you been waiting for where it is not, and where else might it be?",
         "basis": [

@@ -3,8 +3,8 @@
   "language": "en-GB",
   "status": "draft",
   "name": "Dispute",
-  "judgement": "Dispute. There is sincerity, and it is blocked. Watchful, stopping halfway: good fortune. To the very end: misfortune. It is favourable to see the great person; it is not favourable to cross the great river.",
-  "image": "Heaven and water move in opposite ways: dispute. So the noble one, in whatever they undertake, thinks out the beginning.",
+  "judgement": "Dispute. There is sincerity, and it is blocked. Watchful, and stopping in the middle: good fortune. To the very end: misfortune. It is favourable to see the great person; it is not favourable to cross the great river.",
+  "image": "Heaven and water run contrary ways: dispute. So the noble one, before any undertaking, plans its beginning.",
   "essence": {
     "text": "You may be right and still find the way blocked. The book does not say who has reason on their side; it says how to conduct a quarrel. Stay alert, be ready to stop halfway, look for someone fair who can listen to both sides. To carry it through to the bitter end costs more than winning is worth.",
     "basis": [
@@ -46,7 +46,7 @@
   ],
   "lines": [
     {
-      "rendering": "Not drawing the matter out. There is a little talk. Good fortune in the end.",
+      "rendering": "Not drawing the matter out. There are a few hard words. Good fortune in the end.",
       "essence": {
         "text": "The quarrel has barely begun, and that is the best moment to let it drop. There may be a few sharp words; they pass, and what matters has been made clear. The line does not ask you to keep quiet about everything, only not to feed what can still go out by itself. What could be settled today in one honest sentence?",
         "basis": [
@@ -58,7 +58,7 @@
       }
     },
     {
-      "rendering": "The dispute cannot be won. Going home and out of sight; for the people of the town, three hundred households, no calamity.",
+      "rendering": "The dispute cannot be won. Going home and into hiding; for the people of the town, three hundred households, no calamity.",
       "essence": {
         "text": "The other side is stronger, and to insist out of pride would be to go and fetch the trouble with one’s own hands. Withdrawing in time is no disgrace. The line looks at those around: three hundred households are spared a fight that was not theirs. Who would pay with you if this went on?",
         "basis": [
@@ -106,7 +106,7 @@
       }
     },
     {
-      "rendering": "Perhaps a leather belt is bestowed. Before the morning is over it is stripped away three times.",
+      "rendering": "Perhaps one receives the great leather belt. Within a single morning it is taken away again three times.",
       "essence": {
         "text": "The one who fought to the end has won, and wears the prize. But what is gained by quarrelling is disputed all over again, and the old commentary adds drily that it earns no respect either. The line shows the price of that victory before it is paid. If you won this tomorrow, what would you have on the day after?",
         "basis": [

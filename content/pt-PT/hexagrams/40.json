@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "Trovão e chuva, diz o comentário antigo, e cada árvore de fruto e cada erva abre a sua casca. É o momento logo a seguir à dificuldade, e Legge vê no nome o desatar de um nó. O julgamento tem dois conselhos, e ambos são curtos. Se não há mais nada a fazer, volte. Se há alguma coisa, não a deixe para depois.",
+      "text": "Trovão e chuva, diz o comentário antigo, e cada árvore de fruto e cada erva abre a sua casca. É o momento logo a seguir à dificuldade, e Legge vê no nome o desatar de um nó. O juízo tem dois conselhos, e ambos são curtos. Se não há mais nada a fazer, volte. Se há alguma coisa, não a deixe para depois.",
       "basis": [
         "zh:40.judgement",
         "zh:40.tuan",
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "text": "As linhas acabam o trabalho. Há raposas a apanhar, um fardo a pousar antes de subir para o carro, um apego tão chegado como um dedo do pé, um falcão na muralha que não sai com boas palavras. A quinta guarda o que mais importa: a primeira pessoa a libertar é a própria. Os outros reparam, e o que é pequeno retira-se.",
+      "text": "As linhas acabam o trabalho. Há raposas a apanhar, um fardo a pousar antes de subir para a carruagem, um apego tão chegado como um dedo do pé, um falcão na muralha que não sai com boas palavras. A quinta guarda o que mais importa: a primeira pessoa a libertar é a própria. Os outros reparam, e o que é pequeno retira-se.",
       "basis": [
         "zh:40.1",
         "zh:40.2",
@@ -77,9 +77,9 @@
       }
     },
     {
-      "rendering": "Levar um fardo às costas e andar de carro: isto atrai os salteadores. Firmeza e retidão: embaraço.",
+      "rendering": "Levar um fardo às costas e andar de carruagem: isto atrai os salteadores. Firmeza e retidão: embaraço.",
       "essence": {
-        "text": "O perigo passou e viaja-se com conforto, mas ainda com a velha trouxa às costas, à vista de todos. Isso tenta quem quer roubar, e ninguém mais é responsável, diz a imagem pequena. O lugar novo não está errado. É só preciso aprender a viver nele. O que leva ainda às costas, e já podia ir no carro?",
+        "text": "O perigo passou e viaja-se com conforto, mas ainda com a velha trouxa às costas, à vista de todos. Isso tenta quem quer roubar, e ninguém mais é responsável, diz a imagem pequena. O lugar novo não está errado. É só preciso aprender a viver nele. O que leva ainda às costas, e já podia ir na carruagem?",
         "basis": [
           "zh:40.3",
           "zh:40.3.small",

@@ -12,7 +12,7 @@ explained in `docs/divergences.md`.
 | 君子 | the noble one | a pessoa nobre |
 | 大人 | the great person | quem é grande |
 | 小人 | the small person, small people | quem é pequeno |
-| 先王 | the kings of old | os antigos reis |
+| 先王 | the early kings | os antigos reis |
 | 后 | the sovereign | o soberano |
 | 大君 | the great sovereign | o grande soberano |
 | 侯 | feudal lords | senhores feudais |
@@ -25,21 +25,25 @@ explained in `docs/divergences.md`.
 | 德 | virtue | virtude |
 | 師 | the army | o exército |
 | 金 | metal | metal |
+| 車, 輿 | carriage; cart, when it carries loads | carro; carruagem, where a car of today could be read |
 
 ## Movement and outcome
 
 | Chinese | English | Portuguese |
 |---|---|---|
-| 有攸往 | to have somewhere to go | ter para onde ir |
+| 有攸往 | somewhere to go; in the omen 利有攸往, to go towards a goal | ter para onde ir |
 | 往 | going on | ir adiante |
 | 征 | setting out | avançar |
 | 尚 | esteem, to honour | apreço, honrar |
 | 慶, 喜, 福 | cause for rejoicing, joy, blessing | motivo de alegria, alegria, bênção |
 | 譽 | praise | louvor |
 | 災, 眚 | disaster, calamity | desastre, calamidade |
-| 恤 | to grieve | afligir-se |
+| 恤 | to worry | afligir-se |
 | 惕 | watchful; dread, when it departs | alerta; temor, quando sai |
-| 小有言 | there is a little talk | há algum falatório |
+| 小有言 | there are a few hard words | há algum falatório |
+| 中行 | the middle course | caminhar pelo meio |
+| 敦 | with generosity | com generosidade |
+| 永 | always, lasting | sempre, duradouro |
 | 何咎 | what fault … ? | que culpa … ? |
 
 ## The 64 names
@@ -81,7 +85,7 @@ explained in `docs/divergences.md`.
 | 33 | 遯 | Withdrawal | Retirada |
 | 34 | 大壯 | Great Strength | Grande Força |
 | 35 | 晉 | Advance | Avanço |
-| 36 | 明夷 | The Light Wounded | Luz Ferida |
+| 36 | 明夷 | Wounded Light | Luz Ferida |
 | 37 | 家人 | The Household | Gente da Casa |
 | 38 | 睽 | Divergence | Divergência |
 | 39 | 蹇 | Hard Going | Caminho Difícil |

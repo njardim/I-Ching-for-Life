@@ -3,8 +3,8 @@
   "language": "en-GB",
   "status": "draft",
   "name": "Held by the Great",
-  "judgement": "Held by the great. It is favourable to stay firm and true. Not eating at home: good fortune. It is favourable to cross the great river.",
-  "image": "Heaven within the mountain: held by the great. So the noble one learns many words and deeds of the past, and with them builds up virtue.",
+  "judgement": "Held by the great. It is favourable to stay firm and true. Taking one’s meals away from home: good fortune. It is favourable to cross the great river.",
+  "image": "In the mountain there is heaven: held by the great. So the noble one learns much of what was said and done before, and with it builds up virtue.",
   "essence": {
     "text": "A great force is held back by something greater still, and in being held it grows. It is not a prison: it is a granary, a stable, a school. What is stored here will be needed for a crossing. In the meantime, learn from those who came before, renew yourself a little each day, and serve beyond your own front door.",
     "basis": [
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "text": "Not eating at home means putting one’s ability at the service of others, and accepting from them what one needs to live. The image looks for treasure in what was said and done before us. Wilhelm warns that this is not learning for its own sake: the old has to be put to use, until it is present again.",
+      "text": "Taking one’s meals away from home means putting one’s ability at the service of others, and accepting from them what one needs to live. The image looks for treasure in what was said and done before us. Wilhelm warns that this is not learning for its own sake: the old has to be put to use, until it is present again.",
       "basis": [
         "zh:26.judgement",
         "zh:26.tuan",
@@ -74,7 +74,7 @@
       }
     },
     {
-      "rendering": "Good horses at a gallop. It is favourable, in hardship, to stay firm and true. Every day, practice with carriage and defence. It is favourable to have somewhere to go.",
+      "rendering": "Good horses at a gallop. It is favourable, in hardship, to stay firm and true. Every day, practice in driving and in defence. It is favourable to go towards a goal.",
       "essence": {
         "text": "At last the road clears, and somebody up ahead wants the same as you do. The horses run. It is just now that practice is needed: to drive well and to know how to protect oneself, a little every day, so that speed does not become carelessness. What would you train each morning, if you knew that the road will open soon?",
         "basis": [
@@ -99,9 +99,9 @@
       }
     },
     {
-      "rendering": "The tusks of a gelded boar. Good fortune.",
+      "rendering": "The teeth of a gelded pig. Good fortune.",
       "essence": {
-        "text": "One does not fight with the tusks: one goes to what makes the animal charge. When the cause is dealt with, the tusks are still there and no longer frighten anybody. It is an indirect way, slower and more lasting. The small image speaks of a blessing. What feeds the anger, yours or another’s, that you keep fighting head on?",
+        "text": "One does not fight against the teeth: one goes to what makes the animal charge. When the cause is dealt with, the teeth are still there and no longer frighten anybody. It is an indirect way, slower and more lasting. The small image speaks of a blessing. What feeds the anger, yours or another’s, that you keep fighting head on?",
         "basis": [
           "zh:26.5",
           "zh:26.5.small",

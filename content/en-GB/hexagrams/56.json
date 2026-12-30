@@ -4,7 +4,7 @@
   "status": "draft",
   "name": "The Traveller",
   "judgement": "The traveller. In small things, the way is open. For the traveller, firm and true: good fortune.",
-  "image": "On the mountain there is fire: the traveller. So the noble one is clear and careful in applying penalties, and does not let lawsuits drag on.",
+  "image": "On the mountain there is fire: the traveller. So the noble one uses punishment with clarity and care, and leaves no case pending.",
   "essence": {
     "text": "You are passing through, in a place, a job or a phase that is not your home. Do not expect great deeds from it: small ones are enough, and they go well. Be courteous, ask for little, choose with care where you sleep and with whom you walk. What you cannot do without is what you carry within, for on the road that is the only house.",
     "basis": [
@@ -52,7 +52,7 @@
   ],
   "lines": [
     {
-      "rendering": "The traveller is busy with trifles, and that is how disaster is brought on.",
+      "rendering": "The traveller is small and petty: that is how disaster is brought on.",
       "essence": {
         "text": "Far from home and unsure of oneself, it is easy to become small: to haggle over everything, to play the fool in order to be liked. Wilhelm says that this brings not friends but disdain. The lower the place that we are given, the more we need to keep our own dignity. What are you doing only to please, that makes you feel smaller afterwards?",
         "basis": [
@@ -64,7 +64,7 @@
       }
     },
     {
-      "rendering": "The traveller reaches the inn, with belongings at hand, and finds a young servant, firm and true.",
+      "rendering": "The traveller reaches a lodging, with means at hand, and finds a young servant, firm and true.",
       "essence": {
         "text": "A roof, enough to live on, and someone who can be trusted: for a traveller it is all that one could wish. It comes, says Wilhelm, to those who do not lose themselves on the way and are considerate to others. The small image picks out the most precious of the three, the loyal person. Who has been loyal to you on this journey, and do they know it?",
         "basis": [
@@ -77,7 +77,7 @@
       }
     },
     {
-      "rendering": "The inn burns down, and the traveller loses the young servant. Firm and true: danger.",
+      "rendering": "The traveller’s lodging is burnt, and the young servant is lost. Firm and true: danger.",
       "essence": {
         "text": "Someone behaved in another’s house as if it were their own: meddled in quarrels, was haughty with those who served. Now there is no roof and no company. The small image says that by treating people like strangers one loses their loyalty, and rightly so. An apology in time sometimes puts out a fire. Whom have you treated with distance, and still need by your side?",
         "basis": [
@@ -89,7 +89,7 @@
       }
     },
     {
-      "rendering": "The traveller rests in a shelter, with belongings and an axe. My heart is not glad.",
+      "rendering": "The traveller stops at a halting place, and gains means and an axe. My heart is ill at ease.",
       "essence": {
         "text": "You have found a place, the means to live, and even a tool to clear the ground. Still the heart is not at ease: one has to be always on guard, and this is not home. The line lets the traveller say so in the first person, without giving any advice. It is allowed to miss something. What would have to be here for you to put down the axe?",
         "basis": [
@@ -114,7 +114,7 @@
       }
     },
     {
-      "rendering": "The bird’s nest burns. The traveller laughs first, and afterwards wails and weeps. The ox is lost, with ease. Misfortune.",
+      "rendering": "A bird has its nest burnt. The traveller laughs first, and afterwards cries aloud. The ox is lost while all is easy. Misfortune.",
       "essence": {
         "text": "High up, comfortable, laughing, someone forgot that they were a guest. The ox stands for the gentleness that adapts, and it was lost without even being noticed. The small image adds that nobody came to warn them. The fire is in the old image, and the laughter can still be lowered today. Where have you begun to feel so much at home that you no longer say thank you?",
         "basis": [

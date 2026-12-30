@@ -3,7 +3,7 @@
   "language": "en-GB",
   "status": "draft",
   "name": "Breaking Ground",
-  "judgement": "Breaking ground. The way is wide open; it is favourable to stay firm and true. Not the time to act, even with somewhere to go. It is favourable to establish feudal lords.",
+  "judgement": "Breaking ground. The way is wide open; it is favourable to stay firm and true. Not the time to set out, even with somewhere to go. It is favourable to establish feudal lords.",
   "image": "Clouds and thunder: breaking ground. So the noble one sorts the threads and weaves them.",
   "essence": {
     "text": "A shoot pushes against hard earth: everything wants to begin and nothing runs smoothly yet. The difficulty belongs to the birth; it is no sign of a mistake. The way is wide open for those who hold their course without rushing off. Before setting out, put some order into what lies around you, and find people who can help.",
@@ -58,7 +58,7 @@
       }
     },
     {
-      "rendering": "Held back, turning about; on horseback, circling on the spot. Not a robber: a suitor. The young woman, firm and true, does not give her hand. Ten years, and then she gives it.",
+      "rendering": "Held back, turning about; on horseback, circling on the spot. Not a robber: a suitor. The young woman, firm and true, does not give her hand; after ten years she gives it.",
       "essence": {
         "text": "In the middle of the confusion someone arrives, and what looked like a threat is an offer. Even so, the young woman does not accept: the help comes from the wrong side and would bind her. She waits for things to return to their natural course. Which offer would solve today’s problem and create a longer one?",
         "basis": [
@@ -70,7 +70,7 @@
       }
     },
     {
-      "rendering": "After the deer with no forester, one only goes deeper into the forest. The noble one sees the signs: better to let go. Going on: embarrassment.",
+      "rendering": "Pursuing the deer without a forester, one only gets deeper into the forest. The noble one sees what is stirring: better to let go. Going on: embarrassment.",
       "essence": {
         "text": "Without someone who knows the woods, the deer only leads its pursuer further in among the trees. Giving up here is not weakness. It is noticing in time that desire has taken the place of knowledge, and the line would rather lose the prey than end in embarrassment. What are you chasing without anyone who knows the ground?",
         "basis": [
@@ -83,7 +83,7 @@
       }
     },
     {
-      "rendering": "On horseback, circling on the spot. Seeking marriage, going on: good fortune; nothing that is not favourable.",
+      "rendering": "On horseback, circling on the spot. Seeking marriage, going on: good fortune; there is nothing unfavourable.",
       "essence": {
         "text": "The horses still circle, but this time there is someone to turn to. The old commentary calls it clear-sighted to seek and then go. The first step costs a little pride, and the line says that it is worth the price. To whom could you say, quite simply, that you cannot manage this alone?",
         "basis": [

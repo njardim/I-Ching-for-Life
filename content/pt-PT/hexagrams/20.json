@@ -87,7 +87,7 @@
     {
       "rendering": "Contemplar a luz do reino. É favorável ser hóspede do rei.",
       "essence": {
-        "text": "Muito perto do centro, alguém vê o que faz brilhar um país, ou uma casa. A uma pessoa que compreende isto deve dar-se um lugar onde possa agir, e honrá-la como se honra um hóspede: nem criado nem dono. O hóspede é livre, e tem cuidado com o que é dos outros. Onde é bem-vindo, e o que poderia levar?",
+        "text": "Muito perto do centro, alguém vê o que faz brilhar um país, ou uma casa. A uma pessoa que compreende isto deve dar-se um lugar onde possa agir, e honrá-la como se honra um hóspede: nem criado nem dono. O hóspede é livre, e tem cuidado com o que é dos outros. Onde é que a sua presença é bem-vinda, e o que poderia levar?",
         "basis": [
           "zh:20.4",
           "zh:20.4.small",
@@ -109,7 +109,7 @@
       }
     },
     {
-      "rendering": "Contemplar a sua vida. Para a pessoa nobre, sem culpa.",
+      "rendering": "Contempla-se a vida de alguém. Para essa pessoa, se for nobre, sem culpa.",
       "essence": {
         "text": "Só muda uma palavra em relação à linha anterior: já não é a minha vida, é uma vida vista de fora. Quem saiu de cena continua a ser olhado, diz o comentário antigo. Wilhelm vê aqui um sábio que se largou a si próprio e contempla a vida como ela é. Em que repararia na sua história, se ela fosse de outra pessoa?",
         "basis": [

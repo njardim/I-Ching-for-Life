@@ -3,8 +3,8 @@
   "language": "en-GB",
   "status": "draft",
   "name": "Alliance",
-  "judgement": "Alliance. Good fortune. Go back to the source and consult: is there something great, lasting, firm and true? No fault. Those who have no rest are coming; for whoever comes late, misfortune.",
-  "image": "Water upon the earth: alliance. So the kings of old founded the myriad states and held the feudal lords close.",
+  "judgement": "Alliance. Good fortune. Go back to the source and consult the oracle: is there something great, lasting, firm and true? No fault. Those who have no rest are coming; for the one who lags behind, misfortune.",
+  "image": "Upon the earth there is water: alliance. So the early kings founded the myriad states and held the feudal lords close.",
   "essence": {
     "text": "People draw together as water does on the ground, filling every gap. To unite is good; but first ask yourself, seriously, whether there is something lasting at the centre, in you or in the one you wish to join. If there is, do not hang back. Closeness has its hour, and those who come too late find the circle already made.",
     "basis": [
@@ -48,9 +48,9 @@
   ],
   "lines": [
     {
-      "rendering": "There is sincerity in the alliance: no fault. There is sincerity, like an earthen bowl full to the brim: in the end something more comes. Good fortune.",
+      "rendering": "There is sincerity in the alliance: no fault. There is sincerity enough to fill a clay jar: in the end something more comes. Good fortune.",
       "essence": {
-        "text": "A plain clay bowl, full to the brim: that is how sincerity looks here. All content, no ornament. A tie that starts like this has nothing to hide, and it draws in more than was asked for, from places where nobody was looking. What could you offer in all simplicity, without dressing it up?",
+        "text": "A plain clay jar, full to the top: that is how sincerity looks here. All content, no ornament. A tie that starts like this has nothing to hide, and it draws in more than was asked for, from places where nobody was looking. What could you offer in all simplicity, without dressing it up?",
         "basis": [
           "zh:8.1",
           "zh:8.1.small",
@@ -72,7 +72,7 @@
       }
     },
     {
-      "rendering": "Allied with the wrong people.",
+      "rendering": "Allied with those one should not be allied with.",
       "essence": {
         "text": "The line passes no sentence; it only names what it sees, and the old commentary asks whether that is not painful. Habit, fear of being alone or convenience can keep us among people with whom we do not fit. One can be courteous without giving one’s trust, and one can also leave. Whose company leaves you smaller than you were?",
         "basis": [
@@ -96,7 +96,7 @@
       }
     },
     {
-      "rendering": "Alliance in the open. The king has the game driven from three sides, and lets go what escapes in front. The people of the town need no warning. Good fortune.",
+      "rendering": "Alliance for all to see. The king has the game driven from three sides, and loses what flees ahead. The people of the town are not put on their guard. Good fortune.",
       "essence": {
         "text": "In the king’s hunt one side was always left open, and whatever ran out that way was free to go. So it is with someone who gathers people without forcing them: those who come, come because they want to, and nobody lives on guard. Where could you leave the door open instead of insisting?",
         "basis": [

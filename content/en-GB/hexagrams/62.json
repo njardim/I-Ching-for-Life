@@ -3,7 +3,7 @@
   "language": "en-GB",
   "status": "draft",
   "name": "Small Excess",
-  "judgement": "Small excess. The way is open. It is favourable to stay firm and true. Small things can be done; great things cannot. The bird in flight leaves its call behind: it is not right to go up, it is right to come down. Great good fortune.",
+  "judgement": "Small excess. The way is open. It is favourable to stay firm and true. Small matters are possible; great matters are not. The bird in flight leaves its call behind: it is not right to go up, it is right to come down. Great good fortune.",
   "image": "On the mountain there is thunder: small excess. So the noble one, in conduct, goes beyond in respect; in mourning, goes beyond in grief; in spending, goes beyond in thrift.",
   "essence": {
     "text": "This is not a moment for great undertakings. The strength for them is lacking, and the place is exposed. But small things can be done very well, with a little more care than usual: more attention, more simplicity, more tenderness. Like the bird, come down towards the nest instead of climbing towards the sun. There, close to the ground, it is great good fortune.",
@@ -75,7 +75,7 @@
       }
     },
     {
-      "rendering": "If one does not take more care than usual, someone, perhaps, comes from behind and strikes. Misfortune.",
+      "rendering": "Unless one guards against it beyond measure, someone, perhaps, follows and cuts one down. Misfortune.",
       "essence": {
         "text": "Being right and being strong do not protect the back. The line speaks to those who think that taking precautions is petty, and Wilhelm is clear that this is a danger that can be avoided. It does not ask you to live in suspicion, only to check the lock, keep a copy, tell someone where you are going. What small precaution have you been putting off?",
         "basis": [
@@ -88,9 +88,9 @@
       }
     },
     {
-      "rendering": "No fault. Without going beyond, one meets it. Going on is danger: one must be on guard. Not the time to act; always firm and true.",
+      "rendering": "No fault. Without going beyond, one meets it. Going on is danger, and calls for caution. One should not insist for ever on what is firm and true.",
       "essence": {
-        "text": "Here the hard thing is to have strength and not use it. What you seek comes to meet you if you stay within your measure; go after it by force, and danger begins. Legge reads the end in another way: there is no need to be firm for ever. Either way, this is a pause and not a sentence. What would come to you if you stopped pulling?",
+        "text": "Here the hard thing is to have strength and not use it. What you seek comes to meet you if you stay within your measure; go after it by force, and danger begins. The end loosens the grip, for Legge; Wilhelm hears only the advice not to act. Either way, this is a pause and not a sentence. What would come to you if you stopped pulling?",
         "basis": [
           "zh:62.4",
           "zh:62.4.small",
@@ -101,7 +101,7 @@
       }
     },
     {
-      "rendering": "Dense clouds, no rain, from our western outskirts. The duke shoots, and takes the one in the cave.",
+      "rendering": "Thick clouds that give no rain, out of our western outskirts. The duke shoots an arrow, and takes what is in the cave.",
       "essence": {
         "text": "Everything is ready and nothing falls. You have the ideas and the position, and yet you cannot do this alone. Wilhelm suggests looking for help where people do not usually look: in the cave, in those who have withdrawn, who do not have a famous name and know how to work. One has to go there in person, and modestly. Who do you know that nobody has thought of asking?",
         "basis": [

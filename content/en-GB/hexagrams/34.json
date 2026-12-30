@@ -6,7 +6,7 @@
   "judgement": "Great strength. It is favourable to stay firm and true.",
   "image": "Thunder up in heaven: great strength. So the noble one does not tread where propriety is lacking.",
   "essence": {
-    "text": "There is strength here in plenty, and it is still rising. That is exactly why the judgement asks for one thing only: to stay firm and true. A ram with powerful horns does not open a hedge by butting it. Before you use your strength, ask what it is for. The strength that carries the heaviest loads is the one that does not show.",
+    "text": "There is strength here in plenty, and it is still rising. That is exactly why the judgement asks for one thing only: to stay firm and true. A ram with powerful horns does not open a fence by butting it. Before you use your strength, ask what it is for. The strength that carries the heaviest loads is the one that does not show.",
     "basis": [
       "zh:34.judgement",
       "zh:34.tuan",
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "text": "Follow the ram through the lines. It charges and its horns are caught. When nobody charges, the hedge opens. One day the ram is lost, in an easy moment, and is not missed. At the end it is stuck again, and gets out only by admitting how hard this is. Much of the wisdom here lies in knowing when to stop pushing.",
+      "text": "Follow the ram through the lines. It charges and its horns are caught. When nobody charges, the fence opens. One day the ram is lost, in an easy moment, and is not missed. At the end it is stuck again, and gets out only by admitting how hard this is. Much of the wisdom here lies in knowing when to stop pushing.",
       "basis": [
         "zh:34.1",
         "zh:34.3",
@@ -44,7 +44,7 @@
   ],
   "questions": [
     "What is my strength for, in this?",
-    "Where am I butting against a hedge?",
+    "Where am I butting against a fence?",
     "What would happen if I pushed less and held on longer?"
   ],
   "lines": [
@@ -74,9 +74,9 @@
       }
     },
     {
-      "rendering": "The small person uses strength; the noble one does not. Firm and true: danger. A ram butts the hedge and entangles its horns.",
+      "rendering": "The small person uses strength; the noble one does not. Firm and true: danger. A ram butts the fence, and its horns are caught.",
       "essence": {
-        "text": "The ram is not wicked: it knows only one way to solve things. It charges, the hedge holds, and the horns that were its pride now keep it there. Being in the right does not make this any less dangerous. The noble one has the same strength, and leaves it alone. What are you trying to break through that may have a gate?",
+        "text": "The ram is not wicked: it knows only one way to solve things. It charges, the fence holds, and the horns that were its pride now keep it there. Being in the right does not make this any less dangerous. The noble one has the same strength, and leaves it alone. What are you trying to break through that may have a gate?",
         "basis": [
           "zh:34.3",
           "zh:34.3.small",
@@ -87,9 +87,9 @@
       }
     },
     {
-      "rendering": "Firm and true: good fortune. Regret vanishes. The hedge opens and nothing is entangled. Strength in the axle straps of a great carriage.",
+      "rendering": "Firm and true: good fortune. Regret vanishes. The fence gives way and nothing is caught. Strength in the axle straps of a great carriage.",
       "essence": {
-        "text": "The strength is the same, and the manner is different. Nobody charges, and the hedge opens. The line finds strength where no one looks: underneath, where the carriage is tied to its axle, and where the load is borne day after day. The small image says that one can go on. Which hidden part of your life holds up all the rest, and how is it being cared for?",
+        "text": "The strength is the same, and the manner is different. Nobody charges, and the fence opens. The line finds strength where no one looks: underneath, where the carriage is tied to its axle, and where the load is borne day after day. The small image says that one can go on. Which hidden part of your life holds up all the rest, and how is it being cared for?",
         "basis": [
           "zh:34.4",
           "zh:34.4.small",
@@ -100,7 +100,7 @@
       }
     },
     {
-      "rendering": "The ram is lost, with ease. No regret.",
+      "rendering": "The ram is lost while all is easy. No regret.",
       "essence": {
         "text": "There was something in you that was always ready for a fight, and one day, without any drama, it is no longer there. The line does not mourn it. When there is no resistance left in front, stubbornness is only a weight to carry. It may feel odd at first, like empty hands. What hardness could you lose now, and not miss?",
         "basis": [
@@ -113,9 +113,9 @@
       }
     },
     {
-      "rendering": "A ram butts the hedge: it cannot go back, it cannot go through. Nothing is favourable. Seeing how hard it is: good fortune.",
+      "rendering": "A ram butts the fence: it cannot go back, it cannot go through. Nothing is favourable. If one sees how hard it is: good fortune.",
       "essence": {
-        "text": "Too far in to go back, and the hedge does not give. Pulling harder only tightens it. The small image says that this was not thought through, and adds that the fault does not last long. The way out begins when one stops pretending that all is well. What are you finding hard to admit, and who could help you with the horns?",
+        "text": "Too far in to go back, and the fence does not give. Pulling harder only tightens it. The small image says that this was not thought through, and adds that the fault does not last long. The way out begins when one stops pretending that all is well. What are you finding hard to admit, and who could help you with the horns?",
         "basis": [
           "zh:34.6",
           "zh:34.6.small",

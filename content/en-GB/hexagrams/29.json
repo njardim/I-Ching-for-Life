@@ -51,7 +51,7 @@
   ],
   "lines": [
     {
-      "rendering": "The ravine, again, and a fall into a pit within the ravine. Misfortune.",
+      "rendering": "The ravine, again, and one goes down into the hollow at its bottom. Misfortune.",
       "essence": {
         "text": "One can also get used to danger the wrong way, until it no longer looks like danger. The small image says that the path has been lost, and from down there nobody is within reach. This is the moment to stop digging and to call out. What have you come to find normal that, seen from outside, is not?",
         "basis": [
@@ -75,7 +75,7 @@
       }
     },
     {
-      "rendering": "Coming and going, ravine upon ravine. In peril, and with no rest: a fall into a pit within the ravine. Not the time to act.",
+      "rendering": "Whichever way one goes, a ravine. In peril, and with no rest: down into the hollow at its bottom. Not the time to act.",
       "essence": {
         "text": "There is danger behind, there is danger ahead, and the place in between gives no rest. Here every effort digs deeper, and the small image says that in the end nothing comes of it. Hard as it is, stay still until a way out shows itself. What are you doing out of sheer restlessness, that you could leave undone today?",
         "basis": [
@@ -88,7 +88,7 @@
       }
     },
     {
-      "rendering": "A jar of wine, two bowls of food, in earthenware, handed in simply through the window. In the end, no fault.",
+      "rendering": "A jar of wine, two bowls of food, all in plain clay; a simple pledge, passed in by the window. In the end, no fault.",
       "essence": {
         "text": "In hard times ceremony falls away. A little wine, plain food, clay bowls passed in through the window: it is enough, because it is honest. A window is also where the light comes in, and so one begins with what the other person can already see. What simple thing could you offer today, without waiting for a better occasion?",
         "basis": [
@@ -114,7 +114,7 @@
       }
     },
     {
-      "rendering": "Bound with cords and ropes, shut in among thorns: three years without finding the way. Misfortune.",
+      "rendering": "Tied with black rope and put down in a thicket of thorns: for three years, no way out. Misfortune.",
       "essence": {
         "text": "The path was lost, and one thing got tangled in another until nothing moves. The three years are long, but the old commentary sees an end to them, when the way back can be sought. Until then, pulling alone only tightens the knots. To whom could you say today, in plain words, that you are stuck?",
         "basis": [

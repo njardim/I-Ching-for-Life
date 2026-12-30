@@ -3,8 +3,8 @@
   "language": "en-GB",
   "status": "draft",
   "name": "Thunder",
-  "judgement": "Thunder. The way is open. The thunder comes: fear and trembling! Then laughter and talk: ha, ha! The thunder startles for a hundred miles around, and the ladle and the fragrant wine do not fall from the hand.",
-  "image": "Thunder upon thunder: thunder. So the noble one, in awe and fear, sets their life in order and examines it.",
+  "judgement": "Thunder. The way is open. The thunder comes, and how it frightens! Then talk and laughter ringing out. The thunder startles for a hundred li around, and the ladle and the fragrant wine do not fall from the hand.",
+  "image": "Peal upon peal: thunder. So the noble one, in awe and fear, mends their conduct and looks within.",
   "essence": {
     "text": "Something shakes you: a piece of news, an event, a sudden change. Fear is natural, and it need not be hidden. Let it pass through you, and it will leave you more awake. Then the laughter comes back. What matters is not to drop what is sacred to you while everything trembles, and to take the shock as a chance to look at your life.",
     "basis": [
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "The scene is a temple. Someone holds the ladle and the wine of the offering when a thunderclap shakes the land for a hundred miles. Everybody is afraid, and that person too, but the hand does not let go. Wilhelm sees in this the inner seriousness against which outer terrors rebound. According to the old commentary, whoever can do this can also be trusted with what belongs to all.",
+      "text": "The scene is a temple. Someone holds the ladle and the wine of the offering when a thunderclap shakes the land for miles around. Everybody is afraid, and that person too, but the hand does not let go. Wilhelm sees in this the inner seriousness against which outer terrors rebound. According to the old commentary, whoever can do this can also be trusted with what belongs to all.",
       "basis": [
         "zh:51.judgement",
         "zh:51.tuan",
@@ -51,7 +51,7 @@
   ],
   "lines": [
     {
-      "rendering": "The thunder comes: fear and trembling! Afterwards, laughter and talk: ha, ha! Good fortune.",
+      "rendering": "The thunder comes, and how it frightens! Afterwards, talk and laughter ringing out. Good fortune.",
       "essence": {
         "text": "You are the first to be struck, and for a moment it seems that things are worse for you than for anyone else. Then it passes, and laughter comes, the kind that follows a great fright. The small image says that such fear brings blessing, because afterwards one knows better how to act. What did your last fright teach you, once you could laugh about it?",
         "basis": [
@@ -63,7 +63,7 @@
       }
     },
     {
-      "rendering": "The thunder comes: danger. Ah, the treasure is lost! One climbs the nine hills. Do not run after it: in seven days it is back.",
+      "rendering": "The thunder comes: danger. Ah, the treasure is lost! One goes up the nine heights. Do not chase it: in seven days it is back.",
       "essence": {
         "text": "There is a real loss, and the line does not make light of it. It says: take yourself to a safe place, high up, and leave behind what you cannot carry. Running after it now would mean going back into the storm. Seven days are one full turn, and what is yours has its own way of returning. Which safe place could you go up to today?",
         "basis": [
@@ -100,7 +100,7 @@
       }
     },
     {
-      "rendering": "Thunder going and coming: danger. Ah, nothing is lost, and there is work to be done.",
+      "rendering": "Thunder going and coming: danger. Ah, no loss, and duties to attend to.",
       "essence": {
         "text": "It is not one shock, it is one after another, with no time to breathe. And yet you count, and nothing essential is missing. The small image explains it: the work is in the middle, and whoever stays there loses nothing great. Wilhelm says the same: keep to the centre of the movement, so as not to be thrown to and fro. What is the work that keeps you standing?",
         "basis": [
