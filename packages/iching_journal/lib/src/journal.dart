@@ -2,6 +2,7 @@ import 'package:iching_core/iching_core.dart';
 import 'package:meta/meta.dart';
 import 'package:sqlite3/sqlite3.dart';
 
+import 'backup.dart';
 import 'day.dart';
 import 'reading_record.dart';
 import 'schema.dart';
@@ -251,6 +252,156 @@ final class Journal {
         'DELETE FROM text WHERE id NOT IN (SELECT text FROM reading_text)',
       );
   });
+
+  /// Deletes everything for good: the readings and the counts of the days.
+  void deleteAll() => _change(() {
+    // The tags and the ties to the texts go with the readings.
+    for (final table in const ['reading', 'text', 'day_count']) {
+      _database.execute('DELETE FROM $table');
+    }
+  });
+
+  static const List<String> _columns = [
+    'id',
+    'day',
+    'made_at',
+    'utc_offset',
+    'number',
+    'coins',
+    'lines',
+    'question',
+    'notes',
+    'content_version',
+    'language',
+    'changed_at',
+  ];
+
+  /// Every saved reading with the texts it showed, for a backup. The counts of
+  /// the days stay out: they matter for two days, on this phone.
+  BackupContent backUp() {
+    final texts = <BackupRow>[];
+    final places = <int, int>{};
+    for (final row in _database.select('SELECT * FROM text ORDER BY id')) {
+      places[row['id'] as int] = texts.length;
+      texts.add({
+        'language': row['language'],
+        'name': row['name'],
+        'body': row['body'],
+      });
+    }
+    List<Object?> of(String id, String table, String column) => [
+      for (final row in _database.select(
+        'SELECT $column FROM $table WHERE reading = ? ORDER BY $column',
+        [id],
+      ))
+        row[column],
+    ];
+    return BackupContent(
+      texts: texts,
+      readings: [
+        // In the order of saving, which a restored journal then keeps.
+        for (final row in _database.select(
+          'SELECT ${_columns.join(', ')} FROM reading ORDER BY rowid',
+        ))
+          {
+            ...row,
+            'tags': of(row['id'] as String, 'reading_tag', 'tag'),
+            'texts': [
+              for (final text in of(
+                row['id'] as String,
+                'reading_text',
+                'text',
+              ))
+                places[text],
+            ],
+          },
+      ],
+    );
+  }
+
+  /// Adds the readings of [content] that are not in the journal, and says how
+  /// many there were of each kind. One that is already here stays as it is, even
+  /// if the backup has other notes for it: a restore never takes anything away.
+  ///
+  /// Throws a [BackupException] if anything in it makes no sense, and then
+  /// nothing is added.
+  ({int added, int known}) restore(BackupContent content) {
+    try {
+      return _change(() {
+        final here = {
+          for (final row in _database.select('SELECT id FROM reading'))
+            row['id'],
+        };
+        final texts = <int, int>{};
+        var added = 0;
+        for (final row in content.readings) {
+          final id = row['id'];
+          if (here.contains(id)) continue;
+          if (!_canBeSaved(row)) {
+            throw const BackupException(BackupProblem.damaged);
+          }
+          _database.execute(
+            'INSERT INTO reading (${_columns.join(', ')}) '
+            'VALUES (${List.filled(_columns.length, '?').join(', ')})',
+            [for (final column in _columns) row[column]],
+          );
+          for (final tag in _list<String>(row['tags'])) {
+            _database.execute(
+              'INSERT INTO reading_tag (reading, tag) VALUES (?, ?)',
+              [id, tag],
+            );
+          }
+          for (final place in _list<int>(row['texts'])) {
+            _database.execute(
+              'INSERT INTO reading_text (reading, text) VALUES (?, ?)',
+              [id, texts[place] ??= _restoreText(content.texts, place)],
+            );
+          }
+          added++;
+        }
+        // What cannot be read again must not stay.
+        records();
+        return (added: added, known: content.readings.length - added);
+      });
+    } on SqliteException catch (error) {
+      const refused = {SqlError.SQLITE_CONSTRAINT, SqlError.SQLITE_MISMATCH};
+      // Anything else is the phone's: it may be full.
+      if (!refused.contains(error.resultCode)) rethrow;
+    } on FormatException {
+      // A day or a line that does not exist.
+    }
+    throw const BackupException(BackupProblem.damaged);
+  }
+
+  /// Whether the values of [row] are of kinds that the tables may take. Then
+  /// the tables themselves say whether each one makes sense.
+  static bool _canBeSaved(BackupRow row) => _columns.every(
+    (column) => switch (row[column]) {
+      // Beyond this there is no date.
+      final int value => value.abs() <= 8640000000000000,
+      null || String() => true,
+      _ => false,
+    },
+  );
+
+  int _restoreText(List<BackupRow> texts, int place) {
+    final text = place < 0 ? null : texts.elementAtOrNull(place);
+    if (text case {
+      'language': final String language,
+      'name': final String name,
+      'body': final String body,
+    }) {
+      return _textId(language, name, body);
+    }
+    throw const BackupException(BackupProblem.damaged);
+  }
+
+  static List<T> _list<T>(Object? value) {
+    if (value case final List<Object?> list when list.every((e) => e is T)) {
+      return list.cast();
+    }
+    throw const BackupException(BackupProblem.damaged);
+  }
 
   T _change<T>(T Function() work) {
     _database.execute('BEGIN IMMEDIATE');
