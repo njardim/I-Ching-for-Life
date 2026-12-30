@@ -1,0 +1,124 @@
+{
+  "number": 17,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Following",
+  "judgement": "Following. The way is wide open; it is favourable to stay firm and true. No fault.",
+  "image": "Within the lake there is thunder: following. So the noble one, when darkness falls, goes in to rest and be at ease.",
+  "essence": {
+    "text": "To follow well is an art: knowing when to give way, whom to go with, what the hour is asking for. Whoever wants to be followed begins by adapting to others. The way is wide open on one condition, that nobody loses along the road what they know to be right. Then one can follow without shame.",
+    "basis": [
+      "zh:17.judgement",
+      "zh:17.tuan",
+      "zh:17.image",
+      "wilhelm:17"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The strong comes down and places itself below the gentle: movement within, gladness without. That is how the old commentary explains why others follow. Nobody is dragged. Cunning and force always wake some resistance; what is done with joy is accompanied with joy. And everything under heaven follows its time, it says, and calls the meaning of this great.",
+      "basis": [
+        "zh:17.tuan",
+        "wilhelm:17"
+      ]
+    },
+    {
+      "text": "The image gives the simplest example. Thunder has gone back into the lake and sleeps. When night comes, the noble one goes indoors and rests. To follow the time is also this: not demanding of evening what belongs to the morning, not wearing oneself out against the season, and trusting that strength returns to those who let it rest.",
+      "basis": [
+        "zh:17.image",
+        "wilhelm:17.image",
+        "zhengyi:17.image"
+      ]
+    },
+    {
+      "text": "The lines are full of choices: the small boy or the grown man, the easy company or the one that asks more of you. One cannot hold on to both. Look at what you have been following lately, out of habit or out of tiredness. Then see whether it takes you where you want to go.",
+      "basis": [
+        "zh:17.judgement",
+        "zh:17.2",
+        "zh:17.3",
+        "legge:17"
+      ]
+    }
+  ],
+  "questions": [
+    "Whom or what am I following, and since when?",
+    "What does this hour ask for: movement or rest?",
+    "What would I have to let go of in order to go with the better company?"
+  ],
+  "lines": [
+    {
+      "rendering": "What commands is changing. Firm and true: good fortune. Going out of the gate to meet others bears fruit.",
+      "essence": {
+        "text": "Something that used to decide for you no longer does: a rule, a chief, an opinion of your own. That is no reason to be lost, if what is right stays the same. The line recommends going outside and speaking with people of every kind, not only with those who already agree. Who could show you what you do not see from indoors?",
+        "basis": [
+          "zh:17.1",
+          "zh:17.1.small",
+          "zhengyi:17.1",
+          "wilhelm:17.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Bound to the small boy, losing the grown man.",
+      "essence": {
+        "text": "What is near and easy has taken the place of what was worth more. Nobody decided it in so many words; it happened, one day after another, because the lesser company was closer to hand. The small image simply says that one cannot have both. What does your easiest company give you, and what does it keep you from?",
+        "basis": [
+          "zh:17.2",
+          "zh:17.2.small",
+          "zhengyi:17.2",
+          "wilhelm:17.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Bound to the grown man, losing the small boy. In following, what is sought is found. It is favourable to stay in place, firm and true.",
+      "essence": {
+        "text": "The choice went the other way, towards what makes one grow. There is a loss in it, and the line does not hide this: old pleasures, a certain lightness, perhaps friends who stay behind. What was sought is found. It remains to keep still, so that following someone stronger does not become clinging to them. What did you leave behind that was worth leaving?",
+        "basis": [
+          "zh:17.3",
+          "zh:17.3.small",
+          "zhengyi:17.3",
+          "wilhelm:17.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Following brings gain. Firm and true: misfortune. There is sincerity on the way, and with it clarity: what fault?",
+      "essence": {
+        "text": "Near the sovereign, someone gathers followers of their own. Even with good intentions this is a slippery place: some come out of interest, and flattery is pleasant. To insist on such a gain leads to misfortune. What saves is walking in the open, with nothing to hide about what one wants. Why do those who follow you follow you?",
+        "basis": [
+          "zh:17.4",
+          "zh:17.4.small",
+          "zhengyi:17.4",
+          "legge:17.4",
+          "wilhelm:17.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Sincerity towards what is excellent. Good fortune.",
+      "essence": {
+        "text": "Even in the highest place one follows something. Here it is not a person or a party: it is what is good and beautiful, wherever it is found. Whoever has such a star does not need to watch the crowd in order to know which way to go. The small image puts it in the right place and in the middle. What is it that you never regret having followed?",
+        "basis": [
+          "zh:17.5",
+          "zh:17.5.small",
+          "zhengyi:17.5",
+          "wilhelm:17.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Held and bound, and bound once more. The king makes an offering on the western mountain.",
+      "essence": {
+        "text": "Following has reached its end and becomes a bond that is not undone. The translators see here a loyalty so deep that it is carried up the sacred mountain; the old commentary sees someone who has to be tied down in order to follow. The same rope can be both. Is the tie you are thinking of an offering or a restraint?",
+        "basis": [
+          "zh:17.6",
+          "zh:17.6.small",
+          "legge:17.6",
+          "wilhelm:17.6",
+          "zhengyi:17.6"
+        ]
+      }
+    }
+  ]
+}

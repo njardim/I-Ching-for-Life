@@ -78,3 +78,37 @@ pages 32-56).
 | 9, line 6: 尚德載婦貞厲 | "value the full accumulation of the virtue"; "a wife … however firm and correct she may be, is in a position of peril" | "Das ist der dauernden Wirkung des Charakters zu verdanken. Die Frau kommt durch Beharrlichkeit in Gefahr" | Cuts before 婦 | Cut before 婦, with all three. The Gutenberg copy cut after it: `tools/content/build_classic.py` moves the comma |
 | 10, line 3: 武人為于大君 | "a (mere) bravo acting the part of a great ruler" | "Ein Krieger handelt so für seinen großen Fürsten" | Wants to make himself the great sovereign | "acts as the great sovereign", with Legge and the Zhengyi: the small image speaks of a will that is hard |
 | 10, line 6: 其旋 | "If it be complete and without failure" | "Ist alles vollkommen" | Turns and goes back by the way it came | "When it comes full circle": 旋 is to turn round, and both senses fit |
+
+## Hexagrams 13 to 20 (Phase 4)
+
+Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge 1882 (PDF pages
+120-135) and Wilhelm volume 1 (PDF pages 62-85).
+
+| Place | Legge | Wilhelm | Zhengyi | Choice and reason |
+|---|---|---|---|---|
+| 13, judgement: 于野 | "in the (remote districts of the) country" | "im Freien" | 野 is a wide and distant place, a name for breadth | "out in the wide country": it keeps the place and the breadth |
+| 13, judgement: 利君子貞 | "to maintain the firm correctness of the superior man" | "Fördernd ist des Edlen Beharrlichkeit" | Favourable to the noble one's rightness | "it is favourable for the noble one to be firm and true", as in the judgement of 2 |
+| 13, line 6: 郊 | "in the suburbs" | "auf dem Anger", the pasture before the town | The outermost place | "in the outskirts", the same word as in 9 |
+| 14, line 4: 匪其彭 | "keeping his great resources under restraint" | "Er macht einen Unterschied zwischen sich und seinem Nächsten"; in a note, "Er verläßt sich nicht auf seine Fülle" | 彭 is 旁, the one at the side: he does not take the side of line 3 | "Without swelling up": 彭 as fullness, with Legge and Wilhelm's note. The clear eye of the small image is in the interpretation |
+| 14, line 5: 交如 | "reciprocated by that of all the others" | "Wessen Wahrheit umgänglich ist" | Others come and meet it | "Sincerity that is returned", with Legge and the Zhengyi |
+| 15, line 3: 有終吉 | "He will maintain his success to the end, and have good fortune" | "bringt zu Ende. Heil!" | Only the noble one can bring it to the end and so have good fortune | "carries it through to the end. Good fortune.": 有終 as in the judgement, and not the formula 終吉. `build_classic.py` cuts it so |
+| 15, line 4: 撝謙 | "stirring up (the more) his humility" | "Bescheidenheit in der Bewegung" | Every movement of the hand is humble | "humility in every gesture": 撝 is the movement of the hand |
+| 15, line 6: 征邑國 | "punish his own towns and state" | "Um die eigne Stadt und das eigene Land zu züchtigen" | Attacks towns and states at the side | "to correct town and land": whose they are, the Chinese does not say. That one begins at home is in the interpretation, with both translators |
+| 16, name: 豫 | "harmony and satisfaction" | "Die Begeisterung" | Ease and gladness (逸豫) | "Contentment": it can be good or bad, as the lines need. "Enthusiasm" does not fit the one in the dark, line 6 |
+| 16, line 3: 盱豫 | "looking up (for favours), while he indulges the feeling of pleasure and satisfaction" | "Nach oben blickende Begeisterung schafft Reue" | The look of one who is delighted (睢盱) | "Contentment with raised eyes", with both translators |
+| 16, line 4: 朋盍簪 | "friends will gather around him" | "Die Freunde scharen sich um dich wie um eine Haarspange" | 簪 is "quickly": friends come together fast | "friends gather like hair in a clasp": 簪 is the hairpin |
+| 16, line 5: 貞疾 | "a chronic complaint" | "Beharrlich krank" | Always ill, and does not die | "Firm and true in illness": 貞 has one word everywhere. That the illness lasts is said by 恆 |
+| 17, line 1: 官有渝 | "changing the object of his pursuit" | "Das Maßgebende ändert sich" | 官 is what the heart holds in charge | "What commands is changing", with Wilhelm and the Zhengyi |
+| 17, line 4: 貞凶 | "Though he be firm and correct, there will be evil" | "Beharrlichkeit bringt Unheil" | He goes against what is right, and so misfortune | "Firm and true: misfortune", word by word. The interpretation says that what brings it is to insist on this gain |
+| 17, line 6: 拘系之乃從維之 | "firmly held and clung to, yea, and bound fast" | "Er findet feste Anhänglichkeit und wird noch dazu gebunden" | Must be tied down to follow; the king uses force (cuts after 從) | "Held and bound, and bound once more", with both translators. The other reading is in the interpretation |
+| 17, line 6 and 14, line 3: 亨 | "presenting his offerings" | "bringt ihn dem Sohn des Himmels dar" in 14; in 17, "stellt ihn dem Westberg vor" | To get through to (通) | "makes an offering": 亨 is 享 in both. In 17 Wilhelm takes the person as what is presented |
+| 18, name: 蠱 | "a state in which things are going to ruin, as if through poison or venomous worms" | "Die Arbeit am Verdorbenen" | Affairs, work to be done (事) | "Decay": the thing itself. The work is in 幹, "repairing", in the lines |
+| 18, judgement: 甲 | "three days before the turning point" | "Vor dem Anfangspunkt drei Tage" | The day of a new command: explain it for three days before and three after | "the first day": 甲 is the first of the ten days of the old week. What to do in them is in the reading |
+| 18, line 5: 用譽 | "He obtains the praise of using (the fit instrument for his work)" | "Man findet Lob" | Has a good name by it | "It earns praise", with Wilhelm and the Zhengyi |
+| 19, name: 臨 | "the approach of authority, — to inspect, to comfort, or to rule" | "Die Annäherung" | Great; and to look after from above | "Drawing Near", with both translators |
+| 19, lines 1 and 2: 咸臨 | "advancing in company" | "Gemeinsame Annäherung" | 咸 is 感, to move and be moved | "Drawing near together", with both translators. In 31 the character is the name and the 彖 itself explains it as 感 |
+| 19, line 3: 甘臨 | "well pleased (indeed) to advance" | "Behagliche Annäherung" | Flattery, a sweet tongue | "Drawing near with sweetness": 甘 is sweet, and holds both |
+| 19, line 4: 至臨 | "advancing in the highest mode" | "Vollkommene Annäherung" | Goes to the utmost | "Drawing near all the way": 至 is to arrive, and the utmost |
+| 20, judgement: 有孚顒若 | "with sincerity and an appearance of dignity (commanding reverent regard)" | "Vertrauensvoll blicken sie zu ihm auf" | Those below see the rite, and all become sincere and grave | "There is sincerity, and a look of reverence": whose it is stays open, as in the Chinese |
+| 20, line 2: 利女貞 | "It would be advantageous if it were (merely) the firm correctness of a female" | "Fördernd für die Beharrlichkeit einer Frau" | Good for a woman, not for a man | "It is favourable for a woman to be firm and true". The small image finds this way of looking poor, and the interpretation speaks of any narrow view, not of women |
+| 20, lines 3, 5 and 6: 我生, 其生 | "his own life(-course)"; in line 6, "his character" | "Betrachtung meines Lebens"; "Betrachtung seines Lebens" | What comes out of me; in line 6, what others see of him | "my life" and "their life": the Chinese changes only that word |

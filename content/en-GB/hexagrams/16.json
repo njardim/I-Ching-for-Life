@@ -1,0 +1,120 @@
+{
+  "number": 16,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Contentment",
+  "judgement": "Contentment. It is favourable to establish feudal lords and set the army in motion.",
+  "image": "Thunder bursts out of the earth: contentment. So the kings of old made music to honour virtue, and offered it in splendour to the Lord on High, in the company of their ancestors.",
+  "essence": {
+    "text": "Something has been set free, and people move gladly in the same direction. It is a good moment to share out tasks and begin what needs many hands. The joy comes from moving along with things instead of against them. The lines add a warning: whoever settles into contentment, or boasts of it, soon loses it.",
+    "basis": [
+      "zh:16.judgement",
+      "zh:16.tuan",
+      "wilhelm:16"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Thunder above, the yielding earth below: movement that finds everything ready to follow. The old commentary explains that heaven and earth also move like this, going along with what is, and so the sun and the moon do not miss their course nor the seasons their time. A whole line, the fourth, is the source, and the others answer it.",
+      "basis": [
+        "zh:16.tuan",
+        "wilhelm:16"
+      ]
+    },
+    {
+      "text": "The image is of music. After the long tension of winter the first thunder is heard, and the heart feels lighter. The kings of old gave this force a form: they made it music, offered it upwards, and called their dead to listen. Joy that is shared and has a measure binds people. Joy that only wants more goes to waste.",
+      "basis": [
+        "zh:16.image",
+        "wilhelm:16.image"
+      ]
+    },
+    {
+      "text": "If you feel the wind behind you, use it for something that serves more people than you. Find those who can each take charge of a part. And keep a corner of sobriety: the second line, steady as stone in the midst of the feast, sees the first sign of change and does not wait for evening.",
+      "basis": [
+        "zh:16.judgement",
+        "zh:16.2",
+        "zh:16.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What moves me gladly, without anyone pushing?",
+    "With whom could I share this joy so that it takes shape?",
+    "What am I not looking at because all is going well?"
+  ],
+  "lines": [
+    {
+      "rendering": "Contentment that makes itself heard. Misfortune.",
+      "essence": {
+        "text": "In the lowest place, someone has a powerful friend and lets everybody know it. The joy is borrowed, and boasting uses it up. The same words that in humility brought good fortune bring the opposite here: what is worth hearing in the one is noise in the other. What would you enjoy just as much if no one knew about it?",
+        "basis": [
+          "zh:16.1",
+          "zh:16.1.small",
+          "zhengyi:16.1",
+          "wilhelm:16.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Steadfast as stone, not waiting for the day to end. Firm and true: good fortune.",
+      "essence": {
+        "text": "Amid the general good cheer someone keeps their head. They neither flatter those above nor look down on those below, and they notice the first small sign that things are turning. When it comes they do not argue with it: they move that same day. Which sign have you already seen and are pretending not to see?",
+        "basis": [
+          "zh:16.2",
+          "zh:16.2.small",
+          "zhengyi:16.2",
+          "wilhelm:16.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Contentment with raised eyes: regret. Delay: there is regret.",
+      "essence": {
+        "text": "This contentment depends on somebody else. One looks up, waits for favours, takes pleasure in the glow of another. Regret comes from there, and it comes again from hesitating when one ought to stand up and see to oneself. The right moment does not stay open. What are you waiting to be given that you could begin on your own?",
+        "basis": [
+          "zh:16.3",
+          "zh:16.3.small",
+          "legge:16.3",
+          "wilhelm:16.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The source of contentment. Great is the gain. Do not doubt: friends gather like hair in a clasp.",
+      "essence": {
+        "text": "Others are glad because of what comes from here. The one whole line gives the figure its movement, and the rest gather round it as a clasp holds hair, without squeezing. What draws them is confidence: this person does not suspect, does not count favours, and gives trust first. Who would come if you called without reservations?",
+        "basis": [
+          "zh:16.4",
+          "zh:16.4.small",
+          "zhengyi:16.4",
+          "wilhelm:16.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Firm and true in illness: it goes on, and does not die.",
+      "essence": {
+        "text": "Everyone is feasting and here someone lives with a pressure that does not ease. It is not cured, and it does not kill. Wilhelm observes that such a weight can preserve: it keeps us from spending our strength on empty enthusiasm. The middle has not been lost, says the small image. What has a long difficulty protected in you?",
+        "basis": [
+          "zh:16.5",
+          "zh:16.5.small",
+          "legge:16.5",
+          "wilhelm:16.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Contentment in the dark. Even when it is complete, there is change: no fault.",
+      "essence": {
+        "text": "The feast has gone on too long and nobody sees where they are any more. Even so the line leaves a door open: however far things have gone, one can still change, and then nothing remains to be blamed for. Waking up is better than keeping it going. What would you stop today, if you did not have to justify having begun?",
+        "basis": [
+          "zh:16.6",
+          "zh:16.6.small",
+          "zhengyi:16.6",
+          "legge:16.6",
+          "wilhelm:16.6"
+        ]
+      }
+    }
+  ]
+}

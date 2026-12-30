@@ -1,0 +1,124 @@
+{
+  "number": 19,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Drawing Near",
+  "judgement": "Drawing near. The way is wide open; it is favourable to stay firm and true. When the eighth month comes, there is misfortune.",
+  "image": "Above the lake there is earth: drawing near. So the noble one teaches and cares without tiring, and embraces and protects the people without limit.",
+  "essence": {
+    "text": "Something good is growing and coming closer. Two whole lines push up from below, like the light after midwinter, and what stands above bends down to meet them. It is a time for getting near people and matters with care. The judgement remembers the eighth month: the season turns, and it is wise to know it early.",
+    "basis": [
+      "zh:19.judgement",
+      "zh:19.tuan",
+      "zh:19.image",
+      "wilhelm:19"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The old commentary says that the strong grows little by little, with gladness and without breaking anything. The word means that what is higher draws near to what is lower, to look, to comfort or to guide, as Legge puts it. In the calendar the figure belongs to the last month of winter, when the light has already begun to return.",
+      "basis": [
+        "zh:19.tuan",
+        "wilhelm:19",
+        "legge:19"
+      ]
+    },
+    {
+      "text": "Hence the warning. In the eighth month the picture is reversed and the light withdraws. The judgement does not threaten: it describes a year. Whoever enjoys the rise while knowing that it is a rise does not take it for a right. What is built now, with patience and good faith, is what will hold when the days grow shorter.",
+      "basis": [
+        "zh:19.judgement",
+        "zh:19.tuan",
+        "legge:19.judgement",
+        "wilhelm:19.judgement"
+      ]
+    },
+    {
+      "text": "Draw near to those who need you, and let yourself be approached. The image joins the depth of the lake and the breadth of the earth: teach without running dry, make room without choosing. One does not come close from above in order to be seen. One comes close to listen, to learn the names, and to stay a little longer than expected.",
+      "basis": [
+        "zh:19.image",
+        "wilhelm:19.image",
+        "zh:19.4",
+        "zh:19.6"
+      ]
+    }
+  ],
+  "questions": [
+    "To whom could I get closer, simply by going there?",
+    "What is growing now, and what will it need when the season turns?",
+    "Do I come close to help or to be thanked?"
+  ],
+  "lines": [
+    {
+      "rendering": "Drawing near together. Firm and true: good fortune.",
+      "essence": {
+        "text": "The good begins to make headway, and it finds an answer higher up. One may join the current that is rising, together with others who want the same. The one condition is not to be carried off by enthusiasm and to keep to what one holds right. With whom would you like to walk this stretch, and what would you not give up for their sake?",
+        "basis": [
+          "zh:19.1",
+          "zh:19.1.small",
+          "zhengyi:19.1",
+          "wilhelm:19.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Drawing near together. Good fortune: nothing that is not favourable.",
+      "essence": {
+        "text": "Strong and in the middle, this line goes up with a sure step. It is called from above and yet does not simply obey: the small image says that it does not just follow orders. It knows that all rising is followed by a descent, and this does not trouble it. What would you do today with that same calm courage?",
+        "basis": [
+          "zh:19.2",
+          "zh:19.2.small",
+          "zhengyi:19.2",
+          "wilhelm:19.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Drawing near with sweetness. Nothing is favourable. Once one has grown uneasy about it, no fault.",
+      "essence": {
+        "text": "Things go well and one grows comfortable: pleasant words, easy promises, a little carelessness with people. Nothing good comes of that sweetness. But the line does not close the matter. Whoever feels uneasy about it has already begun to change, and the fault does not last. Where has your kindness become a way of not getting involved?",
+        "basis": [
+          "zh:19.3",
+          "zh:19.3.small",
+          "zhengyi:19.3",
+          "wilhelm:19.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Drawing near all the way. No fault.",
+      "essence": {
+        "text": "Someone in a high position comes right up to a capable person and does not look at where they were born, what they wear or whom they know. The distance disappears. The small image says that the place is the right one: it is from there that a hand can be held out. Whom do you still keep at arm’s length, and for what reason?",
+        "basis": [
+          "zh:19.4",
+          "zh:19.4.small",
+          "zhengyi:19.4",
+          "wilhelm:19.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Drawing near with wisdom: what befits a great sovereign. Good fortune.",
+      "essence": {
+        "text": "The wisdom of this place is to know how to choose people and then let them work. A sovereign who wants to see to everything helps no one. The one who trusts those who know, and resists the wish to meddle, gets more done than they could have done alone. Which task would go better if you took your hands off it?",
+        "basis": [
+          "zh:19.5",
+          "zh:19.5.small",
+          "zhengyi:19.5",
+          "wilhelm:19.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Drawing near with generosity. Good fortune, no fault.",
+      "essence": {
+        "text": "Someone who might already have retired in peace comes back to help. They have nothing to gain from it, and that is what makes their company so good. The small image says that the heart is turned inwards, towards those still at work. The word means thick, like good soil. Who once came back for you, and whom could you go back for?",
+        "basis": [
+          "zh:19.6",
+          "zh:19.6.small",
+          "zhengyi:19.6",
+          "wilhelm:19.6"
+        ]
+      }
+    }
+  ]
+}

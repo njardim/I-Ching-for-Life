@@ -1,0 +1,125 @@
+{
+  "number": 20,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Beholding",
+  "judgement": "Beholding. The hands are washed, the offering is not yet made. There is sincerity, and a look of reverence.",
+  "image": "The wind passes over the earth: beholding. So the kings of old visited the regions, beheld the people and set up their teaching.",
+  "essence": {
+    "text": "There is a moment, in the old rite, when the hands are clean and nothing has yet been offered. Everything is gathered there. This figure asks for that kind of attention: to look deeply before acting, and to know that one is also being looked at. What a person is, seen from afar, teaches more than their speeches.",
+    "basis": [
+      "zh:20.judgement",
+      "zh:20.tuan",
+      "zh:20.image",
+      "wilhelm:20"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The Chinese word has two sides: to contemplate, and to be a sight for others. Wilhelm compares the figure to a tower, from which one sees far and which can be seen from far away. Two whole lines stand above four open ones, and those below lift their eyes. Legge sees here the sovereign and the people, each regarding the other.",
+      "basis": [
+        "zh:20.judgement",
+        "legge:20",
+        "wilhelm:20"
+      ]
+    },
+    {
+      "text": "The commentary points to heaven, whose seasons never go wrong and which never gives an order. Those who understand this influence others without pressing them. It is the opposite of a show. What acts is the seriousness of the one who has washed their hands and pauses, wholly present, before doing what they came to do.",
+      "basis": [
+        "zh:20.tuan",
+        "zhengyi:20.judgement",
+        "wilhelm:20.judgement"
+      ]
+    },
+    {
+      "text": "The lines go through ways of looking: like a child, through a crack in the door, at one’s own life. Each sees something, and each leaves something out. Before you decide, change places. Go and see for yourself, as the kings did. Then turn your eyes on what your presence does to the people around you.",
+      "basis": [
+        "zh:20.image",
+        "zh:20.1",
+        "zh:20.2",
+        "zh:20.3"
+      ]
+    }
+  ],
+  "questions": [
+    "From where am I looking, and what cannot be seen from here?",
+    "What do others learn from me when I say nothing?",
+    "Could I pause a little longer before I act?"
+  ],
+  "lines": [
+    {
+      "rendering": "Beholding like a child. For a small person, no fault. For the noble one, embarrassment.",
+      "essence": {
+        "text": "One sees something important happening, from far away, and does not understand it. A child may stop there, and so may someone who has no part in the matter. For those who want to answer for things, it is too little. They have to come closer, ask, and put the pieces together. In which matter have you been content with the surface?",
+        "basis": [
+          "zh:20.1",
+          "zh:20.1.small",
+          "zhengyi:20.1",
+          "wilhelm:20.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Beholding through a crack. It is favourable for a woman to be firm and true.",
+      "essence": {
+        "text": "Through a crack in the door a strip of the world can be seen, and it is easy to take it for the whole. The line speaks from an age that kept women indoors, and even so its small image is not satisfied with this way of looking. Today the crack can be a screen, a habit, a grievance. What would you see if you opened the door?",
+        "basis": [
+          "zh:20.2",
+          "zh:20.2.small",
+          "zhengyi:20.2",
+          "legge:20.2",
+          "wilhelm:20.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Beholding my life: to advance or to retreat.",
+      "essence": {
+        "text": "Between the lower half and the upper, at a crossing, the eyes turn towards one’s own life. It is not about brooding. It is about looking at the effects: what grows where I pass, what fades, what people do after talking to me. From there one can tell whether it is time to go forward or to go back. What has come of your last big decision?",
+        "basis": [
+          "zh:20.3",
+          "zh:20.3.small",
+          "zhengyi:20.3",
+          "wilhelm:20.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Beholding the light of the realm. It is favourable to be the king’s guest.",
+      "essence": {
+        "text": "Very close to the centre, someone sees what makes a country, or a house, shine. A person who understands this should be given a place where they can act, and be honoured as a guest is: neither a servant nor an owner. A guest is free, and is careful with what belongs to others. Where are you welcome, and what could you bring?",
+        "basis": [
+          "zh:20.4",
+          "zh:20.4.small",
+          "zhengyi:20.4",
+          "wilhelm:20.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Beholding my life. For the noble one, no fault.",
+      "essence": {
+        "text": "In the highest place, looking at oneself means looking at the people. The small image says exactly that. If those who depend on you are well, something in you is well; if they are not, begin with yourself. There is no need for guilt or for praise, only for honest eyes. What does the life of those near you say about yours?",
+        "basis": [
+          "zh:20.5",
+          "zh:20.5.small",
+          "zhengyi:20.5",
+          "wilhelm:20.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Beholding their life. For the noble one, no fault.",
+      "essence": {
+        "text": "Only one word changes from the line before: no longer my life, but a life seen from outside. Whoever has left the stage is still being looked at, says the old commentary. Wilhelm sees here a sage who has let go of themselves and contemplates life as such. What would you notice in your own story if it belonged to somebody else?",
+        "basis": [
+          "zh:20.6",
+          "zh:20.6.small",
+          "zhengyi:20.6",
+          "legge:20.6",
+          "wilhelm:20.6"
+        ]
+      }
+    }
+  ]
+}

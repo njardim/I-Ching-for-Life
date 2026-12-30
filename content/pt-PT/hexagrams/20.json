@@ -1,0 +1,125 @@
+{
+  "number": 20,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Contemplação",
+  "judgement": "Contemplação. As mãos estão lavadas, a oferenda ainda não foi feita. Há sinceridade, e um ar de reverência.",
+  "image": "O vento passa sobre a terra: contemplação. Assim, os antigos reis visitavam as regiões, contemplavam o povo e instituíam o ensino.",
+  "essence": {
+    "text": "Há um momento, no rito antigo, em que as mãos estão limpas e nada foi ainda oferecido. Ali está tudo recolhido. Esta figura pede essa qualidade de atenção: olhar a fundo antes de agir, e saber que também se é olhado. O que uma pessoa é, visto de longe, ensina mais do que os seus discursos.",
+    "basis": [
+      "zh:20.judgement",
+      "zh:20.tuan",
+      "zh:20.image",
+      "wilhelm:20"
+    ]
+  },
+  "reading": [
+    {
+      "text": "A palavra chinesa tem dois lados: contemplar, e ser uma vista para os outros. Wilhelm compara a figura a uma torre, de onde se vê longe e que de longe se vê. Duas linhas inteiras estão acima de quatro abertas, e as de baixo erguem os olhos. Legge vê aqui o soberano e o povo, cada um a olhar para o outro.",
+      "basis": [
+        "zh:20.judgement",
+        "legge:20",
+        "wilhelm:20"
+      ]
+    },
+    {
+      "text": "O comentário aponta para o céu, cujas estações nunca se enganam e que nunca dá uma ordem. Quem entende isto influencia os outros sem os apertar. É o contrário de um espetáculo. O que age é a seriedade de quem lavou as mãos e se detém, inteiramente presente, antes de fazer aquilo a que veio.",
+      "basis": [
+        "zh:20.tuan",
+        "zhengyi:20.judgement",
+        "wilhelm:20.judgement"
+      ]
+    },
+    {
+      "text": "As linhas percorrem maneiras de olhar: como uma criança, por uma fresta da porta, para a própria vida. Cada uma vê alguma coisa, e cada uma deixa alguma coisa de fora. Antes de decidir, mude de lugar. Vá ver por si, como faziam os reis. Depois vire os olhos para o que a sua presença faz às pessoas à sua volta.",
+      "basis": [
+        "zh:20.image",
+        "zh:20.1",
+        "zh:20.2",
+        "zh:20.3"
+      ]
+    }
+  ],
+  "questions": [
+    "De onde estou a olhar, e o que não se vê daqui?",
+    "O que aprendem os outros comigo quando não digo nada?",
+    "Poderia deter-me um pouco mais antes de agir?"
+  ],
+  "lines": [
+    {
+      "rendering": "Contemplar como uma criança. Para quem é pequeno, sem culpa. Para a pessoa nobre, embaraço.",
+      "essence": {
+        "text": "Vê-se de longe acontecer alguma coisa importante, e não se compreende. Uma criança pode ficar por aí, e também quem não tem parte no assunto. Para quem quer responder pelas coisas, é pouco. Tem de se chegar mais perto, perguntar, juntar as peças. Em que assunto se tem contentado com a superfície?",
+        "basis": [
+          "zh:20.1",
+          "zh:20.1.small",
+          "zhengyi:20.1",
+          "wilhelm:20.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Contemplar por uma fresta. É favorável que a mulher mantenha firmeza e retidão.",
+      "essence": {
+        "text": "Por uma fresta da porta vê-se uma tira do mundo, e é fácil tomá-la pelo todo. A linha fala de uma época que fechava as mulheres em casa e, mesmo assim, a sua imagem pequena não se satisfaz com este modo de olhar. Hoje a fresta pode ser um ecrã, um hábito, um ressentimento. O que veria se abrisse a porta?",
+        "basis": [
+          "zh:20.2",
+          "zh:20.2.small",
+          "zhengyi:20.2",
+          "legge:20.2",
+          "wilhelm:20.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Contemplar a minha vida: avançar ou recuar.",
+      "essence": {
+        "text": "Entre a metade de baixo e a de cima, numa passagem, os olhos viram-se para a própria vida. Não se trata de remoer pensamentos. Trata-se de ver os efeitos: o que cresce por onde passo, o que murcha, o que fazem as pessoas depois de falarem comigo. Daí se vê se é altura de avançar ou de recuar. O que resultou da sua última grande decisão?",
+        "basis": [
+          "zh:20.3",
+          "zh:20.3.small",
+          "zhengyi:20.3",
+          "wilhelm:20.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Contemplar a luz do reino. É favorável ser hóspede do rei.",
+      "essence": {
+        "text": "Muito perto do centro, alguém vê o que faz brilhar um país, ou uma casa. A uma pessoa que compreende isto deve dar-se um lugar onde possa agir, e honrá-la como se honra um hóspede: nem criado nem dono. O hóspede é livre, e tem cuidado com o que é dos outros. Onde é bem-vindo, e o que poderia levar?",
+        "basis": [
+          "zh:20.4",
+          "zh:20.4.small",
+          "zhengyi:20.4",
+          "wilhelm:20.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Contemplar a minha vida. Para a pessoa nobre, sem culpa.",
+      "essence": {
+        "text": "No lugar mais alto, olhar para si é olhar para as pessoas. A imagem pequena diz isso mesmo. Se quem depende de si está bem, alguma coisa em si está bem; se não está, comece por si. Não é preciso remorso nem elogio, só olhos honestos. O que diz da sua vida a vida de quem lhe está perto?",
+        "basis": [
+          "zh:20.5",
+          "zh:20.5.small",
+          "zhengyi:20.5",
+          "wilhelm:20.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Contemplar a sua vida. Para a pessoa nobre, sem culpa.",
+      "essence": {
+        "text": "Só muda uma palavra em relação à linha anterior: já não é a minha vida, é uma vida vista de fora. Quem saiu de cena continua a ser olhado, diz o comentário antigo. Wilhelm vê aqui um sábio que se largou a si próprio e contempla a vida como ela é. Em que repararia na sua história, se ela fosse de outra pessoa?",
+        "basis": [
+          "zh:20.6",
+          "zh:20.6.small",
+          "zhengyi:20.6",
+          "legge:20.6",
+          "wilhelm:20.6"
+        ]
+      }
+    }
+  ]
+}

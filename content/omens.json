@@ -38,6 +38,9 @@
     { "place": "4.3", "ignore": "勿用娶女", "reason": "'Do not take this woman in marriage': 用 belongs to the sentence, so this is not the formula 勿用." },
     { "place": "7.6", "ignore": "小人勿用", "reason": "'Do not employ small people': 用 has an object here." },
     { "place": "11.3", "ignore": "孚", "reason": "Here 孚 is what is certain, the change of 往 and 復, and not somebody's sincerity." },
-    { "place": "11.6", "ignore": "勿用師", "reason": "'Do not use the army': 用 has an object here." }
+    { "place": "11.6", "ignore": "勿用師", "reason": "'Do not use the army': 用 has an object here." },
+    { "place": "14.3", "ignore": "亨", "reason": "Here 亨 is 享, 'to make an offering', and not the way that is open." },
+    { "place": "15.3", "ignore": "有終", "reason": "'Carries it through to the end', as in the judgement, and then 吉: this is not the formula 終吉." },
+    { "place": "17.6", "ignore": "亨", "reason": "Here 亨 is 享, 'to make an offering', as in 14.3." }
   ]
 }

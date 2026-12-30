@@ -1,0 +1,124 @@
+{
+  "number": 19,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Aproximação",
+  "judgement": "Aproximação. O caminho está todo aberto; é favorável manter firmeza e retidão. Quando chega o oitavo mês, há infortúnio.",
+  "image": "Acima do lago está a terra: aproximação. Assim, a pessoa nobre ensina e cuida sem se esgotar, e acolhe e protege o povo sem limites.",
+  "essence": {
+    "text": "Alguma coisa boa cresce e chega-se mais perto. Duas linhas inteiras sobem de baixo, como a luz depois do solstício de inverno, e o que está em cima inclina-se para as receber. É tempo de se aproximar das pessoas e dos assuntos com cuidado. O juízo lembra o oitavo mês: a estação vira, e é sensato sabê-lo cedo.",
+    "basis": [
+      "zh:19.judgement",
+      "zh:19.tuan",
+      "zh:19.image",
+      "wilhelm:19"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O comentário antigo diz que o forte cresce pouco a pouco, com alegria e sem partir nada. A palavra diz que o que está mais alto se chega ao que está mais baixo, para ver, confortar ou guiar, como explica Legge. No calendário, a figura pertence ao último mês do inverno, quando a luz já começou a voltar.",
+      "basis": [
+        "zh:19.tuan",
+        "wilhelm:19",
+        "legge:19"
+      ]
+    },
+    {
+      "text": "Daí o aviso. No oitavo mês o quadro inverte-se e a luz retira-se. O juízo não ameaça: descreve um ano. Quem goza a subida sabendo que é uma subida não a toma por um direito. O que se construir agora, com paciência e boa-fé, é o que há de aguentar quando os dias encurtarem.",
+      "basis": [
+        "zh:19.judgement",
+        "zh:19.tuan",
+        "legge:19.judgement",
+        "wilhelm:19.judgement"
+      ]
+    },
+    {
+      "text": "Aproxime-se de quem precisa de si, e deixe que se aproximem. A imagem junta a fundura do lago e a largueza da terra: ensinar sem secar, dar lugar sem escolher. Não se vem de cima para perto a fim de ser visto. Vem-se para ouvir, para aprender os nomes, e para ficar um pouco mais do que se esperava.",
+      "basis": [
+        "zh:19.image",
+        "wilhelm:19.image",
+        "zh:19.4",
+        "zh:19.6"
+      ]
+    }
+  ],
+  "questions": [
+    "De quem me poderia aproximar, bastando ir lá?",
+    "O que está a crescer agora, e de que vai precisar quando a estação virar?",
+    "Aproximo-me para ajudar ou para que me agradeçam?"
+  ],
+  "lines": [
+    {
+      "rendering": "Aproximar-se em conjunto. Firmeza e retidão: boa fortuna.",
+      "essence": {
+        "text": "O bem começa a ganhar terreno e encontra resposta mais acima. Pode-se entrar na corrente que sobe, com outros que querem o mesmo. A única condição é não se deixar levar pelo entusiasmo e guardar o que se tem por justo. Com quem gostaria de fazer este troço, e do que não abriria mão por causa deles?",
+        "basis": [
+          "zh:19.1",
+          "zh:19.1.small",
+          "zhengyi:19.1",
+          "wilhelm:19.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Aproximar-se em conjunto. Boa fortuna: nada que não seja favorável.",
+      "essence": {
+        "text": "Forte e no meio, esta linha sobe com passo seguro. É chamada de cima e, no entanto, não se limita a obedecer: a imagem pequena diz que não está só a cumprir ordens. Sabe que a toda a subida se segue uma descida, e isso não a perturba. O que faria hoje com essa mesma coragem tranquila?",
+        "basis": [
+          "zh:19.2",
+          "zh:19.2.small",
+          "zhengyi:19.2",
+          "wilhelm:19.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Aproximação adocicada. Nada há de favorável. Quem já se inquietou com isso, sem culpa.",
+      "essence": {
+        "text": "As coisas correm bem e a pessoa acomoda-se: palavras agradáveis, promessas fáceis, algum descuido com os outros. Dessa doçura nada de bom sai. Mas a linha não encerra o assunto. Quem se inquieta com isso já começou a mudar, e a culpa não dura. Onde se tornou a sua amabilidade uma forma de não se envolver?",
+        "basis": [
+          "zh:19.3",
+          "zh:19.3.small",
+          "zhengyi:19.3",
+          "wilhelm:19.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Aproximar-se de todo. Sem culpa.",
+      "essence": {
+        "text": "Alguém em posição alta chega-se mesmo ao pé de uma pessoa capaz e não olha a onde nasceu, ao que veste nem a quem conhece. A distância desaparece. A imagem pequena diz que o lugar é o certo: é dali que se pode estender a mão. Quem mantém ainda à distância de um braço, e por que razão?",
+        "basis": [
+          "zh:19.4",
+          "zh:19.4.small",
+          "zhengyi:19.4",
+          "wilhelm:19.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Aproximar-se com sabedoria: o que convém a um grande soberano. Boa fortuna.",
+      "essence": {
+        "text": "A sabedoria deste lugar é saber escolher as pessoas e depois deixá-las trabalhar. Um soberano que quer tratar de tudo não ajuda ninguém. Quem confia nos que sabem, e resiste à vontade de se meter, consegue mais do que conseguiria sozinho. Que tarefa correria melhor se tirasse as mãos dela?",
+        "basis": [
+          "zh:19.5",
+          "zh:19.5.small",
+          "zhengyi:19.5",
+          "wilhelm:19.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Aproximar-se com generosidade. Boa fortuna, sem culpa.",
+      "essence": {
+        "text": "Alguém que já podia ter-se retirado em paz volta para ajudar. Nada tem a ganhar com isso, e é o que torna tão boa a sua companhia. A imagem pequena diz que a vontade está virada para dentro, para os que ainda trabalham. A palavra quer dizer espesso, como a boa terra. Quem voltou um dia por si, e por quem poderia voltar?",
+        "basis": [
+          "zh:19.6",
+          "zh:19.6.small",
+          "zhengyi:19.6",
+          "wilhelm:19.6"
+        ]
+      }
+    }
+  ]
+}
