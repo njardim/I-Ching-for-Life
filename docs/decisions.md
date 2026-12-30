@@ -176,17 +176,22 @@ the owner approves them all at Gate B.
 - The specification changes nowhere, except that the question, the notes and the tags are edited on
   one page, the same that saves them.
 
-## 2026-12-30: Android 14 and later
+## 2026-12-30: Android 11 and later
 
-Decided by the owner: Google supports only Android 14 and later, so the app does too, and older
-versions take none of our time.
+Decided by the owner, on one condition: that no function of the app is lost for it. The same day the
+owner had first chosen Android 14, the oldest version that Google still corrects, and changed it on
+seeing how many people each choice reaches.
 
-- Checked the same day: the
+- **Whom it reaches.** By Google's own count of 1 October 2026, 88.2% of the Android devices in use
+  have Android 11 or later, and 56.3% have 14 or later
+  ([table](https://composables.com/android-distribution-chart)).
+- **What Google supports.** The
   [Android security bulletin of December 2026](https://source.android.com/docs/security/bulletin/2026/2026-12-01)
-  has corrections for Android 14, 15, 16 and 17, and for none before.
-- **What it costs.** By Google's own count of 1 October 2026, 56.3% of the Android devices in use
-  have 14 or later ([table](https://composables.com/android-distribution-chart)). The other 43.7%
-  do not find the app in the store.
-- It can still be lowered before the app is published. Raising it later leaves people who already
-  have the app without new versions, though what they have goes on working.
-- The emulators in CI are Android 14, the oldest, and Android 16, which the app is made for.
+  has corrections for Android 14, 15, 16 and 17, and for none before. A phone with 11, 12 or 13 may
+  have holes that nobody closes. The app cannot mend that. It asks for no network and keeps the
+  journal in its own folder, there as everywhere.
+- **Why 11 and not less.** From Android 11 on, one page of the system asks for the finger, the face
+  or the code of the phone, which the lock of the app needs. Older versions need another way.
+- Raising the minimum later leaves people who already have the app without new versions, though what
+  they have goes on working.
+- The emulators in CI are Android 11, the oldest, and Android 16, which the app is made for.

@@ -37,8 +37,7 @@ counts among the APIs that need a reason.
 
 ## Which versions of Android
 
-Decided by the owner on 2026-12-30: the app supports the versions of Android that Google still
-supports, which today are 14 and later (`docs/decisions.md`). Look again before the first publication
-and before each new version: when Google stops correcting Android 14, decide whether the minimum goes
-up to 15. The bulletins at <https://source.android.com/docs/security/bulletin> name the versions
-that still get corrections. The minimum is `minSdk` in `app/android/app/build.gradle.kts`.
+Decided by the owner on 2026-12-30: Android 11 and later, as long as no function of the app is lost
+for it (`docs/decisions.md`). Look again before the first publication, and whenever something new
+needs a later version: ask the owner then, with the share of devices of that day. The minimum is
+`minSdk` in `app/android/app/build.gradle.kts`.
