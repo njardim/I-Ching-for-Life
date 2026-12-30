@@ -33,6 +33,25 @@ void main() {
     ], languages);
   });
 
+  test('iOS explains itself in every language', () {
+    final keys = RegExp(r'<key>(NS\w+UsageDescription)</key>')
+        .allMatches(read('ios/Runner/Info.plist'))
+        .map((match) => match[1]!);
+    expect(keys, isNotEmpty);
+    for (final language
+        in jsonDecode(read('../content/languages.json')) as List) {
+      final code = (language as Map<String, Object?>)['code'];
+      final words = read('ios/Runner/$code.lproj/InfoPlist.strings');
+      for (final key in keys) {
+        expect(words, contains('"$key" = "'));
+      }
+      expect(
+        read('ios/Runner.xcodeproj/project.pbxproj'),
+        contains('$code.lproj/InfoPlist.strings'),
+      );
+    }
+  });
+
   test('the app opens on its own paper', () {
     String hex(Color color) =>
         color.toARGB32().toRadixString(16).substring(2).toUpperCase();
@@ -58,6 +77,8 @@ void main() {
       '"loadSettings"',
       '"saveSetting"',
       '"journalFolder"',
+      '"shareText"',
+      '"shareImage"',
       '"play"',
       '"key"',
       '"value"',

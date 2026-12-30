@@ -20,6 +20,13 @@ abstract interface class Device {
   /// A folder that only the app can read and that no automatic backup copies.
   Future<String> journalFolder();
 
+  /// Opens the page of the system that gives [text] to another app.
+  Future<void> shareText(String text);
+
+  /// The same with a picture, the bytes of a PNG file. Nothing of it stays on
+  /// the phone afterwards.
+  Future<void> shareImage(Uint8List png);
+
   /// Plays a sound, unless the phone is silenced.
   void play(Sound sound);
 
@@ -44,6 +51,13 @@ final class PhoneDevice implements Device {
   @override
   Future<String> journalFolder() async =>
       (await _calls.invokeMethod<String>('journalFolder'))!;
+
+  @override
+  Future<void> shareText(String text) => _calls.invokeMethod('shareText', text);
+
+  @override
+  Future<void> shareImage(Uint8List png) =>
+      _calls.invokeMethod('shareImage', png);
 
   @override
   void play(Sound sound) => _calls

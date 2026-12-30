@@ -1,5 +1,6 @@
 package com.cristallumnis.iching
 
+import android.content.ActivityNotFoundException
 import android.content.Context
 import android.hardware.Sensor
 import android.hardware.SensorEvent
@@ -16,21 +17,24 @@ import io.flutter.plugin.common.EventChannel
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import java.io.File
+import java.io.IOException
 import kotlin.math.sqrt
 
 /**
- * The only native code of the app: settings, the folder of the journal, two sounds and the
- * shake. The other side is `lib/device.dart`. It needs no permission.
+ * The only door to the native code of the app: settings, the folder of the journal, sharing, two
+ * sounds and the shake. The other side is `lib/device.dart`. It needs no permission.
  */
 class MainActivity : FlutterActivity() {
     private var sounds: Sounds? = null
     private var shakes: Shakes? = null
+    private var sharing: Sharing? = null
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
         super.configureFlutterEngine(flutterEngine)
         val messenger = flutterEngine.dartExecutor.binaryMessenger
         val sounds = Sounds(this).also { this.sounds = it }
         val shakes = Shakes(this).also { this.shakes = it }
+        val sharing = Sharing(this).also { this.sharing = it }
         MethodChannel(messenger, "com.cristallumnis.iching/device").setMethodCallHandler { call, result ->
             when (call.method) {
                 "loadSettings" -> result.success(settings().all)
@@ -40,6 +44,8 @@ class MainActivity : FlutterActivity() {
                 }
                 // The system never copies this folder to a cloud or to another phone.
                 "journalFolder" -> result.success(File(noBackupFilesDir, "journal").apply { mkdirs() }.path)
+                "shareText" -> share(result) { sharing.text(call.arguments as String) }
+                "shareImage" -> share(result) { sharing.image(call.arguments as ByteArray) }
                 "play" -> {
                     sounds.play(call.arguments as String)
                     result.success(null)
@@ -54,18 +60,31 @@ class MainActivity : FlutterActivity() {
     override fun cleanUpFlutterEngine(flutterEngine: FlutterEngine) {
         sounds?.release()
         shakes?.onCancel(null)
+        sharing?.release()
         super.cleanUpFlutterEngine(flutterEngine)
     }
 
     override fun onResume() {
         super.onResume()
         shakes?.awake = true
+        sharing?.returned()
     }
 
     override fun onPause() {
         shakes?.awake = false
         super.onPause()
     }
+
+    /** Only the kind of failure is said: a message could hold the name of a file. */
+    private fun share(result: MethodChannel.Result, open: () -> Unit) =
+        try {
+            open()
+            result.success(null)
+        } catch (_: IOException) {
+            result.error("share", null, null)
+        } catch (_: ActivityNotFoundException) {
+            result.error("share", null, null)
+        }
 
     private fun settings() = getSharedPreferences("settings", Context.MODE_PRIVATE)
 

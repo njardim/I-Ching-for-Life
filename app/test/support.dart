@@ -40,6 +40,15 @@ class FakeDevice implements Device {
   @override
   Future<String> journalFolder() async => folder.path;
 
+  /// What was given to other apps: a [String] or a [Uint8List].
+  final List<Object> shared = [];
+
+  @override
+  Future<void> shareText(String text) async => shared.add(text);
+
+  @override
+  Future<void> shareImage(Uint8List png) async => shared.add(png);
+
   @override
   void play(Sound sound) => played.add(sound);
 

@@ -137,6 +137,9 @@ void main() {
         await throwAll(tester);
         await press(tester, find.text('Ler'));
         await expectPicture('reading-$paper');
+        await press(tester, find.text('Partilhar'));
+        await expectPicture('share-$paper');
+        await goBack(tester);
         await press(tester, find.text('Guardar'));
         await press(tester, find.text('Decisões'));
         await expectPicture('save-$paper');

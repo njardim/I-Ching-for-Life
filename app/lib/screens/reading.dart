@@ -6,6 +6,7 @@ import 'package:iching_core/iching_core.dart';
 import 'package:iching_journal/iching_journal.dart';
 
 import '../language.dart';
+import '../prevailing.dart';
 import '../theme.dart';
 import '../widgets/ask_once.dart';
 import '../widgets/controls.dart';
@@ -15,6 +16,7 @@ import '../widgets/sheet.dart';
 import 'hexagrams.dart';
 import 'record.dart';
 import 'save.dart';
+import 'share.dart';
 
 /// What a consultation gave, until the user saves it or lets it go.
 ///
@@ -91,6 +93,20 @@ class ReadingScreen extends StatelessWidget {
           if (question.isNotEmpty) QuestionAbove(question),
           ReadingBody(consultation.reading),
           const SizedBox(height: 18),
+          TextAction(
+            phrases(Phrase.share),
+            size: 20,
+            onPressed: () => Navigator.push(
+              context,
+              SheetRoute<void>(
+                (_) => ShareScreen(
+                  reading: consultation.reading,
+                  question: question,
+                  texts: Texts.of(context),
+                ),
+              ),
+            ),
+          ),
           Wrap(
             alignment: WrapAlignment.spaceBetween,
             crossAxisAlignment: WrapCrossAlignment.center,
@@ -234,45 +250,17 @@ class _Prevailing extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final texts = Texts.of(context);
-    final phrases = texts.phrases;
-    final hexagram = passage.hexagram;
-    final text = texts.hexagrams[hexagram.number];
-    final classic = texts.classic[hexagram.number]!;
-    final (title, unit, chinese, rendering, essence) = switch (passage) {
-      Judgement() => (
-        hexagram == reading.cast
-            ? phrases(Phrase.prevailsJudgement)
-            : phrases(Phrase.prevailsTransformed, {
-                'n': hexagram.number,
-                'name': text?.name ?? hexagram.pinyin,
-              }),
-        'judgement',
-        classic.judgement,
-        text?.judgement,
-        text?.essence,
-      ),
-      LineStatement(:final line) => (
-        phrases(Phrase.prevailsLine, {'n': line}),
-        '$line',
-        classic.lines[line - 1],
-        text?.lines[line - 1].rendering,
-        text?.lines[line - 1].essence,
-      ),
-      AllLinesStatement() => (
-        phrases(Phrase.prevailsAllLines),
-        'all',
-        classic.allLines!,
-        text?.allLines?.rendering,
-        text?.allLines?.essence,
-      ),
-    };
+    final (:title, :place, :chinese, :rendering, :essence) = prevailingText(
+      passage,
+      reading,
+      Texts.of(context),
+    );
     return PassageText(
       title: title,
-      place: '${hexagram.number}.$unit',
+      place: place,
       chinese: chinese,
       rendering: rendering,
-      essence: [?essence?.text],
+      essence: [?essence],
       large: true,
     );
   }

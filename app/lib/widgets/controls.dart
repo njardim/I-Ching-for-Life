@@ -236,6 +236,45 @@ class TextAction extends StatelessWidget {
   }
 }
 
+/// A few choices in words, of which one is chosen.
+class Choices<T> extends StatelessWidget {
+  /// Shows the words of [options] and calls [onChosen] with the one touched.
+  const Choices({
+    required this.options,
+    required this.chosen,
+    required this.onChosen,
+    super.key,
+  });
+
+  /// The words for each value.
+  final Map<T, String> options;
+
+  /// The one chosen now.
+  final T chosen;
+
+  /// Called with the new choice.
+  final ValueChanged<T> onChosen;
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    return Wrap(
+      spacing: 22,
+      children: [
+        for (final MapEntry(key: value, value: words) in options.entries)
+          TextAction(
+            words,
+            size: 19,
+            selected: value == chosen,
+            strong: value == chosen,
+            color: value == chosen ? ink.green : ink.soft,
+            onPressed: () => onChosen(value),
+          ),
+      ],
+    );
+  }
+}
+
 /// A line that switches something on and off.
 class SwitchLine extends StatelessWidget {
   /// Shows [text] and, under it, [help].

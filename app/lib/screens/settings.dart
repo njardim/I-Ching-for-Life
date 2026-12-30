@@ -29,20 +29,7 @@ class SettingsScreen extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         Text(phrases(title), style: ink.text(20, height: 1.25)),
-        Wrap(
-          spacing: 22,
-          children: [
-            for (final MapEntry(key: value, value: label) in options.entries)
-              TextAction(
-                label,
-                size: 19,
-                selected: value == chosen,
-                strong: value == chosen,
-                color: value == chosen ? ink.green : ink.soft,
-                onPressed: () => choose(value),
-              ),
-          ],
-        ),
+        Choices(options: options, chosen: chosen, onChosen: choose),
       ],
     );
 

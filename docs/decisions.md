@@ -176,6 +176,24 @@ the owner approves them all at Gate B.
 - The specification changes nowhere, except that the question, the notes and the tags are edited on
   one page, the same that saves them.
 
+## 2026-12-27: sharing, as built (Phase 3, second part)
+
+- **The page before sharing shows exactly what goes**, as a picture or as text, and the question
+  only when the user turns it on, each time. Topics and notes cannot go: the code that makes the
+  picture and the text never receives them. The date does not go either, for nothing asks for it.
+- **The picture is 1080 pixels wide on every phone**, on the paper that the user has, by day or by
+  night. It has the figure, the text that prevails and the transformed hexagram. The text has the
+  interpretation too, which would be too long for a picture.
+- **On an iPhone no file is written**: the picture goes from memory. Android passes pictures as
+  files, so one waits in the private cache, readable only by the app that the user chose. It is
+  deleted five minutes after the user comes back, because some apps read it late, and whenever the
+  app starts.
+- **Saving the picture to the photos of an iPhone** is one of the choices of the system, and iOS
+  asks for permission when the user takes it. Without the words for that question iOS would close
+  the app. Android needs no permission.
+- On Android the file is given by `FileProvider`, from `androidx.core`, which Flutter already
+  brings. It adds no permission and no network.
+
 ## 2026-12-30: Android 11 and later
 
 Decided by the owner, on one condition: that no function of the app is lost for it. The same day the

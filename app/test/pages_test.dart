@@ -24,6 +24,9 @@ const _words = {
     'Ler',
     'As minhas moedas',
     'É uma leitura antiga',
+    'Continuar a ler',
+    'Partilhar',
+    'Texto',
     'Guardar',
     'Relacionamentos',
     'Continuar a escrever',
@@ -48,6 +51,9 @@ const _words = {
     'Read',
     'My own coins',
     'This is an old reading',
+    'Keep reading',
+    'Share',
+    'Text',
     'Save',
     'Relationships',
     'Keep writing',
@@ -87,6 +93,9 @@ void main() {
       read,
       myCoins,
       old,
+      stay,
+      share,
+      asText,
       save,
       topic,
       writeOn,
@@ -137,8 +146,17 @@ void main() {
     await look('reading');
     await back();
     await look('leave?');
+    await touch(find.text(stay));
+    await touch(find.text(share));
+    await look('share a picture');
+    await touch(find.text(asText));
+    // Back to the top, or the choices are half out of sight.
+    await tester.drag(find.byType(SingleChildScrollView), const Offset(0, 400));
+    await tester.pumpAndSettle();
+    await look('share a text');
+    await back();
     // From here to the journal, and all that can be done there.
-    await touch(find.text(save).last);
+    await touch(find.text(save));
     await look('save');
     await touch(find.text(topic));
     await tester.enterText(find.byType(EditableText).last, _notes);
@@ -192,11 +210,13 @@ void main() {
         // Nothing is cut at the sides and no word is broken in two.
         for (final text in find.byType(RichText).evaluate()) {
           final paragraph = text.renderObject! as RenderParagraph;
-          final left = paragraph.localToGlobal(Offset.zero).dx;
           final width = paragraph.size.width;
+          // As it is seen: a picture to share is shown smaller than it is.
+          final left = paragraph.localToGlobal(Offset.zero).dx;
+          final right = paragraph.localToGlobal(Offset(width, 0)).dx;
           final where = '$page: ${paragraph.text.toPlainText()}';
           expect(left, greaterThanOrEqualTo(-.5), reason: where);
-          expect(left + width, lessThanOrEqualTo(320.5), reason: where);
+          expect(right, lessThanOrEqualTo(320.5), reason: where);
           expect(
             paragraph.getMinIntrinsicWidth(double.infinity),
             lessThanOrEqualTo(width + .5),

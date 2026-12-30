@@ -15,6 +15,7 @@ import '../widgets/sheet.dart';
 import '../widgets/tags.dart';
 import 'reading.dart';
 import 'save.dart';
+import 'share.dart';
 
 /// A saved reading.
 ///
@@ -146,6 +147,20 @@ class _RecordScreenState extends State<RecordScreen> {
       ),
       const SizedBox(height: 18),
       const Rule(seed: 9),
+      TextAction(
+        phrases(Phrase.share),
+        onPressed: () => Navigator.push(
+          context,
+          SheetRoute<void>(
+            (_) => ShareScreen(
+              reading: reading,
+              question: remarks.question,
+              // What the user sees is what is shared.
+              texts: then ?? texts,
+            ),
+          ),
+        ),
+      ),
       TextAction(
         phrases(Phrase.edit),
         onPressed: () => Navigator.push(
