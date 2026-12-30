@@ -79,7 +79,7 @@ void main() {
       findRichText: true,
     );
     await openLine(FakeDevice());
-    expect(find.textContaining('閑'), findsWidgets);
+    expect(find.textContaining('Bons cavalos a galope.'), findsWidgets);
     expect(note, findsOneWidget);
     await tester.pumpWidget(const SizedBox());
     await openLine(FakeDevice({'welcomed': true, 'sourceNotes': false}));

@@ -1,0 +1,123 @@
+{
+  "number": 21,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Morder e Unir",
+  "judgement": "Morder e unir. O caminho está aberto. É favorável levar o caso a julgamento.",
+  "image": "Trovão e relâmpago: morder e unir. Assim, os antigos reis tornavam claros os castigos e punham em ordem as leis.",
+  "essence": {
+    "text": "Há alguma coisa entre os dentes e a boca não fecha. Não sai sozinha, e as boas maneiras não a tiram. É preciso mordê-la até ao fim, com olhar claro e com medida, para que volte a unir-se o que estava separado. O caminho está aberto a quem decide, e decide com justiça.",
+    "basis": [
+      "zh:21.judgement",
+      "zh:21.tuan",
+      "wilhelm:21"
+    ]
+  },
+  "reading": [
+    {
+      "text": "A figura desenha-se como uma boca aberta com alguma coisa dura lá dentro: a quarta linha. O comentário antigo diz que, quando as coisas não se unem, é porque há algo entre elas. Em baixo está o trovão, que move; em cima o relâmpago, que mostra. Só a força seria cruel, e só a clareza nada mudaria.",
+      "basis": [
+        "zh:21.tuan",
+        "zhengyi:21",
+        "wilhelm:21"
+      ]
+    },
+    {
+      "text": "A imagem fala de leis e castigos, e quer que sejam claros antes de serem severos. Todos devem saber o que não é permitido e o que daí resulta. Nas linhas, a primeira e a última recebem a sentença, e as do meio aplicam-na. Para todas elas o trabalho é desagradável, e há quem encontre veneno.",
+      "basis": [
+        "zh:21.image",
+        "wilhelm:21.image",
+        "legge:21"
+      ]
+    },
+    {
+      "text": "Dê nome ao que está no meio: uma mentira, uma conta por saldar, uma regra que uns cumprem e outros não. Diga-o a quem diz respeito, com factos e sem desprezo. Decida só o que lhe cabe decidir, e não mais do que é preciso. Depois deixe a boca fechar-se. Mordia-se para unir.",
+      "basis": [
+        "zh:21.judgement",
+        "zh:21.2",
+        "zh:21.3",
+        "zh:21.5"
+      ]
+    }
+  ],
+  "questions": [
+    "O que está entre nós e ainda ninguém nomeou?",
+    "Qual seria uma medida justa, nem mole nem vingativa?",
+    "O que farei no dia seguinte a resolver-se o assunto?"
+  ],
+  "lines": [
+    {
+      "rendering": "Pés no cepo, os dedos já não se veem. Sem culpa.",
+      "essence": {
+        "text": "Um primeiro deslize, e a resposta vem logo. Dói pouco e detém os pés antes de seguirem por aquela estrada abaixo. O comentário antigo vê nisto uma felicidade para quem podia ter ido das pequenas coisas às graves. Que contratempo precoce, visto de hoje, lhe poupou um maior?",
+        "basis": [
+          "zh:21.1",
+          "zh:21.1.small",
+          "zhengyi:21.1",
+          "wilhelm:21.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Morder carne tenra, até o nariz já não se ver. Sem culpa.",
+      "essence": {
+        "text": "O caso é claro e a dentada entra facilmente, até de mais. No calor de ter razão vai-se mais fundo do que era preciso e perde-se o faro, o sentido fino da medida. A decisão era justa, ainda assim, e não há culpa. Da próxima vez, onde poderia parar um pouco antes, sem deixar de ser claro?",
+        "basis": [
+          "zh:21.2",
+          "zh:21.2.small",
+          "zhengyi:21.2",
+          "wilhelm:21.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Morder carne seca, já velha, e dar com veneno. Um pequeno embaraço; sem culpa.",
+      "essence": {
+        "text": "Um assunto antigo em que ninguém queria tocar. Quem lhe pega não tem bem autoridade para isso, e o que sai é rancor guardado. É desagradável e um pouco humilhante. Mesmo assim tinha de ser feito, e o texto não o censura. Como poderia tratar do assunto sem engolir o veneno?",
+        "basis": [
+          "zh:21.3",
+          "zh:21.3.small",
+          "zhengyi:21.3",
+          "wilhelm:21.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Morder carne seca com osso, achar flechas de metal. É favorável manter, na dificuldade, firmeza e retidão: boa fortuna.",
+      "essence": {
+        "text": "É o pedaço mais duro, e o adversário é forte. O que se encontra no osso é o que o próprio trabalho exige: dureza de metal, direitura de flecha. Legge lembra que quem ia a tribunal deixava flechas como penhor da sua boa-fé. O que poria em cima da mesa para mostrar que joga limpo?",
+        "basis": [
+          "zh:21.4",
+          "zh:21.4.small",
+          "zhengyi:21.4",
+          "legge:21.4",
+          "wilhelm:21.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Morder carne magra seca, achar metal amarelo. Firmeza e retidão: perigo. Sem culpa.",
+      "essence": {
+        "text": "Quem tem a última palavra é de natureza branda, e aqui tem de ser firme. Amarelo é a cor do meio: não pender para a pena nem para a ira. O perigo não vem de fora; está em ter poder sobre outra pessoa. A imagem pequena diz que se acertou na medida. A quem pediria que verificasse o seu juízo?",
+        "basis": [
+          "zh:21.5",
+          "zh:21.5.small",
+          "zhengyi:21.5",
+          "wilhelm:21.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Canga ao pescoço, as orelhas já não se veem. Infortúnio.",
+      "essence": {
+        "text": "Os avisos vieram uns atrás dos outros e não foram ouvidos. Agora a canga tapa as orelhas, como que a mostrar o que há muito acontecia. A imagem pequena fala de um ouvido que não é claro. Isto é o fim de uma estrada, e daqui pode ler-se enquanto há tempo. Que aviso já ouviu três vezes?",
+        "basis": [
+          "zh:21.6",
+          "zh:21.6.small",
+          "zhengyi:21.6",
+          "wilhelm:21.6"
+        ]
+      }
+    }
+  ]
+}

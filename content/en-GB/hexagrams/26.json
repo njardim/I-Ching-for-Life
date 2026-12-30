@@ -1,0 +1,127 @@
+{
+  "number": 26,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Held by the Great",
+  "judgement": "Held by the great. It is favourable to stay firm and true. Not eating at home: good fortune. It is favourable to cross the great river.",
+  "image": "Heaven within the mountain: held by the great. So the noble one learns many words and deeds of the past, and with them builds up virtue.",
+  "essence": {
+    "text": "A great force is held back by something greater still, and in being held it grows. It is not a prison: it is a granary, a stable, a school. What is stored here will be needed for a crossing. In the meantime, learn from those who came before, renew yourself a little each day, and serve beyond your own front door.",
+    "basis": [
+      "zh:26.judgement",
+      "zh:26.tuan",
+      "zh:26.image",
+      "wilhelm:26",
+      "legge:26"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The word means both to hold back and to hold in store, as Legge explains: what is restrained gathers strength. In the ninth figure the small could only delay. Here the mountain stands over heaven and truly stops it, and so there is no quarrel. The old commentary speaks of a light that is made new every day.",
+      "basis": [
+        "zh:26.tuan",
+        "legge:26",
+        "wilhelm:26"
+      ]
+    },
+    {
+      "text": "Not eating at home means putting one’s ability at the service of others, and accepting from them what one needs to live. The image looks for treasure in what was said and done before us. Wilhelm warns that this is not learning for its own sake: the old has to be put to use, until it is present again.",
+      "basis": [
+        "zh:26.judgement",
+        "zh:26.tuan",
+        "zhengyi:26.judgement",
+        "wilhelm:26.image"
+      ]
+    },
+    {
+      "text": "Read the lines as a training. First one stops, then one lets the straps be taken off the cart, then one trains with the good horses, day after day. If something is holding you now, ask what it is preparing you for. At the top there is an open road, as wide as heaven, and it will want rested legs.",
+      "basis": [
+        "zh:26.1",
+        "zh:26.2",
+        "zh:26.3",
+        "zh:26.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What am I storing up, and for which crossing?",
+    "Whose words and deeds do I want to know better?",
+    "What could I practise every day, even for ten minutes?"
+  ],
+  "lines": [
+    {
+      "rendering": "There is danger. It is favourable to stop.",
+      "essence": {
+        "text": "There is energy and the wish to go, and in front there is something stronger. The line does not discuss who is right. It says that it is good to stop, and the small image explains why: so as not to run into harm. Stopping here is a decision, not a defeat. Where would you be glad, a month from now, to have stopped today?",
+        "basis": [
+          "zh:26.1",
+          "zh:26.1.small",
+          "zhengyi:26.1",
+          "wilhelm:26.1"
+        ]
+      }
+    },
+    {
+      "rendering": "The straps are taken off the carriage’s axle.",
+      "essence": {
+        "text": "In the ninth figure the wheel broke, because someone tried to force their way. Here the straps are taken off in good time and nothing is broken. The driver stands in the middle and knows how to wait. The small image finds nothing to complain of. What could you take apart carefully now, so that it can be put together again when it is time?",
+        "basis": [
+          "zh:26.2",
+          "zh:26.2.small",
+          "zhengyi:26.2",
+          "wilhelm:26.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Good horses at a gallop. It is favourable, in hardship, to stay firm and true. Every day, practice with carriage and defence. It is favourable to have somewhere to go.",
+      "essence": {
+        "text": "At last the road clears, and somebody up ahead wants the same as you do. The horses run. It is just now that practice is needed: to drive well and to know how to protect oneself, a little every day, so that speed does not become carelessness. What would you train each morning, if you knew that the road will open soon?",
+        "basis": [
+          "zh:26.3",
+          "zh:26.3.small",
+          "zhengyi:26.3",
+          "wilhelm:26.3"
+        ]
+      }
+    },
+    {
+      "rendering": "A board on the horns of a young bull. The greatest good fortune.",
+      "essence": {
+        "text": "Before the horns have grown, a small board is tied over them, and later nobody is gored. It is the easiest moment and the kindest: the wildness has not yet hurt anyone and nobody has to be punished. The small image speaks of joy. Which small habit would be easy to correct now and hard a year from now?",
+        "basis": [
+          "zh:26.4",
+          "zh:26.4.small",
+          "zhengyi:26.4",
+          "legge:26.4",
+          "wilhelm:26.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The tusks of a gelded boar. Good fortune.",
+      "essence": {
+        "text": "One does not fight with the tusks: one goes to what makes the animal charge. When the cause is dealt with, the tusks are still there and no longer frighten anybody. It is an indirect way, slower and more lasting. The small image speaks of a blessing. What feeds the anger, yours or another’s, that you keep fighting head on?",
+        "basis": [
+          "zh:26.5",
+          "zh:26.5.small",
+          "zhengyi:26.5",
+          "legge:26.5",
+          "wilhelm:26.5"
+        ]
+      }
+    },
+    {
+      "rendering": "What a highway, heaven’s own! The way is open.",
+      "essence": {
+        "text": "The hold has served its purpose. What was kept in for so long finds in front of it a road without walls, crossing the whole sky. The small image says simply that the way goes far. There is no need to hurry even now: it is enough to go. What have you been getting ready for all this time, perhaps without knowing it?",
+        "basis": [
+          "zh:26.6",
+          "zh:26.6.small",
+          "zhengyi:26.6",
+          "wilhelm:26.6"
+        ]
+      }
+    }
+  ]
+}

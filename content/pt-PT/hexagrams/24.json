@@ -1,0 +1,122 @@
+{
+  "number": 24,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Regresso",
+  "judgement": "Regresso. O caminho está aberto. Sair e entrar sem dano; chegam amigos, sem culpa. Volta para trás pela sua estrada e, ao sétimo dia, regressa. É favorável ter para onde ir.",
+  "image": "Trovão dentro da terra: regresso. Assim, no dia do solstício, os antigos reis fechavam as passagens; mercadores e viajantes não se punham a caminho, e o soberano não visitava as regiões.",
+  "essence": {
+    "text": "Passou a noite mais longa e a luz volta para trás. Uma linha inteira entra por baixo, sob cinco abertas: é pouco, e é certo. Não foi preciso forçá-la, nem é preciso apressá-la. O que se tinha perdido vem de novo a caminho, pela sua estrada. Receba-o com brandura, e dê-lhe descanso antes de lhe dar trabalho.",
+    "basis": [
+      "zh:24.judgement",
+      "zh:24.tuan",
+      "zh:24.image",
+      "wilhelm:24"
+    ]
+  },
+  "reading": [
+    {
+      "text": "A figura pertence ao mês do solstício de inverno. O escuro cresceu linha a linha até não restar luz, e ao sétimo passo ela recomeça. É assim que Legge lê os sete dias, um por cada mês. O comentário antigo pergunta: não é no regresso que se vê o coração do céu e da terra?",
+      "basis": [
+        "zh:24.tuan",
+        "legge:24",
+        "wilhelm:24.judgement"
+      ]
+    },
+    {
+      "text": "Nesse dia os reis fechavam as passagens e ninguém viajava. O que está apenas a começar precisa de sossego. É assim com a saúde depois de uma doença, e com a confiança depois de uma zanga: ambas se podem perder outra vez por se lhes pedir muito e cedo de mais. A força está lá, debaixo da terra, como o trovão no inverno. Não precisa de provas.",
+      "basis": [
+        "zh:24.image",
+        "wilhelm:24.image"
+      ]
+    },
+    {
+      "text": "As linhas contam as maneiras de voltar: logo, com graça, vezes sem conta, a sós, de coração largo. Todas valem mais do que não voltar. Se se afastou, a distância é provavelmente menor do que parece. Dê meia-volta onde está. Não é preciso ir até ao princípio para começar.",
+      "basis": [
+        "zh:24.judgement",
+        "zh:24.1",
+        "zh:24.2",
+        "zh:24.5"
+      ]
+    }
+  ],
+  "questions": [
+    "O que está a voltar à vida em mim, muito em silêncio?",
+    "O que teria de parar para que possa crescer?",
+    "De onde poderia voltar para trás hoje?"
+  ],
+  "lines": [
+    {
+      "rendering": "Regressar de não muito longe, sem chegar ao arrependimento. A melhor fortuna.",
+      "essence": {
+        "text": "Todos nos desviamos um pouco. O que há aqui de bom é ter-se dado conta ao fim de poucos passos, quando ainda não custa nada voltar: uma palavra retirada, um hábito parado na primeira semana. A imagem pequena chama-lhe a maneira de se cultivar. Não há melhor presságio em todo o livro. O que poderia emendar hoje, enquanto é pequeno?",
+        "basis": [
+          "zh:24.1",
+          "zh:24.1.small",
+          "zhengyi:24.1",
+          "wilhelm:24.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Belo regresso. Boa fortuna.",
+      "essence": {
+        "text": "Voltar custa sempre alguma coisa ao orgulho. Torna-se mais fácil em boa companhia, e esta linha tem o bem mesmo ao lado. Inclina-se perante o que é humano, diz a imagem pequena, e regressa sem drama. Seguir um exemplo não é fraqueza. Quem é que, só por estar perto, lhe dá vontade de ser melhor?",
+        "basis": [
+          "zh:24.2",
+          "zh:24.2.small",
+          "zhengyi:24.2",
+          "wilhelm:24.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Regressar vezes sem conta. Perigo; sem culpa.",
+      "essence": {
+        "text": "Vai-se, volta-se, torna-se a ir. Há nisto perigo, porque cada partida cansa a vontade. E, no entanto, o texto não encontra culpa, já que cada regresso também foi verdadeiro. Quem volta sempre não está perdido. O que costuma desviar os seus passos, e o que é que os traz de volta todas as vezes?",
+        "basis": [
+          "zh:24.3",
+          "zh:24.3.small",
+          "zhengyi:24.3",
+          "wilhelm:24.3"
+        ]
+      }
+    },
+    {
+      "rendering": "A andar no meio, regressa só.",
+      "essence": {
+        "text": "Vai com todos os outros, e a certa altura lembra-se de outro laço e dá meia-volta, sem discursos e sem esperar por companhia. A linha não promete nada, nem prémio nem censura. A imagem pequena diz apenas que é para seguir o caminho. O que faria, se soubesse que ninguém iria consigo e que ninguém se importaria?",
+        "basis": [
+          "zh:24.4",
+          "zh:24.4.small",
+          "zhengyi:24.4",
+          "wilhelm:24.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Regressar com generosidade. Sem arrependimento.",
+      "essence": {
+        "text": "Sem desculpas nem letras pequenas. Alguém examina-se com honestidade, admite o erro e volta de coração inteiro. A imagem pequena diz que se mede pelo meio. Um pedido de perdão assim não humilha ninguém, nem quem o faz nem quem o recebe. O que diria, se deixasse de fora a palavra «mas»?",
+        "basis": [
+          "zh:24.5",
+          "zh:24.5.small",
+          "zhengyi:24.5",
+          "wilhelm:24.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Perdido no regresso. Infortúnio; há desastre e calamidade. Se se põe o exército em marcha, no fim há uma grande derrota e, para o senhor do país, infortúnio. Durante dez anos, sem forças para avançar.",
+      "essence": {
+        "text": "O momento de voltar veio, e passou, e seguiu-se em frente por teimosia. Responder com mais força só aumenta a perda, e outros pagam também. A linha é severa para ser lida a tempo. O primeiro passo é o mais simples: parar. O que continua a empurrar, por ser difícil de admitir?",
+        "basis": [
+          "zh:24.6",
+          "zh:24.6.small",
+          "zhengyi:24.6",
+          "wilhelm:24.6"
+        ]
+      }
+    }
+  ]
+}

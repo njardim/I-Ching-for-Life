@@ -1,0 +1,128 @@
+{
+  "number": 27,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Nourishment",
+  "judgement": "Nourishment. Firm and true: good fortune. Behold the nourishing, and what each one seeks to fill their own mouth.",
+  "image": "At the foot of the mountain there is thunder: nourishment. So the noble one is careful with words, and measured in eating and drinking.",
+  "essence": {
+    "text": "The figure is a mouth: two firm lines like jaws, and between them empty space. It asks what goes in and what comes out. To know someone, look at whom they feed and with what they feed themselves: the body, and also the head and the heart. Good nourishment makes one grow. Not everything that fills one up does.",
+    "basis": [
+      "zh:27.judgement",
+      "zh:27.tuan",
+      "zh:27.image",
+      "wilhelm:27",
+      "legge:27"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Below there is thunder, the jaw that moves; above, the mountain, the jaw that keeps still. The old commentary widens the thought: heaven and earth feed all beings, and the wise feed the capable so that they may take care of the people. Legge notes that each of us must find out, by thinking for ourselves, what food is right.",
+      "basis": [
+        "zh:27.tuan",
+        "wilhelm:27",
+        "legge:27"
+      ]
+    },
+    {
+      "text": "The image names two gates of the same mouth: words, which go out, and food, which comes in. Both ask for measure. In the first line somebody who could live on air, like the sacred tortoise, gives that up to watch another person eat. Envy is a hunger that no dish satisfies.",
+      "basis": [
+        "zh:27.image",
+        "wilhelm:27.image",
+        "zh:27.1"
+      ]
+    },
+    {
+      "text": "Go over an ordinary day as if it were a menu: what you read, hear, swallow, repeat. Keep what leaves you clearer. Then see whom you feed, with money, patience or knowledge, and whether they grow or merely depend on you. The source of nourishment, in the last line, carries that responsibility and is glad to.",
+      "basis": [
+        "zh:27.judgement",
+        "zh:27.6",
+        "zh:27.3",
+        "zhengyi:27.judgement"
+      ]
+    }
+  ],
+  "questions": [
+    "What have I been feeding on lately, and how does it leave me?",
+    "Whom am I nourishing, and with what?",
+    "Which words would be better left in the mouth?"
+  ],
+  "lines": [
+    {
+      "rendering": "You let go of your sacred tortoise and gaze at my moving jaws. Misfortune.",
+      "essence": {
+        "text": "The tortoise was thought to live on air, needing nobody. To have such a thing at home and stand staring at another person’s plate is a sad exchange. The small image says that there is nothing noble in it. Comparing dims what one has. Which gift of your own have you put aside while looking at someone else’s?",
+        "basis": [
+          "zh:27.1",
+          "zh:27.1.small",
+          "zhengyi:27.1",
+          "legge:27.1",
+          "wilhelm:27.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Nourishment upside down; straying from the rule to seek nourishment on the hill. Setting out: misfortune.",
+      "essence": {
+        "text": "Someone who could provide for themselves, or ask those nearby, goes instead after favours from on high, or leans on those who should be leaning on them. It works for a while. If it goes on it becomes a way of living, and one loses one’s own kind, says the small image. What are you asking for that you could already do yourself?",
+        "basis": [
+          "zh:27.2",
+          "zh:27.2.small",
+          "zhengyi:27.2",
+          "legge:27.2",
+          "wilhelm:27.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Straying from nourishment. Firm and true: misfortune. For ten years, not the time to act. Nothing is favourable.",
+      "essence": {
+        "text": "Going from one pleasure to the next, and staying hungry. What does not nourish does not satisfy, so more of it is wanted, and to be constant in this only makes it worse. The ten years say how long it can last once it has taken hold. If you recognise yourself here, seek help early. What do you consume that leaves you emptier?",
+        "basis": [
+          "zh:27.3",
+          "zh:27.3.small",
+          "zhengyi:27.3",
+          "wilhelm:27.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Nourishment upside down. Good fortune. The tiger’s gaze is fixed and intent; its desire, always in pursuit. No fault.",
+      "essence": {
+        "text": "Here too one looks downwards for food, and yet it is good. Why? Because this person is hungry on behalf of others. They look for capable people with the sharp eye of a tiger, in order to feed many. The same eagerness changes its value according to whom it serves. For whom would you be willing to be insistent?",
+        "basis": [
+          "zh:27.4",
+          "zh:27.4.small",
+          "zhengyi:27.4",
+          "wilhelm:27.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Straying from the rule. Staying in place, firm and true: good fortune. One cannot cross the great river.",
+      "essence": {
+        "text": "This person ought to feed others and does not have what it takes. They know it, and turn to someone wiser who has no title. It is not the usual order of things, and it is honest. The river can wait: this is not the time for great undertakings. In which matter would it be a relief to say that you need guidance?",
+        "basis": [
+          "zh:27.5",
+          "zh:27.5.small",
+          "zhengyi:27.5",
+          "legge:27.5",
+          "wilhelm:27.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The source of nourishment. Danger, and good fortune. It is favourable to cross the great river.",
+      "essence": {
+        "text": "Many are fed from here. Whoever holds this place knows how much depends on them, and that awareness of danger is just what makes them trustworthy. With it, even the great river can be crossed. The small image speaks of a great blessing for all. Who has been a source like this for you, and have you told them so?",
+        "basis": [
+          "zh:27.6",
+          "zh:27.6.small",
+          "zhengyi:27.6",
+          "legge:27.6",
+          "wilhelm:27.6"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "number": 25,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Sem Falsidade",
+  "judgement": "Sem falsidade. O caminho está todo aberto; é favorável manter firmeza e retidão. Para quem não é reto há calamidade: não é favorável ter para onde ir.",
+  "image": "O trovão move-se debaixo do céu, e todas as coisas participam do que é sem falsidade. Assim, os antigos reis, com largueza e de acordo com a estação, alimentavam os dez mil seres.",
+  "essence": {
+    "text": "Agir como o trovão da primavera: porque é tempo, e sem segundas intenções. Quem se move assim, sem fim escondido e sem máscara, encontra o caminho todo aberto. Mas ser espontâneo não torna bom todo o impulso. Se o que move alguém não é justo, a espontaneidade não o livra do dano.",
+    "basis": [
+      "zh:25.judgement",
+      "zh:25.tuan",
+      "zh:25.image",
+      "legge:25",
+      "wilhelm:25"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Em baixo está o movimento, em cima o céu: um movimento que segue algo mais alto do que o capricho. Legge descreve alguém inteiramente simples e sincero. Wilhelm observa que, onde se nota a intenção, já se perdeu a inocência. O comentário antigo pergunta aonde se poderia ir, deixando este chão: o céu daria a sua ajuda?",
+      "basis": [
+        "zh:25.tuan",
+        "legge:25",
+        "wilhelm:25"
+      ]
+    },
+    {
+      "text": "A figura é honesta quanto a outra coisa. Também corre mal a quem nada fez de mal: desaparece um boi, vem uma doença, e ninguém o quis. Não é um castigo, e não há mensagem escondida por decifrar. Não juntar remorso ao azar é também um modo de viver sem falsidade.",
+      "basis": [
+        "zh:25.3",
+        "zh:25.5",
+        "legge:25"
+      ]
+    },
+    {
+      "text": "Faça o que o dia pede, por si mesmo: lavre porque é tempo de lavrar. Diga o que quer dizer com as palavras mais simples que tiver. Se der por si a calcular o efeito, pare um momento e pergunte o que faria se ninguém estivesse a ver. A resposta costuma ser essa.",
+      "basis": [
+        "zh:25.judgement",
+        "zh:25.2",
+        "zh:25.image"
+      ]
+    }
+  ],
+  "questions": [
+    "O que faria aqui, se nada tivesse a ganhar com isso?",
+    "Que máscara se tornou tão habitual que já não dou por ela?",
+    "O que não é culpa minha, e posso pousar?"
+  ],
+  "lines": [
+    {
+      "rendering": "Ir adiante sem falsidade. Boa fortuna.",
+      "essence": {
+        "text": "O primeiro movimento, antes de o cálculo ter tempo de chegar. A imagem pequena diz que quem parte assim alcança o que desejava. Vale a pena confiar no primeiro impulso quando ele é limpo, e em geral sabe-se quando é. O que pensou fazer no primeiríssimo momento, antes de começar a pesar as coisas?",
+        "basis": [
+          "zh:25.1",
+          "zh:25.1.small",
+          "zhengyi:25.1",
+          "wilhelm:25.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Não lavrar pela colheita, não desbravar pelo campo feito: então é favorável ter para onde ir.",
+      "essence": {
+        "text": "Quem trabalha a terra pelo próprio trabalho, sem contar os sacos de antemão, é livre de ir a qualquer lado. O proveito pode vir, mas não é ele que segura o arado. Legge di-lo em poucas palavras: ser bom só pelo bem. Qual das suas tarefas continuaria a fazer, mesmo que nada resultasse dela?",
+        "basis": [
+          "zh:25.2",
+          "zh:25.2.small",
+          "zhengyi:25.2",
+          "legge:25.2",
+          "wilhelm:25.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Desastre sem falsidade: um boi que alguém tinha atado é ganho de quem passa e desastre da gente da terra.",
+      "essence": {
+        "text": "Alguém passa, leva o boi e vai-se embora; quem ali mora é que paga, e ainda fica sob suspeita. Nenhum deles fez nada. A linha não explica nem justifica: diz que acontece. Há alívio em ouvi-lo. De que se está a acusar, quando foi apenas o boi que levaram?",
+        "basis": [
+          "zh:25.3",
+          "zh:25.3.small",
+          "legge:25.3",
+          "wilhelm:25.3"
+        ]
+      }
+    },
+    {
+      "rendering": "É possível manter firmeza e retidão. Sem culpa.",
+      "essence": {
+        "text": "Muito poucas palavras. É possível: pode-se continuar a ser quem se é. A imagem pequena diz que isto nos pertence de raiz, e Wilhelm acrescenta que o que é de facto nosso não se perde, nem que o deitássemos fora. Não é preciso defendê-lo nem prová-lo a ninguém. O que há em si que não depende do que os outros pensam?",
+        "basis": [
+          "zh:25.4",
+          "zh:25.4.small",
+          "zhengyi:25.4",
+          "wilhelm:25.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Doença sem falsidade: não usar remédios, e há alegria.",
+      "essence": {
+        "text": "A doença é uma imagem. É um mal que veio de fora e que nenhuma culpa própria explica; combatê-lo a todo o custo só o pioraria, e passa a seu tempo. A linha não fala do corpo: uma doença verdadeira pede um médico. Que problema ficaria mais pequeno, se deixasse de lhe mexer?",
+        "basis": [
+          "zh:25.5",
+          "zh:25.5.small",
+          "zhengyi:25.5",
+          "legge:25.5",
+          "wilhelm:25.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Sem falsidade. Mover-se traz calamidade. Nada há de favorável.",
+      "essence": {
+        "text": "A intenção continua limpa e, mesmo assim, já não é a altura. A imagem pequena fala de uma estrada que chegou ao fim. Estar no seu direito não abre uma porta que está fechada. Resta ficar quieto, sem amargura, e deixar virar a estação. Como seria ter boas razões e não as usar agora?",
+        "basis": [
+          "zh:25.6",
+          "zh:25.6.small",
+          "zhengyi:25.6",
+          "wilhelm:25.6"
+        ]
+      }
+    }
+  ]
+}

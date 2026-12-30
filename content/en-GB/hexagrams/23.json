@@ -1,0 +1,123 @@
+{
+  "number": 23,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Stripping Away",
+  "judgement": "Stripping away. It is not favourable to have somewhere to go.",
+  "image": "The mountain rests upon the earth: stripping away. So those above give generously to those below, and keep the house secure.",
+  "essence": {
+    "text": "What held things up is coming apart, piece by piece, from below. Five open lines have climbed and one whole line is left at the top. This is not the moment to launch anything. It is the moment to be still, to strengthen the base, to care for those who are down there, and to keep safe the one fruit that remains.",
+    "basis": [
+      "zh:23.judgement",
+      "zh:23.tuan",
+      "zh:23.image",
+      "wilhelm:23"
+    ]
+  },
+  "reading": [
+    {
+      "text": "In the calendar this is late autumn: the leaves fall and winter is close. The old commentary does not lament it. The noble one respects the waning and the waxing, the full and the empty, because heaven moves in this way. To stay still at such a time is not cowardice, says Wilhelm, but wisdom. Legge adds that whoever waits will see a change.",
+      "basis": [
+        "zh:23.tuan",
+        "wilhelm:23",
+        "legge:23"
+      ]
+    },
+    {
+      "text": "The image turns to those who are still standing at the top. A mountain does not hold itself up; the broad earth does. If you have anything to give, give it downwards: time, wages, explanations, attention. What is taken from the base in order to save the summit brings down both. A secure house begins with those who live on the ground floor.",
+      "basis": [
+        "zh:23.image",
+        "wilhelm:23.image",
+        "zhengyi:23.image"
+      ]
+    },
+    {
+      "text": "Do not hurry to replace what is falling. See what falls because its time has come, what can be mended, and what must be kept at all costs. The last line shows a great fruit that nobody has eaten. It has seeds inside. A great deal can be lost without losing that.",
+      "basis": [
+        "zh:23.judgement",
+        "zh:23.3",
+        "zh:23.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What is falling because its time has come?",
+    "Who holds me up from below, and how are they?",
+    "What is the one fruit that I want to keep?"
+  ],
+  "lines": [
+    {
+      "rendering": "The bed is stripped at the legs. What is firm and true is destroyed: misfortune.",
+      "essence": {
+        "text": "It begins where nobody looks. The bed is still in its place and the sleeper is asleep, but the legs are giving way. The small image says that the ruin starts from below: small disloyalties, repairs put off, a remark behind someone’s back. Little can be done by force. Which leg of the bed have you heard creak?",
+        "basis": [
+          "zh:23.1",
+          "zh:23.1.small",
+          "zhengyi:23.1",
+          "wilhelm:23.1"
+        ]
+      }
+    },
+    {
+      "rendering": "The bed is stripped at the frame. What is firm and true is destroyed: misfortune.",
+      "essence": {
+        "text": "The damage has reached the frame and it is harder to look away. What is worst here is being alone: the small image says that there is nobody on one’s side. Insisting on being right, with no one near, only breaks one sooner. It is time to step aside and look for company. Whom could you talk to about this before the end of the day?",
+        "basis": [
+          "zh:23.2",
+          "zh:23.2.small",
+          "zhengyi:23.2",
+          "wilhelm:23.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Stripping oneself of it. No fault.",
+      "essence": {
+        "text": "In the middle of a company that is tearing things down, someone is tied by a different bond to what is still standing above. They step out of the game. It costs them the goodwill of those around them, says the small image, and there is no fault in that. Which circle would you have to leave in order to be true to someone who matters?",
+        "basis": [
+          "zh:23.3",
+          "zh:23.3.small",
+          "zhengyi:23.3",
+          "wilhelm:23.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The bed is stripped to the skin. Misfortune.",
+      "essence": {
+        "text": "It is no longer the bed, it is the body. The line adds neither advice nor consolation, and it is more honest so: there are days when what was feared is here. What can be done is to stop pretending, seek shelter and let oneself be helped. If this is where you are, who should know about it today?",
+        "basis": [
+          "zh:23.4",
+          "zh:23.4.small",
+          "zhengyi:23.4",
+          "wilhelm:23.4"
+        ]
+      }
+    },
+    {
+      "rendering": "A string of fish: with the favour shown to the people of the palace. Nothing that is not favourable.",
+      "essence": {
+        "text": "What was pushing upwards against the last whole line changes its direction. The open lines line up behind this one like fish on a string and turn to what is above as friends. Nobody had to be beaten. The small image says that in the end there is no reproach. Who, among those working against you, could be won over by being given a place?",
+        "basis": [
+          "zh:23.5",
+          "zh:23.5.small",
+          "zhengyi:23.5",
+          "legge:23.5",
+          "wilhelm:23.5"
+        ]
+      }
+    },
+    {
+      "rendering": "A great fruit, uneaten. The noble one gains a carriage; the small person strips the hut bare.",
+      "essence": {
+        "text": "After so much was lost, one fruit still hangs from the branch. When it falls, it is so that it can grow. The people carry the noble one as in a carriage; whoever lived by destroying ends up without a roof of their own. The end of stripping away is already the start of something else. What seed do you carry from what is ending?",
+        "basis": [
+          "zh:23.6",
+          "zh:23.6.small",
+          "zhengyi:23.6",
+          "wilhelm:23.6"
+        ]
+      }
+    }
+  ]
+}

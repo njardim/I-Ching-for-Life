@@ -1,0 +1,126 @@
+{
+  "number": 28,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Grande Excesso",
+  "judgement": "Grande excesso. A trave mestra verga. É favorável ter para onde ir; o caminho está aberto.",
+  "image": "O lago cobre as árvores: grande excesso. Assim, a pessoa nobre fica de pé, só, sem medo, e retira-se do mundo sem tristeza.",
+  "essence": {
+    "text": "A trave que segura o telhado é grossa ao meio e fraca nas pontas, e verga. O peso é de mais para o que o sustenta. Assim não pode ficar, e é por isso que é preciso mexer-se, depressa e com brandura, antes que parta. Os tempos de exceção pedem o que não é habitual, e permitem-no.",
+    "basis": [
+      "zh:28.judgement",
+      "zh:28.tuan",
+      "wilhelm:28",
+      "legge:28"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Quatro linhas inteiras amontoam-se no meio, com uma aberta em cada ponta. O comentário antigo diz que a raiz e o cimo são fracos. Diz também que a força está no centro e se move com brandura e alegria, e aí está a saída. À força, o telhado viria abaixo. O que ajuda é entender a situação por dentro.",
+      "basis": [
+        "zh:28.tuan",
+        "wilhelm:28",
+        "legge:28"
+      ]
+    },
+    {
+      "text": "A imagem mostra um bosque debaixo de água. As árvores continuam de pé, embora ninguém as veja. É o retrato de quem consegue estar só sem medo, e passar sem aplausos sem se azedar. Nas linhas, um salgueiro seco dá rebentos e, mais adiante, só flores: há coisas extraordinárias que renovam a vida, e outras que apenas a gastam.",
+      "basis": [
+        "zh:28.image",
+        "wilhelm:28.image",
+        "zh:28.2",
+        "zh:28.5"
+      ]
+    },
+    {
+      "text": "Veja o que está a vergar: um horário, uma família, um orçamento, as suas costas. Não espere por ter a certeza. Tire peso ao meio e reforce as pontas, quer dizer, os começos e as pessoas que estão na margem. Ponha alguma coisa macia por baixo. E não tente carregar tudo sozinho, que foi assim que a terceira trave cedeu.",
+      "basis": [
+        "zh:28.judgement",
+        "zh:28.1",
+        "zh:28.3",
+        "zh:28.4",
+        "zh:28.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que está a suportar mais peso do que aguenta?",
+    "O que poderia tirar de cima da trave ainda esta semana?",
+    "Onde ousaria ficar de pé, só?"
+  ],
+  "lines": [
+    {
+      "rendering": "Erva branca estendida por baixo. Sem culpa.",
+      "essence": {
+        "text": "Antes de pousar uma coisa pesada, estende-se erva macia no chão. Pode parecer cuidado a mais. Num momento em que tudo pesa tanto, é exatamente o que faz falta, e ninguém o pode censurar. Os começos decidem o resto. O que poderia preparar com mais cuidado do que pareceria necessário?",
+        "basis": [
+          "zh:28.1",
+          "zh:28.1.small",
+          "zhengyi:28.1",
+          "wilhelm:28.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Um salgueiro seco dá rebentos novos; um homem velho recebe uma mulher jovem. Nada que não seja favorável.",
+      "essence": {
+        "text": "O que parecia acabado volta a rebentar da raiz. O comentador explica-o como uma troca: o velho empresta a maturidade, o novo a seiva, e ambos ganham. É fora do comum, e renova. A ajuda vem de baixo, do que é simples. Que coisa fresca poderia deixar entrar no que secou?",
+        "basis": [
+          "zh:28.2",
+          "zh:28.2.small",
+          "zhengyi:28.2",
+          "wilhelm:28.2"
+        ]
+      }
+    },
+    {
+      "rendering": "A trave mestra verga. Infortúnio.",
+      "essence": {
+        "text": "Alguém forte, no lugar de maior peso, avança e não aceita conselhos. A imagem pequena diz que ninguém o pode ajudar. Não é que não haja quem; é que não deixa ninguém aproximar-se. Uma trave não cede por falta de força, cede por falta de apoio. Que oferta de ajuda recusou ultimamente?",
+        "basis": [
+          "zh:28.3",
+          "zh:28.3.small",
+          "zhengyi:28.3",
+          "wilhelm:28.3"
+        ]
+      }
+    },
+    {
+      "rendering": "A trave mestra ergue-se. Boa fortuna. Se houver mais alguma coisa: embaraço.",
+      "essence": {
+        "text": "A trave aguenta, porque está bem apoiada por baixo. Alguém tomou conta da situação com a ajuda dos outros. O aviso é breve: se houver por trás outro propósito, uma vantagem particular, tudo fica mais pequeno. O que quer daqui, além de ver o telhado de pé?",
+        "basis": [
+          "zh:28.4",
+          "zh:28.4.small",
+          "zhengyi:28.4",
+          "legge:28.4",
+          "wilhelm:28.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Um salgueiro seco dá flores; uma mulher velha recebe um marido jovem. Sem culpa, sem louvor.",
+      "essence": {
+        "text": "Flores em vez de rebentos: é bonito e não dura, diz a imagem pequena, porque a força foi para a flor e não para a raiz. O exemplo é do seu tempo, e o que importa é a diferença entre renovar e enfeitar. Naquilo que está a reanimar, rega as raízes ou arranja as flores?",
+        "basis": [
+          "zh:28.5",
+          "zh:28.5.small",
+          "zhengyi:28.5",
+          "wilhelm:28.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Passar a vau longe de mais: a água cobre a cabeça. Infortúnio; sem culpa.",
+      "essence": {
+        "text": "Alguém entrou na água por causa de outros, e era mais funda do que as suas forças. O texto não o censura, e também não lhe chama êxito. O valor do propósito não torna o rio mais baixo. Se já tem a água pelo pescoço, chame: quem lhe poderia atirar uma corda agora mesmo?",
+        "basis": [
+          "zh:28.6",
+          "zh:28.6.small",
+          "zhengyi:28.6",
+          "wilhelm:28.6"
+        ]
+      }
+    }
+  ]
+}

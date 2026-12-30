@@ -1,0 +1,128 @@
+{
+  "number": 27,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Alimento",
+  "judgement": "Alimento. Firmeza e retidão: boa fortuna. Contemplar o alimento, e o que cada um procura para encher a própria boca.",
+  "image": "Ao pé da montanha há trovão: alimento. Assim, a pessoa nobre tem cuidado com as palavras, e medida no comer e no beber.",
+  "essence": {
+    "text": "A figura é uma boca: duas linhas firmes como maxilares e, entre elas, espaço vazio. Pergunta o que entra e o que sai. Para conhecer alguém, veja-se quem alimenta, e com que se alimenta a si: o corpo, e também a cabeça e o coração. O bom alimento faz crescer. Nem tudo o que enche o faz.",
+    "basis": [
+      "zh:27.judgement",
+      "zh:27.tuan",
+      "zh:27.image",
+      "wilhelm:27",
+      "legge:27"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Em baixo está o trovão, o maxilar que se mexe; em cima a montanha, o maxilar que está quieto. O comentário antigo alarga o pensamento: o céu e a terra alimentam todos os seres, e os sábios alimentam os capazes para que cuidem do povo. Legge nota que cada um tem de descobrir, pensando por si, qual é o alimento certo.",
+      "basis": [
+        "zh:27.tuan",
+        "wilhelm:27",
+        "legge:27"
+      ]
+    },
+    {
+      "text": "A imagem nomeia duas portas da mesma boca: as palavras, que saem, e a comida, que entra. Ambas pedem medida. Na primeira linha, alguém que podia viver do ar, como a tartaruga sagrada, desiste disso para ficar a ver outro comer. A inveja é uma fome que nenhum prato mata.",
+      "basis": [
+        "zh:27.image",
+        "wilhelm:27.image",
+        "zh:27.1"
+      ]
+    },
+    {
+      "text": "Percorra um dia normal como se fosse uma ementa: o que lê, ouve, engole, repete. Guarde o que lhe deixa a cabeça mais clara. Depois veja quem alimenta, com dinheiro, paciência ou saber, e se crescem ou apenas dependem de si. A fonte do alimento, na última linha, leva essa responsabilidade, e leva-a com gosto.",
+      "basis": [
+        "zh:27.judgement",
+        "zh:27.6",
+        "zh:27.3",
+        "zhengyi:27.judgement"
+      ]
+    }
+  ],
+  "questions": [
+    "Com que me tenho alimentado, e como me deixa?",
+    "Quem estou a alimentar, e com quê?",
+    "Que palavras ficariam melhor na boca?"
+  ],
+  "lines": [
+    {
+      "rendering": "Larga a sua tartaruga sagrada e contempla os meus queixos a mastigar. Infortúnio.",
+      "essence": {
+        "text": "Julgava-se que a tartaruga vivia do ar, sem precisar de ninguém. Ter uma coisa dessas em casa e ficar a olhar para o prato alheio é uma triste troca. A imagem pequena diz que nada há nisso de nobre. Comparar apaga o que se tem. Que dom seu pôs de lado enquanto olhava para o de outra pessoa?",
+        "basis": [
+          "zh:27.1",
+          "zh:27.1.small",
+          "zhengyi:27.1",
+          "legge:27.1",
+          "wilhelm:27.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Alimento às avessas; desviar-se da regra para procurar alimento na colina. Avançar: infortúnio.",
+      "essence": {
+        "text": "Alguém que podia prover a si, ou pedir a quem está perto, vai antes atrás de favores do alto, ou encosta-se a quem devia encostar-se a si. Durante algum tempo resulta. Se continua, torna-se modo de vida, e perdem-se os seus iguais, diz a imagem pequena. O que anda a pedir que já poderia fazer por si?",
+        "basis": [
+          "zh:27.2",
+          "zh:27.2.small",
+          "zhengyi:27.2",
+          "legge:27.2",
+          "wilhelm:27.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Desviar-se do alimento. Firmeza e retidão: infortúnio. Durante dez anos, não agir. Nada há de favorável.",
+      "essence": {
+        "text": "Vai-se de um prazer a outro, e continua-se com fome. O que não alimenta não sacia, por isso quer-se mais, e ser constante nisto só o agrava. Os dez anos dizem quanto pode durar depois de se instalar. Se se reconhece aqui, procure ajuda cedo. O que consome que o deixa mais vazio?",
+        "basis": [
+          "zh:27.3",
+          "zh:27.3.small",
+          "zhengyi:27.3",
+          "wilhelm:27.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Alimento às avessas. Boa fortuna. O olhar do tigre está fixo e atento; o seu desejo, sempre no encalço. Sem culpa.",
+      "essence": {
+        "text": "Também aqui se procura alimento em baixo e, no entanto, é bom. Porquê? Porque esta pessoa tem fome em nome de outros. Procura gente capaz com o olho vivo de um tigre, para alimentar muitos. A mesma avidez muda de valor conforme a quem serve. Por quem estaria na disposição de insistir?",
+        "basis": [
+          "zh:27.4",
+          "zh:27.4.small",
+          "zhengyi:27.4",
+          "wilhelm:27.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Desviar-se da regra. Ficar onde se está, com firmeza e retidão: boa fortuna. Não é possível atravessar o grande rio.",
+      "essence": {
+        "text": "Esta pessoa devia alimentar outras e não tem com quê. Sabe-o, e volta-se para alguém mais sábio, que não tem título nenhum. Não é a ordem habitual das coisas, e é honesto. O rio pode esperar: não é altura de grandes empresas. Em que assunto seria um alívio dizer que precisa de orientação?",
+        "basis": [
+          "zh:27.5",
+          "zh:27.5.small",
+          "zhengyi:27.5",
+          "legge:27.5",
+          "wilhelm:27.5"
+        ]
+      }
+    },
+    {
+      "rendering": "A fonte do alimento. Perigo, e boa fortuna. É favorável atravessar o grande rio.",
+      "essence": {
+        "text": "Muitos se alimentam daqui. Quem ocupa este lugar sabe quanto depende de si, e é essa consciência do perigo que lhe dá crédito. Com ela, até o grande rio se atravessa. A imagem pequena fala de uma grande bênção para todos. Quem foi para si uma fonte assim, e já lho disse?",
+        "basis": [
+          "zh:27.6",
+          "zh:27.6.small",
+          "zhengyi:27.6",
+          "legge:27.6",
+          "wilhelm:27.6"
+        ]
+      }
+    }
+  ]
+}
