@@ -1,0 +1,127 @@
+{
+  "number": 49,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Mudança de Pele",
+  "judgement": "Mudança de Pele. Só quando chega o seu dia encontra sinceridade. O caminho está todo aberto. É favorável manter firmeza e retidão. O arrependimento desaparece.",
+  "image": "Dentro do lago há fogo: mudança de pele. Assim, a pessoa nobre põe em ordem o calendário e torna claras as estações.",
+  "essence": {
+    "text": "Alguma coisa tem de mudar pela raiz, como um animal larga a pele velha. Uma mudança destas assusta, e ninguém acredita nela no primeiro dia. Espere que amadureça, explique-a com clareza, não procure nela nada para si. Quando chega o seu dia e a mudança é justa, vem a confiança, e com ela vai-se o arrependimento de ter começado.",
+    "basis": [
+      "zh:49.judgement",
+      "zh:49.tuan",
+      "zhengyi:49.judgement",
+      "wilhelm:49.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "A água e o fogo estão no mesmo lugar, e cada um apagaria o outro. Quando as coisas chegam aí, diz o comentário antigo, nasce a mudança. Dá dois exemplos: o céu e a terra, que mudam e fazem as quatro estações, e os reis Tang e Wu, que derrubaram tiranos. Mas acrescenta que a mudança tem de ser justa, pois só então se vai o arrependimento.",
+      "basis": [
+        "zh:49.tuan",
+        "zhengyi:49.judgement",
+        "wilhelm:49.judgement"
+      ]
+    },
+    {
+      "text": "As pessoas habituam-se com facilidade, escreve o Zhengyi, e custa-lhes começar. Por isso ninguém acredita no próprio dia, e todos acreditam quando o dia já chegou. Legge entende o mesmo: só se acredita na mudança depois de ela estar feita.",
+      "basis": [
+        "zh:49.judgement",
+        "zhengyi:49.judgement",
+        "legge:49.judgement"
+      ]
+    },
+    {
+      "text": "As linhas seguem esse amadurecer. Primeiro, dentro da pele antiga, não se mexe. Depois chega o dia; depois ouve-se três vezes antes de agir. A quarta muda o próprio mandato, a quinta é tão clara como as riscas de um tigre. A sexta acaba os pormenores, e sabe quando parar.",
+      "basis": [
+        "zh:49.1",
+        "zh:49.2",
+        "zh:49.3",
+        "zh:49.4",
+        "zh:49.5",
+        "zh:49.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que já não me serve, como uma pele antiga?",
+    "Esta mudança está madura, ou tenho só pressa?",
+    "Quem precisa de a compreender antes de ela acontecer?"
+  ],
+  "lines": [
+    {
+      "rendering": "Atar com couro de boi amarelo.",
+      "essence": {
+        "text": "No princípio a pele antiga ainda segura, e é forte. A imagem pequena di-lo sem rodeios: não é altura de fazer nada. O amarelo é a cor do meio, e o boi é paciente. Pode custar esperar em sossego quando já se vê o que tem de mudar, e no entanto um golpe dado cedo demais só endurece a resistência. O que poderia preparar enquanto espera?",
+        "basis": [
+          "zh:49.1",
+          "zh:49.1.small",
+          "zhengyi:49.1",
+          "wilhelm:49.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Só quando chega o seu dia, fazer a mudança. Avançar: boa fortuna. Sem culpa.",
+      "essence": {
+        "text": "Tudo o resto já se tentou, e agora chegou o dia. A linha di-lo sem drama: avance. Ajuda ter ido antes ao encontro do que é novo, diz Wilhelm, pelo menos por dentro, para que não nos apanhe de surpresa. A imagem pequena fala de alguma coisa bela no fim da caminhada. Como saberia que o dia é este?",
+        "basis": [
+          "zh:49.2",
+          "zh:49.2.small",
+          "zhengyi:49.2",
+          "legge:49.2",
+          "wilhelm:49.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Avançar: infortúnio. Firmeza e retidão: perigo. Quando a palavra da mudança já deu três voltas, há sinceridade.",
+      "essence": {
+        "text": "Há duas maneiras de errar aqui, diz Wilhelm: carregar em frente sem ouvir, e agarrar-se ao que existe. Entre as duas há um caminho mais lento. Deixe que se fale do assunto uma, duas, três vezes. Se ainda se mantiver de pé, pode acreditar-se nele, e já não há outro sítio para onde ir. Quantas vezes ouviu este mesmo pedido, e de quantas pessoas?",
+        "basis": [
+          "zh:49.3",
+          "zh:49.3.small",
+          "zhengyi:49.3",
+          "legge:49.3",
+          "wilhelm:49.3"
+        ]
+      }
+    },
+    {
+      "rendering": "O arrependimento desaparece. Há sinceridade, e muda-se o mandato. Boa fortuna.",
+      "essence": {
+        "text": "É a grande mudança: não uma regra aqui ou ali, mas aquilo em que tudo assenta. Resulta, diz a linha, porque as pessoas acreditam, e a imagem pequena acrescenta que confiam na vontade que está por trás. Wilhelm avisa que, sem uma verdade interior, tais reviravoltas acabam mal. Que verdade, mais do que vantagem, sustentaria o que quer mudar?",
+        "basis": [
+          "zh:49.4",
+          "zh:49.4.small",
+          "zhengyi:49.4",
+          "wilhelm:49.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Quem é grande muda como um tigre. Ainda antes de consultar o oráculo, há sinceridade.",
+      "essence": {
+        "text": "As riscas de um tigre veem-se ao longe, preto sobre amarelo, sem confusão. Assim é quando alguém muda por inteiro e à luz do dia: os outros veem o que mudou e porquê, e não precisam de perguntar ao oráculo. É curioso que seja um oráculo a dizê-lo. Talvez já saiba a resposta. O que ficaria claro para todos, se o mudasse às claras?",
+        "basis": [
+          "zh:49.5",
+          "zh:49.5.small",
+          "zhengyi:49.5",
+          "wilhelm:49.5"
+        ]
+      }
+    },
+    {
+      "rendering": "A pessoa nobre muda como um leopardo; quem é pequeno muda de cara. Avançar: infortúnio. Ficar onde se está, com firmeza e retidão: boa fortuna.",
+      "essence": {
+        "text": "As grandes questões estão resolvidas, e agora vêm os pormenores, mais finos do que riscas, como as manchas de um leopardo. Há quem mude a fundo e quem mude só de expressão, e Wilhelm aconselha a contentar-se com isso. Querer ainda mais abalaria o que mal acabou de assentar. O que já mudou o bastante, e pede agora que o deixem em paz?",
+        "basis": [
+          "zh:49.6",
+          "zh:49.6.small",
+          "zhengyi:49.6",
+          "wilhelm:49.6"
+        ]
+      }
+    }
+  ]
+}

@@ -42,10 +42,9 @@ Future<void> main() async {
 
   test('keeps the notes on the sources with their hexagram', () {
     final snapshot = portuguese.snapshot(hexagrams: {49}, trigrams: {});
-    // 49 has no translation yet, and says so then as now.
-    expect(snapshot.keys, ['classic/49', 'notes/49']);
+    expect(snapshot.keys, ['classic/49', 'hexagram/49', 'notes/49']);
     final then = portuguese.withSnapshot(snapshot);
-    expect(then.hexagrams, isEmpty);
+    expect(then.hexagrams.keys, [49]);
     expect(then.sourceNotes, {
       for (final place in ['49.judgement', '49.2'])
         place: portuguese.sourceNotes[place],

@@ -1,0 +1,125 @@
+{
+  "number": 52,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Quietude",
+  "judgement": "Quietude. Aquietar as costas, até já não se sentir o corpo; andar no pátio, e não ver quem lá está. Sem culpa.",
+  "image": "Montanha junto a montanha: quietude. Assim, a pessoa nobre não deixa os pensamentos sair do lugar onde está.",
+  "essence": {
+    "text": "É tempo de parar, e de parar bem. Não à força, mas deixando que o sossego comece onde menos se vê e menos se quer: nas costas. Dali vai-se espalhando, e o que clamava perde a voz. Não é fugir do mundo. Quando é altura de andar, anda-se, e vê-se com mais clareza o que está à frente.",
+    "basis": [
+      "zh:52.judgement",
+      "zh:52.tuan",
+      "zh:52.image",
+      "wilhelm:52.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Quando é tempo de parar, parar; quando é tempo de andar, andar. No movimento e no repouso, diz o comentário antigo, não perder o momento, e o caminho será luminoso. Porquê as costas? A boca, os olhos e os ouvidos, diz Legge, vão sempre atrás de alguma coisa de fora. As costas, responde o Zhengyi, não veem nada, e por isso são sossegadas por natureza.",
+      "basis": [
+        "zh:52.tuan",
+        "zhengyi:52.judgement",
+        "legge:52.judgement"
+      ]
+    },
+    {
+      "text": "Wilhelm nota que o repouso, neste livro, é apenas um de dois polos, e leva sempre de volta ao movimento. A imagem fala dos pensamentos: o coração não para de pensar, e ninguém o pode impedir. Mas pode-se guardá-lo para o que está aqui, hoje, porque remoer tudo o resto só o desgasta.",
+      "basis": [
+        "zh:52.image",
+        "wilhelm:52.judgement",
+        "wilhelm:52.image"
+      ]
+    },
+    {
+      "text": "As linhas sobem pelo corpo: dedos dos pés, barriga das pernas, cintura, tronco, maxilares. Em baixo, parar é fácil. A meio, se for à força, queima. Mais acima torna-se uma maneira de estar e de falar. No cimo já não pede esforço nenhum, e o texto chama-lhe generosa.",
+      "basis": [
+        "zh:52.1",
+        "zh:52.2",
+        "zh:52.3",
+        "zh:52.4",
+        "zh:52.5",
+        "zh:52.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Em que parte do corpo se me nota o desassossego?",
+    "Em que é que estou a pensar que não é de hoje?",
+    "Isto é repouso, ou estou a segurar-me à força?"
+  ],
+  "lines": [
+    {
+      "rendering": "Aquietar os dedos dos pés. Sem culpa. É favorável manter sempre firmeza e retidão.",
+      "essence": {
+        "text": "O melhor momento para parar é antes do primeiro passo. Ainda nada correu mal, não há nada para desfazer, e as coisas veem-se como são. Wilhelm diz que no começo se erra pouco, e pede constância, para que esta quietude não se torne um andar à deriva. O que poderia, simplesmente, não começar?",
+        "basis": [
+          "zh:52.1",
+          "zh:52.1.small",
+          "zhengyi:52.1",
+          "wilhelm:52.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Aquietar a barriga das pernas. Não se consegue valer a quem se segue, e o coração não está contente.",
+      "essence": {
+        "text": "A barriga das pernas não decide: segue o corpo. Assim é com quem anda atrás de uma pessoa mais forte e a vê ir por mau caminho. Pode parar; não a pode parar a ela, e isso dói. A imagem pequena diz que o outro não se voltou para ouvir. É uma tristeza verdadeira, e não uma falha sua. Que parte disto está mesmo nas suas mãos?",
+        "basis": [
+          "zh:52.2",
+          "zh:52.2.small",
+          "legge:52.2",
+          "wilhelm:52.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Aquietar a cintura, e rasgar a carne ao longo da espinha. Perigo: o coração fica chamuscado.",
+      "essence": {
+        "text": "Aqui para-se à força, justamente onde o corpo precisa de dobrar, e é como ficar com o corpo partido em dois. O fogo que se empurra para baixo não se apaga: faz-se fumo. Wilhelm avisa quem medita de que a calma não se impõe. O sossego vem por si, quando se lhe dá espaço. O que é que está a prender com todas as suas forças?",
+        "basis": [
+          "zh:52.3",
+          "zh:52.3.small",
+          "zhengyi:52.3",
+          "wilhelm:52.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Aquietar o corpo. Sem culpa.",
+      "essence": {
+        "text": "Já conseguiu sossegar, e não é pouco. Wilhelm observa que ainda não é a calma mais alta: as dúvidas e os impulsos continuam por dentro, e apenas não se vai atrás deles. A imagem pequena di-lo com modéstia: a paragem fica na própria pessoa. Por hoje, isso chega. O que muda em si quando não responde logo?",
+        "basis": [
+          "zh:52.4",
+          "zh:52.4.small",
+          "zhengyi:52.4",
+          "wilhelm:52.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Aquietar os maxilares: as palavras têm ordem. O arrependimento desaparece.",
+      "essence": {
+        "text": "Aquietar os maxilares não é calar: é dizer cada coisa no seu lugar. Quando uma situação é demais para nós, diz Wilhelm, refugiamo-nos facilmente na conversa e na graça, e mais tarde arrependemo-nos. Quem se contém um pouco descobre que as palavras ganham peso. Que frase sua ganharia em esperar até amanhã?",
+        "basis": [
+          "zh:52.5",
+          "zh:52.5.small",
+          "zhengyi:52.5",
+          "wilhelm:52.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Quietude com generosidade. Boa fortuna.",
+      "essence": {
+        "text": "No cimo da montanha, parar já não é um exercício. Não é um repouso medido em pequenas doses, diz Wilhelm, mas uma aceitação larga que dá paz a cada coisa em particular. A imagem pequena fala de ser generoso até ao fim. Quem se aproxima sente-o, e abranda também. A quem poderia a sua calma dar abrigo?",
+        "basis": [
+          "zh:52.6",
+          "zh:52.6.small",
+          "zhengyi:52.6",
+          "wilhelm:52.6"
+        ]
+      }
+    }
+  ]
+}

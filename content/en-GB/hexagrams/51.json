@@ -1,0 +1,127 @@
+{
+  "number": 51,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Thunder",
+  "judgement": "Thunder. The way is open. The thunder comes: fear and trembling! Then laughter and talk: ha, ha! The thunder startles for a hundred miles around, and the ladle and the fragrant wine do not fall from the hand.",
+  "image": "Thunder upon thunder: thunder. So the noble one, in awe and fear, sets their life in order and examines it.",
+  "essence": {
+    "text": "Something shakes you: a piece of news, an event, a sudden change. Fear is natural, and it need not be hidden. Let it pass through you, and it will leave you more awake. Then the laughter comes back. What matters is not to drop what is sacred to you while everything trembles, and to take the shock as a chance to look at your life.",
+    "basis": [
+      "zh:51.judgement",
+      "zh:51.tuan",
+      "zh:51.image",
+      "wilhelm:51"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The scene is a temple. Someone holds the ladle and the wine of the offering when a thunderclap shakes the land for a hundred miles. Everybody is afraid, and that person too, but the hand does not let go. Wilhelm sees in this the inner seriousness against which outer terrors rebound. According to the old commentary, whoever can do this can also be trusted with what belongs to all.",
+      "basis": [
+        "zh:51.judgement",
+        "zh:51.tuan",
+        "zhengyi:51.judgement",
+        "wilhelm:51.judgement"
+      ]
+    },
+    {
+      "text": "Fear brings blessing, says the same commentary: whoever has been startled learns a measure. The image does not send us off to look for thunder. It says only that, when it comes, we can use it to ask what in our life is not as it should be.",
+      "basis": [
+        "zh:51.tuan",
+        "zh:51.image",
+        "wilhelm:51.image"
+      ]
+    },
+    {
+      "text": "Six people hear the same thunder. One trembles and then laughs; another loses everything and climbs the hills; another is dazed and, in moving, comes to no harm. The fourth gets stuck in the mud. The fifth comes and goes, with work to do. The sixth shakes, and does well to stop.",
+      "basis": [
+        "zh:51.1",
+        "zh:51.2",
+        "zh:51.3",
+        "zh:51.4",
+        "zh:51.5",
+        "zh:51.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What has shaken me, and what did it wake?",
+    "What do I want to keep in my hands, whatever happens?",
+    "What in my life have I been putting off looking at?"
+  ],
+  "lines": [
+    {
+      "rendering": "The thunder comes: fear and trembling! Afterwards, laughter and talk: ha, ha! Good fortune.",
+      "essence": {
+        "text": "You are the first to be struck, and for a moment it seems that things are worse for you than for anyone else. Then it passes, and laughter comes, the kind that follows a great fright. The small image says that such fear brings blessing, because afterwards one knows better how to act. What did your last fright teach you, once you could laugh about it?",
+        "basis": [
+          "zh:51.1",
+          "zh:51.1.small",
+          "zhengyi:51.1",
+          "wilhelm:51.1"
+        ]
+      }
+    },
+    {
+      "rendering": "The thunder comes: danger. Ah, the treasure is lost! One climbs the nine hills. Do not run after it: in seven days it is back.",
+      "essence": {
+        "text": "There is a real loss, and the line does not make light of it. It says: take yourself to a safe place, high up, and leave behind what you cannot carry. Running after it now would mean going back into the storm. Seven days are one full turn, and what is yours has its own way of returning. Which safe place could you go up to today?",
+        "basis": [
+          "zh:51.2",
+          "zh:51.2.small",
+          "zhengyi:51.2",
+          "legge:51.2",
+          "wilhelm:51.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Thunder that leaves one dazed. Moving with the thunder: no calamity.",
+      "essence": {
+        "text": "One stands there without knowing what to do, and everything seems to happen far away. It is a common reaction to a shock. The line suggests one small thing: move. Not to flee, not to solve everything, but so that the shake itself becomes a step. Wilhelm says that those who are inwardly set in motion get through the blow. What is the smallest step that you can take now?",
+        "basis": [
+          "zh:51.3",
+          "zh:51.3.small",
+          "zhengyi:51.3",
+          "wilhelm:51.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The thunder sinks into the mud.",
+      "essence": {
+        "text": "The shock came and led to nothing. Nothing resists, nothing gives way, everything is thick and slow, and the energy gets lost in it. The small image says that the light does not yet reach far. The line neither praises nor scolds, and gives no omen at all. It describes the mud, and those who see it can stop thrashing about. What is making everything around you so sticky?",
+        "basis": [
+          "zh:51.4",
+          "zh:51.4.small",
+          "zhengyi:51.4",
+          "wilhelm:51.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Thunder going and coming: danger. Ah, nothing is lost, and there is work to be done.",
+      "essence": {
+        "text": "It is not one shock, it is one after another, with no time to breathe. And yet you count, and nothing essential is missing. The small image explains it: the work is in the middle, and whoever stays there loses nothing great. Wilhelm says the same: keep to the centre of the movement, so as not to be thrown to and fro. What is the work that keeps you standing?",
+        "basis": [
+          "zh:51.5",
+          "zh:51.5.small",
+          "zhengyi:51.5",
+          "wilhelm:51.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Thunder that leaves one shaking, with eyes that dart about. Setting out: misfortune. The thunder does not strike oneself, it strikes the neighbour: no fault. Among kin by marriage there is talk.",
+      "essence": {
+        "text": "In such a state one does not see straight, and whatever one decided would come out badly. The line asks for one thing: do nothing yet. Seeing what has happened next door is warning enough, says the small image. Others, still in the grip of the fright, may talk about your calm. Let them talk. What can wait until your hands stop shaking?",
+        "basis": [
+          "zh:51.6",
+          "zh:51.6.small",
+          "zhengyi:51.6",
+          "wilhelm:51.6"
+        ]
+      }
+    }
+  ]
+}

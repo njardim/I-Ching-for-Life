@@ -1,0 +1,127 @@
+{
+  "number": 48,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "The Well",
+  "judgement": "The Well. The town is moved, the well is not. Nothing lost, nothing gained. Some come and some go, and all draw from the well. Almost there, the rope not yet out of the well, the jar is wrecked: misfortune.",
+  "image": "Above the wood there is water: the well. So the noble one comforts the people and encourages them to help one another.",
+  "essence": {
+    "text": "There is a source that does not change with houses, offices or fashions. It is there for you and for everyone, and does not run dry for being used. What can fail is the way of reaching it: a rope too short, a jar handled carelessly at the last moment. Go down to the bottom of the matter, and bring the water all the way up.",
+    "basis": [
+      "zh:48.judgement",
+      "zh:48.tuan",
+      "wilhelm:48.judgement",
+      "zhengyi:48.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Towns were moved, and the well stayed where the water was. The old commentators saw in it the picture of a virtue that is constant: all day long people draw from it, and it does not speak of loss; all day long it fills, and it does not speak of gain. Wilhelm sees what all human beings have in common, beneath their different ways of living.",
+      "basis": [
+        "zh:48.judgement",
+        "zh:48.tuan",
+        "zhengyi:48.judgement",
+        "wilhelm:48.judgement"
+      ]
+    },
+    {
+      "text": "Then comes the warning. A jar that breaks at the edge of the well has brought up no water at all, and so the work is worth nothing until it is done. Legge applies it to those who govern: good principles, as long as nobody carries them out, quench no thirst. The same can be said of advice, of talent and of study.",
+      "basis": [
+        "zh:48.judgement",
+        "zh:48.tuan",
+        "zhengyi:48.judgement",
+        "legge:48.judgement"
+      ]
+    },
+    {
+      "text": "From line to line the water rises. Mud, a leaking jar, clean water that nobody drinks, repairs, a cold spring that one drinks from. And at the top, an open well without a lid, for whoever comes.",
+      "basis": [
+        "zh:48.1",
+        "zh:48.2",
+        "zh:48.3",
+        "zh:48.4",
+        "zh:48.5",
+        "zh:48.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What is the source that I always go back to?",
+    "What have I left unfinished, almost at the edge of the well?",
+    "Who drinks from what I know how to do?"
+  ],
+  "lines": [
+    {
+      "rendering": "The well is muddy, and no one drinks. To the old well no bird comes.",
+      "essence": {
+        "text": "A well that nobody has cleaned: the water turned to mud, and now not even the birds come down to it. The small image says simply that time has left it behind. It is not a sentence, it is the state of something that was not looked after. A well can be cleaned, and the third line will show it. What have you stopped looking after, and since when?",
+        "basis": [
+          "zh:48.1",
+          "zh:48.1.small",
+          "zhengyi:48.1",
+          "wilhelm:48.1"
+        ]
+      }
+    },
+    {
+      "rendering": "From the hollow of the well the water runs only to the little fish. The jar is worn, and leaks.",
+      "essence": {
+        "text": "There is water here, and it is good. But it runs downwards, to where it is of little use, and the jar that could carry it is cracked. The small image says that there is no one there to help. So a gift is wasted: not for lack of worth, but for lack of someone to receive it and of care for the vessel. Where is your water leaking away?",
+        "basis": [
+          "zh:48.2",
+          "zh:48.2.small",
+          "zhengyi:48.2",
+          "wilhelm:48.2"
+        ]
+      }
+    },
+    {
+      "rendering": "The well is clean, and no one drinks. This is the sorrow of my heart, for the water could be drawn. If the king were clear-sighted, all together would receive the blessing.",
+      "essence": {
+        "text": "The work is done and the water is clear, and no one comes. The line does not blush at being sad about it: whoever passes by feels the same, says the small image. What is missing is a gaze that sees. It may be someone else’s, and it may also be yours, passing by something good without stopping. What clean water is there near you that nobody is using?",
+        "basis": [
+          "zh:48.3",
+          "zh:48.3.small",
+          "zhengyi:48.3",
+          "wilhelm:48.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The well is being lined with brick. No fault.",
+      "essence": {
+        "text": "While the wall is being repaired, nobody can draw water. It may look like a wasted season, and someone may even complain. Wilhelm says the opposite: one is putting oneself in order, gives nothing to others for a time, and will later give more. The small image needs only two words: the well is mended. What repair of yours deserves to take its time?",
+        "basis": [
+          "zh:48.4",
+          "zh:48.4.small",
+          "zhengyi:48.4",
+          "wilhelm:48.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The well is clear: a cold spring, and one drinks.",
+      "essence": {
+        "text": "At the bottom there is living water, cold and clean, and at last someone drinks it. It is the best a well can be. Yet the line does not speak of good fortune: Wilhelm explains that the finest water remains only a possibility until it is drawn. To know what is good is not yet to live by it. What do you already know well, and have not yet drunk?",
+        "basis": [
+          "zh:48.5",
+          "zh:48.5.small",
+          "zhengyi:48.5",
+          "wilhelm:48.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The water is up. Do not cover the well. There is sincerity. The greatest good fortune.",
+      "essence": {
+        "text": "The work is complete, and the last gesture is not to put on the lid. Nobody has to ask for permission, and whoever comes finds what they need. Wilhelm says that the more people draw from someone truly rich within, the greater that wealth becomes. The small image speaks of a great accomplishment. What could you leave open, now that you have it?",
+        "basis": [
+          "zh:48.6",
+          "zh:48.6.small",
+          "zhengyi:48.6",
+          "wilhelm:48.6"
+        ]
+      }
+    }
+  ]
+}

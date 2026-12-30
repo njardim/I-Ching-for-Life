@@ -44,6 +44,7 @@
     { "place": "17.6", "ignore": "亨", "reason": "Here 亨 is 享, 'to make an offering', as in 14.3." },
     { "place": "34.1", "ignore": "有孚", "reason": "Here 有孚 says that the misfortune is certain, for the Zhengyi and both translators, and not that somebody is sincere." },
     { "place": "44.judgement", "ignore": "勿用取女", "reason": "'Do not take this woman in marriage', as in 4.3: 用 belongs to the sentence." },
-    { "place": "44.1", "ignore": "孚", "reason": "Here 孚 says what the lean pig is sure to do, and nobody's sincerity." }
+    { "place": "44.1", "ignore": "孚", "reason": "Here 孚 says what the lean pig is sure to do, and nobody's sincerity." },
+    { "place": "46.4", "ignore": "亨", "reason": "Here 亨 is 享, 'to make an offering', as in 14.3." }
   ]
 }

@@ -1,0 +1,128 @@
+{
+  "number": 50,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "O Caldeirão",
+  "judgement": "O Caldeirão. A melhor fortuna. O caminho está aberto.",
+  "image": "Por cima da madeira há fogo: o caldeirão. Assim, a pessoa nobre endireita a sua posição e dá consistência ao seu mandato.",
+  "essence": {
+    "text": "O caldeirão faz do que é cru alimento, e serve o altar e a mesa. Assim é com o que tem entre mãos: precisa de um fogo constante, de uma vasilha bem assente e de tempo. Ofereça o que tem de melhor, e use-o para alimentar pessoas de valor. Quando tudo está no seu lugar, o que é comum torna-se digno de festa.",
+    "basis": [
+      "zh:50.judgement",
+      "zh:50.tuan",
+      "zh:50.image",
+      "wilhelm:50.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Este hexagrama e o Poço são os únicos dois com nome de objetos feitos por mãos humanas. Neste, o próprio desenho é um caldeirão: a linha partida em baixo são os pés, as inteiras a barriga, a linha partida em cima as asas, e a última linha a vara para o transportar. A madeira alimenta o fogo, e o fogo coze.",
+      "basis": [
+        "zh:50.tuan",
+        "legge:50.judgement",
+        "wilhelm:50.judgement"
+      ]
+    },
+    {
+      "text": "O comentário antigo dá-lhe dois usos: fazer oferendas ao Senhor do Alto, e alimentar com abundância os sábios. O poço dá água a todos; o caldeirão cuida daqueles cujo trabalho alimentará outros. Depois da mudança de pele, diz o Zhengyi, vem esta vasilha que torna novas as coisas.",
+      "basis": [
+        "zh:50.tuan",
+        "zhengyi:50.judgement",
+        "wilhelm:50.judgement",
+        "zh:50.image"
+      ]
+    },
+    {
+      "text": "As linhas sobem pela vasilha. Despejar os restos velhos; guardar da inveja o que é bom; esperar, se ainda ninguém o consegue levantar. A quarta parte um pé com peso a mais. As duas últimas são as asas e a vara, pelas quais a comida chega enfim à mesa.",
+      "basis": [
+        "zh:50.1",
+        "zh:50.2",
+        "zh:50.3",
+        "zh:50.4",
+        "zh:50.5",
+        "zh:50.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que estou eu a cozinhar, e para quem?",
+    "O que é preciso despejar antes de recomeçar?",
+    "A vasilha está bem assente nos seus pés?"
+  ],
+  "lines": [
+    {
+      "rendering": "O caldeirão de pés para o ar. É favorável para deitar fora o que se estragou. Tomar uma concubina, por causa do filho dela. Sem culpa.",
+      "essence": {
+        "text": "Um caldeirão virado parece um desastre, e é uma limpeza. Saem os restos velhos, e fica lugar para o que é novo. A outra imagem é de um mundo que já não é o nosso: alguém de condição humilde recebe honra pelo que traz para a casa. Em ambas, o que parecia fora do lugar acaba bem. O que valeria a pena virar ao contrário?",
+        "basis": [
+          "zh:50.1",
+          "zh:50.1.small",
+          "zhengyi:50.1",
+          "legge:50.1",
+          "wilhelm:50.1"
+        ]
+      }
+    },
+    {
+      "rendering": "O caldeirão está cheio. O meu par tem um mal, e não pode chegar a mim. Boa fortuna.",
+      "essence": {
+        "text": "Há dentro alguma coisa sólida, e é sua. Alguém por perto está mal com isso: Legge e Wilhelm falam de aversão e de inveja. A linha não manda lutar, diz apenas que não chega até si. A imagem pequena pede cuidado com o sítio para onde se vai com uma vasilha cheia. O que é que fez de verdade, que não depende da opinião de ninguém?",
+        "basis": [
+          "zh:50.2",
+          "zh:50.2.small",
+          "zhengyi:50.2",
+          "legge:50.2",
+          "wilhelm:50.2"
+        ]
+      }
+    },
+    {
+      "rendering": "As asas do caldeirão mudaram, e a sua marcha está tolhida. A gordura do faisão não se come. Quando vier a chuva, o arrependimento míngua. No fim, boa fortuna.",
+      "essence": {
+        "text": "Lá dentro há uma iguaria, e ninguém consegue levantar a vasilha para a servir. Assim é com alguém cujos dons não se veem: a comida é boa, e o que falta é a asa. Depois chove, a tensão desfaz-se, e as coisas começam a andar. Até lá, diz Wilhelm, cuide de que haja mesmo alguma coisa dentro. Por que asa poderiam os outros pegar no que oferece?",
+        "basis": [
+          "zh:50.3",
+          "zh:50.3.small",
+          "zhengyi:50.3",
+          "wilhelm:50.3"
+        ]
+      }
+    },
+    {
+      "rendering": "O caldeirão parte um pé. Entorna-se a refeição do duque, e ele próprio fica salpicado. Infortúnio.",
+      "essence": {
+        "text": "O peso era mais do que o pé aguentava. Alguém aceitou uma tarefa grande demais para as suas forças, ou entregou parte dela a quem não podia com ela, e agora está tudo no chão. A imagem pequena pergunta o que é feito da confiança. A linha descreve a queda para que se veja antes de acontecer. O que carrega que precisa de mais um pé?",
+        "basis": [
+          "zh:50.4",
+          "zh:50.4.small",
+          "zhengyi:50.4",
+          "wilhelm:50.4"
+        ]
+      }
+    },
+    {
+      "rendering": "O caldeirão tem asas amarelas e vara de metal. É favorável manter firmeza e retidão.",
+      "essence": {
+        "text": "O amarelo é a cor do meio, e uma asa é oca para que alguma coisa possa passar por ela. Assim é quem dirige e se deixa ajudar: com abertura e sem ares, e por isso encontra gente forte para a obra. Wilhelm diz que essa abertura tem de se manter, sem se deixar abalar. Que conselho deixaria hoje entrar, e de quem?",
+        "basis": [
+          "zh:50.5",
+          "zh:50.5.small",
+          "zhengyi:50.5",
+          "wilhelm:50.5"
+        ]
+      }
+    },
+    {
+      "rendering": "O caldeirão tem uma vara de jade. Grande boa fortuna. Nada que não seja favorável.",
+      "essence": {
+        "text": "O jade é duro, e tem um brilho suave. Assim é o conselho de quem é sábio: claro, e sem nada que fira. A imagem pequena fala do que é forte e do que é brando na justa medida. A refeição está pronta, a vasilha pode levantar-se, e chega para todos. Como diria a mesma verdade com a suavidade do jade?",
+        "basis": [
+          "zh:50.6",
+          "zh:50.6.small",
+          "zhengyi:50.6",
+          "wilhelm:50.6"
+        ]
+      }
+    }
+  ]
+}

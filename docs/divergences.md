@@ -9,13 +9,13 @@ rendering with the Chinese.
 
 ## Textual questions found when comparing the Chinese copies
 
-Status: 26 line 3 **decided** in Phase 4, the others **open.** The evidence is in
+Status: 26 line 3 and 49 **decided** in Phase 4, 53 line 6 **open.** The evidence is in
 `docs/source-comparison.md`.
 
 | Place | Readings | Legge | Wilhelm | Proposal |
 |---|---|---|---|---|
 | 26, line 3 | 日閑輿衛 (Gutenberg) or 曰閑輿衛 (Zhengyi, third copy) | "exercising himself daily in his charioteering" | "Täglich übe dich im Wagenfahren und Waffenschutz" | 日: both translators read it. **Decided so** |
-| 49, judgement and line 2 | 己日, 巳日 or 已日 | To be read in Phase 4 | To be read in Phase 4 | Decide in Phase 4 |
+| 49, judgement and line 2 | 己日, 巳日 or 已日 | "believed in only after it has been accomplished"; in line 2, "after some time has passed" | "Am eigenen Tag" | 已日, "when its day has come", with Legge and the Zhengyi, whose comment sets it against 即日, the day itself, and whose copy writes 巳 for 已 in the same passage (革巳乃能從之). The Chinese shown stays 己, as in the copies we have, and the note in the app says how we read it. **Decided so** |
 | 53, line 6 | 逵 (Gutenberg, third copy) or 陸 (Zhengyi) | "the large heights (beyond)" | "den Wolkenhöhen zu" | 逵: both translators read it |
 
 ## Hexagrams 1, 2, 11, 12 and 60 (Phase 2)
@@ -218,3 +218,42 @@ Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge
 | 44, line 1: 羸豕 | "a lean pig" | "ein mageres Schwein" | A sow, weaker than the boar | "A lean pig", with both translators. 孚 is "sure to", as they read it: an exception in `content/omens.json` |
 | 44, lines 2 and 4: 包 | "a wallet" | "Im Behälter" | 庖, the kitchen | "In the wrapping": 包 is to wrap, as in line 5 here |
 | 44, line 5: 以杞包瓜 | "a medlar tree overspreading the gourd" | "Mit Weidenblättern bedeckte Melone" | A 杞 tree and a gourd that nobody eats | "A melon wrapped in willow leaves", with Wilhelm |
+
+## Hexagrams 45 to 52 (Phase 4)
+
+Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge 1882 (PDF pages
+190-212 and, for the images, 357-366) and Wilhelm volume 1 (PDF pages 152-176).
+
+| Place | Legge | Wilhelm | Zhengyi | Choice and reason |
+|---|---|---|---|---|
+| 45, judgement: 王假有廟 | "The king will repair to his ancestral temple" | "Der König naht sich seinem Tempel" | 假 is to arrive | "The king comes to his temple", as in 37 line 5 |
+| 45, line 1: 一握為笑 | "all at once (his tears) will give place to smiles" | "so kannst du nach einem Griff wieder lachen" | 一握 is something small: a timid laugh | "with one clasp of the hand there is laughter", with Wilhelm |
+| 45 line 2 and 46 line 2: 禴 | "(even the small offerings of) the vernal sacrifice" | "ein kleines Opfer" | The plainest offering of the four seasons | "even a small offering", with both translators. The interpretation says that it is the one of spring |
+| 45, line 5: 匪孚 | "If any do not have confidence in him" | "Wenn manche noch nicht wahrhaft dabei sind" | Its virtue does not yet convince others | "Where sincerity is lacking": what is missing is on the side of the others, as the interpretation says |
+| 46, line 1: 允 | "with the welcome (of those above him)" | "Empordringen, das Zutrauen findet" | 允 is "fitting" | "Ascent that meets with trust", with Wilhelm |
+| 46, line 4: 王用亨于岐山 | "employed by the king to present his offerings" | "Der König bringt ihn dem Berg Ki dar" | Like King Wen on Mount Qi, who received all who came | "The king makes an offering on Mount Qi", as in 17 line 6. 亨 is 享: an exception in `content/omens.json` |
+| 46, line 5: 升階 | "He ascends the stairs (with all due ceremony)" | "Man dringt empor auf Stufen" | Goes up to the place of honour | "Climbing the steps". The interpretation follows Wilhelm: one step at a time |
+| 47, judgement: 有言不信 | "If he make speeches, his words cannot be made good" | "Wenn man etwas zu sagen hat, wird es nicht geglaubt" | Fine words are not believed | "Words are spoken, and are not believed", with Wilhelm and the Zhengyi. Legge's own note gives this as the literal sense |
+| 47, line 1: 三歲不覿 | "for three years has no prospect (of deliverance)" | "Drei Jahre lang sieht man nichts" | Hides, and comes out when the hardship is over | "for three years nothing is seen", with Wilhelm |
+| 47, lines 2 and 5: 朱紱, 赤紱 | "the red knee-covers (of the ruler)"; "scarlet aprons" of the ministers | "scharlachroten Kniebinden"; "purpurnen Kniebinden" | 紱 is a garment for sacrifices | "The scarlet apron" and "the red apron": the garment hung before the knees, and two reds told apart as in the Chinese |
+| 47, line 5: 劓刖 | "his nose and feet cut off" | "Es werden ihm Nase und Füße abgeschnitten" | It is he who punishes others so, and drives them off | "Nose and feet cut off", without saying whose. The interpretation gives both readings |
+| 47, line 6: 曰動悔 | "saying (to himself), 'If I move, I shall repent it'" | "spricht: 'Bewegung schafft Reue'" | A plan to get free | "One says: moving brings regret", with both translators |
+| 48, judgement: 亦未繘井 | "before the rope has quite reached the water" | "Aber noch nicht mit dem Seil drunten ist" | The jar has come up and is not yet out of the well | "the rope not yet out of the well", with the Zhengyi: so the loss happens at the last moment |
+| 48, line 1: 无禽 | "neither birds (nor other creatures)" | "keine Tiere" | Not even the birds go there, let alone people | "no bird comes" |
+| 48, line 2: 井谷射鮒 | "the water escapes and flows away to the shrimps" | "Am Brunnenloch schießt man Fische" | The water pours down on the small fish | "the water runs only to the little fish", with Legge and the Zhengyi |
+| 48, line 4: 甃 | "the lining of which is well laid" | "Der Brunnen wird ausgemauert" | Lined with brick, in repair | "The well is being lined with brick" |
+| 48, line 6: 井收 | "(the water from) the well brought to the top" | "Man schöpft aus dem Brunnen" | The work of the well is complete, as a harvest | "The water is up", with Legge |
+| 49, name: 革 | Changing; "originally used for the skin of an animal or bird" | "Die Umwälzung (die Mauserung)" | 改變, to change | "Change of Skin": the first sense of the character, which line 1 uses, and Wilhelm's second name. It holds revolutions and private changes alike |
+| 49, judgement: 孚 | "is believed in" | "da findest du Glauben" | The people believe | "does it meet with sincerity": 孚 keeps its one term. The interpretation says that it is about being believed |
+| 49, line 3: 革言三就 | "If the change (he contemplates) have been three times fully discussed" | "Wenn die Rede von der Umwälzung dreimal ergangen ist" | The three lines above obey the order | "When the word of change has gone round three times", with both translators |
+| 49, line 6: 小人革面 | "small men change their faces" | "Der Geringe mausert sich im Gesicht" | Changes only the face, to obey | "the small person changes face": all three |
+| 50, line 1: 得妾以其子 | "the concubine (whose position is improved) by means of her son" | "Man nimmt eine Nebenfrau um ihres Sohns willen" | Takes a concubine, who becomes the lady of the house | "Taking a concubine, for the sake of her son", with Wilhelm. The interpretation says that the custom belongs to a world no longer ours |
+| 50, line 2: 我仇有疾 | "My enemy dislikes me" | "Meine Genossen haben Neid" | 仇 is the counterpart, line 5, held back by its own ailment | "My counterpart has an ailment", with the Zhengyi. 疾 is an ailment in 41 line 4 too. The interpretation gives the readings of both translators |
+| 50, line 4: 其形渥 | "will be made to blush for shame" | "Und die Gestalt wird befleckt" | The body is drenched | "he himself is spattered", with Wilhelm and the Zhengyi |
+| 50, lines 5 and 6: 鉉 | "rings" | "Tragringe" | What goes through the handles to lift the cauldron | "carrying bar", with the Zhengyi |
+| 51, judgement: 震驚百里 | "terrifies all within a hundred li" | "erschreckt hundert Meilen" | A hundred 里 | "for a hundred miles around": 里 is shorter than a mile, and the number is a way of saying far |
+| 51, lines 2 and 5: 億 | "He judges it better"; "perhaps" | "Hunderttausendfach"; "durchaus" | An exclamation, with no meaning of its own | "Ah", in both lines, with the Zhengyi |
+| 51, line 6: 婚媾有言 | "though his relatives might (still) speak against him" | "Die Genossen haben zu reden" | Even kin by marriage have words | "Among kin by marriage there is talk" |
+| 52, judgement: 不獲其身 | "he loses all consciousness of self" | "So daß er seinen Leib nicht mehr empfindet" | Does not have the body before it | "until the body is no longer felt", with Wilhelm |
+| 52, line 2: 不拯其隨 | "He cannot help (the subject of the line above) whom he follows" | "Er kann den nicht retten, dem er folgt" | 隨 is the foot, which follows the calf and is not lifted | "One cannot help the one whom one follows", with both translators |
+| 52, line 3: 列其夤 | "separating the ribs (from the body below)" | "Steifmachen seines Kreuzbeins" | The flesh along the spine is split | "tearing the flesh along the spine", with the Zhengyi |

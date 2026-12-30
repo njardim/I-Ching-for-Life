@@ -1,0 +1,127 @@
+{
+  "number": 49,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Change of Skin",
+  "judgement": "Change of Skin. Only when its day has come does it meet with sincerity. The way is wide open. It is favourable to stay firm and true. Regret vanishes.",
+  "image": "Within the lake there is fire: change of skin. So the noble one sets the calendar in order and makes the seasons clear.",
+  "essence": {
+    "text": "Something has to change at the root, as an animal sheds its old hide. A change like this frightens people, and nobody believes in it on the first day. Wait until it is ripe, explain it clearly, seek nothing for yourself in it. When its day has come and the change is right, trust arrives, and with it goes the regret of having begun.",
+    "basis": [
+      "zh:49.judgement",
+      "zh:49.tuan",
+      "zhengyi:49.judgement",
+      "wilhelm:49.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Water and fire are in the same place, and each would put the other out. When things have come to that, says the old commentary, change is born. It gives two examples: heaven and earth, which change and make the four seasons, and the kings Tang and Wu, who overthrew tyrants. But it adds that the change must be right, for only then does regret go away.",
+      "basis": [
+        "zh:49.tuan",
+        "zhengyi:49.judgement",
+        "wilhelm:49.judgement"
+      ]
+    },
+    {
+      "text": "People get used to things easily, writes the Zhengyi, and find it hard to begin. That is why no one believes on the day itself, and everyone does once the day has come. Legge understands the same: the change is believed in only after it has been accomplished.",
+      "basis": [
+        "zh:49.judgement",
+        "zhengyi:49.judgement",
+        "legge:49.judgement"
+      ]
+    },
+    {
+      "text": "The lines follow that ripening. First, bound in the old hide, one does not move. Then the day comes; then one listens three times before acting. The fourth changes the mandate itself, the fifth is as clear as the stripes of a tiger. The sixth finishes the details, and knows when to stop.",
+      "basis": [
+        "zh:49.1",
+        "zh:49.2",
+        "zh:49.3",
+        "zh:49.4",
+        "zh:49.5",
+        "zh:49.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What no longer fits me, like an old skin?",
+    "Is this change ripe, or am I only in a hurry?",
+    "Who needs to understand it before it happens?"
+  ],
+  "lines": [
+    {
+      "rendering": "Bound with the hide of a yellow ox.",
+      "essence": {
+        "text": "At the beginning the old skin still holds, and it is strong. The small image says it plainly: this is not the time to do something. Yellow is the colour of the middle, and the ox is patient. It may be hard to stay still when one already sees what must change, and yet a blow struck too early only hardens the resistance. What could you prepare while you wait?",
+        "basis": [
+          "zh:49.1",
+          "zh:49.1.small",
+          "zhengyi:49.1",
+          "wilhelm:49.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Only when its day has come, make the change. Setting out: good fortune. No fault.",
+      "essence": {
+        "text": "Everything else has been tried, and now the day has come. The line says it without drama: set out. It helps to have gone to meet the new thing beforehand, says Wilhelm, at least inwardly, so that it does not find us strangers to it. The small image speaks of something fine at the end of the walk. How would you know that this is the day?",
+        "basis": [
+          "zh:49.2",
+          "zh:49.2.small",
+          "zhengyi:49.2",
+          "legge:49.2",
+          "wilhelm:49.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Setting out: misfortune. Firm and true: danger. When the word of change has gone round three times, there is sincerity.",
+      "essence": {
+        "text": "There are two ways of getting this wrong, says Wilhelm: to charge ahead without listening, and to cling to what exists. Between them there is a slower path. Let the matter be talked over once, twice, three times. If it still stands, it can be believed, and there is nowhere else to go. How many times have you heard this same request, and from how many people?",
+        "basis": [
+          "zh:49.3",
+          "zh:49.3.small",
+          "zhengyi:49.3",
+          "legge:49.3",
+          "wilhelm:49.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Regret vanishes. There is sincerity, and the mandate is changed. Good fortune.",
+      "essence": {
+        "text": "This is the great change: not a rule here or there, but what everything rests on. It succeeds, says the line, because people believe in it, and the small image adds that they trust the will behind it. Wilhelm warns that without an inner truth such upheavals end badly. Which truth, more than which advantage, would sustain what you want to change?",
+        "basis": [
+          "zh:49.4",
+          "zh:49.4.small",
+          "zhengyi:49.4",
+          "wilhelm:49.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The great person changes like a tiger. Before any oracle is consulted, there is sincerity.",
+      "essence": {
+        "text": "The stripes of a tiger can be seen from afar, black on yellow, without confusion. So it is when someone changes entirely and in daylight: others see what has changed and why, and do not need to ask an oracle. It is a curious thing for an oracle to say. Perhaps you already know the answer. What would become clear to everyone if you changed it openly?",
+        "basis": [
+          "zh:49.5",
+          "zh:49.5.small",
+          "zhengyi:49.5",
+          "wilhelm:49.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The noble one changes like a leopard; the small person changes face. Setting out: misfortune. Staying in place, firm and true: good fortune.",
+      "essence": {
+        "text": "The great questions are settled, and now come the details, finer than stripes, like the spots of a leopard. Some people change deeply, others only their expression, and Wilhelm advises us to be content with that. To want still more would unsettle what has just found its place. What has already changed enough, and now asks to be left in peace?",
+        "basis": [
+          "zh:49.6",
+          "zh:49.6.small",
+          "zhengyi:49.6",
+          "wilhelm:49.6"
+        ]
+      }
+    }
+  ]
+}
