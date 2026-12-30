@@ -9,14 +9,14 @@ rendering with the Chinese.
 
 ## Textual questions found when comparing the Chinese copies
 
-Status: 26 line 3 and 49 **decided** in Phase 4, 53 line 6 **open.** The evidence is in
+Status: all three **decided** in Phase 4. The evidence is in
 `docs/source-comparison.md`.
 
 | Place | Readings | Legge | Wilhelm | Proposal |
 |---|---|---|---|---|
 | 26, line 3 | 日閑輿衛 (Gutenberg) or 曰閑輿衛 (Zhengyi, third copy) | "exercising himself daily in his charioteering" | "Täglich übe dich im Wagenfahren und Waffenschutz" | 日: both translators read it. **Decided so** |
 | 49, judgement and line 2 | 己日, 巳日 or 已日 | "believed in only after it has been accomplished"; in line 2, "after some time has passed" | "Am eigenen Tag" | 已日, "when its day has come", with Legge and the Zhengyi, whose comment sets it against 即日, the day itself, and whose copy writes 巳 for 已 in the same passage (革巳乃能從之). The Chinese shown stays 己, as in the copies we have, and the note in the app says how we read it. **Decided so** |
-| 53, line 6 | 逵 (Gutenberg, third copy) or 陸 (Zhengyi) | "the large heights (beyond)" | "den Wolkenhöhen zu" | 逵: both translators read it |
+| 53, line 6 | 逵 (Gutenberg, third copy) or 陸 (Zhengyi) | "the large heights (beyond)" | "den Wolkenhöhen zu" | **Decided so.** 逵, "the great heights": both translators read it, and 陸 is already the step of line 3 |
 
 ## Hexagrams 1, 2, 11, 12 and 60 (Phase 2)
 
@@ -257,3 +257,41 @@ Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge
 | 52, judgement: 不獲其身 | "he loses all consciousness of self" | "So daß er seinen Leib nicht mehr empfindet" | Does not have the body before it | "until the body is no longer felt", with Wilhelm |
 | 52, line 2: 不拯其隨 | "He cannot help (the subject of the line above) whom he follows" | "Er kann den nicht retten, dem er folgt" | 隨 is the foot, which follows the calf and is not lifted | "One cannot help the one whom one follows", with both translators |
 | 52, line 3: 列其夤 | "separating the ribs (from the body below)" | "Steifmachen seines Kreuzbeins" | The flesh along the spine is split | "tearing the flesh along the spine", with the Zhengyi |
+
+## Hexagrams 53 to 59 and 61 (Phase 4)
+
+Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge 1882 (PDF pages
+212-235 and, for the images, 367-375 and 377) and Wilhelm volume 1 (PDF pages 176-202). The
+place of the punctuation in 59 line 5 is in `CUTS`, `tools/content/build_classic.py`.
+
+| Place | Legge | Wilhelm | Zhengyi | Choice and reason |
+|---|---|---|---|---|
+| 53, line 1: 小子 | "A young officer" | "Der junge Sohn" | Small people, who talk | "For the young one" |
+| 53, line 3: 婦孕不育 | "a wife who is pregnant, but will not nourish her child" | "Die Frau trägt ein Kind, aber bringt es nicht zur Welt" | The child is not of the marriage, and she cannot bring it up | "does not bring it to birth", with Wilhelm. The interpretation says that the line does not speak of anyone's pregnancy |
+| 53, line 6: 可用為儀 | "can be used as ornaments" | "können zum heiligen Tanz verwendet werden" | A model, noble and worthy of honour | "can be used in the rites", near Wilhelm: a rite holds both the ornament and the model |
+| 54, line 3: 歸妹以須 | "the younger sister who was to be married off in a mean position" | "Das heiratende Mädchen als Sklavin" | 須 is to wait | "waits to marry", with the Zhengyi |
+| 54, line 5: 帝乙歸妹 | "the marrying of the younger sister of (king) Ti-yi" | "Der Herrscher I verheiratete seine Tochter" | The sovereign gives his younger sister | "gives his younger sister in marriage", as in 11 line 5 |
+| 55, line 1: 雖旬 | "Though they are both of the same character" | "So mag man zehn Tage beisammen sein" | 旬 is 均, equal | "Even for ten days", with Wilhelm: the first sense of the word. The interpretation says what the small image adds: past that, disaster |
+| 55, lines 2 and 4: 蔀, 斗 | "the constellation of the Bushel" | "Daß man am Mittag die Polsterne sieht" | What covers the light; the stars of the Dipper | "screens", "the stars of the Dipper": 斗 is the dipper, in Portuguese Ursa Maior, as Legge's own note says |
+| 55, line 3: 沛, 沬 | "a large and thick banner"; "(the small) Mei star" | "Das Gestrüpp"; "die kleinen Sterne" | A curtain; a faint light | "The curtain", "the smallest stars" |
+| 55, line 5: 來章 | "bring around him the men of brilliant ability" | "Es kommen Linien" | Brings out its own beauty | "Beauty comes": 章 is beauty in 2 line 3 and 44 line 5 |
+| 56, line 2: 童僕貞 | "provided with good and trusty servants" | "Er erlangt eines jungen Dieners Beharrlichkeit" | Gains the loyalty of a servant | "finds a young servant, firm and true" |
+| 56, line 4: 資斧 | "the means of livelihood and the axe" | "Er erlangt seinen Besitz und eine Axt" | An axe to clear the thorns | "belongings and an axe". The same two things are lost in 57 line 6 |
+| 56, line 5: 一矢亡 | "He will lose his arrow" | "auf den ersten Pfeil fällt er" | The arrow is lost, and the pheasant not taken | "one arrow is lost", with Legge and the Zhengyi |
+| 56, line 6: 喪牛于易 | "He has lost his ox(-like docility) too readily and easily" | "Er verliert die Kuh im Leichtsinn" | Easily, for nobody warns | "The ox is lost, with ease", as the goat in 34 line 5 |
+| 57, line 2: 紛若 | "in a way bordering on confusion" | "in großer Zahl" | In great number | "in great number", with Wilhelm and the Zhengyi |
+| 57, line 3: 頻巽 | "penetrating (only) by violent and repeated efforts" | "Wiederholtes Eindringen" | 頻 is a frown: gives way against its will | "Entering again and again", as 頻 in 24 line 3. The interpretation tells the frown too |
+| 57, line 5: 先庚三日 | "Three days before making any changes" | "Vor der Änderung drei Tage" | An order is announced on the days called 庚 | "Three days before the seventh day": 庚 is the seventh of the ten days, as 甲 is the first in 18. The interpretation says that it is the day of change |
+| 57, line 6: 喪其資斧 | "having lost the axe with which he executed his decisions" | "Er verliert seinen Besitz und seine Axt" | The axe is the power to decide | "losing belongings and axe", with Wilhelm. The interpretation has the power to cut |
+| 58, line 3: 來兌 | "bringing round himself whatever can give pleasure" | "Kommende Heiterkeit" | Comes to seek gladness | "Gladness fetched from outside", with Legge |
+| 58, line 4: 介疾 | "He borders on what would be injurious" | "Nach Abtun der Fehler hat man Freude" | Keeps the ailment off | "Keeping off the ailment brings joy", with Wilhelm and the Zhengyi |
+| 58, line 5: 孚于剝 | "trusting in one who would injure him" | "Wahrhaftigkeit gegen das Zersetzende" | Trusts the small, whose way strips away the noble | "Sincerity towards what strips away": 剝 as in the name of hexagram 23 |
+| 58, line 6: 引兌 | "leading and attracting others" | "Verführende Heiterkeit" | Is glad only when drawn by another | "Gladness that is drawn along", with the Zhengyi, as 引 in 45 line 2. The interpretation asks who holds the rope |
+| 59, line 1: 用拯馬壯 | "engaged in rescuing (from the impending evil) and having (the assistance of) a strong horse" | "Er bringt Hilfe mit der Macht eines Pferdes" | Saves itself on a strong horse | "Help comes with a strong horse", as in 36 line 2 |
+| 59, line 2: 奔其機 | "hurrying to his contrivance (for security)" | "läuft er seiner Stütze zu" | 機 is what bears things: line 1 | "runs to what gives support", with Wilhelm and the Zhengyi |
+| 59, line 4: 渙有丘 | "like a mound" | "Durch Auflösung folgt Anhäufung" | Even so, there is still a hill of cares | "Out of the scattering comes a hill", with both translators |
+| 59, line 5: 渙王居 | "He scatters abroad (also) the accumulations in the royal granaries" | "Ein König weilt ohne Makel" | Only a king can stay in this place without fault | "In the scattering, the king stays in his place", with Wilhelm and the Zhengyi: the small image quotes 王居无咎 together |
+| 59, line 6: 血去逖出 | "disposing of (what may be called) its bloody wounds, and going and separating himself from its anxious fears" | "Weggehen, Sichfernhalten, Hinausgehen" | Scatters what wounds, and goes far away | "Going away, keeping far off, getting out", with Wilhelm. In 9 line 4 the copy writes 惕, fear; here 逖, far |
+| 61, line 1: 虞吉 | "resting (in himself)" | "Bereitsein bringt Heil" | 虞 is 專: of one mind | "Of one mind", with the Zhengyi. The interpretation has the peace of Legge |
+| 61, line 3: 得敵 | "having met with his mate" | "Er findet einen Genossen" | An opponent | "One finds one's counterpart", which can be either. The interpretation gives both |
+| 61, line 6: 翰音 | "chanticleer (trying to) mount to heaven" | "Hahnenruf, der zum Himmel dringt" | A sound that flies up with nothing beneath it | "The cock's cry rises to heaven", with both translators |

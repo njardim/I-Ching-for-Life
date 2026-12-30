@@ -1,0 +1,127 @@
+{
+  "number": 61,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Inner Sincerity",
+  "judgement": "Inner Sincerity. It reaches piglets and fishes: good fortune. It is favourable to cross the great river. It is favourable to stay firm and true.",
+  "image": "Above the lake there is wind: inner sincerity. So the noble one deliberates on lawsuits and delays executions.",
+  "essence": {
+    "text": "What is true in you makes itself felt, even without words, and even by those who seemed closed to it. It cannot be put on for an occasion: it comes from an open heart, with something firm at its centre. Before you try to convince anyone, listen until you understand them. With that kind of trust between people, even the wide river can be crossed.",
+    "basis": [
+      "zh:61.judgement",
+      "zh:61.tuan",
+      "zh:61.image",
+      "wilhelm:61.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The figure is open in the middle, like an empty boat, or like a heart without prejudice, and firm in the centre of each half. The character for sincerity, says Wilhelm, shows a bird’s foot over its young: something that hatches because it is kept warm. Piglets and fishes are the creatures hardest to move. When even they respond, writes the Zhengyi, everything has been reached.",
+      "basis": [
+        "zh:61.tuan",
+        "zhengyi:61.judgement",
+        "legge:61.judgement",
+        "wilhelm:61.judgement"
+      ]
+    },
+    {
+      "text": "The image takes this to where it weighs most, a court that may take a life. The noble one looks again, and delays. Wilhelm notes that being close to someone is not yet sincerity: robbers are loyal to each other too. The bond holds only when what unites people is right.",
+      "basis": [
+        "zh:61.image",
+        "wilhelm:61.image",
+        "wilhelm:61.judgement"
+      ]
+    },
+    {
+      "text": "The lines sound like voices. One is silent, and content to be so. The crane calls from the shade and is answered. The third laughs and weeps according to what the other does. The fourth follows its own way, the fifth holds everyone together. And at the top a cock crows as if it could fly to heaven.",
+      "basis": [
+        "zh:61.1",
+        "zh:61.2",
+        "zh:61.3",
+        "zh:61.4",
+        "zh:61.5",
+        "zh:61.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What do I say that I do not quite mean?",
+    "Whom do I want to convince, and have I listened to them?",
+    "What in me is felt before I speak?"
+  ],
+  "lines": [
+    {
+      "rendering": "Of one mind: good fortune. If there is something more, one finds no rest.",
+      "essence": {
+        "text": "At the beginning everything is simple: one wants one thing, and is at peace. It is when a second intention appears, a secret arrangement, a door left open just in case, that sleep is lost. The small image says that the will has not yet changed. To keep it so is easier now than later. What hidden thought is taking away your rest?",
+        "basis": [
+          "zh:61.1",
+          "zh:61.1.small",
+          "zhengyi:61.1",
+          "wilhelm:61.1"
+        ]
+      }
+    },
+    {
+      "rendering": "A crane calls in the shade; its young one answers. I have a good cup: I will share it with you.",
+      "essence": {
+        "text": "The crane does not climb a hill to be seen. It calls from where it is, and the one who knows its voice answers. The small image says that this is the wish of the innermost heart. A true word, said in a low voice, goes a long way, and whoever tries to make an effect spoils it, says Wilhelm. With whom would you like to share your cup?",
+        "basis": [
+          "zh:61.2",
+          "zh:61.2.small",
+          "zhengyi:61.2",
+          "wilhelm:61.2"
+        ]
+      }
+    },
+    {
+      "rendering": "One finds one’s counterpart: now drumming, now stopping, now weeping, now singing.",
+      "essence": {
+        "text": "When our centre lies in somebody else, their every mood moves us: today we sing, tomorrow we cry. Legge and Wilhelm think of someone we love, the Zhengyi of a rival, and the effect is the same. The line does not say whether it is good or bad, and Wilhelm leaves each one to judge. What would be left of your day without that other person’s answer?",
+        "basis": [
+          "zh:61.3",
+          "zh:61.3.small",
+          "zhengyi:61.3",
+          "legge:61.3",
+          "wilhelm:61.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The moon is almost full. The horse loses its companion. No fault.",
+      "essence": {
+        "text": "The moon receives its light from elsewhere, and is modest enough not to be quite full. And the horse, which used to run in a pair, now goes on by itself. The small image says: it leaves its kind and turns to what is higher. It may be sad, and there is no fault in it. Whom do you need to stop running beside, in order to go straight?",
+        "basis": [
+          "zh:61.4",
+          "zh:61.4.small",
+          "zhengyi:61.4",
+          "wilhelm:61.4"
+        ]
+      }
+    },
+    {
+      "rendering": "There is sincerity that binds. No fault.",
+      "essence": {
+        "text": "Someone holds many people together, neither by orders nor by fear, but because what they are and what they say match. Wilhelm warns that without this centre every union is only an appearance, and breaks at the decisive moment. The small image says that the place is the right one. It is a responsibility, and can be carried quietly. What do people rely on when they rely on you?",
+        "basis": [
+          "zh:61.5",
+          "zh:61.5.small",
+          "zhengyi:61.5",
+          "wilhelm:61.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The cock’s cry rises to heaven. Firm and true: misfortune.",
+      "essence": {
+        "text": "The cock is reliable, and crows when morning comes. But only its voice goes up: the bird stays in the yard. So it is with words that promise more than there is behind them. They work once, says Wilhelm, and to go on like this ends badly. The small image asks how it could last. Which promise of yours is flying higher than you can?",
+        "basis": [
+          "zh:61.6",
+          "zh:61.6.small",
+          "zhengyi:61.6",
+          "wilhelm:61.6"
+        ]
+      }
+    }
+  ]
+}

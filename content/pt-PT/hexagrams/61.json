@@ -1,0 +1,127 @@
+{
+  "number": 61,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Sinceridade Interior",
+  "judgement": "Sinceridade Interior. Chega até aos leitões e aos peixes: boa fortuna. É favorável atravessar o grande rio. É favorável manter firmeza e retidão.",
+  "image": "Por cima do lago há vento: sinceridade interior. Assim, a pessoa nobre delibera sobre os processos e adia as execuções.",
+  "essence": {
+    "text": "O que em si é verdadeiro faz-se sentir, mesmo sem palavras, e mesmo por quem parecia fechado a isso. Não se põe para uma ocasião: vem de um coração aberto, com alguma coisa firme no centro. Antes de tentar convencer alguém, escute até compreender. Com uma confiança assim entre as pessoas, até o rio largo se pode atravessar.",
+    "basis": [
+      "zh:61.judgement",
+      "zh:61.tuan",
+      "zh:61.image",
+      "wilhelm:61.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "A figura é aberta no meio, como um barco vazio, ou como um coração sem preconceitos, e firme no centro de cada metade. O carácter da sinceridade, diz Wilhelm, mostra o pé de uma ave sobre a sua cria: alguma coisa que nasce porque a mantêm quente. Os leitões e os peixes são os animais mais difíceis de comover. Quando até eles respondem, escreve o Zhengyi, chegou-se a tudo.",
+      "basis": [
+        "zh:61.tuan",
+        "zhengyi:61.judgement",
+        "legge:61.judgement",
+        "wilhelm:61.judgement"
+      ]
+    },
+    {
+      "text": "A imagem leva isto para onde mais pesa, um tribunal que pode tirar uma vida. A pessoa nobre volta a examinar, e adia. Wilhelm nota que ser próximo de alguém ainda não é sinceridade: também os ladrões são leais uns aos outros. O laço só aguenta quando o que une as pessoas é justo.",
+      "basis": [
+        "zh:61.image",
+        "wilhelm:61.image",
+        "wilhelm:61.judgement"
+      ]
+    },
+    {
+      "text": "As linhas soam como vozes. Uma cala-se, e está bem assim. O grou chama da sombra e tem resposta. A terceira ri e chora conforme o que o outro faz. A quarta segue o seu caminho, a quinta mantém todos unidos. E no cimo canta um galo, como se pudesse voar até ao céu.",
+      "basis": [
+        "zh:61.1",
+        "zh:61.2",
+        "zh:61.3",
+        "zh:61.4",
+        "zh:61.5",
+        "zh:61.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que é que digo sem o sentir bem?",
+    "Quem quero convencer, e será que já o ouvi?",
+    "O que em mim se sente antes de eu falar?"
+  ],
+  "lines": [
+    {
+      "rendering": "Um só pensamento: boa fortuna. Se houver mais alguma coisa, não há sossego.",
+      "essence": {
+        "text": "No começo tudo é simples: quer-se uma coisa, e está-se em paz. É quando aparece uma segunda intenção, um arranjo secreto, uma porta deixada aberta pelo sim pelo não, que se perde o sono. A imagem pequena diz que a vontade ainda não mudou. Mantê-la assim é mais fácil agora do que mais tarde. Que pensamento escondido lhe está a tirar o descanso?",
+        "basis": [
+          "zh:61.1",
+          "zh:61.1.small",
+          "zhengyi:61.1",
+          "wilhelm:61.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Um grou chama na sombra; a sua cria responde. Tenho uma boa taça: vou partilhá-la contigo.",
+      "essence": {
+        "text": "O grou não sobe a uma colina para que o vejam. Chama de onde está, e quem lhe conhece a voz responde. A imagem pequena diz que é o desejo do mais fundo do coração. Uma palavra verdadeira, dita em voz baixa, vai longe, e quem procura fazer efeito estraga-a, diz Wilhelm. Com quem gostaria de partilhar a sua taça?",
+        "basis": [
+          "zh:61.2",
+          "zh:61.2.small",
+          "zhengyi:61.2",
+          "wilhelm:61.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Encontra-se quem nos faz par: ora se toca o tambor, ora se para, ora se chora, ora se canta.",
+      "essence": {
+        "text": "Quando o nosso centro está em outra pessoa, cada humor dela nos mexe: hoje cantamos, amanhã choramos. Legge e Wilhelm pensam em alguém que amamos, o Zhengyi num rival, e o efeito é o mesmo. A linha não diz se é bom ou mau, e Wilhelm deixa a cada um avaliá-lo. O que ficaria do seu dia sem a resposta dessa pessoa?",
+        "basis": [
+          "zh:61.3",
+          "zh:61.3.small",
+          "zhengyi:61.3",
+          "legge:61.3",
+          "wilhelm:61.3"
+        ]
+      }
+    },
+    {
+      "rendering": "A lua está quase cheia. O cavalo perde o companheiro. Sem culpa.",
+      "essence": {
+        "text": "A lua recebe a luz de outro lado, e tem a modéstia de não estar bem cheia. E o cavalo, que corria emparelhado, segue agora por si. A imagem pequena diz: deixa os seus iguais e vira-se para o que é mais alto. Pode ser triste, e não há culpa nisso. Ao lado de quem precisa de deixar de correr, para seguir a direito?",
+        "basis": [
+          "zh:61.4",
+          "zh:61.4.small",
+          "zhengyi:61.4",
+          "wilhelm:61.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Há sinceridade que une. Sem culpa.",
+      "essence": {
+        "text": "Alguém mantém muita gente unida, nem com ordens nem com medo, mas porque aquilo que é condiz com aquilo que diz. Wilhelm avisa que sem este centro qualquer união é só aparência, e parte-se no momento decisivo. A imagem pequena diz que o lugar é o certo. É uma responsabilidade, e pode exercer-se com muito sossego. Com que contam as pessoas quando contam consigo?",
+        "basis": [
+          "zh:61.5",
+          "zh:61.5.small",
+          "zhengyi:61.5",
+          "wilhelm:61.5"
+        ]
+      }
+    },
+    {
+      "rendering": "O canto do galo sobe até ao céu. Firmeza e retidão: infortúnio.",
+      "essence": {
+        "text": "O galo é de confiança, e canta quando vem a manhã. Mas só a voz sobe: a ave fica no quintal. Assim é com as palavras que prometem mais do que há por trás delas. Resultam uma vez, diz Wilhelm, e continuar assim acaba mal. A imagem pequena pergunta como poderia isso durar. Que promessa sua voa mais alto do que as suas forças?",
+        "basis": [
+          "zh:61.6",
+          "zh:61.6.small",
+          "zhengyi:61.6",
+          "wilhelm:61.6"
+        ]
+      }
+    }
+  ]
+}

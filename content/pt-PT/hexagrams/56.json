@@ -1,0 +1,130 @@
+{
+  "number": 56,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "O Viajante",
+  "judgement": "O Viajante. Nas coisas pequenas, o caminho está aberto. Para quem viaja, firmeza e retidão: boa fortuna.",
+  "image": "Na montanha há fogo: o viajante. Assim, a pessoa nobre é clara e prudente ao aplicar as penas, e não deixa arrastar os processos.",
+  "essence": {
+    "text": "Está de passagem, num lugar, num trabalho ou numa fase que não é a sua casa. Não espere dela grandes feitos: bastam os pequenos, e correm bem. Tenha cortesia, peça pouco, escolha com cuidado onde dorme e com quem anda. O que não pode faltar é o que leva por dentro, que na estrada é a única casa.",
+    "basis": [
+      "zh:56.judgement",
+      "zh:56.tuan",
+      "zh:56.image",
+      "wilhelm:56.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O fogo numa montanha não fica: queima a erva e segue. A montanha permanece, a chama passa, e entre as duas está o viajante. Para Wilhelm, quem é de fora tem poucos conhecidos, e por isso não deve ser brusco nem gabar-se. Legge gostou de encontrar neste livro um lugar para os estranhos em terra estranha.",
+      "basis": [
+        "zh:56.image",
+        "zhengyi:56.judgement",
+        "wilhelm:56.judgement",
+        "wilhelm:56.image"
+      ]
+    },
+    {
+      "text": "O comentário antigo termina a exclamar que é grande o sentido do tempo do viajante. O Zhengyi explica: quando todos perderam o seu lugar, é precisa muita sabedoria para dar abrigo. A imagem vira-se para a justiça, e pede que ninguém fique à espera: uma prisão, diz Wilhelm, devia ser como uma estalagem, por onde só se passa.",
+      "basis": [
+        "zh:56.tuan",
+        "zh:56.image",
+        "zhengyi:56.judgement",
+        "wilhelm:56.image"
+      ]
+    },
+    {
+      "text": "As linhas são seis maneiras de viajar. Perder-se em ninharias; encontrar estalagem e um companheiro leal; queimar atrás de si as pontes; ter abrigo, e não ter sossego; dar logo o melhor e ser bem recebido. A última ri alto demais, no cimo da árvore, e perde o ninho.",
+      "basis": [
+        "zh:56.1",
+        "zh:56.2",
+        "zh:56.3",
+        "zh:56.4",
+        "zh:56.5",
+        "zh:56.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Onde estou só de passagem, e será que o trato assim?",
+    "O que levo comigo que é casa em qualquer lado?",
+    "A quem, longe de casa, poderia dar abrigo?"
+  ],
+  "lines": [
+    {
+      "rendering": "O viajante ocupa-se de ninharias, e é assim que atrai o desastre.",
+      "essence": {
+        "text": "Longe de casa e com pouca segurança, é fácil ficar pequeno: regatear tudo, fazer figuras para agradar. Wilhelm diz que isso não traz amigos, traz desdém. Quanto mais baixo é o lugar que nos dão, mais precisamos de guardar a nossa própria dignidade. O que anda a fazer só para agradar, e depois lhe deixa a sensação de valer menos?",
+        "basis": [
+          "zh:56.1",
+          "zh:56.1.small",
+          "zhengyi:56.1",
+          "wilhelm:56.1"
+        ]
+      }
+    },
+    {
+      "rendering": "O viajante chega à estalagem, com os seus haveres, e encontra um jovem criado, com firmeza e retidão.",
+      "essence": {
+        "text": "Um teto, o bastante para viver, e alguém em quem se pode confiar: para quem viaja, não se pode desejar mais. Vem ter, diz Wilhelm, com quem não se perde a si no caminho e trata bem os outros. A imagem pequena destaca o mais precioso dos três, a pessoa leal. Quem lhe foi leal nesta viagem, e será que o sabe?",
+        "basis": [
+          "zh:56.2",
+          "zh:56.2.small",
+          "zhengyi:56.2",
+          "legge:56.2",
+          "wilhelm:56.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Arde a estalagem, e o viajante perde o jovem criado. Firmeza e retidão: perigo.",
+      "essence": {
+        "text": "Alguém se portou em casa alheia como se fosse sua: meteu-se em zangas, foi altivo com quem servia. Agora não há teto nem companhia. A imagem pequena diz que, quando tratamos as pessoas como estranhas, perdemos a sua lealdade, e com razão. Um pedido de desculpa a tempo às vezes apaga um fogo. Quem tratou com distância, e ainda lhe faz falta ao lado?",
+        "basis": [
+          "zh:56.3",
+          "zh:56.3.small",
+          "zhengyi:56.3",
+          "wilhelm:56.3"
+        ]
+      }
+    },
+    {
+      "rendering": "O viajante descansa num abrigo, com haveres e um machado. O meu coração não está contente.",
+      "essence": {
+        "text": "Encontrou um lugar, tem de que viver, e até uma ferramenta para limpar o terreno. E mesmo assim o coração não sossega, porque é preciso estar sempre de guarda, e porque isto não é a sua casa. A linha deixa o viajante dizê-lo na primeira pessoa, sem dar conselhos. É permitido ter saudades. O que teria de haver aqui para pousar o machado?",
+        "basis": [
+          "zh:56.4",
+          "zh:56.4.small",
+          "zhengyi:56.4",
+          "wilhelm:56.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Atirar a um faisão: perde-se uma flecha. No fim, louvor e um mandato.",
+      "essence": {
+        "text": "Antigamente, quem chegava a uma corte estrangeira levava um faisão de presente. Custa uma flecha, e a flecha não volta. Em troca vêm amigos, uma boa palavra, e um lugar onde ser útil. Vale a pena pagar um preço para se apresentar bem numa terra nova. O que gostaria de gastar para que fiquem a saber quem é?",
+        "basis": [
+          "zh:56.5",
+          "zh:56.5.small",
+          "zhengyi:56.5",
+          "legge:56.5",
+          "wilhelm:56.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Arde o ninho da ave. O viajante primeiro ri, e depois grita e chora. Perde-se o boi, com facilidade. Infortúnio.",
+      "essence": {
+        "text": "Lá no alto, com todo o conforto, a rir, alguém se esqueceu de que era hóspede. O boi é a brandura que se adapta, e perdeu-se sem ninguém dar por isso. A imagem pequena acrescenta que ninguém veio avisar. O fogo está na imagem antiga, e o riso ainda hoje se pode baixar. Onde começou a sentir-se tão em casa que já não agradece?",
+        "basis": [
+          "zh:56.6",
+          "zh:56.6.small",
+          "zhengyi:56.6",
+          "legge:56.6",
+          "wilhelm:56.6"
+        ]
+      }
+    }
+  ]
+}

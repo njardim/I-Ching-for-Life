@@ -1,0 +1,127 @@
+{
+  "number": 59,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Dispersão",
+  "judgement": "Dispersão. O caminho está aberto. O rei vem ao seu templo. É favorável atravessar o grande rio. É favorável manter firmeza e retidão.",
+  "image": "O vento passa sobre a água: dispersão. Assim, os antigos reis faziam oferendas ao Senhor do Alto e erguiam templos.",
+  "essence": {
+    "text": "Alguma coisa tinha endurecido, entre pessoas ou dentro de si, e começa a soltar-se. Vento sobre a água, ou primavera sobre o gelo. O que agora se dissolve é o que separava: orgulho, rancor, um medo feito pedra. Ajuda partilhar alguma coisa maior do que a zanga, um rito, uma música, uma tarefa feita a muitas mãos. Com isso, pode-se atravessar.",
+    "basis": [
+      "zh:59.judgement",
+      "zh:59.tuan",
+      "zh:59.image",
+      "wilhelm:59"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Para o Zhengyi e para Legge, este é antes de mais um mau momento: as pessoas fogem, os corações afastam-se. É então que o rei vai ao templo, e que quem é grande faz grandes obras. O comentário antigo vê madeira sobre a água, e diz que quem vai sobre madeira consegue passar. O que nos dispersa também nos pode levar, se houver onde nos sentarmos juntos.",
+      "basis": [
+        "zh:59.judgement",
+        "zh:59.tuan",
+        "zhengyi:59.judgement",
+        "legge:59.judgement"
+      ]
+    },
+    {
+      "text": "Wilhelm vira a imagem ao contrário. O que é preciso dispersar é o egoísmo que divide, e assim este hexagrama prepara o que se chama Reunião, que tem quase as mesmas palavras. No inverno a água endurece em gelo, cada bloco por si; quando chega o ar ameno, tudo volta a correr junto.",
+      "basis": [
+        "wilhelm:59.judgement",
+        "wilhelm:59.image",
+        "zh:59.image"
+      ]
+    },
+    {
+      "text": "As linhas desatam um nó de cada vez. Ajuda ao primeiro sinal; o apoio para onde se corre; o próprio eu, posto de lado por um tempo; o pequeno círculo, deixado por alguma coisa mais larga. A quinta sua, e a febre cede. A sexta afasta-se do sangue, e leva outros consigo.",
+      "basis": [
+        "zh:59.1",
+        "zh:59.2",
+        "zh:59.3",
+        "zh:59.4",
+        "zh:59.5",
+        "zh:59.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que endureceu entre mim e outra pessoa?",
+    "O que poderíamos fazer juntos que seja maior do que o desacordo?",
+    "O que preciso de largar para atravessar?"
+  ],
+  "lines": [
+    {
+      "rendering": "A ajuda vem com um cavalo forte. Boa fortuna.",
+      "essence": {
+        "text": "O afastamento está só a começar: um silêncio estranho, uma mensagem mal lida. É agora que é mais fácil de resolver, e Wilhelm pede rapidez e força, antes que as nuvens se tornem tempestade. A imagem pequena diz que se vai com a corrente, e não contra o perigo. Não espere pela frase perfeita. A quem deveria telefonar hoje, antes que custe mais?",
+        "basis": [
+          "zh:59.1",
+          "zh:59.1.small",
+          "zhengyi:59.1",
+          "wilhelm:59.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Na dispersão, corre-se para o que dá apoio. O arrependimento desaparece.",
+      "essence": {
+        "text": "Nota em si uma distância a crescer, uma amargura. A linha diz: corra, e corra para o que lhe dá chão. Wilhelm diz que esse apoio nunca está no ódio, mas em julgar os outros com medida e boa vontade. A imagem pequena acrescenta que assim se obtém o que se desejava. Pode ser uma amizade, um hábito, um lugar. O que lhe dá chão quando tudo se desfaz?",
+        "basis": [
+          "zh:59.2",
+          "zh:59.2.small",
+          "zhengyi:59.2",
+          "wilhelm:59.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Dispersar o próprio eu. Sem arrependimento.",
+      "essence": {
+        "text": "A tarefa é tão grande que durante um tempo não há lugar para pensar em si. A imagem pequena diz que a vontade está virada para fora. É também um alívio: que peso há em ser sempre o centro. Não quer dizer desaparecer, nem deixar que nos usem. Quer dizer olhar para a obra, e não para o espelho. O que ficaria mais leve se não fosse sobre si?",
+        "basis": [
+          "zh:59.3",
+          "zh:59.3.small",
+          "zhengyi:59.3",
+          "wilhelm:59.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Dispersar o próprio grupo. A melhor fortuna. Da dispersão nasce uma colina: não é coisa em que as pessoas comuns pensem.",
+      "essence": {
+        "text": "Custa sair do próprio círculo, onde todos nos dão razão. A linha chama-lhe a melhor fortuna. O que parecia perda torna-se altura: dos pequenos grupos que se desfazem forma-se alguma coisa maior, diz Legge, como uma colina que se vê de toda a parte. A imagem pequena fala de uma grande luz. Que círculo seu ficou pequeno demais para o que quer fazer?",
+        "basis": [
+          "zh:59.4",
+          "zh:59.4.small",
+          "zhengyi:59.4",
+          "legge:59.4",
+          "wilhelm:59.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Dispersar, como suor, a grande proclamação. Na dispersão, o rei fica no seu lugar: sem culpa.",
+      "essence": {
+        "text": "Quando a febre cede, o corpo sua, e a pessoa sente-se melhor. Assim é uma grande palavra, dita em voz alta quando tudo estava emperrado: dá às pessoas alguma coisa à volta da qual se juntarem. A imagem pequena lembra que quem a diz tem de estar no lugar certo, e lá ficar. O que poderia dizer, com clareza e uma só vez, que todos esperam ouvir?",
+        "basis": [
+          "zh:59.5",
+          "zh:59.5.small",
+          "zhengyi:59.5",
+          "wilhelm:59.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Dispersar o sangue. Ir-se embora, manter-se longe, sair: sem culpa.",
+      "essence": {
+        "text": "Onde há perigo de ferida, ir-se embora não é cobardia, e a linha di-lo três vezes. A imagem pequena explica: é ficar longe do mal. Wilhelm acrescenta que se ajuda também os seus a sair. Se alguém lhe faz mal, há pessoas cujo trabalho é ajudar a sair. Quem precisa que vá consigo até à porta?",
+        "basis": [
+          "zh:59.6",
+          "zh:59.6.small",
+          "zhengyi:59.6",
+          "wilhelm:59.6"
+        ]
+      }
+    }
+  ]
+}

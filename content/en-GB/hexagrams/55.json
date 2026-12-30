@@ -1,0 +1,130 @@
+{
+  "number": 55,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Fullness",
+  "judgement": "Fullness. The way is open. The king comes to it. Do not worry: it is right to be like the sun at midday.",
+  "image": "Thunder and lightning come together: fullness. So the noble one decides lawsuits and carries out the penalties.",
+  "essence": {
+    "text": "You are at a high point, or close to one: much is happening, and it is clear. It does not last for ever, and you know it. The old text asks you not to spend this hour worrying about the next. Do as the sun does at midday: shine on everything, without choosing. It is a good time for settling what was left undecided.",
+    "basis": [
+      "zh:55.judgement",
+      "zh:55.tuan",
+      "zh:55.image",
+      "wilhelm:55.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Clarity within and movement without: from the two comes greatness. But the same commentary that praises it says at once what everybody sees. The sun, after midday, goes down; the moon, once full, is eaten away. Heaven and earth fill and empty with the seasons, and so all the more do human beings. It does not say this to spoil the feast. It says it so that we may be present at it.",
+      "basis": [
+        "zh:55.tuan",
+        "zh:55.judgement",
+        "zhengyi:55.judgement"
+      ]
+    },
+    {
+      "text": "Wilhelm thinks that only someone free from worry can bring about such a time, and Legge that the king is told to cheer and to enlighten everyone. In both, fullness is something to spread and not to store.",
+      "basis": [
+        "zh:55.judgement",
+        "wilhelm:55.judgement",
+        "legge:55.judgement"
+      ]
+    },
+    {
+      "text": "And yet almost all the lines are in the dark. Screens and curtains grow so thick that the stars can be seen at noon: abundance itself has covered the light. What helps is a meeting: with an equal, with someone who tells the truth, with people of talent. The sixth has the biggest house, and nobody in it.",
+      "basis": [
+        "zh:55.1",
+        "zh:55.2",
+        "zh:55.3",
+        "zh:55.4",
+        "zh:55.5",
+        "zh:55.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What is at its height now, and am I really there to see it?",
+    "What have I accumulated that covers the light?",
+    "On whom could my midday shine?"
+  ],
+  "lines": [
+    {
+      "rendering": "One meets the master who is one’s match. Even for ten days, no fault. Going on wins esteem.",
+      "essence": {
+        "text": "Clarity meets energy, and they recognise each other. Legge and the Zhengyi stress that the two are equals, and that here being alike does no harm. Wilhelm reads ten days, one full round of the old week: they may stay together for as long as the work lasts. Beyond that, warns the small image, comes disaster. With whom does your work gain in strength and in clarity?",
+        "basis": [
+          "zh:55.1",
+          "zh:55.1.small",
+          "zhengyi:55.1",
+          "legge:55.1",
+          "wilhelm:55.1"
+        ]
+      }
+    },
+    {
+      "rendering": "The screens are so full that at midday one sees the stars of the Dipper. Going on, one meets with doubt and ill will. There is sincerity, and it comes to light: good fortune.",
+      "essence": {
+        "text": "Something has come between you and whoever could decide: intrigue, bad advice, too much of everything. Pushing would only awaken suspicion. The way through is slower. Remain true, let it be noticed, and it reaches the other from within. The small image says that trust is what sets the will in motion. What truth of yours could speak for itself, given time?",
+        "basis": [
+          "zh:55.2",
+          "zh:55.2.small",
+          "zhengyi:55.2",
+          "legge:55.2",
+          "wilhelm:55.2"
+        ]
+      }
+    },
+    {
+      "rendering": "The curtain is so full that at midday one sees the smallest stars. The right arm is broken. No fault.",
+      "essence": {
+        "text": "This is the darkest point of the eclipse. The arm that one works with is out of use, and the small image says that this is not the time for great things. It adds nothing against you: it is not your doing that you cannot act now. There are times when looking after a broken arm is all the work there is. What can rest until the light comes back?",
+        "basis": [
+          "zh:55.3",
+          "zh:55.3.small",
+          "zhengyi:55.3",
+          "wilhelm:55.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The screens are so full that at midday one sees the stars of the Dipper. One meets the master who is one’s equal. Good fortune.",
+      "essence": {
+        "text": "It is still dark, but the eclipse is passing. Energy was there already, and lacked a clear head; now that person appears, and they are of the same stature. Neither saves the other: each one completes the other. The small image speaks of moving, and of good fortune in doing so. What are you missing, that someone near you has in plenty?",
+        "basis": [
+          "zh:55.4",
+          "zh:55.4.small",
+          "zhengyi:55.4",
+          "legge:55.4",
+          "wilhelm:55.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Beauty comes: there are blessing and praise. Good fortune.",
+      "essence": {
+        "text": "Someone in the highest place is not brilliant alone, and knows it. So they open the door to those who are, listen to them, and the light comes in. For Legge nothing strengthens a country so much as this. The small image speaks of blessing, and a blessing of this kind spreads to everyone around. Whose talent could you invite in, without fear of being outshone?",
+        "basis": [
+          "zh:55.5",
+          "zh:55.5.small",
+          "zhengyi:55.5",
+          "legge:55.5",
+          "wilhelm:55.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The house is full, and screens off the household. One peers through the door: silence, and no one there. For three years nothing is seen. Misfortune.",
+      "essence": {
+        "text": "The house grew and grew, up to the sky, says the small image, and those who lived there are gone. Someone wanted to be master of everything, and shut themselves in with it. Nobody locked the door from outside, and so it can be opened from inside. The line shows the empty rooms while there is still time. Whom would you like to hear in your house again?",
+        "basis": [
+          "zh:55.6",
+          "zh:55.6.small",
+          "zhengyi:55.6",
+          "legge:55.6",
+          "wilhelm:55.6"
+        ]
+      }
+    }
+  ]
+}

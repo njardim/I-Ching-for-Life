@@ -1,0 +1,129 @@
+{
+  "number": 53,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Gradual Advance",
+  "judgement": "Gradual Advance. The young woman goes to her marriage: good fortune. It is favourable to stay firm and true.",
+  "image": "On the mountain there is a tree: gradual advance. So the noble one dwells in worth and virtue, and improves the customs of the people.",
+  "essence": {
+    "text": "What you are building needs its stages, and none of them can be skipped. A tree on a mountain grows slowly, and that is why the wind does not pull it out. An old wedding had many steps too, each with its rite, and through them two families learned to trust each other. Go forward, one step after another, and let time do its share.",
+    "basis": [
+      "zh:53.judgement",
+      "zh:53.tuan",
+      "zh:53.image",
+      "wilhelm:53"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The character first described water soaking into the ground: nobody sees it advance, and it reaches the depths. The Zhengyi says that this is change without haste. Legge applies it to a career, Wilhelm to every bond that is meant to last, and to the way one influences others. Agitation does not hold for long, he writes.",
+      "basis": [
+        "zh:53.judgement",
+        "zh:53.tuan",
+        "zhengyi:53.judgement",
+        "legge:53.judgement",
+        "wilhelm:53.judgement"
+      ]
+    },
+    {
+      "text": "Inside there is the mountain, which stays still; outside, the wood, which enters little by little. From that union, says the old commentary, comes a movement that does not wear itself out. And the tree on the height can be seen from afar: whoever grows like this changes the place where they live without preaching.",
+      "basis": [
+        "zh:53.tuan",
+        "zh:53.image",
+        "zhengyi:53.image",
+        "wilhelm:53.image"
+      ]
+    },
+    {
+      "text": "The six lines follow a wild goose, the bird that flies in order and, it was said, keeps faith with its mate. It leaves the water for the shore, then the rock, the high plain, the tree, the hilltop. At the end it is so high that only its feathers come back to earth, and they are used in the rites.",
+      "basis": [
+        "zh:53.1",
+        "zh:53.2",
+        "zh:53.3",
+        "zh:53.4",
+        "zh:53.5",
+        "zh:53.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What stage am I really in, and which am I trying to skip?",
+    "What has grown in me without my noticing?",
+    "What would give this bond time to take root?"
+  ],
+  "lines": [
+    {
+      "rendering": "The wild goose advances little by little to the shore. For the young one, danger; there is talk. No fault.",
+      "essence": {
+        "text": "The first steps out of the water are always the clumsiest. One is alone, nobody comes to meet us, and there is someone who criticises. The small image is clear: there is danger, and in what is right there is no fault. Wilhelm even sees an advantage in it, since the difficulty prevents one from hurrying. Whose comments could you stop carrying with you?",
+        "basis": [
+          "zh:53.1",
+          "zh:53.1.small",
+          "zhengyi:53.1",
+          "wilhelm:53.1"
+        ]
+      }
+    },
+    {
+      "rendering": "The wild goose advances little by little to the rock. It eats and drinks in gladness. Good fortune.",
+      "essence": {
+        "text": "Solid ground at last, and something to eat. After uncertainty comes a first security, and it is right to enjoy it. It was said of the wild goose that when it finds food it calls the others. The small image adds a sober touch: one does not eat for nothing, that is, one has earned the meal. With whom would you like to share what you have achieved?",
+        "basis": [
+          "zh:53.2",
+          "zh:53.2.small",
+          "zhengyi:53.2",
+          "wilhelm:53.2"
+        ]
+      }
+    },
+    {
+      "rendering": "The wild goose advances little by little to the high plain. The husband sets out and does not come back; the wife is with child and does not bring it to birth. Misfortune. It is favourable to keep off robbers.",
+      "essence": {
+        "text": "The high plain is dry, and is no place for a goose: it went too far, too soon. The images are hard, and belong to the old text: they do not speak of anyone’s children. They show what is left unfinished when someone rushes into a fight and leaves their own behind. The strength there is serves to protect, not to attack. What did you leave behind in haste?",
+        "basis": [
+          "zh:53.3",
+          "zh:53.3.small",
+          "zhengyi:53.3",
+          "wilhelm:53.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The wild goose advances little by little to the tree. Perhaps it finds a flat branch. No fault.",
+      "essence": {
+        "text": "A goose cannot grip a branch: its feet were made for water. But if the branch is flat, it can stand there for a while. This is how it is when life takes us to a place that does not suit us. The small image speaks of yielding with gentleness, and Wilhelm of being shrewd. Where is the flat branch in the situation you are in?",
+        "basis": [
+          "zh:53.4",
+          "zh:53.4.small",
+          "zhengyi:53.4",
+          "legge:53.4",
+          "wilhelm:53.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The wild goose advances little by little to the hilltop. For three years the woman does not conceive. In the end nothing can prevail against this. Good fortune.",
+      "essence": {
+        "text": "High up one is seen by all and understood by few. Something or someone has come between two people who belong together, and for a long time nothing grows between them. The image is an old one for a union that waits. The small image says that in the end the wish is reached. Which misunderstanding could you clear up, before it lasts another year?",
+        "basis": [
+          "zh:53.5",
+          "zh:53.5.small",
+          "zhengyi:53.5",
+          "wilhelm:53.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The wild goose advances little by little to the great heights. Its feathers can be used in the rites. Good fortune.",
+      "essence": {
+        "text": "The bird is no longer looking for a place to land. It passes, very high, and what falls from it is beautiful enough to be used in the sacred dances. Wilhelm sees here a life completed, which others look up to as a light. The small image says that nothing can now confuse it. What would you like to leave to those who come after you?",
+        "basis": [
+          "zh:53.6",
+          "zh:53.6.small",
+          "zhengyi:53.6",
+          "wilhelm:53.6"
+        ]
+      }
+    }
+  ]
+}

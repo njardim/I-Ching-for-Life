@@ -1,0 +1,131 @@
+{
+  "number": 54,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "O Casamento da Irmã Mais Nova",
+  "judgement": "O Casamento da Irmã Mais Nova. Avançar: infortúnio. Nada há de favorável.",
+  "image": "Por cima do lago há trovão: o casamento da irmã mais nova. Assim, a pessoa nobre olha para o fim que perdura, e sabe o que se gasta.",
+  "essence": {
+    "text": "Está a entrar numa situação em que não é quem faz as regras, por afeto e não por um acordo entre iguais. Forçar para ter mais só correria mal. Não é uma sentença sobre o que sente. É um convite a ver o lugar que tem de facto, a agir nele com tato, e a pensar em como isto poderia durar.",
+    "basis": [
+      "zh:54.judgement",
+      "zh:54.tuan",
+      "zh:54.image",
+      "zhengyi:54.judgement",
+      "wilhelm:54.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Na China antiga, uma noiva nobre levava consigo uma irmã mais nova ou uma prima, que se tornava segunda esposa. O texto fala desse costume sem o pôr em causa, e como o seu tempo falava. O que fica para nós é a posição, que qualquer pessoa pode ocupar: a de quem chega depois, sem título, e depende da boa vontade dos outros.",
+      "basis": [
+        "zh:54.judgement",
+        "zhengyi:54.judgement",
+        "legge:54.judgement",
+        "wilhelm:54.judgement"
+      ]
+    },
+    {
+      "text": "O julgamento é severo, e o comentário antigo surpreende: esta união é também o grande laço do céu e da terra, sem o qual nada nasceria. Wilhelm tira daí a lição. O que assenta no dever tem regras que o seguram; o que assenta no afeto só dura com tato. Por isso convém ter o fim à vista desde o começo.",
+      "basis": [
+        "zh:54.tuan",
+        "zh:54.image",
+        "wilhelm:54.judgement",
+        "wilhelm:54.image"
+      ]
+    },
+    {
+      "text": "As linhas dão a esta posição rostos diferentes. Uma aceita-a e arranja maneira de andar; outra guarda a fidelidade a sós; outra espera por um dia melhor. A quinta, uma princesa, tem mangas mais simples do que a companheira e não vale menos. A última cumpre os gestos sem nada lá dentro.",
+      "basis": [
+        "zh:54.1",
+        "zh:54.2",
+        "zh:54.3",
+        "zh:54.4",
+        "zh:54.5",
+        "zh:54.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Que lugar tenho aqui de facto?",
+    "O que estou a aceitar que não aceitaria se pensasse mais longe?",
+    "O que faria isto durar, e será que quero que dure?"
+  ],
+  "lines": [
+    {
+      "rendering": "A irmã mais nova casa como segunda esposa. Com um pé coxo, pode-se andar. Avançar: boa fortuna.",
+      "essence": {
+        "text": "O lugar é secundário, e não vale a pena fingir que não. Mesmo assim pode-se andar, e até ir longe, como quem coxeia e chega. Wilhelm pensa no conselheiro sem título, que em público se apaga e consegue muito pela bondade. A imagem pequena fala de constância. O que pode fazer bem a partir de onde está, sem esperar por outro lugar?",
+        "basis": [
+          "zh:54.1",
+          "zh:54.1.small",
+          "zhengyi:54.1",
+          "wilhelm:54.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Com um só olho, pode-se ver. É favorável que quem vive no recolhimento mantenha firmeza e retidão.",
+      "essence": {
+        "text": "Duas pessoas deviam ver juntas, como dois olhos. Aqui falta um: foi-se embora, ou desiludiu, ou morreu. Quem fica ainda vê, com menos luz, e não desiste de ser quem é. A imagem pequena diz que o que era constante não mudou. É uma força sossegada, e ninguém tem de a aplaudir. O que é que ainda vê com clareza, mesmo a sós?",
+        "basis": [
+          "zh:54.2",
+          "zh:54.2.small",
+          "zhengyi:54.2",
+          "wilhelm:54.2"
+        ]
+      }
+    },
+    {
+      "rendering": "A irmã mais nova espera pelo casamento; volta atrás, e casa como segunda esposa.",
+      "essence": {
+        "text": "Alguém quer tanto uma coisa que a aceita em condições que não lhe ficam bem. Legge e Wilhelm leem aqui uma posição humilde, o Zhengyi uma espera. A linha não condena, e não traz presságio: mostra simplesmente a troca, para que cada um avalie. Desejar não é errado; convém saber o que se está a pagar. O que está a ceder para não ficar sem nada?",
+        "basis": [
+          "zh:54.3",
+          "zh:54.3.small",
+          "zhengyi:54.3",
+          "legge:54.3",
+          "wilhelm:54.3"
+        ]
+      }
+    },
+    {
+      "rendering": "A irmã mais nova deixa passar a data. Um casamento tardio tem o seu tempo.",
+      "essence": {
+        "text": "Todos dizem que já é tarde. Ela prefere esperar a entregar-se ao que não é certo, e a imagem pequena confirma que o atraso é de propósito: espera por alguma coisa para agir. A linha não dá data, diz apenas que o tempo existe. Vale para um casamento, para um emprego, para um livro. O que prefere fazer tarde, e bem?",
+        "basis": [
+          "zh:54.4",
+          "zh:54.4.small",
+          "zhengyi:54.4",
+          "wilhelm:54.4"
+        ]
+      }
+    },
+    {
+      "rendering": "O soberano Yi dá em casamento a irmã mais nova. As mangas da princesa não são tão belas como as da segunda esposa. A lua está quase cheia. Boa fortuna.",
+      "essence": {
+        "text": "Tem a posição mais alta, e vem com roupa simples; a companheira vai mais bem vestida, e isso não a incomoda. A lua está quase cheia, e não quer brilhar mais do que o sol. A imagem pequena diz que a verdadeira nobreza vai com ela, no meio, para onde quer que vá. O que poderia deixar em casa, por já não precisar de o mostrar?",
+        "basis": [
+          "zh:54.5",
+          "zh:54.5.small",
+          "zhengyi:54.5",
+          "legge:54.5",
+          "wilhelm:54.5"
+        ]
+      }
+    },
+    {
+      "rendering": "A mulher segura um cesto sem nada dentro. O homem fere um carneiro, e não há sangue. Nada há de favorável.",
+      "essence": {
+        "text": "Está tudo pronto para a cerimónia, e tudo é vazio: o cesto, o sacrifício, talvez a promessa. Duas pessoas cumprem a forma para que ninguém repare. A linha não se zanga, diz apenas que dali nada vem de bom. Seria mais honesto parar, e falar do que falta. Que gesto anda a repetir sem nada lá dentro?",
+        "basis": [
+          "zh:54.6",
+          "zh:54.6.small",
+          "zhengyi:54.6",
+          "legge:54.6",
+          "wilhelm:54.6"
+        ]
+      }
+    }
+  ]
+}
