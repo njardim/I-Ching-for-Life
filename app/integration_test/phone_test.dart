@@ -16,6 +16,10 @@ void main() {
   testWidgets('a saved reading is there when the app opens again', (
     tester,
   ) async {
+    // Types without the keyboard of the phone, which moves the page while the
+    // test looks for the next place to touch.
+    tester.testTextInput.register();
+    addTearDown(tester.testTextInput.unregister);
     final phone = PhoneDevice();
     await phone.saveSetting('welcomed', true);
     const question = 'What should I see in my work?';

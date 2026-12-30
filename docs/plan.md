@@ -34,3 +34,11 @@ counts among the APIs that need a reason.
   SQLite asks what kind of disk the file is on, not how much space is left. An Apple engineer
   answered this in <https://developer.apple.com/forums/thread/861564>, but we could read only the
   question. Read the answer there and declare what it says.
+
+## Which versions of Android
+
+Decided by the owner on 2026-12-30: the app supports the versions of Android that Google still
+supports, which today are 14 and later (`docs/decisions.md`). Look again before the first publication
+and before each new version: when Google stops correcting Android 14, decide whether the minimum goes
+up to 15. The bulletins at <https://source.android.com/docs/security/bulletin> name the versions
+that still get corrections. The minimum is `minSdk` in `app/android/app/build.gradle.kts`.

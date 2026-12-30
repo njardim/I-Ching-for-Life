@@ -31,8 +31,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        # The oldest that the app supports, and a recent one.
-        api: [24, 35]
+        # The oldest that the app supports, and the one it is made for.
+        api: [34, 36]
     env:
       IMAGE: system-images;android-${{ matrix.api }};google_apis;x86_64
     steps:
@@ -84,8 +84,8 @@ jobs:
           timeout 60 "$adb" wait-for-device
           timeout 300 bash -c "until [ \"\$('$adb' shell getprop sys.boot_completed | tr -d '\r')\" = 1 ]; do sleep 2; done"
           nohup "$adb" logcat > "$RUNNER_TEMP/phone.log" 2>&1 &
-      # Drawn by Skia, as Android 9 and older always are. With Impeller, the
-      # emulator itself (not the app) dies as soon as a page has much to draw.
+      # Without Impeller, which phones use: with it the emulator itself (not the
+      # app) dies as soon as a page has much to draw.
       - name: Save a reading and find it again
         run: flutter test integration_test -d emulator-5554 --no-enable-impeller
         working-directory: app

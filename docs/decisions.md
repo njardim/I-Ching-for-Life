@@ -175,3 +175,18 @@ the owner approves them all at Gate B.
 - **A reading that changes nothing has no transformed hexagram** in a search.
 - The specification changes nowhere, except that the question, the notes and the tags are edited on
   one page, the same that saves them.
+
+## 2026-12-30: Android 14 and later
+
+Decided by the owner: Google supports only Android 14 and later, so the app does too, and older
+versions take none of our time.
+
+- Checked the same day: the
+  [Android security bulletin of December 2026](https://source.android.com/docs/security/bulletin/2026/2026-12-01)
+  has corrections for Android 14, 15, 16 and 17, and for none before.
+- **What it costs.** By Google's own count of 1 October 2026, 56.3% of the Android devices in use
+  have 14 or later ([table](https://composables.com/android-distribution-chart)). The other 43.7%
+  do not find the app in the store.
+- It can still be lowered before the app is published. Raising it later leaves people who already
+  have the app without new versions, though what they have goes on working.
+- The emulators in CI are Android 14, the oldest, and Android 16, which the app is made for.
