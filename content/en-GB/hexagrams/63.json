@@ -1,0 +1,129 @@
+{
+  "number": 63,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Already Across",
+  "judgement": "Already across. In small things, the way is open. It is favourable to stay firm and true. At the beginning, good fortune; at the end, disorder.",
+  "image": "Water above fire: already across. So the noble one thinks of trouble to come, and guards against it beforehand.",
+  "essence": {
+    "text": "The river is behind you. What was difficult is done, and each thing is in its place. It is a moment to be glad, and also the moment when attention begins to slacken. What is left are small things: finishing, caring, repairing in time. Order is not kept by itself. Whoever knows that everything changes looks after what they have, without fear and without falling asleep.",
+    "basis": [
+      "zh:63.judgement",
+      "zh:63.tuan",
+      "zh:63.image",
+      "wilhelm:63.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "It is the only figure in the book in which every line is in its own place: whole ones in the odd places, broken ones in the even. One would expect it to be the happiest. But when everything is in balance, writes Wilhelm, any movement can lead back to disorder. The Zhengyi says why it ends badly: not because order fails, but because people stop.",
+      "basis": [
+        "zh:63.tuan",
+        "zhengyi:63.judgement",
+        "wilhelm:63.judgement",
+        "legge:63.judgement"
+      ]
+    },
+    {
+      "text": "Water over fire is the pot on the stove. While both keep their measure there is heat, steam and food. If the water boils over, the fire goes out; if the fire is too strong, the water disappears. That is why the noble one thinks of trouble while there is none. Wilhelm adds that the decline in the judgement is a tendency, not a law.",
+      "basis": [
+        "zh:63.image",
+        "wilhelm:63.image"
+      ]
+    },
+    {
+      "text": "The lines tell what comes after success. One brakes; one loses something and does not run after it; one learns what a long war costs. The fourth keeps rags at hand for the leaks. The fifth offers little, with a whole heart. The sixth looks back at the river, and falls in.",
+      "basis": [
+        "zh:63.1",
+        "zh:63.2",
+        "zh:63.3",
+        "zh:63.4",
+        "zh:63.5",
+        "zh:63.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What have I achieved, and how do I look after it?",
+    "Where has my attention begun to slacken?",
+    "What small repair would avoid a great one?"
+  ],
+  "lines": [
+    {
+      "rendering": "Dragging the wheels, wetting the tail. No fault.",
+      "essence": {
+        "text": "You have just got across, and everyone wants to go on running. Put on the brake. Perhaps you get a little wet, like the fox that reaches the bank with its tail still in the water, but nothing serious happens. For Legge this is a time to rest and be quiet. Not every pause is lost time. What could wait a little, now that the main thing is done?",
+        "basis": [
+          "zh:63.1",
+          "zh:63.1.small",
+          "zhengyi:63.1",
+          "legge:63.1",
+          "wilhelm:63.1"
+        ]
+      }
+    },
+    {
+      "rendering": "The woman loses the curtain of her carriage. Do not run after it: in seven days it is back.",
+      "essence": {
+        "text": "Without the curtain the journey stops: what protected you, or showed who you are, is missing. It may be somebody’s trust, a post, a good name. The line advises not to run after it nor to beg for it. What is truly ours, says Wilhelm, cannot be lost for long. Six lines pass, and with the seventh day another time begins. What would you do with these days of waiting?",
+        "basis": [
+          "zh:63.2",
+          "zh:63.2.small",
+          "zhengyi:63.2",
+          "legge:63.2",
+          "wilhelm:63.2"
+        ]
+      }
+    },
+    {
+      "rendering": "The High Ancestor attacks the land of the Demons, and takes three years to subdue it. Do not employ small people.",
+      "essence": {
+        "text": "The High Ancestor is King Wu Ding of the Shang, and the Demons were the peoples of the north, as their enemies called them. Even he, with all his strength, took three years, and the small image speaks only of exhaustion. Before beginning something of this size, count the years, and choose well who goes with you. Is this battle worth three years of your life?",
+        "basis": [
+          "zh:63.3",
+          "zh:63.3.small",
+          "zhengyi:63.3",
+          "legge:63.3",
+          "wilhelm:63.3"
+        ]
+      }
+    },
+    {
+      "rendering": "For the leaks there are rags. On guard all day long.",
+      "essence": {
+        "text": "The boat is sound, but every boat lets in a little water. Whoever knows this carries rags and keeps an eye on the bottom, without making a drama of it. Wilhelm sees fine clothes that turn to rags: cracks that are quickly patched and quickly forgotten. The small image speaks of a doubt that is worth listening to. Which small leak have you noticed and not yet mentioned to anybody?",
+        "basis": [
+          "zh:63.4",
+          "zh:63.4.small",
+          "zhengyi:63.4",
+          "legge:63.4",
+          "wilhelm:63.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The neighbour in the east slaughters an ox. It is not worth as much as the small offering of the neighbour in the west, who truly receives the blessing.",
+      "essence": {
+        "text": "When there is plenty it is easy to give a lot and be somewhere else in thought. The small offering, made at the right time and with a whole heart, is worth more. The small image says precisely that: what counts is the moment. It holds for a feast, a present, a conversation. What could you give that is small, and entirely yours?",
+        "basis": [
+          "zh:63.5",
+          "zh:63.5.small",
+          "zhengyi:63.5",
+          "wilhelm:63.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Wetting the head: danger.",
+      "essence": {
+        "text": "The river had been crossed. But it is pleasant to stop and admire what one has overcome, and Wilhelm warns that whoever turns back to look may fall in again. The small image asks how long one could last like that. If you feel an old habit calling you back, tell someone today, before going near the water. What keeps drawing your eyes to the other bank?",
+        "basis": [
+          "zh:63.6",
+          "zh:63.6.small",
+          "zhengyi:63.6",
+          "wilhelm:63.6"
+        ]
+      }
+    }
+  ]
+}

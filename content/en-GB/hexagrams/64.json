@@ -1,0 +1,128 @@
+{
+  "number": 64,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Not Yet Across",
+  "judgement": "Not yet across. The way is open. The little fox is almost across, and wets its tail. Nothing is favourable.",
+  "image": "Fire above water: not yet across. So the noble one takes care to tell things apart, and to give each its place.",
+  "essence": {
+    "text": "You are close to the other bank, and that is exactly when most care is needed. The young fox runs when it is nearly there, and gets its tail wet; the old one listens to the ice before each step. Keep some strength for the end. Nothing is in its place yet, and so everything can still find it. The book ends here, with a beginning.",
+    "basis": [
+      "zh:64.judgement",
+      "zh:64.tuan",
+      "zh:64.image",
+      "wilhelm:64.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Here no line is in its own place, and yet each one answers another. The Zhengyi notes that the name does not say that one fails to cross, only that one has not crossed yet. Some wished that the book ended with the hexagram before, says Legge. It would not have been true to a book in which nothing perfect stays.",
+      "basis": [
+        "zh:64.tuan",
+        "zhengyi:64.tuan",
+        "legge:64.judgement",
+        "wilhelm:64.judgement"
+      ]
+    },
+    {
+      "text": "Fire rises and water falls: placed like this, they move away from each other and nothing gets cooked. The task is to look at each thing, see what it is, and find where it can be of use, beginning with oneself. Wilhelm compares this hexagram to spring, which leaves behind what was stuck in winter, and calls the book a book of the future.",
+      "basis": [
+        "zh:64.image",
+        "wilhelm:64.image",
+        "wilhelm:64.judgement"
+      ]
+    },
+    {
+      "text": "The lines go from haste to trust. The first wets its tail for not knowing its limit. The second brakes, and does well. The third cannot do it alone, but can cross. The fourth fights long and hard, and the fifth shines. The sixth drinks with friends while it waits, and only has to remember when to stop.",
+      "basis": [
+        "zh:64.1",
+        "zh:64.2",
+        "zh:64.3",
+        "zh:64.4",
+        "zh:64.5",
+        "zh:64.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What is almost finished, and still needs all my care?",
+    "Which things in my life are out of place, and what is the place of each?",
+    "What is beginning here?"
+  ],
+  "lines": [
+    {
+      "rendering": "Wetting the tail: embarrassment.",
+      "essence": {
+        "text": "The wish to do something visible, and soon, pushes one into the water before knowing how deep it is. The small image says that one did not know the limit. It is only a wet tail; one can still go back and dry off. Wilhelm notes that holding back would spare the shame of failing. How could you find out how deep the river is, before going in?",
+        "basis": [
+          "zh:64.1",
+          "zh:64.1.small",
+          "zhengyi:64.1",
+          "wilhelm:64.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Dragging the wheels. Firm and true: good fortune.",
+      "essence": {
+        "text": "The carriage is ready and the strength is there, and even so one holds it back. Wilhelm distinguishes this patience from laziness: it is strength under the brake, with the eyes on the other bank. The small image says that whoever is in the middle acts rightly. Use this time to prepare. What do you still need to have ready when the moment comes?",
+        "basis": [
+          "zh:64.2",
+          "zh:64.2.small",
+          "zhengyi:64.2",
+          "wilhelm:64.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Not yet across. Setting out: misfortune. It is favourable to cross the great river.",
+      "essence": {
+        "text": "The line seems to contradict itself, and Legge says that many readers thought a “not” had been lost. The Zhengyi and Wilhelm find a way through: alone and by force it goes badly; with others who know how, one crosses. Someone near you may have the strength that you lack, and be waiting for you to ask. With whom could you make this crossing?",
+        "basis": [
+          "zh:64.3",
+          "zh:64.3.small",
+          "zhengyi:64.3",
+          "legge:64.3",
+          "wilhelm:64.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Firm and true: good fortune. Regret vanishes. With a shock like thunder, one attacks the land of the Demons. In three years, there are rewards from the great country.",
+      "essence": {
+        "text": "This is the moment of the struggle, and it calls for all your strength. The Demons may be a habit, an injustice, a disorder that has lasted for years. It is not settled in a week, and the line says so: three years. Doubts are normal, and grow quiet as one goes on. The small image says that the purpose is carried out. What deserves a long effort from you?",
+        "basis": [
+          "zh:64.4",
+          "zh:64.4.small",
+          "zhengyi:64.4",
+          "legge:64.4",
+          "wilhelm:64.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Firm and true: good fortune. No regret. The light of the noble one: there is sincerity. Good fortune.",
+      "essence": {
+        "text": "After the rain, says Wilhelm, the sun shines twice as brightly. Something in you has become clear, and people feel it without your having to explain it. For the Zhengyi this light belongs to someone who is gentle, trusts those who are capable, and lets them work. It is not a light that dazzles; it is one by which others can see. What does your light allow others to do?",
+        "basis": [
+          "zh:64.5",
+          "zh:64.5.small",
+          "zhengyi:64.5",
+          "wilhelm:64.5"
+        ]
+      }
+    },
+    {
+      "rendering": "There is sincerity in drinking wine: no fault. Wetting one’s head: there is sincerity, but what is right is lost.",
+      "essence": {
+        "text": "The last line of the book is a table with friends, just before a new time begins. They trust each other, and there is no harm in it. Only measure is needed. The small image speaks of not knowing when to stop; if stopping has become difficult for you, there is help, and no shame in asking. With whom would you like to wait for what is coming?",
+        "basis": [
+          "zh:64.6",
+          "zh:64.6.small",
+          "zhengyi:64.6",
+          "wilhelm:64.6"
+        ]
+      }
+    }
+  ]
+}

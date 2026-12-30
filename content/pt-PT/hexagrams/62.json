@@ -1,0 +1,128 @@
+{
+  "number": 62,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Pequeno Excesso",
+  "judgement": "Pequeno excesso. O caminho está aberto. É favorável manter firmeza e retidão. Podem fazer-se coisas pequenas; coisas grandes, não. A ave em voo deixa para trás o seu canto: não convém subir, convém descer. Grande boa fortuna.",
+  "image": "Na montanha há trovão: pequeno excesso. Assim, a pessoa nobre, na conduta, excede-se no respeito; no luto, excede-se na dor; na despesa, excede-se na poupança.",
+  "essence": {
+    "text": "Não é momento para grandes empreendimentos. Falta a força para eles, e o lugar está exposto. Mas as coisas pequenas podem fazer-se muito bem, com um pouco mais de cuidado do que é costume: mais atenção, mais simplicidade, mais ternura. Como a ave, desça para o ninho em vez de subir para o sol. Aí, junto ao chão, há grande boa fortuna.",
+    "basis": [
+      "zh:62.judgement",
+      "zh:62.tuan",
+      "zh:62.image",
+      "wilhelm:62.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "A figura parece uma ave: duas linhas inteiras são o corpo, duas partidas de cada lado são as asas. O pequeno excedeu o grande. Quando quem é fraco tem de ocupar um lugar decisivo, diz Wilhelm, precisa de uma prudência extraordinária. O comentário antigo explica o voo: subir é ir contra, descer é ir a favor.",
+      "basis": [
+        "zh:62.tuan",
+        "zhengyi:62.tuan",
+        "wilhelm:62.judgement",
+        "legge:62.judgement"
+      ]
+    },
+    {
+      "text": "Há alturas em que um pouco de mais é o que está certo. A imagem dá três exemplos: respeito, dor, poupança. No que é justo ou injusto, nota Legge, nunca se faz desvio; nas formas e nos costumes pode fazer-se, desde que seja para o lado da humildade. Aos outros pode parecer mesquinho. Wilhelm responde que a pessoa nobre apenas olha para o dever de mais perto.",
+      "basis": [
+        "zh:62.image",
+        "legge:62.judgement",
+        "wilhelm:62.image"
+      ]
+    },
+    {
+      "text": "Nas duas pontas a ave voa alto demais, cedo demais ou tempo demais, e acaba mal. No meio aprende-se a ficar bem com menos: a avó em vez do avô, o ministro em vez do soberano, a ajuda escondida em vez da famosa. E quem está certo da sua força é que deveria olhar para trás.",
+      "basis": [
+        "zh:62.1",
+        "zh:62.2",
+        "zh:62.3",
+        "zh:62.4",
+        "zh:62.5",
+        "zh:62.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Que coisa pequena poderia fazer hoje muito bem?",
+    "Onde estou a tentar subir, quando o ninho está em baixo?",
+    "O que merece um pouco mais de cuidado do que é costume?"
+  ],
+  "lines": [
+    {
+      "rendering": "A ave voa, e assim vem o infortúnio.",
+      "essence": {
+        "text": "A ave jovem deixa o ninho antes de ter as asas prontas. Voar não é errado; é que ainda não chegou a altura. As medidas extraordinárias, diz Wilhelm, são para quando não há outro modo, e até lá servem as habituais. A imagem pequena diz que, depois do salto, já nada se pode fazer: pense agora. O que pode ainda esperar por asas mais fortes?",
+        "basis": [
+          "zh:62.1",
+          "zh:62.1.small",
+          "zhengyi:62.1",
+          "wilhelm:62.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Passa-se pelo avô e encontra-se a avó. Não se chega ao soberano e encontra-se o ministro. Sem culpa.",
+      "essence": {
+        "text": "Não chegou à pessoa que procurava, e encontrou outra, mais à mão. Aceite o que lhe é oferecido: é a ajuda que este momento tem. A imagem pequena diz que um ministro não deve ultrapassar o soberano. Não é preciso forçar a porta grande quando há uma mais pequena aberta. Quem está ao seu alcance, e poderia ajudar também?",
+        "basis": [
+          "zh:62.2",
+          "zh:62.2.small",
+          "zhengyi:62.2",
+          "wilhelm:62.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Se não se tiver mais cuidado do que é costume, alguém, talvez, vem por trás e fere. Infortúnio.",
+      "essence": {
+        "text": "Ter razão e ter força não protegem as costas. A linha fala a quem acha mesquinho tomar precauções, e Wilhelm é claro: é um perigo que se pode evitar. Não lhe pede que viva em suspeita, só que verifique a fechadura, guarde uma cópia, diga a alguém para onde vai. Que pequena precaução tem andado a adiar?",
+        "basis": [
+          "zh:62.3",
+          "zh:62.3.small",
+          "zhengyi:62.3",
+          "legge:62.3",
+          "wilhelm:62.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Sem culpa. Sem ir além, encontra-se. Ir adiante é perigo: é preciso estar alerta. Não agir; sempre firmeza e retidão.",
+      "essence": {
+        "text": "Aqui o difícil é ter força e não a usar. O que procura vem ao seu encontro se ficar na sua medida; se for atrás disso à força, começa o perigo. Legge lê o fim de outra maneira: não é preciso ser firme para sempre. Nas duas leituras, isto é uma pausa, e não uma sentença. O que viria até si se deixasse de puxar?",
+        "basis": [
+          "zh:62.4",
+          "zh:62.4.small",
+          "zhengyi:62.4",
+          "legge:62.4",
+          "wilhelm:62.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Nuvens densas, sem chuva, dos nossos arredores a oeste. O duque atira, e apanha quem está na gruta.",
+      "essence": {
+        "text": "Está tudo pronto e nada cai. Tem as ideias e tem o lugar, e contudo não consegue fazer isto sem ninguém. Wilhelm sugere procurar ajuda onde não é costume: na gruta, em quem se retirou, não tem nome famoso e sabe trabalhar. É preciso lá ir em pessoa, e com modéstia. Quem conhece a quem ninguém se lembrou de pedir?",
+        "basis": [
+          "zh:62.5",
+          "zh:62.5.small",
+          "zhengyi:62.5",
+          "wilhelm:62.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Sem o encontrar, passa-se além. A ave em voo é apanhada. Infortúnio. A isto chama-se desastre e calamidade.",
+      "essence": {
+        "text": "Ficou para trás o sítio onde era possível parar. A ave sobe e sobe, longe do ninho, e não tem onde pousar. O Zhengyi diz que ninguém manda um desastre assim: somos nós que o trazemos. Por isso mesmo se pode evitar, descendo a tempo. Se o cansaço é muito, descer quer dizer descansar e pedir ajuda. Onde era o sítio de parar?",
+        "basis": [
+          "zh:62.6",
+          "zh:62.6.small",
+          "zhengyi:62.6",
+          "wilhelm:62.6"
+        ]
+      }
+    }
+  ]
+}

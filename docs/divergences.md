@@ -295,3 +295,28 @@ place of the punctuation in 59 line 5 is in `CUTS`, `tools/content/build_classic
 | 61, line 1: 虞吉 | "resting (in himself)" | "Bereitsein bringt Heil" | 虞 is 專: of one mind | "Of one mind", with the Zhengyi. The interpretation has the peace of Legge |
 | 61, line 3: 得敵 | "having met with his mate" | "Er findet einen Genossen" | An opponent | "One finds one's counterpart", which can be either. The interpretation gives both |
 | 61, line 6: 翰音 | "chanticleer (trying to) mount to heaven" | "Hahnenruf, der zum Himmel dringt" | A sound that flies up with nothing beneath it | "The cock's cry rises to heaven", with both translators |
+
+## Hexagrams 62 to 64 (Phase 4)
+
+Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge 1882 (PDF pages
+235-244 and, for the images, 378-381) and Wilhelm volume 1 (PDF pages 202-212).
+
+| Place | Legge | Wilhelm | Zhengyi | Choice and reason |
+|---|---|---|---|---|
+| 62, name: 小過 | "small excesses" or "exceeding in what is small" | "Des Kleinen Übergewicht" | 過 is to go beyond, in small matters | "Small Excess", beside "Great Excess" for 28 |
+| 62, line 2: 過其祖，遇其妣 | "passing by his grandfather, and meeting with his grandmother" | "Sie geht an ihrem Ahnherrn vorbei und trifft die Ahnfrau" | 祖 is the beginning, line 1; 妣 the one who stands in the middle, line 2 | "One goes past the grandfather and meets the grandmother", with both translators |
+| 62, line 3: 從或戕之 | "some in consequence finding opportunity to assail and injure him" | "So kommt etwa einer von hinten und schlägt einen" | He follows, and is harmed for it | "someone, perhaps, comes from behind and strikes", with Wilhelm |
+| 62, line 4: 勿用永貞 | "There is no occasion to be using firmness perpetually" | "Handle nicht. Sei dauernd beharrlich" | Not fit to be used for what is lasting and true | "Not the time to act; always firm and true", with Wilhelm: 勿用 and 永貞 keep their terms. The interpretation gives the reading of Legge |
+| 62, line 5: 公弋取彼在穴 | "the prince shooting his arrow, and taking the bird in a cave" | "Der Fürst schießt und trifft jenen in der Höhle" | What is hidden, and small, can be caught | "The duke shoots, and takes the one in the cave": the Chinese does not say who or what. The interpretation follows Wilhelm, a helper who has withdrawn |
+| 62, line 6: 飛鳥離之 | "a bird flying far aloft" | "Der fliegende Vogel verläßt ihn" | 離 is to fall into the net | "The bird in flight is caught", with the Zhengyi. Wilhelm's comment has the net too |
+| 63, judgement: 亨小，利貞 | "progress and success in small matters" | "Gelingen im Kleinen. Fördernd ist Beharrlichkeit" | 亨小: even the small gets through | "In small things, the way is open", with all three. The copy cuts 亨，小利貞, and `CUTS` corrects it |
+| 63 and 64, names: 既濟, 未濟 | 濟 "denotes primarily crossing a stream" | "Nach der Vollendung", "Vor der Vollendung" | 濟 is 濟渡, to cross | "Already Across", "Not Yet Across": the first sense, which the fox and the wheels of the lines need |
+| 63, line 2: 茀 | "her (carriage-)screen" | "ihren Wagenvorhang" | An ornament for the head | "the curtain of her carriage", with both translators. The interpretation leaves room for the ornament |
+| 63, line 3: 鬼方 | "the Demon region" | "das Teufelsland" | Peoples whom the king 武丁 subdued | "the land of the Demons". The interpretation says that this was their enemies' name for them |
+| 63, line 4: 繻有衣袽 | "rags provided against any leak (in his boat)" | "Die schönsten Kleider geben Lumpen" | 繻 is to be read 濡, wet: rags that stop the leaks | "For the leaks there are rags", with Legge and the Zhengyi. The interpretation gives the reading of Wilhelm |
+| 63, line 5: 禴祭 | "the (small) spring sacrifice of the neighbour in the west" | "mit seinem kleinen Opfer" | The plainest offering | "the small offering", as 禴 in 45 line 2 and 46 line 2 |
+| 64, judgement: 汔濟 | "has nearly crossed (the stream)" | "Wenn er beinahe den Übergang vollendet hat" | 汔 is dried up: it needs low water to cross | "is almost across", with both translators |
+| 64, line 3: 利涉大川 | "there will be advantage in (trying to) cross the great stream" | "Fördernd ist es, das große Wasser zu durchqueren" | Yes, if it leaves the work to line 2 | "It is favourable to cross the great river", as the three copies have it. Legge reports that many critics suppose a lost negative, and the interpretation says so |
+| 64, line 4: 震用伐鬼方 | "Let him stir himself up, as if he were invading the Demon region" | "Erschütterung, um das Teufelsland zu züchtigen" | With a terrible force | "With a shock like thunder": 震 is the word of hexagram 51 |
+| 64, line 4: 三年有賞于大國 | "for three years rewards will come to him (and his troops) from the great kingdom" | "Drei Jahre lang gibt es Belohnungen mit großen Reichen" | It takes three years, and a great state is the reward | "In three years, there are rewards from the great country" |
+| 64, line 6: 有孚失是 | "it will fail of what is right" | "So verliert man das in Wahrheit" | Through that very trust one loses this | "there is sincerity, but what is right is lost", with Legge |

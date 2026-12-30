@@ -1,0 +1,128 @@
+{
+  "number": 62,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Small Excess",
+  "judgement": "Small excess. The way is open. It is favourable to stay firm and true. Small things can be done; great things cannot. The bird in flight leaves its call behind: it is not right to go up, it is right to come down. Great good fortune.",
+  "image": "On the mountain there is thunder: small excess. So the noble one, in conduct, goes beyond in respect; in mourning, goes beyond in grief; in spending, goes beyond in thrift.",
+  "essence": {
+    "text": "This is not a moment for great undertakings. The strength for them is lacking, and the place is exposed. But small things can be done very well, with a little more care than usual: more attention, more simplicity, more tenderness. Like the bird, come down towards the nest instead of climbing towards the sun. There, close to the ground, it is great good fortune.",
+    "basis": [
+      "zh:62.judgement",
+      "zh:62.tuan",
+      "zh:62.image",
+      "wilhelm:62.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The figure looks like a bird: two whole lines for the body, two broken ones on each side for the wings. The small has gone beyond the great. When the weak have to hold a decisive place, says Wilhelm, they need extraordinary caution. The old commentary explains the flight: to go up is to go against, to come down is to go with.",
+      "basis": [
+        "zh:62.tuan",
+        "zhengyi:62.tuan",
+        "wilhelm:62.judgement",
+        "legge:62.judgement"
+      ]
+    },
+    {
+      "text": "There are times when a little too much is just right. The image gives three examples: respect, grief, thrift. In matters of right and wrong, notes Legge, one never deviates; in forms and customs one may, provided that it is towards humility. To others it may look petty. Wilhelm answers that the noble one simply looks at duty from closer up.",
+      "basis": [
+        "zh:62.image",
+        "legge:62.judgement",
+        "wilhelm:62.image"
+      ]
+    },
+    {
+      "text": "At both ends the bird flies too high, too soon or for too long, and it ends badly. In the middle one learns to be content with less: the grandmother instead of the grandfather, the minister instead of the ruler, the hidden helper instead of the famous one. And whoever is sure of their own strength is the one who should look behind them.",
+      "basis": [
+        "zh:62.1",
+        "zh:62.2",
+        "zh:62.3",
+        "zh:62.4",
+        "zh:62.5",
+        "zh:62.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What small thing could I do very well today?",
+    "Where am I trying to climb, when the nest is below?",
+    "What deserves a little more care than usual?"
+  ],
+  "lines": [
+    {
+      "rendering": "The bird flies, and so comes misfortune.",
+      "essence": {
+        "text": "The young bird leaves the nest before its wings are ready. Flying is not wrong; its time has not come. Extraordinary measures, says Wilhelm, are for when there is no other way, and until then the usual ones serve. The small image says that once launched nothing can be done, so think now. What can still wait until your wings are stronger?",
+        "basis": [
+          "zh:62.1",
+          "zh:62.1.small",
+          "zhengyi:62.1",
+          "wilhelm:62.1"
+        ]
+      }
+    },
+    {
+      "rendering": "One goes past the grandfather and meets the grandmother. One does not reach the ruler and meets the minister. No fault.",
+      "essence": {
+        "text": "You did not get to the person whom you were looking for, and found another, closer at hand. Take what is offered: it is the help that this moment has. The small image says that a minister should not go beyond the ruler. There is no need to force the great door when a smaller one is open. Who is within reach, and could help you as well?",
+        "basis": [
+          "zh:62.2",
+          "zh:62.2.small",
+          "zhengyi:62.2",
+          "wilhelm:62.2"
+        ]
+      }
+    },
+    {
+      "rendering": "If one does not take more care than usual, someone, perhaps, comes from behind and strikes. Misfortune.",
+      "essence": {
+        "text": "Being right and being strong do not protect the back. The line speaks to those who think that taking precautions is petty, and Wilhelm is clear that this is a danger that can be avoided. It does not ask you to live in suspicion, only to check the lock, keep a copy, tell someone where you are going. What small precaution have you been putting off?",
+        "basis": [
+          "zh:62.3",
+          "zh:62.3.small",
+          "zhengyi:62.3",
+          "legge:62.3",
+          "wilhelm:62.3"
+        ]
+      }
+    },
+    {
+      "rendering": "No fault. Without going beyond, one meets it. Going on is danger: one must be on guard. Not the time to act; always firm and true.",
+      "essence": {
+        "text": "Here the hard thing is to have strength and not use it. What you seek comes to meet you if you stay within your measure; go after it by force, and danger begins. Legge reads the end in another way: there is no need to be firm for ever. Either way, this is a pause and not a sentence. What would come to you if you stopped pulling?",
+        "basis": [
+          "zh:62.4",
+          "zh:62.4.small",
+          "zhengyi:62.4",
+          "legge:62.4",
+          "wilhelm:62.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Dense clouds, no rain, from our western outskirts. The duke shoots, and takes the one in the cave.",
+      "essence": {
+        "text": "Everything is ready and nothing falls. You have the ideas and the position, and yet you cannot do this alone. Wilhelm suggests looking for help where people do not usually look: in the cave, in those who have withdrawn, who do not have a famous name and know how to work. One has to go there in person, and modestly. Who do you know that nobody has thought of asking?",
+        "basis": [
+          "zh:62.5",
+          "zh:62.5.small",
+          "zhengyi:62.5",
+          "wilhelm:62.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Without meeting it, one goes past. The bird in flight is caught. Misfortune. This is called disaster and calamity.",
+      "essence": {
+        "text": "The place to stop has been left behind. The bird goes up and up, away from the nest, and there is nowhere to land. The Zhengyi says that nobody sends such a disaster: one brings it on oneself. So it can be avoided, by coming down in time. If you are worn out, that means resting and asking for help. Where was the place to stop?",
+        "basis": [
+          "zh:62.6",
+          "zh:62.6.small",
+          "zhengyi:62.6",
+          "wilhelm:62.6"
+        ]
+      }
+    }
+  ]
+}
