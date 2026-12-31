@@ -1,0 +1,31 @@
+# Once a month, tells us in a pull request which new versions there are: one for the Dart packages,
+# and one for the actions of the workflows. What to do with them is in docs/dependencies.md, under
+# "Keeping them up to date".
+#
+# Flutter is not here, because Dependabot cannot update it. Nor are Gradle and its plugins: their
+# versions are the ones that our Flutter was made for, and change with it.
+#
+# Security updates do not wait for the month or the cooldown.
+version: 2
+updates:
+  - package-ecosystem: pub
+    directory: / # the workspace: one lock file for the app and the packages
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 12 # a release that somebody tampered with is usually found within days
+    rebase-strategy: disabled # each time would run the CI again, with a phone and a Mac
+    groups:
+      pub:
+        patterns: ['*']
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    cooldown:
+      default-days: 12
+    rebase-strategy: disabled
+    groups:
+      actions:
+        patterns: ['*']

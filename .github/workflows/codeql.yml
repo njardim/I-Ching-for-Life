@@ -1,0 +1,95 @@
+# Looks for vulnerabilities in our Kotlin and Swift, and in the workflows. The results are on
+# GitHub, under "Security and quality" > "Code scanning".
+#
+# It cannot read Dart, which is most of the app: there we have `flutter analyze` and
+# tools/check_no_network.py, in ci.yml. The Python in tools/ never ships and is left out.
+#
+# Not in pull requests, so that it does not run for every small change. Once a week as well, because
+# new checks find old mistakes. To run it on demand: Actions > CodeQL > Run workflow.
+name: CodeQL
+
+on:
+  push:
+    branches: [main]
+    paths: # Only what it reads: a change in the Dart or in the texts gives the same results.
+      - app/android/**
+      - app/ios/**
+      - .github/workflows/**
+  schedule:
+    - cron: '23 4 * * 3' # on Wednesdays
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: codeql-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  analyze:
+    name: ${{ matrix.language }}
+    runs-on: ${{ matrix.runner }}
+    timeout-minutes: 45 # the Swift takes about 20, the rest 5
+    permissions:
+      contents: read
+      security-events: write # to hand in the results
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - language: java-kotlin
+            runner: ubuntu-24.04
+            build-mode: manual # it finds more than without a build
+          - language: swift
+            runner: macos-26 # Swift can only be read on macOS, while it is compiled
+            build-mode: manual
+          - language: actions
+            runner: ubuntu-24.04
+            build-mode: none
+    steps:
+      # Only GitHub's own actions are used, pinned to a commit
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: | # The books in sources/ are 78 MB and nothing here needs them.
+            .github
+            app
+            content
+            packages
+            tools
+
+      - name: Install Flutter
+        if: matrix.build-mode == 'manual'
+        run: tools/install_flutter.sh "$RUNNER_TEMP/flutter-sdk"
+      - name: Get the packages
+        if: matrix.build-mode == 'manual'
+        run: flutter pub get --enforce-lockfile
+
+      - uses: github/codeql-action/init@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          languages: ${{ matrix.language }}
+          build-mode: ${{ matrix.build-mode }}
+          queries: security-extended
+
+      # It watches the compilers, so nothing can come from a cache. Flutter writes gradlew.
+      - name: Compile the Kotlin
+        if: matrix.language == 'java-kotlin'
+        run: |
+          export JAVA_HOME="$JAVA_HOME_17_X64"
+          flutter build apk --debug --config-only
+          cd android
+          ./gradlew :app:compileDebugKotlin --no-daemon --no-build-cache --console=plain
+        working-directory: app
+      # Not `flutter build ios`: it starts Xcode as arm64e, where CodeQL cannot follow it.
+      - name: Compile the Swift
+        if: matrix.language == 'swift'
+        run: |
+          flutter build ios --debug --no-codesign --config-only
+          xcodebuild build -workspace ios/Runner.xcworkspace -scheme Runner -configuration Debug \
+            -destination generic/platform=iOS CODE_SIGNING_ALLOWED=NO -quiet
+        working-directory: app
+
+      - uses: github/codeql-action/analyze@536ab0cf61cdc964bbc218ac93b5274e7c297b2c # v4.39.7
+        with:
+          category: /language:${{ matrix.language }}
