@@ -1,0 +1,130 @@
+{
+  "number": 39,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Hard Going",
+  "judgement": "Hard going. It is favourable in the south-west; it is not favourable in the north-east. It is favourable to see the great person. Firm and true: good fortune.",
+  "image": "On the mountain there is water: hard going. So the noble one turns back to look within, and cultivates virtue.",
+  "essence": {
+    "text": "A steep mountain behind, deep water in front. The name speaks of feet that find it hard to walk. The judgement does not ask for bravery: it asks for a sense of direction. Go where the ground is easier, look for someone with experience, and use the halt to mend something in yourself. To see peril and be able to stop is wisdom.",
+    "basis": [
+      "zh:39.judgement",
+      "zh:39.tuan",
+      "zh:39.image",
+      "legge:39",
+      "wilhelm:39"
+    ]
+  },
+  "reading": [
+    {
+      "text": "For the Zhengyi and for Legge the south-west is open country and the north-east is mountain, and the counsel is clear: with peril ahead, do not insist on the steepest side. The old commentary admires whoever sees the risk and can stop. Legge lists what is needed: the right place, the right person, and uprightness. Brute strength is not on the list.",
+      "basis": [
+        "zh:39.judgement",
+        "zh:39.tuan",
+        "zhengyi:39.judgement",
+        "legge:39",
+        "wilhelm:39.judgement"
+      ]
+    },
+    {
+      "text": "Up on the mountain the water has nowhere to run. The noble one does not use the wait to look for culprits, but turns round and looks within. Small people accuse others and fate, says Wilhelm; the noble one looks for their own mistake, and so an obstacle outside becomes a gain inside. This is not self-reproach. It is time well used.",
+      "basis": [
+        "zh:39.image",
+        "zhengyi:39.image",
+        "wilhelm:39.image"
+      ]
+    },
+    {
+      "text": "Four of the six lines say the same thing: going on is hard, coming back is better. To come back is not to give up. One comes back to praise, to one’s own people, to allies, to great things. Only two stay in the thick of it: one from duty, and one to whom friends come. Which of them do you resemble?",
+      "basis": [
+        "zh:39.1",
+        "zh:39.2",
+        "zh:39.3",
+        "zh:39.4",
+        "zh:39.5",
+        "zh:39.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Where is the easier ground here?",
+    "Who has been through this, and could show me?",
+    "What can this halt mend in me?"
+  ],
+  "lines": [
+    {
+      "rendering": "Going on, hard going; coming back, praise.",
+      "essence": {
+        "text": "It is only the beginning, and the obstacle is already in sight. Whoever sees it early and stops keeps their strength whole, and wins the respect of those who are watching. It is right to wait, says the small image. The goal is not abandoned: one only chooses the hour. How would you know that the hour has come?",
+        "basis": [
+          "zh:39.1",
+          "zh:39.1.small",
+          "zhengyi:39.1",
+          "wilhelm:39.1"
+        ]
+      }
+    },
+    {
+      "rendering": "The king’s servant: hard going upon hard going, and not for reasons of their own.",
+      "essence": {
+        "text": "Some difficulties are not chosen: someone depends on us, duty leads that way, and one goes. The line does not promise that it turns out well. It says that there is nothing to reproach, and the small image repeats it. But duty has its measure too, and nobody has to carry all of it. For whose sake are you bearing this, and who could share the load?",
+        "basis": [
+          "zh:39.2",
+          "zh:39.2.small",
+          "zhengyi:39.2",
+          "legge:39.2",
+          "wilhelm:39.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Going on, hard going; one turns and comes back.",
+      "essence": {
+        "text": "Here is someone on whom others lean. To rush into the danger would be useless, and would leave them without support. So one turns round, and the small image speaks of the joy of those who were waiting inside. To be where one is needed can be worth more than to go far. Who would be glad, today, if you turned round and came back?",
+        "basis": [
+          "zh:39.3",
+          "zh:39.3.small",
+          "zhengyi:39.3",
+          "wilhelm:39.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Going on, hard going; coming back, one joins others.",
+      "essence": {
+        "text": "This cannot be done alone, and it is good to know it before starting. Instead of pressing on, one steps back and gathers people who can be relied on. The Zhengyi reads the last word in another way: coming back is difficult too. All the more reason to have company. Who would need to be with you before you take the next step?",
+        "basis": [
+          "zh:39.4",
+          "zh:39.4.small",
+          "zhengyi:39.4",
+          "legge:39.4",
+          "wilhelm:39.4"
+        ]
+      }
+    },
+    {
+      "rendering": "In the hardest going, friends come.",
+      "essence": {
+        "text": "This is the greatest difficulty of the whole figure, and it is just here that friends arrive. The small image says why: someone kept to the middle and to their measure, and that is what draws people. There is no need to call out loudly. It is enough not to hide that help is wanted. Have you told anyone, plainly, how hard this is?",
+        "basis": [
+          "zh:39.5",
+          "zh:39.5.small",
+          "zhengyi:39.5",
+          "wilhelm:39.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Going on, hard going; coming back, great things. Good fortune. It is favourable to see the great person.",
+      "essence": {
+        "text": "You could leave now, all this behind you. The line asks for one more turn back, because what you learned in the difficulty is just what is needed by those who are still in it. The small image says that the purpose lies within. With an experienced person at your side, something great can be made of it. What do you know now that you once needed to be told?",
+        "basis": [
+          "zh:39.6",
+          "zh:39.6.small",
+          "zhengyi:39.6",
+          "wilhelm:39.6"
+        ]
+      }
+    }
+  ]
+}

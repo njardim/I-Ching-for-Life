@@ -1,0 +1,130 @@
+{
+  "number": 39,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Caminho Difícil",
+  "judgement": "Caminho difícil. É favorável a sudoeste; não é favorável a nordeste. É favorável ver quem é grande. Firmeza e retidão: boa fortuna.",
+  "image": "Sobre a montanha há água: caminho difícil. Assim, a pessoa nobre volta-se para dentro de si e cultiva a virtude.",
+  "essence": {
+    "text": "Atrás uma montanha íngreme, à frente água funda. O nome fala de pés que têm dificuldade em andar. O julgamento não pede bravura: pede sentido de orientação. Vá por onde o terreno é mais fácil, procure alguém com experiência, e use a paragem para compor alguma coisa em si. Ver o risco e ser capaz de parar é sabedoria.",
+    "basis": [
+      "zh:39.judgement",
+      "zh:39.tuan",
+      "zh:39.image",
+      "legge:39",
+      "wilhelm:39"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Para o Zhengyi e para Legge, o sudoeste é terra aberta e o nordeste é montanha, e o conselho é claro: com o risco pela frente, não insistir no lado mais íngreme. O comentário antigo admira quem vê o risco e consegue parar. Legge enumera o que faz falta: o lugar certo, a pessoa certa, e ser reto. A força bruta não está na lista.",
+      "basis": [
+        "zh:39.judgement",
+        "zh:39.tuan",
+        "zhengyi:39.judgement",
+        "legge:39",
+        "wilhelm:39.judgement"
+      ]
+    },
+    {
+      "text": "No alto da montanha a água não tem para onde correr. A pessoa nobre não usa a espera para procurar culpados, mas volta-se e olha para dentro. Quem é pequeno acusa os outros e o destino, diz Wilhelm; a pessoa nobre procura o seu próprio erro, e assim um obstáculo de fora torna-se um ganho por dentro. Não é censurar-se. É tempo bem usado.",
+      "basis": [
+        "zh:39.image",
+        "zhengyi:39.image",
+        "wilhelm:39.image"
+      ]
+    },
+    {
+      "text": "Quatro das seis linhas dizem o mesmo: ir adiante é difícil, voltar é melhor. Voltar não é desistir. Volta-se ao louvor, aos seus, aos aliados, às coisas grandes. Só duas ficam no meio da dificuldade: uma por dever, e outra ao encontro de quem os amigos vêm. Com qual delas se parece?",
+      "basis": [
+        "zh:39.1",
+        "zh:39.2",
+        "zh:39.3",
+        "zh:39.4",
+        "zh:39.5",
+        "zh:39.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Onde está aqui o terreno mais fácil?",
+    "Quem já passou por isto, e me poderia mostrar?",
+    "O que pode esta paragem compor em mim?"
+  ],
+  "lines": [
+    {
+      "rendering": "Ir adiante, caminho difícil; voltar, louvor.",
+      "essence": {
+        "text": "É só o começo, e o obstáculo já está à vista. Quem o vê cedo e para conserva a força inteira, e ganha o respeito de quem está a ver. É justo esperar, diz a imagem pequena. Não se abandona o que se quer: escolhe-se apenas a hora. Como saberia que a hora chegou?",
+        "basis": [
+          "zh:39.1",
+          "zh:39.1.small",
+          "zhengyi:39.1",
+          "wilhelm:39.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Quem serve o rei: caminho difícil sobre caminho difícil, e não por razões suas.",
+      "essence": {
+        "text": "Há dificuldades que não se escolhem: alguém depende de nós, o dever leva por ali, e vai-se. A linha não promete que corra bem. Diz que não há nada a censurar, e a imagem pequena repete-o. Mas também o dever tem medida, e ninguém precisa de o levar inteiro. Por quem está a aguentar isto, e quem poderia dividir a carga?",
+        "basis": [
+          "zh:39.2",
+          "zh:39.2.small",
+          "zhengyi:39.2",
+          "legge:39.2",
+          "wilhelm:39.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Ir adiante, caminho difícil; dá-se a volta e regressa-se.",
+      "essence": {
+        "text": "Aqui está alguém em quem outros se apoiam. Atirar-se ao perigo seria inútil, e deixava-os sem amparo. Por isso dá-se a volta, e a imagem pequena fala da alegria de quem estava dentro à espera. Estar onde faz falta pode valer mais do que ir longe. Quem ficaria contente, hoje, se desse a volta e regressasse?",
+        "basis": [
+          "zh:39.3",
+          "zh:39.3.small",
+          "zhengyi:39.3",
+          "wilhelm:39.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Ir adiante, caminho difícil; voltar, e juntar-se a outros.",
+      "essence": {
+        "text": "Isto não se faz a sós, e é bom sabê-lo antes de começar. Em vez de insistir, dá-se um passo atrás e juntam-se pessoas de confiança. O Zhengyi lê a última palavra de outra maneira: voltar também é difícil. Mais uma razão para ter companhia. Quem precisaria de estar consigo antes de dar o próximo passo?",
+        "basis": [
+          "zh:39.4",
+          "zh:39.4.small",
+          "zhengyi:39.4",
+          "legge:39.4",
+          "wilhelm:39.4"
+        ]
+      }
+    },
+    {
+      "rendering": "No caminho mais difícil, chegam os amigos.",
+      "essence": {
+        "text": "É a maior dificuldade de toda a figura, e é justamente aqui que os amigos chegam. A imagem pequena diz porquê: alguém ficou no meio e guardou a sua medida, e é isso que atrai as pessoas. Não é preciso chamar em voz alta. Basta não esconder que faz falta ajuda. Já disse a alguém, com clareza, como isto está a ser difícil?",
+        "basis": [
+          "zh:39.5",
+          "zh:39.5.small",
+          "zhengyi:39.5",
+          "wilhelm:39.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Ir adiante, caminho difícil; voltar, coisas grandes. Boa fortuna. É favorável ver quem é grande.",
+      "essence": {
+        "text": "Podia partir agora, com tudo isto para trás. A linha pede que volte mais uma vez, porque o que aprendeu na dificuldade é justamente o que falta a quem ainda lá está. A imagem pequena diz que o propósito está dentro. Com alguém experiente ao lado, pode sair daqui uma coisa grande. O que sabe agora, e um dia precisou que lhe dissessem?",
+        "basis": [
+          "zh:39.6",
+          "zh:39.6.small",
+          "zhengyi:39.6",
+          "wilhelm:39.6"
+        ]
+      }
+    }
+  ]
+}

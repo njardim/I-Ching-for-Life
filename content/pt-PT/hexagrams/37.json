@@ -1,0 +1,128 @@
+{
+  "number": 37,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Gente da Casa",
+  "judgement": "Gente da casa. É favorável que a mulher mantenha firmeza e retidão.",
+  "image": "O vento sai do fogo: gente da casa. Assim, a pessoa nobre põe substância nas palavras e constância na conduta.",
+  "essence": {
+    "text": "Uma casa aquece de dentro para fora, como o vento que o fogo põe em movimento. O que lá se diz conta quando há alguma coisa por trás das palavras, e quando amanhã ainda vale. Cuide de quem está no centro e mantém os outros juntos. O que está em ordem em casa pode depois ir para o mundo.",
+    "basis": [
+      "zh:37.judgement",
+      "zh:37.tuan",
+      "zh:37.image",
+      "wilhelm:37"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O texto antigo dá o primeiro lugar à mulher da casa, e Legge sublinha quanto depende dela. Via a casa como o seu tempo a via, ela dentro e ele fora. O que nele dura é outra coisa: que cada pessoa seja de verdade, para as outras, aquilo que é, mãe ou pai, filha ou filho, irmãos, marido ou mulher. Então, diz o comentário, o mundo assenta.",
+      "basis": [
+        "zh:37.judgement",
+        "zh:37.tuan",
+        "legge:37",
+        "wilhelm:37.judgement"
+      ]
+    },
+    {
+      "text": "A imagem é exata. O fogo dá calor, e o calor faz vento: a influência vem do que se é, e viaja sozinha. Wilhelm diz que as exortações em geral não têm efeito nenhum. Em casa todos sabem se as palavras têm alguma coisa dentro. A pessoa nobre fala de coisas reais, e faz amanhã o que hoje disse.",
+      "basis": [
+        "zh:37.image",
+        "zhengyi:37.image",
+        "wilhelm:37.image"
+      ]
+    },
+    {
+      "text": "As linhas constroem uma casa: limites postos cedo, comida no centro, severidade e riso com medida, prosperidade, um rei que entra sem assustar ninguém. A última volta ao princípio, e diz que tudo isto é olhar para si. Se é em casa que lhe fazem mal, a ordem não lhe pede que aguente: fale com alguém de fora.",
+      "basis": [
+        "zh:37.1",
+        "zh:37.2",
+        "zh:37.3",
+        "zh:37.4",
+        "zh:37.5",
+        "zh:37.6.small"
+      ]
+    }
+  ],
+  "questions": [
+    "O que há por trás das palavras que digo em casa?",
+    "Quem mantém esta casa unida, e quem cuida dessa pessoa?",
+    "Que limite deixaria todos aqui respirar melhor?"
+  ],
+  "lines": [
+    {
+      "rendering": "Pôr limites dentro de casa. O arrependimento desaparece.",
+      "essence": {
+        "text": "Os bons limites põem-se no princípio, quando ainda ninguém os quer quebrar: a vontade não mudou, diz a imagem pequena. Mais tarde, tudo custa mais. Não precisam de ser muitos. Bastam alguns, se forem claros, iguais para todos e explicados sem gritos. Que acordo simples falta desde o início, e ainda se poderia fazer agora?",
+        "basis": [
+          "zh:37.1",
+          "zh:37.1.small",
+          "zhengyi:37.1",
+          "wilhelm:37.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Nada procurar por conta própria. No centro, dar de comer. Firmeza e retidão: boa fortuna.",
+      "essence": {
+        "text": "Os comentadores antigos viam aqui a esposa e os seus deveres. Lida hoje, a linha louva quem alimenta os outros, em qualquer casa: um trabalho que se faz todos os dias, que ninguém aplaude, e em que tudo assenta. É o centro, não é a margem. E quem alimenta também tem de comer. Quem faz isto por si, e por quem o faz?",
+        "basis": [
+          "zh:37.2",
+          "zh:37.2.small",
+          "zhengyi:37.2",
+          "legge:37.2",
+          "wilhelm:37.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Na casa, vozes severas: arrependimento, perigo, boa fortuna. Mulher e filhos aos risinhos: no fim, embaraço.",
+      "essence": {
+        "text": "A linha pesa dois excessos. Severidade a mais magoa, e há quem se arrependa; nenhuma regra deixa todos à deriva, e é isso que o texto antigo mais teme. Wilhelm pede diques sólidos e, dentro deles, inteira liberdade. Ser severo não é ser violento: nenhuma casa melhora com o medo. Onde seria mais bondosa a clareza, e onde a leveza?",
+        "basis": [
+          "zh:37.3",
+          "zh:37.3.small",
+          "zhengyi:37.3",
+          "legge:37.3",
+          "wilhelm:37.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Enriquecer a casa. Grande boa fortuna.",
+      "essence": {
+        "text": "Uma casa vai bem quando o que entra e o que sai estão em proporção, e quando alguém olha por isso com atenção. A imagem pequena fala de brandura no lugar certo. Nem toda a riqueza se conta em dinheiro: há também o tempo, e a mesa, e a confiança. O que torna mais rica a sua casa, e nunca aparece em conta nenhuma?",
+        "basis": [
+          "zh:37.4",
+          "zh:37.4.small",
+          "zhengyi:37.4",
+          "wilhelm:37.4"
+        ]
+      }
+    },
+    {
+      "rendering": "O rei vem à sua casa. Não se aflija: boa fortuna.",
+      "essence": {
+        "text": "Entra alguém com poder, e ninguém precisa de ter medo. A imagem pequena dá a razão, que talvez seja o mais belo desta figura: amam-se uns aos outros. Uma autoridade que é amada não precisa de levantar a voz, e os outros aprendem com ela sem dar por isso. Quando entra em casa, o que muda na cara de quem lá está?",
+        "basis": [
+          "zh:37.5",
+          "zh:37.5.small",
+          "zhengyi:37.5",
+          "wilhelm:37.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Há sinceridade, e impõe respeito. No fim, boa fortuna.",
+      "essence": {
+        "text": "O respeito que dura não se exige. Vai para quem pede primeiro a si o que pede aos outros, e a imagem pequena di-lo com simplicidade: trata-se de voltar a si. É uma autoridade lenta, e por isso sólida, e sobrevive aos erros, se forem admitidos. O que pede às pessoas da casa, e ainda não faz?",
+        "basis": [
+          "zh:37.6",
+          "zh:37.6.small",
+          "zhengyi:37.6",
+          "wilhelm:37.6"
+        ]
+      }
+    }
+  ]
+}

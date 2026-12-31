@@ -180,3 +180,41 @@ Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge
 | 35, line 4: 鼫鼠 | "like a marmot" | "wie ein Hamster" | An animal with five skills and no mastery | "a field rat": 鼠 is a rat or mouse. The interpretation tells of the five skills |
 | 36, line 3: 不可疾貞 | "He should not be eager to make (all) correct (at once)" | "Man darf nicht zu eilig Beharrlichkeit erwarten" | It cannot be put right quickly | "What is firm and true cannot be hurried": all three |
 | 36, line 4: 獲明夷之心 | "he is able to carry out the mind appropriate" to the hexagram | "Man erhält das Herz der Verfinsterung des Lichts" | Learns its mind, and so can leave in time | "reaches the heart of the light wounded", with Wilhelm and the Zhengyi |
+
+## Hexagrams 37 to 44 (Phase 4)
+
+Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge 1882 (PDF pages
+170-190) and Wilhelm volume 1 (PDF pages 128-152).
+
+| Place | Legge | Wilhelm | Zhengyi | Choice and reason |
+|---|---|---|---|---|
+| 37, judgement: 利女貞 | "most advantageous is that the wife be firm and correct" | "Fördernd ist die Beharrlichkeit der Frau" | Only what is within the house | "It is favourable for the woman to be firm and true", as in 20 line 2. The interpretation says that the text speaks as its time did |
+| 37, line 2: 无攸遂 | "taking nothing on herself" | "Sie soll nicht ihrer Laune folgen" | Insists on nothing | "Nothing sought on one's own account", with Legge. The Chinese does not name the woman |
+| 37, line 3: 家人嗃嗃 | "with stern severity" | "Wenn es in der Sippe hitzig zugeht" | Harsh and severe | "stern voices", with Legge and the Zhengyi. The interpretation says that strict is not violent |
+| 37, line 4: 富家 | "enriching the family" | "Sie ist der Reichtum des Hauses" | Able to enrich the house | "Enriching the household", with Legge and the Zhengyi |
+| 37, line 5: 王假有家 | "the influence of the king extending to his family" | "Ein König naht er seiner Sippe" | 假 is to arrive: arrives at this way of having a house | "The king comes to his household", with Wilhelm. 假 is to come also in 45, 55 and 59 |
+| 38, line 1: 見惡人 | "Should he meet with bad men, he will not err" | "so hüte dich vor Fehlern" | Meets them, and so is free of harm | "Seeing bad people: no fault". The interpretation adds that a threat is another matter |
+| 38, line 3: 天且劓 | "the shaving of his head and the cutting off of his nose" | "Haare und Nase abgeschnitten" | 天 is a mark branded on the forehead | "a shaven head and the nose cut off", with both translators. Both are marks of punishment |
+| 38, line 3: 无初有終 | "There is no good beginning, but there will be a good end" | "Kein guter Anfang, aber ein gutes Ende" | Trouble first, help in the end | "It does not begin well, but it ends well": all three |
+| 38, line 4: 元夫 | "the good man" | "einen Gleichgesinnten" | Someone at the beginning of the figure, line 1 | "a person of worth", with Legge |
+| 38, line 5: 厥宗噬膚 | "as if he were biting through a piece of skin" | "Der Gefährte beißt sich durch die Hülle" | Line 2 bites through line 3 | "The kinsman bites through the soft flesh": the words 噬膚 are those of 21 line 2 |
+| 39, line 3: 來反 | "He remains stationary, and returns" | "da kommt er zurück" | Comes back and is in the right place | "one turns and comes back": all three |
+| 39, line 4: 來連 | "unites (with the subject of the line above)" | "Kommen führt zur Vereinigung" | 連 is trouble too: hard both ways | "coming back, one joins others", with both translators. The interpretation tells of the other reading |
+| 40, name: 解 | "loosing" | "Die Befreiung" | To dissolve a difficulty | "Release": it holds the knot untied and the person set free |
+| 40, line 4: 解而拇 | "Remove your toes" | "Befreie dich von deiner großen Zehe" | 拇 is line 3, which clings | "Release yourself from your big toe", with Wilhelm |
+| 40, line 5: 有孚于小人 | "confidence in him will be shown even by the small men" | "Er zeigt so den Gemeinen, daß es ihm ernst ist" | The small trust him, and do not resent it | "There is sincerity that reaches even small people" |
+| 41, judgement: 曷之用 | "In what shall this (sincerity in the exercise of Sun) be employed?" | "Wie übt man das aus?" | What need is there of plenty? | "What is it to be done with?", a question answered by the two bowls. The cut of the Gutenberg copy puts the question mark one clause too early |
+| 41, line 1: 酌損之 | "let him consider how far he should contribute of what is his" | "Wie weit man andere mindern darf" | Weighs how much of itself it gives | "Weigh how much to diminish", without saying whom. The interpretation gives both sides |
+| 41, line 2: 弗損益之 | "He can give increase (to his correlate) without taking from himself" | "Ohne sich selbst zu mindern, Vermag man die andern zu mehren" | Does not diminish itself, and works to increase | "Without diminishing oneself, one brings increase": all three |
+| 41, line 4: 損其疾 | "diminishing the ailment under which he labours" | "Wenn man seine Mängel mindert" | The ailment is longing | "Diminishing one's ailment", with Legge. The interpretation reads a failing, with Wilhelm, and says that a real illness needs care |
+| 41 and 42: 十朋之龜 | "ten pairs of tortoise shells" | "Zehn Paar Schildkröten" | 朋 is a company; ten kinds of tortoise | "Ten pairs of tortoises", with both translators |
+| 42, line 3: 用凶事 | "by means of what is evil" | "durch unheilvolle Ereignisse" | Used to help in a disaster | "through events of misfortune", with Wilhelm |
+| 42, line 5: 惠我德 | "acknowledge his goodness" | "Wahrhaftig wird Güte als deine Tugend anerkannt werden" | Others answer my virtue with sincere kindness | "sincerity that answers my virtue with kindness", with the Zhengyi |
+| 43, judgement: 孚號 | "a sincere and earnest appeal" | "Der Wahrheit gemäß muß sie verkündet werden" | Proclaims the order openly and in good faith | "Sincerity in the cry" |
+| 43, image: 居德則忌 | "dislikes allowing his gifts to accumulate (undispensed)" (Appendix II, PDF page 354) | "scheut es, bei seiner Tugend zu verweilen" | 忌 is to forbid: keeps the prohibitions clear | "is wary of resting on virtue", with Wilhelm |
+| 43, line 5: 莧陸 | "a bed of purslain" | "Dem Unkraut gegenüber" | A soft and brittle plant | "Purslane", with Legge |
+| 43, line 6: 无號 | "without any (helpers) on whom to call" | "Kein Ruf" | Crying out does not help | "No cry": what the Chinese says. The interpretation gives the readings of both translators |
+| 44, name: 姤 | "suddenly and casually encountering or meeting with" | "Das Entgegenkommen" | 遇, to meet | "Encounter" |
+| 44, line 1: 羸豕 | "a lean pig" | "ein mageres Schwein" | A sow, weaker than the boar | "A lean pig", with both translators. 孚 is "sure to", as they read it: an exception in `content/omens.json` |
+| 44, lines 2 and 4: 包 | "a wallet" | "Im Behälter" | 庖, the kitchen | "In the wrapping": 包 is to wrap, as in line 5 here |
+| 44, line 5: 以杞包瓜 | "a medlar tree overspreading the gourd" | "Mit Weidenblättern bedeckte Melone" | A 杞 tree and a gourd that nobody eats | "A melon wrapped in willow leaves", with Wilhelm |

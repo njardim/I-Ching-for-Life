@@ -1,0 +1,127 @@
+{
+  "number": 44,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Encounter",
+  "judgement": "Encounter. The woman is strong. Do not take this woman in marriage.",
+  "image": "Beneath heaven there is wind: encounter. So the sovereign issues mandates and makes them known to the four quarters.",
+  "essence": {
+    "text": "Something small comes in of its own accord, just when everything seemed settled. It may be charming, and it may look harmless. The old text says only this: do not bind yourself to it. Look at it early and calmly, while it is still easy to hold back. Not every encounter is of this kind, and some are a gift. Ask what this one brings with it.",
+    "basis": [
+      "zh:44.judgement",
+      "zh:44.tuan",
+      "wilhelm:44"
+    ]
+  },
+  "reading": [
+    {
+      "text": "One broken line has come in beneath five whole ones. The old commentators pictured it as a bold woman whom nobody should marry, and spoke as their time spoke. What the figure shows holds for anyone and for anything: it comes in unasked, it pleases, and little by little it takes the lead. It rises, says Wilhelm, only because the strong find it harmless.",
+      "basis": [
+        "zh:44.judgement",
+        "zh:44.tuan",
+        "zhengyi:44.judgement",
+        "wilhelm:44.judgement"
+      ]
+    },
+    {
+      "text": "But the old commentary also looks at the other side. Heaven and earth meet, and all things come to light. When what is strong meets what is balanced, all goes well in the world, and the moment is a great one. In the image the wind goes everywhere under heaven, and carries the sovereign’s word. To be reached is a kind of encounter too.",
+      "basis": [
+        "zh:44.tuan",
+        "zh:44.image",
+        "wilhelm:44.judgement",
+        "wilhelm:44.image"
+      ]
+    },
+    {
+      "text": "The lines deal with the small thing in different ways: stopping it at once, keeping it in hand without showing it round, wanting it and being held back, losing touch with it and missing it later. The fifth covers the melon with leaves, and waits without preaching. The sixth meets everything with its horns, and remains alone with its pride.",
+      "basis": [
+        "zh:44.1",
+        "zh:44.2",
+        "zh:44.3",
+        "zh:44.4",
+        "zh:44.5",
+        "zh:44.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What has come in without my noticing?",
+    "What does this encounter ask of me?",
+    "Does this need a brake, or only patience?"
+  ],
+  "lines": [
+    {
+      "rendering": "Tied to a metal brake. Firm and true: good fortune. With somewhere to go, one meets misfortune. A lean pig is sure to kick about.",
+      "essence": {
+        "text": "It is lean, it is small, one almost feels sorry for it. And now, says the line, is the time for the brake. The small image speaks of the soft that lets itself be led. This is not cruelty: it is the easiest moment to say no, before the habit has eaten and grown strong. What is still lean today, and how might it look in a year?",
+        "basis": [
+          "zh:44.1",
+          "zh:44.1.small",
+          "zhengyi:44.1",
+          "legge:44.1",
+          "wilhelm:44.1"
+        ]
+      }
+    },
+    {
+      "rendering": "In the wrapping there is a fish. No fault. It is not favourable to guests.",
+      "essence": {
+        "text": "What came in is under control, and without violence: it is wrapped up and kept close, and nothing is amiss. But it is not to be served to the guests, says the line. Some things that we have managed to keep in hand are better not passed on, and not put on show. What do you have in hand that it would be wiser not to spread?",
+        "basis": [
+          "zh:44.2",
+          "zh:44.2.small",
+          "zhengyi:44.2",
+          "wilhelm:44.2"
+        ]
+      }
+    },
+    {
+      "rendering": "No skin on the buttocks, and walking is hard. Danger. No great fault.",
+      "essence": {
+        "text": "One would like to go after it, and something holds one back. It is uncomfortable, this neither sitting nor walking, and yet the discomfort protects: as long as one does not get there, no great harm is done. To see the danger clearly is enough, says Wilhelm, to avoid the larger mistakes. What are circumstances keeping you from, that you might one day thank them for?",
+        "basis": [
+          "zh:44.3",
+          "zh:44.3.small",
+          "zhengyi:44.3",
+          "wilhelm:44.3"
+        ]
+      }
+    },
+    {
+      "rendering": "In the wrapping there is no fish. From this, misfortune.",
+      "essence": {
+        "text": "The small image explains it: one has grown distant from the people. Someone thought themselves above such ordinary folk, and on the day when they are needed there is nobody there. It is not a punishment. It is a distance, built up little by little, and it can still be shortened. Whom did you stop greeting, visiting or answering, because it did not seem important?",
+        "basis": [
+          "zh:44.4",
+          "zh:44.4.small",
+          "zhengyi:44.4",
+          "wilhelm:44.4"
+        ]
+      }
+    },
+    {
+      "rendering": "A melon wrapped in willow leaves. Beauty held within. Something falls from heaven.",
+      "essence": {
+        "text": "A melon is sweet and spoils easily, and so it is covered with leaves, without being squeezed. Wilhelm sees here a strong person who protects and does not preach, and keeps their own beauty to themselves. One day, with no effort, the ripe thing falls. The small image says that the will does not let go of its mandate. What could you protect in silence, instead of correcting it?",
+        "basis": [
+          "zh:44.5",
+          "zh:44.5.small",
+          "zhengyi:44.5",
+          "wilhelm:44.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Encounter with the horns. Embarrassment. No fault.",
+      "essence": {
+        "text": "Someone has moved away from the world and, when it comes near, receives it with the horns. It is not pretty, and it does no one any harm: the line says embarrassment, and also no fault. The small image speaks of having gone up to the top, where the road ends. One can say no without goring. How would your refusal sound, if you said it gently?",
+        "basis": [
+          "zh:44.6",
+          "zh:44.6.small",
+          "zhengyi:44.6",
+          "wilhelm:44.6"
+        ]
+      }
+    }
+  ]
+}

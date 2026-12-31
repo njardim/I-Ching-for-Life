@@ -1,0 +1,130 @@
+{
+  "number": 40,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Libertação",
+  "judgement": "Libertação. É favorável a sudoeste. Sem ter para onde ir, voltar: boa fortuna. Tendo para onde ir, ir cedo: boa fortuna.",
+  "image": "Levantam-se o trovão e a chuva: libertação. Assim, a pessoa nobre perdoa os erros e é clemente com as ofensas.",
+  "essence": {
+    "text": "A trovoada rebentou por fim, a chuva caiu, e os rebentos abrem-se. Depois de uma grande tensão, o melhor é voltar à vida de todos os dias, sem prolongar a vitória nem ajustar contas antigas. Se ficou alguma coisa por fazer, faça-a cedo e arrume o assunto. E perdoe: o que guarda contra os outros também prende.",
+    "basis": [
+      "zh:40.judgement",
+      "zh:40.tuan",
+      "zh:40.image",
+      "wilhelm:40"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Trovão e chuva, diz o comentário antigo, e cada árvore de fruto e cada erva abre a sua casca. É o momento logo a seguir à dificuldade, e Legge vê no nome o desatar de um nó. O julgamento tem dois conselhos, e ambos são curtos. Se não há mais nada a fazer, volte. Se há alguma coisa, não a deixe para depois.",
+      "basis": [
+        "zh:40.judgement",
+        "zh:40.tuan",
+        "legge:40",
+        "wilhelm:40.judgement"
+      ]
+    },
+    {
+      "text": "O que faz a pessoa nobre depois da trovoada? Perdoa. Wilhelm compara isso com o trovão, que se apaga ao longe, e com a água, que lava. Perdoar não é dizer que não houve mal, nem voltar a pôr-se ao seu alcance. É deixar de o carregar. Uma libertação que continua a contar dívidas ainda não acabou.",
+      "basis": [
+        "zh:40.image",
+        "zhengyi:40.image",
+        "wilhelm:40.image"
+      ]
+    },
+    {
+      "text": "As linhas acabam o trabalho. Há raposas a apanhar, um fardo a pousar antes de subir para o carro, um apego tão chegado como um dedo do pé, um falcão na muralha que não sai com boas palavras. A quinta guarda o que mais importa: a primeira pessoa a libertar é a própria. Os outros reparam, e o que é pequeno retira-se.",
+      "basis": [
+        "zh:40.1",
+        "zh:40.2",
+        "zh:40.3",
+        "zh:40.4",
+        "zh:40.5",
+        "zh:40.5.small",
+        "zh:40.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que já acabou, e eu ainda carrego?",
+    "O que falta que eu pudesse acabar depressa, hoje?",
+    "A quem poderia perdoar, sem voltar ao sítio onde estava?"
+  ],
+  "lines": [
+    {
+      "rendering": "Sem culpa.",
+      "essence": {
+        "text": "Só isto: sem culpa. Depois de tanto esforço a linha poupa as palavras, e faz bem. Não há nada a explicar, nada a compensar, nada a festejar. A imagem pequena diz que o duro e o brando voltam a encontrar-se. O descanso faz parte da libertação. Quando foi a última vez que passou um dia inteiro sem ter de resolver nada?",
+        "basis": [
+          "zh:40.1",
+          "zh:40.1.small",
+          "zhengyi:40.1",
+          "wilhelm:40.1"
+        ]
+      }
+    },
+    {
+      "rendering": "No campo, apanham-se três raposas e acha-se uma flecha amarela. Firmeza e retidão: boa fortuna.",
+      "essence": {
+        "text": "As raposas são tudo o que se esconde: lisonjas, meias verdades, pequenos arranjos de que ninguém fala. Não se apanham com mais manha do que a delas, mas com uma flecha que é direita e tem a cor do meio. A imagem pequena diz que se achou o caminho do meio. O que é que, neste assunto, foge da vista sempre que se olha de frente?",
+        "basis": [
+          "zh:40.2",
+          "zh:40.2.small",
+          "zhengyi:40.2",
+          "legge:40.2",
+          "wilhelm:40.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Levar um fardo às costas e andar de carro: isto atrai os salteadores. Firmeza e retidão: embaraço.",
+      "essence": {
+        "text": "O perigo passou e viaja-se com conforto, mas ainda com a velha trouxa às costas, à vista de todos. Isso tenta quem quer roubar, e ninguém mais é responsável, diz a imagem pequena. O lugar novo não está errado. É só preciso aprender a viver nele. O que leva ainda às costas, e já podia ir no carro?",
+        "basis": [
+          "zh:40.3",
+          "zh:40.3.small",
+          "zhengyi:40.3",
+          "legge:40.3",
+          "wilhelm:40.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Solte-se do seu dedo grande do pé. Chega o amigo e, com o amigo, a sinceridade.",
+      "essence": {
+        "text": "Há laços tão chegados como um dedo do pé, e tão habituais que já não se dá por eles: uma comodidade, uma companhia, uma pequena dependência. Podem não ser maus em si, mas ocupam o lugar onde viria outra pessoa. Solte, e chega alguém em quem se pode confiar. O que mantém longe as pessoas que gostaria mesmo de ter por perto?",
+        "basis": [
+          "zh:40.4",
+          "zh:40.4.small",
+          "zhengyi:40.4",
+          "wilhelm:40.4"
+        ]
+      }
+    },
+    {
+      "rendering": "A pessoa nobre consegue libertar-se. Boa fortuna. Há sinceridade que chega até a quem é pequeno.",
+      "essence": {
+        "text": "Ninguém se livra do que é pequeno a proibi-lo. É preciso primeiro largar por dentro, e por inteiro. Depois nota-se, sem uma palavra, e o que se agarrava retira-se por si: é o que diz a imagem pequena. É uma decisão antes de ser um ato. O que já decidiu deixar, e ainda não largou por dentro?",
+        "basis": [
+          "zh:40.5",
+          "zh:40.5.small",
+          "zhengyi:40.5",
+          "wilhelm:40.5"
+        ]
+      }
+    },
+    {
+      "rendering": "O duque atira a um falcão no alto de uma muralha, e apanha-o. Nada que não seja favorável.",
+      "essence": {
+        "text": "Resta um último obstáculo, alto e endurecido, que não cede nem à paciência nem ao exemplo. Para este é preciso preparação: ter o arco, guardá-lo, esperar o momento, e então basta uma flecha. Wilhelm cita um dito segundo o qual a pessoa nobre traz em si os meios. Para que se tem andado a preparar, e será que o momento chegou?",
+        "basis": [
+          "zh:40.6",
+          "zh:40.6.small",
+          "zhengyi:40.6",
+          "legge:40.6",
+          "wilhelm:40.6"
+        ]
+      }
+    }
+  ]
+}

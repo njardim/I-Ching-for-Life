@@ -1,0 +1,131 @@
+{
+  "number": 43,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Resolve",
+  "judgement": "Resolve. It is made known at the king’s court. Sincerity in the cry; there is danger. Give notice in one’s own town. It is not favourable to take up arms. It is favourable to have somewhere to go.",
+  "image": "The lake has risen to heaven: resolve. So the noble one lets riches flow to those below, and is wary of resting on virtue.",
+  "essence": {
+    "text": "One thing is left to be resolved, and it sits high up. The strength is on your side, and that is the reason not to use it blindly. Say openly what is wrong, begin with yourself, and do not take up arms. What is bad does not fall by being fought on its own ground. It falls when what is good goes on growing.",
+    "basis": [
+      "zh:43.judgement",
+      "zh:43.tuan",
+      "zh:43.image",
+      "wilhelm:43"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Five whole lines push upwards, and at the top a single broken one remains. The old commentary wants resolve that is strong and yet glad, decided and yet at peace with others. Legge notes that here character does more than arms. Wilhelm gives the last rule: the best way to fight evil is to make vigorous progress in what is good.",
+      "basis": [
+        "zh:43.judgement",
+        "zh:43.tuan",
+        "legge:43",
+        "wilhelm:43.judgement"
+      ]
+    },
+    {
+      "text": "A lake that has climbed to heaven must come down, as rain or as a cloudburst. So the noble one shares while still gathering, and is wary of settling down to admire a virtue already won. This warning has an address. Whoever fights for what is right is always close to believing that they are right about everything.",
+      "basis": [
+        "zh:43.image",
+        "zhengyi:43.image",
+        "wilhelm:43.image"
+      ]
+    },
+    {
+      "text": "The lines show how resolve goes wrong: in the toes, before the strength has been measured; in the face, which tells everything too soon; in stubbornness, which does not hear; in relief, which leaves a root behind. What goes well makes less noise. Keep watch without fear. Walk alone in the rain for a while, if you must. Keep to the middle.",
+      "basis": [
+        "zh:43.1",
+        "zh:43.2",
+        "zh:43.3",
+        "zh:43.4",
+        "zh:43.5",
+        "zh:43.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What needs to be said openly?",
+    "Where do I carry a little of what I am fighting?",
+    "What good thing could grow in its place?"
+  ],
+  "lines": [
+    {
+      "rendering": "Strength in the toes that go ahead. Going on without being equal to it is a fault.",
+      "essence": {
+        "text": "The enthusiasm is good, and the reckoning is missing. The small image is blunt: to go, when one is not equal to it, that is where the mistake lies. A setback right at the start can cost the whole cause. Counting one’s strength first is not cowardice. What do you still need to have in hand before you say the first word?",
+        "basis": [
+          "zh:43.1",
+          "zh:43.1.small",
+          "zhengyi:43.1",
+          "legge:43.1",
+          "wilhelm:43.1"
+        ]
+      }
+    },
+    {
+      "rendering": "A cry of alarm. In the evening and at night, arms. Do not grieve.",
+      "essence": {
+        "text": "Whoever has prepared has no need to be afraid. There are shouts, there may be an attack in the night, and the line says calmly not to worry, because the watch is set. The small image gives the reason: the way of the middle. To be watchful is one thing, and to live in alarm is another. What could you leave ready today, so as to sleep in peace?",
+        "basis": [
+          "zh:43.2",
+          "zh:43.2.small",
+          "zhengyi:43.2",
+          "legge:43.2",
+          "wilhelm:43.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Strength in the cheekbones: there is misfortune. The noble one, resolve upon resolve, walks alone and meets rain, gets wet, and there is resentment. No fault.",
+      "essence": {
+        "text": "To show it all in one’s face, too soon, spoils it. The noble one has decided within, and still has dealings with someone the others reject. So there are splashes, and one’s own side grumbles. The small image says that in the end there is no fault. It is hard to be misjudged by friends. What do you know about this that cannot yet be explained to everyone?",
+        "basis": [
+          "zh:43.3",
+          "zh:43.3.small",
+          "legge:43.3",
+          "wilhelm:43.3"
+        ]
+      }
+    },
+    {
+      "rendering": "No skin on the buttocks, and walking is hard. Led like a sheep: regret vanishes. One hears these words and does not believe them.",
+      "essence": {
+        "text": "Sitting hurts, walking hurts, and still one insists. The advice is given, and it is good: let someone else lead for a while. And the line already knows the answer, with some humour: we hear these words, and do not believe them. The small image says that the hearing is not clear. What advice have you been given more than once, by different people?",
+        "basis": [
+          "zh:43.4",
+          "zh:43.4.small",
+          "zhengyi:43.4",
+          "legge:43.4",
+          "wilhelm:43.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Purslane: resolve upon resolve. Walking the middle: no fault.",
+      "essence": {
+        "text": "Purslane is soft and easy to pull up, and it always comes back. So do certain habits, and certain concessions. What is lacking is not force, but the will to go on without hatred until the root. The small image adds that the middle does not yet shine: there is still some attachment. What do you pull up every year, always leaving the root in the ground?",
+        "basis": [
+          "zh:43.5",
+          "zh:43.5.small",
+          "zhengyi:43.5",
+          "legge:43.5",
+          "wilhelm:43.5"
+        ]
+      }
+    },
+    {
+      "rendering": "No cry. In the end there is misfortune.",
+      "essence": {
+        "text": "The sources read this silence in two ways. For Wilhelm nobody gives the alarm, because all seems won, and from the root that was left the trouble grows again. For Legge it is the last one standing, with nobody left to call. Either way, says the small image, it cannot last. What small remainder are you leaving, because it no longer seems to matter?",
+        "basis": [
+          "zh:43.6",
+          "zh:43.6.small",
+          "zhengyi:43.6",
+          "legge:43.6",
+          "wilhelm:43.6"
+        ]
+      }
+    }
+  ]
+}

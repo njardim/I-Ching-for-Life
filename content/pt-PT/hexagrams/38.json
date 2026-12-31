@@ -1,0 +1,131 @@
+{
+  "number": 38,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Divergência",
+  "judgement": "Divergência. Nas pequenas coisas, boa fortuna.",
+  "image": "Em cima o fogo, em baixo o lago: divergência. Assim, a pessoa nobre partilha com os outros e conserva a diferença.",
+  "essence": {
+    "text": "O fogo sobe, a água desce. Duas pessoas podem viver na mesma casa e querer coisas opostas, sem que nenhuma tenha de estar errada. Não é altura para grandes obras em comum: comece por alguma coisa pequena que ambas possam fazer. Não force o acordo. Uma diferença respeitada deixa ainda um fio, e por agora o fio chega.",
+    "basis": [
+      "zh:38.judgement",
+      "zh:38.tuan",
+      "zh:38.image",
+      "wilhelm:38"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O comentário antigo olha para duas irmãs debaixo do mesmo teto, com vontades que não vão no mesmo sentido. Depois dá a volta à questão. O céu e a terra estão separados, e a sua obra é uma só. O homem e a mulher são diferentes, e as suas vontades comunicam. Todos os seres são distintos, e mesmo assim são da mesma família. A separação tem o seu tempo, e nele serve de muito.",
+      "basis": [
+        "zh:38.judgement",
+        "zh:38.tuan",
+        "zhengyi:38.judgement",
+        "wilhelm:38.judgement"
+      ]
+    },
+    {
+      "text": "A imagem diz como estar com os outros: no que se partilha, conservar a diferença. O fogo e a água podem estar lado a lado, diz Wilhelm, sem nunca se misturarem. Não é frieza. É o que permite sentarmo-nos à mesma mesa sem fingir, e sem pedir a ninguém que finja. Um acordo que custe a alguém a sua natureza não dura.",
+      "basis": [
+        "zh:38.image",
+        "zhengyi:38.image",
+        "wilhelm:38.image"
+      ]
+    },
+    {
+      "text": "As linhas contam como se volta: deixar que o cavalo regresse por si, aceitar um encontro numa viela, passar por um mau começo, achar uma pessoa do mesmo sentir e, por fim, baixar o arco, porque o monstro na lama era um amigo. Muita divergência vive do que imaginamos. Acaba, diz a última linha, em chuva.",
+      "basis": [
+        "zh:38.1",
+        "zh:38.2",
+        "zh:38.3",
+        "zh:38.4",
+        "zh:38.5",
+        "zh:38.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Que pequena coisa poderíamos ainda fazer em conjunto?",
+    "O que ando a imaginar sobre esta pessoa, e nunca confirmei?",
+    "Consigo conservar a diferença sem me ir embora?"
+  ],
+  "lines": [
+    {
+      "rendering": "O arrependimento desaparece. Perdeu-se o cavalo: não corra atrás dele, volta por si. Ver pessoas más: sem culpa.",
+      "essence": {
+        "text": "Correr atrás de um cavalo só o faz correr mais. O que é seu volta quando o deixam em paz. Quanto a quem lhe quer mal, a imagem pequena prefere um encontro cortês a uma guerra aberta, para evitar pior, e sem passar a ser como eles. Se alguém fizer ameaças, é outro assunto: peça ajuda. Onde seria mais sensato não insistir?",
+        "basis": [
+          "zh:38.1",
+          "zh:38.1.small",
+          "zhengyi:38.1",
+          "wilhelm:38.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Encontrar o seu senhor numa viela. Sem culpa.",
+      "essence": {
+        "text": "As portas certas estão fechadas, e por isso o encontro dá-se numa viela, sem hora marcada e sem cerimónia. A imagem pequena diz que não se perdeu o caminho. Quando o ambiente é tenso, uma palavra ao acaso num corredor pode valer mais do que uma reunião formal. Com quem seria bom cruzar-se esta semana, como que por acaso?",
+        "basis": [
+          "zh:38.2",
+          "zh:38.2.small",
+          "zhengyi:38.2",
+          "legge:38.2",
+          "wilhelm:38.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Vê-se o carro puxado para trás e o boi travado; a pessoa tem a cabeça rapada e o nariz cortado. Não começa bem, mas acaba bem.",
+      "essence": {
+        "text": "Tudo parece combinado: o carro anda para trás, o boi não consegue mexer-se, e por cima vem a humilhação, porque aquelas eram marcas de castigo. A linha não adoça nada. Mas olha mais adiante e vê um fim melhor do que o começo, e a imagem pequena diz que isso vem de encontrar alguém forte. Quem poderia ser?",
+        "basis": [
+          "zh:38.3",
+          "zh:38.3.small",
+          "zhengyi:38.3",
+          "legge:38.3",
+          "wilhelm:38.3"
+        ]
+      }
+    },
+    {
+      "rendering": "A sós na divergência, encontra-se uma pessoa de valor. Sinceridade de parte a parte. Perigo, sem culpa.",
+      "essence": {
+        "text": "No meio de quem pensa de outra maneira, a solidão pesa. Depois aparece alguém a quem não é preciso explicar tudo. Há confiança de parte a parte, e é ela que tira o veneno ao perigo: o propósito segue em frente, diz a imagem pequena. Uma pessoa basta. Quem tem sido essa pessoa para si, e quando falaram pela última vez?",
+        "basis": [
+          "zh:38.4",
+          "zh:38.4.small",
+          "zhengyi:38.4",
+          "legge:38.4",
+          "wilhelm:38.4"
+        ]
+      }
+    },
+    {
+      "rendering": "O arrependimento desaparece. O parente morde a carne tenra. Ir adiante: que culpa poderia haver?",
+      "essence": {
+        "text": "O que separa é mais fino do que parece: carne tenra, e uma dentada atravessa-a. Alguém próximo já está a trabalhar nisso do outro lado, diz Wilhelm, e o que falta é ir ao seu encontro. A imagem pequena fala de bênção para quem vai. Que gesto mostraria que reparou no esforço dessa pessoa?",
+        "basis": [
+          "zh:38.5",
+          "zh:38.5.small",
+          "zhengyi:38.5",
+          "legge:38.5",
+          "wilhelm:38.5"
+        ]
+      }
+    },
+    {
+      "rendering": "A sós na divergência, vê-se um porco coberto de lama, um carro cheio de fantasmas. Primeiro arma-se o arco, depois pousa-se. Não é um salteador: é um pretendente. Ir adiante e encontrar chuva: boa fortuna.",
+      "essence": {
+        "text": "A suspeita vê porcos e fantasmas onde havia apenas alguém a chegar, com o cansaço e a lama da estrada. O bom momento desta linha é aquele em que se pousa o arco. Depois chove, e as dúvidas desaparecem todas juntas, diz a imagem pequena, como o ar que limpa depois da trovoada. Contra quem tem o arco armado, e o que veria se o baixasse?",
+        "basis": [
+          "zh:38.6",
+          "zh:38.6.small",
+          "zhengyi:38.6",
+          "legge:38.6",
+          "wilhelm:38.6"
+        ]
+      }
+    }
+  ]
+}

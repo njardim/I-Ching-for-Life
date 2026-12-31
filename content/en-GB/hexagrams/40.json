@@ -1,0 +1,130 @@
+{
+  "number": 40,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Release",
+  "judgement": "Release. It is favourable in the south-west. With nowhere to go, coming back: good fortune. With somewhere to go, going early: good fortune.",
+  "image": "Thunder and rain arise: release. So the noble one forgives mistakes and is lenient with offences.",
+  "essence": {
+    "text": "The storm has broken at last, the rain has fallen, and the buds are opening. After great tension, the best thing is to go back to ordinary life, without drawing out the victory or settling old scores. If something is left to do, do it early and be done with it. And forgive: what you hold against others also keeps you tied.",
+    "basis": [
+      "zh:40.judgement",
+      "zh:40.tuan",
+      "zh:40.image",
+      "wilhelm:40"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Thunder and rain, says the old commentary, and every fruit tree and every herb splits its husk. This is the moment just after the difficulty, and Legge sees in the name the untying of a knot. The judgement has two counsels, and both are short. If there is nothing more to do, come back. If there is something, do not leave it for later.",
+      "basis": [
+        "zh:40.judgement",
+        "zh:40.tuan",
+        "legge:40",
+        "wilhelm:40.judgement"
+      ]
+    },
+    {
+      "text": "What does the noble one do after the storm? Forgives. Wilhelm compares it to thunder, which dies away, and to water, which washes clean. To forgive is not to say that there was no harm, nor to put oneself again within its reach. It is to stop carrying it. A release that goes on counting debts is not finished yet.",
+      "basis": [
+        "zh:40.image",
+        "zhengyi:40.image",
+        "wilhelm:40.image"
+      ]
+    },
+    {
+      "text": "The lines finish the work. There are foxes to catch, a load to put down before getting into the carriage, an attachment as close as a toe, a falcon on the wall that kind words do not move. The fifth holds what matters most: the first to be released is oneself. Others notice it, and what is small withdraws.",
+      "basis": [
+        "zh:40.1",
+        "zh:40.2",
+        "zh:40.3",
+        "zh:40.4",
+        "zh:40.5",
+        "zh:40.5.small",
+        "zh:40.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What is already over, and I still carry?",
+    "What is left that I could finish quickly, today?",
+    "Whom could I forgive, without going back to where I was?"
+  ],
+  "lines": [
+    {
+      "rendering": "No fault.",
+      "essence": {
+        "text": "Only this: no fault. After so much strain the line is sparing with words, and it is right to be. There is nothing to explain, nothing to make up for, nothing to celebrate. The small image says that the hard and the gentle are finding each other again. Rest is part of getting free. When did you last spend a whole day without having to solve anything?",
+        "basis": [
+          "zh:40.1",
+          "zh:40.1.small",
+          "zhengyi:40.1",
+          "wilhelm:40.1"
+        ]
+      }
+    },
+    {
+      "rendering": "In the field, three foxes are caught and a yellow arrow is found. Firm and true: good fortune.",
+      "essence": {
+        "text": "The foxes are whatever hides: flattery, half-truths, small arrangements that nobody mentions. They are not caught by being more cunning than they are, but with an arrow that is straight and has the colour of the middle. The small image says that the middle way has been found. What, in this matter, slips out of sight whenever you look straight at it?",
+        "basis": [
+          "zh:40.2",
+          "zh:40.2.small",
+          "zhengyi:40.2",
+          "legge:40.2",
+          "wilhelm:40.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Carrying a load on one’s back and riding in a carriage: this brings the robbers. Firm and true: embarrassment.",
+      "essence": {
+        "text": "The danger is past and one travels in comfort, but still with the old bundle on one’s back, for all to see. It tempts whoever wants to steal, and nobody else is responsible for that, says the small image. The new place is not wrong. One only has to learn to live in it. What are you still carrying that the carriage could carry for you?",
+        "basis": [
+          "zh:40.3",
+          "zh:40.3.small",
+          "zhengyi:40.3",
+          "legge:40.3",
+          "wilhelm:40.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Release yourself from your big toe. The friend comes, and with the friend, sincerity.",
+      "essence": {
+        "text": "Some ties are as close as a toe, and so habitual that one no longer notices them: a convenience, a company, a small dependence. They may not be bad in themselves, but they take up the place where someone else would come. Let go, and a person who can be trusted arrives. What is keeping away the people you would really like to have near?",
+        "basis": [
+          "zh:40.4",
+          "zh:40.4.small",
+          "zhengyi:40.4",
+          "wilhelm:40.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The noble one finds release. Good fortune. There is sincerity that reaches even small people.",
+      "essence": {
+        "text": "Nobody gets rid of what is small by forbidding it. One has first to let go within, and entirely. Then it shows, without a word, and whatever was hanging on withdraws by itself: this is what the small image says. It is a decision before it is an act. What have you already decided to leave, and not yet let go of inside?",
+        "basis": [
+          "zh:40.5",
+          "zh:40.5.small",
+          "zhengyi:40.5",
+          "wilhelm:40.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The duke shoots at a falcon on top of a high wall, and gets it. Nothing that is not favourable.",
+      "essence": {
+        "text": "One last obstacle is left, high up and hardened, and it yields neither to patience nor to example. For this one has to be prepared: to have the bow, to keep it, to wait for the moment, and then a single arrow is enough. Wilhelm quotes a saying that the noble one carries the means within. What have you been getting ready for, and has the moment come?",
+        "basis": [
+          "zh:40.6",
+          "zh:40.6.small",
+          "zhengyi:40.6",
+          "legge:40.6",
+          "wilhelm:40.6"
+        ]
+      }
+    }
+  ]
+}

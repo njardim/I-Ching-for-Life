@@ -1,0 +1,127 @@
+{
+  "number": 44,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Encontro",
+  "judgement": "Encontro. A mulher é forte. Não tomar esta mulher por esposa.",
+  "image": "Debaixo do céu há vento: encontro. Assim, o soberano dá os seus mandatos e fá-los saber aos quatro cantos do mundo.",
+  "essence": {
+    "text": "Uma coisa pequena entra por si, justamente quando tudo parecia assente. Pode ser encantadora, e parecer inofensiva. O texto antigo diz só isto: não se prenda a ela. Olhe para ela cedo e com calma, enquanto ainda é fácil contê-la. Nem todos os encontros são assim, e alguns são uma dádiva. Pergunte o que este traz consigo.",
+    "basis": [
+      "zh:44.judgement",
+      "zh:44.tuan",
+      "wilhelm:44"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Uma linha partida entrou por baixo de cinco inteiras. Os comentadores antigos imaginaram-na como uma mulher ousada com quem ninguém deveria casar, e falaram como o seu tempo falava. O que a figura mostra vale para qualquer pessoa e para qualquer coisa: entra sem ser chamada, agrada, e a pouco e pouco toma a dianteira. Só sobe, diz Wilhelm, porque os fortes a acham inofensiva.",
+      "basis": [
+        "zh:44.judgement",
+        "zh:44.tuan",
+        "zhengyi:44.judgement",
+        "wilhelm:44.judgement"
+      ]
+    },
+    {
+      "text": "Mas o comentário antigo olha também para o outro lado. O céu e a terra encontram-se, e todas as coisas vêm à luz. Quando o que é forte encontra o que é equilibrado, tudo corre bem no mundo, e o momento é grande. Na imagem o vento vai a toda a parte debaixo do céu, e leva a palavra do soberano. Ser alcançado também é um encontro.",
+      "basis": [
+        "zh:44.tuan",
+        "zh:44.image",
+        "wilhelm:44.judgement",
+        "wilhelm:44.image"
+      ]
+    },
+    {
+      "text": "As linhas tratam a coisa pequena de várias maneiras: travá-la logo, tê-la na mão sem a mostrar, querê-la e não conseguir lá chegar, perder-lhe o rasto e mais tarde sentir a falta. A quinta cobre o melão com folhas, e espera sem pregar. A sexta recebe tudo com os cornos, e fica a sós com o seu orgulho.",
+      "basis": [
+        "zh:44.1",
+        "zh:44.2",
+        "zh:44.3",
+        "zh:44.4",
+        "zh:44.5",
+        "zh:44.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que entrou sem eu dar por isso?",
+    "O que me pede este encontro?",
+    "Isto precisa de travão, ou só de paciência?"
+  ],
+  "lines": [
+    {
+      "rendering": "Atar a um travão de metal. Firmeza e retidão: boa fortuna. Tendo para onde ir, encontra-se infortúnio. Também um porco magro acaba por espernear.",
+      "essence": {
+        "text": "É magro, é pequeno, quase dá pena. E é agora, diz a linha, que é preciso pôr-lhe o travão. A imagem pequena fala do que é brando e se deixa conduzir. Não é crueldade: é o momento mais fácil para dizer que não, antes de o hábito ter comido e ganhado forças. O que é que hoje ainda está magro, e como poderia estar daqui a um ano?",
+        "basis": [
+          "zh:44.1",
+          "zh:44.1.small",
+          "zhengyi:44.1",
+          "legge:44.1",
+          "wilhelm:44.1"
+        ]
+      }
+    },
+    {
+      "rendering": "No embrulho há um peixe. Sem culpa. Não é favorável aos convidados.",
+      "essence": {
+        "text": "O que entrou está controlado, e sem violência: vai embrulhado e fica por perto, e não há nada a lamentar. Mas não é para servir aos convidados, diz a linha. Há coisas que conseguimos ter na mão e que é melhor não passar adiante, nem pôr à mostra. O que tem na mão que seria mais sensato não espalhar?",
+        "basis": [
+          "zh:44.2",
+          "zh:44.2.small",
+          "zhengyi:44.2",
+          "wilhelm:44.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Sem pele nas nádegas, e custa andar. Perigo. Sem grande culpa.",
+      "essence": {
+        "text": "Apetecia ir atrás disso, e alguma coisa prende. É desconfortável, isto de nem estar sentado nem andar, e no entanto o desconforto protege: enquanto não se chega lá, não há grande mal. Ver com clareza o perigo basta, diz Wilhelm, para evitar os erros maiores. O que é que as circunstâncias não deixam acontecer, e um dia talvez lhes venha a agradecer?",
+        "basis": [
+          "zh:44.3",
+          "zh:44.3.small",
+          "zhengyi:44.3",
+          "wilhelm:44.3"
+        ]
+      }
+    },
+    {
+      "rendering": "No embrulho não há peixe. Daí, infortúnio.",
+      "essence": {
+        "text": "A imagem pequena explica-o: houve um afastamento do povo. Alguém se julgou acima de pessoas tão comuns, e no dia em que fazem falta não há lá ninguém. Não é um castigo. É uma distância, feita a pouco e pouco, e ainda se pode encurtar. A quem deixou de cumprimentar, de visitar ou de responder, porque não parecia importante?",
+        "basis": [
+          "zh:44.4",
+          "zh:44.4.small",
+          "zhengyi:44.4",
+          "wilhelm:44.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Um melão envolto em folhas de salgueiro. Beleza guardada por dentro. Alguma coisa cai do céu.",
+      "essence": {
+        "text": "Um melão é doce e estraga-se depressa, e por isso cobre-se de folhas, sem o apertar. Wilhelm vê aqui uma pessoa forte que protege e não prega, e guarda para si a sua beleza. Um dia, sem esforço, o que está maduro cai. A imagem pequena diz que a vontade não larga o seu mandato. O que poderia proteger em silêncio, em vez de corrigir?",
+        "basis": [
+          "zh:44.5",
+          "zh:44.5.small",
+          "zhengyi:44.5",
+          "wilhelm:44.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Encontro com os cornos. Embaraço. Sem culpa.",
+      "essence": {
+        "text": "Alguém se afastou do mundo e, quando ele se aproxima, recebe-o com os cornos. Não é bonito, e não faz mal a ninguém: a linha diz embaraço, e diz também sem culpa. A imagem pequena fala de quem subiu até ao cimo, onde a estrada acaba. Pode-se dizer que não sem marrar. Como soaria a sua recusa, se a dissesse com brandura?",
+        "basis": [
+          "zh:44.6",
+          "zh:44.6.small",
+          "zhengyi:44.6",
+          "wilhelm:44.6"
+        ]
+      }
+    }
+  ]
+}

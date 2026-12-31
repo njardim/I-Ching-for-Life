@@ -1,0 +1,128 @@
+{
+  "number": 37,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "The Household",
+  "judgement": "The household. It is favourable for the woman to be firm and true.",
+  "image": "Wind comes out of the fire: the household. So the noble one puts substance into words and constancy into conduct.",
+  "essence": {
+    "text": "A home warms from the inside outwards, like the wind that a fire sets in motion. What is said there counts when there is something behind the words, and when it still holds tomorrow. Take care of whoever stands at the centre and keeps the others together. What is in order at home can then go out into the world.",
+    "basis": [
+      "zh:37.judgement",
+      "zh:37.tuan",
+      "zh:37.image",
+      "wilhelm:37"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The old text gives first place to the woman of the house, and Legge stresses how much depends on her. It saw the home as its time did, with her inside and him outside. What lasts in it is something else: that each person should truly be, for the others, what they are, whether parent or child, sister or brother, husband or wife. Then, says the commentary, the world settles.",
+      "basis": [
+        "zh:37.judgement",
+        "zh:37.tuan",
+        "legge:37",
+        "wilhelm:37.judgement"
+      ]
+    },
+    {
+      "text": "The image is exact. Fire gives heat, and heat makes wind: influence comes from what one is, and travels by itself. Wilhelm says that general exhortations have no effect at all. At home everyone knows whether there is anything in the words. The noble one speaks of real things, and does tomorrow what was said today.",
+      "basis": [
+        "zh:37.image",
+        "zhengyi:37.image",
+        "wilhelm:37.image"
+      ]
+    },
+    {
+      "text": "The lines build a house: limits set early, food at the centre, severity and laughter in measure, prosperity, a king who comes in without frightening anybody. The last one returns to the beginning, and says that all this means looking to oneself. If home is where you are being hurt, order does not ask you to bear it: speak to someone outside.",
+      "basis": [
+        "zh:37.1",
+        "zh:37.2",
+        "zh:37.3",
+        "zh:37.4",
+        "zh:37.5",
+        "zh:37.6.small"
+      ]
+    }
+  ],
+  "questions": [
+    "What is there behind the words I say at home?",
+    "Who keeps this house together, and who looks after that person?",
+    "What limit would let everyone here breathe more easily?"
+  ],
+  "lines": [
+    {
+      "rendering": "Setting limits within the household. Regret vanishes.",
+      "essence": {
+        "text": "Good limits are set at the beginning, while nobody yet wants to break them: the will has not changed, says the small image. Later on, everything costs more. They need not be many. A few are enough, if they are clear, the same for all, and explained without shouting. What simple agreement has been missing from the start, and could still be made now?",
+        "basis": [
+          "zh:37.1",
+          "zh:37.1.small",
+          "zhengyi:37.1",
+          "wilhelm:37.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Nothing sought on one’s own account. At the centre, giving food. Firm and true: good fortune.",
+      "essence": {
+        "text": "The old commentators saw here the wife and her duties. Read today, the line praises whoever feeds the others, in any home: work that is done every day, that nobody applauds, and on which everything rests. This is the centre, not the margin. And whoever nourishes also has to eat. Who does this for you, and for whom do you do it?",
+        "basis": [
+          "zh:37.2",
+          "zh:37.2.small",
+          "zhengyi:37.2",
+          "legge:37.2",
+          "wilhelm:37.2"
+        ]
+      }
+    },
+    {
+      "rendering": "In the household, stern voices: regret, danger, good fortune. Wife and children giggling: in the end, embarrassment.",
+      "essence": {
+        "text": "The line weighs two excesses. Too much severity hurts, and is regretted; no rule at all leaves everyone adrift, and that is the one the old text fears more. Wilhelm asks for solid dykes, and full freedom inside them. To be strict is not to be violent: no home gets better through fear. Where would more clarity be kinder, and where more lightness?",
+        "basis": [
+          "zh:37.3",
+          "zh:37.3.small",
+          "zhengyi:37.3",
+          "legge:37.3",
+          "wilhelm:37.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Enriching the household. Great good fortune.",
+      "essence": {
+        "text": "A house does well when what comes in and what goes out are in proportion, and when someone looks after this with attention. The small image speaks of gentleness in its right place. Not all wealth can be counted in money: there is also time, and the table, and trust. What makes your house richer, and never appears in any account?",
+        "basis": [
+          "zh:37.4",
+          "zh:37.4.small",
+          "zhengyi:37.4",
+          "wilhelm:37.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The king comes to his household. Do not grieve: good fortune.",
+      "essence": {
+        "text": "Someone with power comes in, and nobody needs to be afraid. The small image gives the reason, which may be the loveliest thing in this figure: they love one another. An authority that is loved has no need to raise its voice, and the others learn from it without noticing. When you come in at the door, what changes in the faces of those who are there?",
+        "basis": [
+          "zh:37.5",
+          "zh:37.5.small",
+          "zhengyi:37.5",
+          "wilhelm:37.5"
+        ]
+      }
+    },
+    {
+      "rendering": "There is sincerity, and it commands respect. Good fortune in the end.",
+      "essence": {
+        "text": "The respect that lasts is not demanded. It goes to whoever asks first of themselves what they ask of others, and the small image says it simply: this is about turning back to oneself. It is a slow authority, and so a solid one, and it survives mistakes, if they are admitted. What do you ask of the people at home that you do not yet do yourself?",
+        "basis": [
+          "zh:37.6",
+          "zh:37.6.small",
+          "zhengyi:37.6",
+          "wilhelm:37.6"
+        ]
+      }
+    }
+  ]
+}

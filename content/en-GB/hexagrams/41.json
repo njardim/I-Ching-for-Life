@@ -1,0 +1,132 @@
+{
+  "number": 41,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Diminishing",
+  "judgement": "Diminishing. There is sincerity. The greatest good fortune, no fault. One can stay firm and true. It is favourable to have somewhere to go. What is it to be done with? Two bowls may be used for the offering.",
+  "image": "At the foot of the mountain there is a lake: diminishing. So the noble one curbs anger and holds back desire.",
+  "essence": {
+    "text": "There is a time for having less, and it is not a punishment. Where there is sincerity, two bowls of plain food are a whole feast. Take away what is too much, starting with anger and with always wanting more, and see what is left standing. Do not hide the simplicity, and do not give away what you need to live on.",
+    "basis": [
+      "zh:41.judgement",
+      "zh:41.tuan",
+      "zh:41.image",
+      "wilhelm:41"
+    ]
+  },
+  "reading": [
+    {
+      "text": "What is below gives to what is above. The old commentary does not claim that this is always right: the plain offering has its time, and so has taking from the hard to give to the gentle. Filling and emptying go with the hour. What makes the difference is sincerity. With that, says Wilhelm, nobody need be ashamed of simple things.",
+      "basis": [
+        "zh:41.judgement",
+        "zh:41.tuan",
+        "zhengyi:41.judgement",
+        "wilhelm:41.judgement"
+      ]
+    },
+    {
+      "text": "The lake evaporates, and the mountain above it grows green. The image turns this towards ourselves, and names just two things to diminish: anger and desire. Legge reads the whole figure in this way, as cutting back whatever we have in excess. The point is not to become small. It is to stop spending strength where it yields nothing.",
+      "basis": [
+        "zh:41.image",
+        "zhengyi:41.image",
+        "legge:41",
+        "wilhelm:41.image"
+      ]
+    },
+    {
+      "text": "In the lines the accounts are finer than they look. Help, but after your own work, and weighing how much. Serve without lowering yourself. Let the third one go, so that two may meet. Loosen the bad habit, and joy comes sooner. At the end, someone gives a great deal and has no less for it: that is the giving this figure is looking for.",
+      "basis": [
+        "zh:41.1",
+        "zh:41.2",
+        "zh:41.3",
+        "zh:41.4",
+        "zh:41.5",
+        "zh:41.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What do I have too much of?",
+    "What am I giving away that I need myself?",
+    "What would be my two bowls, the least that is enough?"
+  ],
+  "lines": [
+    {
+      "rendering": "One’s own work done, one goes quickly. No fault. Weigh how much to diminish.",
+      "essence": {
+        "text": "Someone needs help, and you can give it: go quickly, once your own things are done. But weigh it. Whoever gives has to know how much they can take from themselves, and whoever receives has to know how much it is fair to accept. The small image speaks of two wills that agree. How much can you give, this time, without being left short?",
+        "basis": [
+          "zh:41.1",
+          "zh:41.1.small",
+          "zhengyi:41.1",
+          "legge:41.1",
+          "wilhelm:41.1"
+        ]
+      }
+    },
+    {
+      "rendering": "It is favourable to stay firm and true. Setting out: misfortune. Without diminishing oneself, one brings increase.",
+      "essence": {
+        "text": "There is a kind of service that wears out the one who serves and is of no real help to the other. Here one gives by being whole: with dignity and constancy, and without bending oneself to please. The small image puts the purpose in the middle. Wilhelm says that to throw oneself away is of no lasting use to anyone. What can you offer here without becoming less?",
+        "basis": [
+          "zh:41.2",
+          "zh:41.2.small",
+          "zhengyi:41.2",
+          "legge:41.2",
+          "wilhelm:41.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Three people walk together, and are diminished by one. One person walks alone, and finds a friend.",
+      "essence": {
+        "text": "Where there are three, says the small image, doubt creeps in. One of them has to give way, and it hurts, whether one is the one who goes or the one who stays. But the same line sees whoever sets off alone finding a friend on the road. It can be said of people, and also of plans. What would have to leave, so that what remains might be whole?",
+        "basis": [
+          "zh:41.3",
+          "zh:41.3.small",
+          "zhengyi:41.3",
+          "wilhelm:41.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Diminishing one’s ailment makes joy come quickly. No fault.",
+      "essence": {
+        "text": "At times what keeps good people away is a failing of our own that we know very well. As soon as it is diminished, says Wilhelm, they come all the faster, and both sides are glad. This line is not about illness in the body, which needs proper care. It is about that habit. Which one, if you loosened it a little, would let someone come closer?",
+        "basis": [
+          "zh:41.4",
+          "zh:41.4.small",
+          "zhengyi:41.4",
+          "legge:41.4",
+          "wilhelm:41.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Someone, perhaps, brings increase. Ten pairs of tortoises could not oppose it. The greatest good fortune.",
+      "essence": {
+        "text": "Tortoise shells were consulted to learn what was to come, and here not even ten pairs of them could say no. It is a good that was not sought. The Zhengyi thinks of the sea, which receives the rivers because it lies low, and the small image says that the help comes from above. What good thing is trying to reach you, and what would make room for it?",
+        "basis": [
+          "zh:41.5",
+          "zh:41.5.small",
+          "zhengyi:41.5",
+          "legge:41.5",
+          "wilhelm:41.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Without diminishing, one brings increase. No fault. Firm and true: good fortune. It is favourable to have somewhere to go. One gains helpers, and has no house of one’s own.",
+      "essence": {
+        "text": "After so much cutting back, something turns: one gives, and there is no less than before. It happens with what one knows, with joy, with trust. Such a gift does not belong to one house only, and whoever carries it finds helpers everywhere. The small image speaks of a great purpose fulfilled. What do you have that grows when it is shared?",
+        "basis": [
+          "zh:41.6",
+          "zh:41.6.small",
+          "zhengyi:41.6",
+          "legge:41.6",
+          "wilhelm:41.6"
+        ]
+      }
+    }
+  ]
+}

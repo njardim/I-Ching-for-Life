@@ -1,0 +1,131 @@
+{
+  "number": 42,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Aumento",
+  "judgement": "Aumento. É favorável ter para onde ir. É favorável atravessar o grande rio.",
+  "image": "Vento e trovão: aumento. Assim, a pessoa nobre, ao ver o que é bom, vai ao seu encontro; tendo errado, corrige.",
+  "essence": {
+    "text": "Alguma coisa está a ser dada de cima ao que está em baixo, e todos ganham com isso. É um bom vento, e não sopra para sempre: use-o para alguma coisa grande, para uma travessia que tem adiado. Deixe que parte do ganho passe adiante pelas suas mãos. O aumento mais seguro é este: ver uma coisa boa e aprendê-la.",
+    "basis": [
+      "zh:42.judgement",
+      "zh:42.tuan",
+      "zh:42.image",
+      "wilhelm:42"
+    ]
+  },
+  "reading": [
+    {
+      "text": "É a figura anterior virada ao contrário: o que está em cima abdica de alguma coisa, para que cresça o que está em baixo. O comentário antigo fala da alegria sem limites do povo, e da madeira, que atravessa a água e não se afunda. Wilhelm acha aqui a regra de quem governa: governar é servir. Um tempo assim passa, e pede que o usem.",
+      "basis": [
+        "zh:42.judgement",
+        "zh:42.tuan",
+        "zhengyi:42.tuan",
+        "wilhelm:42.judgement"
+      ]
+    },
+    {
+      "text": "Vento e trovão reforçam-se um ao outro. Daí tira a imagem o aumento mais modesto, e o mais seguro: ir ao encontro do que é bom mal se vê, e mudar o que está errado mal se descobre. Não precisa de capital. O Zhengyi diz que não há aumento maior do que este, e ninguém lho pode tirar.",
+      "basis": [
+        "zh:42.image",
+        "zhengyi:42.image",
+        "wilhelm:42.image"
+      ]
+    },
+    {
+      "text": "As linhas perguntam o que se faz com o que se recebe. Fazer com isso uma coisa grande. Oferecer uma parte. Deixar que até um infortúnio sirva. Ser alguém em quem se apoiem quando é preciso mudar. Dar sem perguntar se há gratidão. Só a última linha quer tudo para si, e é a única que acaba mal.",
+      "basis": [
+        "zh:42.1",
+        "zh:42.2",
+        "zh:42.3",
+        "zh:42.4",
+        "zh:42.5",
+        "zh:42.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Que coisa grande poderia fazer com esta ajuda?",
+    "Com quem partilho o que ganhei?",
+    "Que coisa boa vi há pouco, e poderia aprender?"
+  ],
+  "lines": [
+    {
+      "rendering": "É favorável empreender grandes obras. A melhor fortuna. Sem culpa.",
+      "essence": {
+        "text": "Alguém que pode deu-lhe um impulso. Não o meta numa gaveta: use-o para alguma coisa grande, das que não ousaria por conta própria. A imagem pequena lembra que quem está em baixo não costuma levar tanto peso, e por isso é preciso fazê-lo bem. O que começaria este mês, se levasse a sério este apoio?",
+        "basis": [
+          "zh:42.1",
+          "zh:42.1.small",
+          "zhengyi:42.1",
+          "legge:42.1",
+          "wilhelm:42.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Alguém, talvez, traz aumento. Dez pares de tartarugas não se lhe poderiam opor. Sempre firmeza e retidão: boa fortuna. O rei faz uma oferenda ao Senhor do Alto. Boa fortuna.",
+      "essence": {
+        "text": "O bem vem de fora, diz a imagem pequena, e ninguém o chamou. As palavras são as da figura anterior, com uma coisa a mais: continuar a ser a mesma pessoa depois de o receber. O rei leva a dádiva ao altar, porque não é só dele. Como agradece aquilo que não teve de ganhar, e a quem?",
+        "basis": [
+          "zh:42.2",
+          "zh:42.2.small",
+          "zhengyi:42.2",
+          "wilhelm:42.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Aumento por via do infortúnio. Sem culpa. Há sinceridade: a andar no meio, informa-se o duque com a tabuinha de jade.",
+      "essence": {
+        "text": "Às vezes crescemos por causa de uma coisa que nunca teríamos escolhido. A linha não diz que o infortúnio foi bom. Diz que se pode fazer dele alguma coisa, com honestidade e equilíbrio, e sem esconder o que aconteceu a quem o deve saber. A imagem pequena diz que essa força já era sua. O que aprendeu com uma coisa que não queria?",
+        "basis": [
+          "zh:42.3",
+          "zh:42.3.small",
+          "zhengyi:42.3",
+          "legge:42.3",
+          "wilhelm:42.3"
+        ]
+      }
+    },
+    {
+      "rendering": "A andar no meio, informa-se o duque, e ele segue o conselho. É favorável ser o apoio quando se muda a capital.",
+      "essence": {
+        "text": "Entre quem decide e quem tem de viver com a decisão, é preciso alguém em quem os dois lados confiem. É um lugar discreto, e com peso, sobretudo quando há uma grande mudança a fazer. A imagem pequena fala de um propósito reforçado. Só funciona se nada se guardar para si. Entre quem é que está, e o que precisa cada lado de ouvir?",
+        "basis": [
+          "zh:42.4",
+          "zh:42.4.small",
+          "zhengyi:42.4",
+          "legge:42.4",
+          "wilhelm:42.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Há sinceridade num coração bondoso. Não é preciso perguntar: a melhor fortuna. Há sinceridade que responde com bondade à minha virtude.",
+      "essence": {
+        "text": "A verdadeira bondade não faz contas. Não pergunta se o outro merece, nem se no fim há agradecimento, e é por isso que a linha diz que não é preciso perguntar. E no entanto volta, por caminhos que ninguém tinha previsto. A imagem pequena chama-lhe um grande propósito cumprido. A quem gostaria de fazer bem hoje, sem dizer a ninguém?",
+        "basis": [
+          "zh:42.5",
+          "zh:42.5.small",
+          "zhengyi:42.5",
+          "legge:42.5",
+          "wilhelm:42.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Ninguém traz aumento; alguém, talvez, bate. O coração não se prende a nada de constante. Infortúnio.",
+      "essence": {
+        "text": "Alguém tinha muito e quis tudo só para si, e depois quis mais, até que as portas se fecharam. A pancada, diz a imagem pequena, vem de fora. Wilhelm lembra três conselhos antigos: ter calma antes de se mover, pensar antes de falar, criar laços antes de pedir. Qualquer deles se pode recomeçar hoje. Qual é que agora faz falta?",
+        "basis": [
+          "zh:42.6",
+          "zh:42.6.small",
+          "zhengyi:42.6",
+          "legge:42.6",
+          "wilhelm:42.6"
+        ]
+      }
+    }
+  ]
+}
