@@ -4,7 +4,7 @@ import 'package:iching_content/iching_content.dart';
 
 import '../app_name.dart';
 import '../language.dart';
-import '../measures.dart';
+import '../preview.dart';
 import '../theme.dart';
 import '../widgets/controls.dart';
 import '../widgets/figures.dart';
@@ -99,13 +99,11 @@ class AboutScreen extends StatelessWidget {
           phrases(Phrase.version, {'n': appVersion}),
           style: ink.text(18, color: ink.soft),
         ),
-        if (texts.language.status != ContentStatus.released)
-          Text(
-            phrases(Phrase.testVersion),
-            style: ink.text(18, color: ink.soft),
-          ),
         if (isPreview)
-          for (final words in measures.words(phrases))
+          for (final words in [
+            if (texts.language.status != ContentStatus.released) draftNotice,
+            ...measures.words,
+          ])
             Text(words, style: ink.text(18, color: ink.soft)),
         ..._sections(context, texts.pages[ContentPage.about]!),
         const SizedBox(height: 14),

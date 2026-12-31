@@ -11,6 +11,7 @@ import 'backup.dart';
 import 'device.dart';
 import 'journal.dart';
 import 'language.dart';
+import 'preview.dart';
 import 'lock.dart';
 import 'screens/ask.dart';
 import 'screens/pages.dart';

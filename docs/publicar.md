@@ -13,7 +13,8 @@ escrever em cada campo das lojas está em [respostas-das-lojas.md](respostas-das
 2. **Integre no main** e espere que todas as verificações do pull request fiquem verdes. Se os dois
    números não forem iguais, há um teste que falha.
 3. **Faça os ficheiros das lojas.** No GitHub: *Actions* › *Version for the stores* › *Run
-   workflow*, com o ramo `main`. Demora perto de meia hora.
+   workflow*, com o ramo `main`. Demora perto de meia hora. Se o ficheiro tiver alguma coisa das
+   versões de teste, como as medidas de rapidez ou o aviso de rascunho, para e não envia nada.
 4. **Android.** Abra a execução que terminou e descarregue `i-ching-for-life.aab`, em *Artifacts*
    (fica lá 7 dias). Na [Play Console](https://play.google.com/console): *Testar e lançar* ›
    *Produção* › *Criar nova versão*, carregue o ficheiro, escreva as novidades e envie para revisão.

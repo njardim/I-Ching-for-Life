@@ -9,7 +9,7 @@ import 'package:iching_journal/iching_journal.dart';
 import '../app.dart';
 import '../device.dart';
 import '../language.dart';
-import '../measures.dart';
+import '../preview.dart';
 import '../theme.dart';
 import '../widgets/coin_table.dart';
 import '../widgets/controls.dart';

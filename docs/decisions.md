@@ -392,8 +392,7 @@ owner's own phone. What changed is the owner's choice, except where it says othe
   turns by hand is said again; and the Chinese is said by a Chinese voice, if the phone has one.
 - **A test version measures itself**: About says how long the app took to open and how many frames
   of the last cast were late. The specification asks for figures from a phone of the middle range,
-  and the emulators of CI have no real graphics. A version for the stores does not have this code,
-  and the figures never leave the phone.
+  and the emulators of CI have no real graphics. The figures never leave the phone.
 - **CI measures the opening** on its two emulators and fails at 2 seconds or more.
 - **The integration test runs on an iPhone simulator too**, with our Swift and the SQLite of the app.
 - **What Apple is told about the disk calls of SQLite**: reason `E174.1`. None of Apple's reasons
@@ -453,3 +452,15 @@ where it says otherwise.
   company, and the owner answers it in App Store Connect the first time.
 - **The notes for Apple say nothing that we cannot show**, and `docs/app-review-notes.md` lists what
   must not be claimed: that a sinologist checked the texts, or that people alone wrote them.
+- **Nothing of a test version reaches a store** (asked for by the owner): the measures, the notice
+  that the texts are drafts and the languages under review. All of it is in `app/lib/preview.dart`
+  or asks `isPreview`, and the compiler leaves it out of the other builds.
+  `tools/check_store_version.py` looks for the notice in what was compiled, and `release.yml` stops
+  before it sends anything. CI looks in a test version too, where the notice must be found, so that
+  the check cannot pass by looking in the wrong place. What stays is one answer of `MainActivity.kt`,
+  the time when the app started, for which nothing asks. The words are only in Portuguese, so that
+  no language has to translate what its readers never see.
+- **The cast is smooth on the phone of the owner**, a Samsung Galaxy S25 Ultra with version 0.6.0:
+  of 1476 frames, 3 took more than 17 ms, and the slowest 25 ms. It is a fast phone, and the
+  specification asks for one of the middle range, which is still to be measured. At 120 frames a
+  second a frame has 8 ms, and this count does not see those that miss it.

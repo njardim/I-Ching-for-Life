@@ -2,10 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
 
-/// Whether this build shows languages that are not released yet. For versions
-/// the owner tests, never for a store:
-/// `flutter build apk --release --dart-define=PREVIEW=true`.
-const bool isPreview = bool.fromEnvironment('PREVIEW');
+import 'preview.dart';
 
 /// The languages that users may see.
 List<Language> visibleLanguages(
