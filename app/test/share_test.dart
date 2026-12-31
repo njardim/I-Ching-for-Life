@@ -159,7 +159,6 @@ void main() {
         [9, 9, 9, 9, 9, 9],
         ['E o texto das seis linhas', '1, Vigor (乾'],
       ),
-      ('not translated yet', [7, 8, 8, 8, 8, 8], ['24, Fù (復, Fù)', '反復其道']),
     ]) {
       testWidgets(name, (tester) async {
         final phone = await openReading(

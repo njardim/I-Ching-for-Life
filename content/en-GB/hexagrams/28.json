@@ -1,0 +1,126 @@
+{
+  "number": 28,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Great Excess",
+  "judgement": "Great excess. The ridge beam bends. It is favourable to have somewhere to go; the way is open.",
+  "image": "The lake covers the trees: great excess. So the noble one stands alone without fear, and withdraws from the world without sadness.",
+  "essence": {
+    "text": "The beam that holds the roof is thick in the middle and weak at both ends, and it bends. The load is too great for what supports it. It cannot stay like this, and that is why one has to move, soon and gently, before it breaks. Exceptional times ask for something out of the ordinary, and allow it.",
+    "basis": [
+      "zh:28.judgement",
+      "zh:28.tuan",
+      "wilhelm:28",
+      "legge:28"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Four whole lines crowd in the middle, with one open line at each end. The old commentary says that the root and the tip are weak. It also says that the strength is in the centre and that it moves with gentleness and gladness, and there lies the way out. Force would bring the roof down. What helps is to understand the situation from within.",
+      "basis": [
+        "zh:28.tuan",
+        "wilhelm:28",
+        "legge:28"
+      ]
+    },
+    {
+      "text": "The image shows a wood under water. The trees stay standing though nobody sees them. That is the picture of someone who can be alone without fear, and give up applause without growing bitter. In the lines a withered willow puts out new shoots, and later only flowers: some extraordinary things renew life, and others only use it up.",
+      "basis": [
+        "zh:28.image",
+        "wilhelm:28.image",
+        "zh:28.2",
+        "zh:28.5"
+      ]
+    },
+    {
+      "text": "Look at what is bending: a schedule, a family, a budget, your back. Do not wait to be certain. Take weight off the middle and strengthen the ends, that is to say the beginnings and the people at the edges. Put something soft underneath. And do not try to carry it alone, for that is how the third beam broke.",
+      "basis": [
+        "zh:28.judgement",
+        "zh:28.1",
+        "zh:28.3",
+        "zh:28.4",
+        "zh:28.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What is carrying more weight than it can bear?",
+    "What could I take off the beam this very week?",
+    "Where would I dare to stand alone?"
+  ],
+  "lines": [
+    {
+      "rendering": "White grass spread underneath. No fault.",
+      "essence": {
+        "text": "Before putting something heavy down, one spreads soft grass on the floor. It may look like too much care. At a moment when everything weighs so much, it is just what is needed, and nobody can find fault with it. The beginnings decide the rest. What could you prepare more carefully than would seem necessary?",
+        "basis": [
+          "zh:28.1",
+          "zh:28.1.small",
+          "zhengyi:28.1",
+          "wilhelm:28.1"
+        ]
+      }
+    },
+    {
+      "rendering": "A withered willow puts out new shoots; an old man takes a young wife. Nothing that is not favourable.",
+      "essence": {
+        "text": "What seemed finished sprouts again from the root. The commentator explains it as an exchange: the old lends its maturity, the young its sap, and both gain. It is out of the ordinary, and it renews. The help comes from below, from the simple. What fresh thing could you let into something that has gone dry?",
+        "basis": [
+          "zh:28.2",
+          "zh:28.2.small",
+          "zhengyi:28.2",
+          "wilhelm:28.2"
+        ]
+      }
+    },
+    {
+      "rendering": "The ridge beam bends. Misfortune.",
+      "essence": {
+        "text": "Someone strong, in the heaviest place, pushes on and takes no advice. The small image says that nobody can help them. It is not that there is no one; it is that they let no one near. A beam does not break for lack of strength, but for lack of support. Whose offer of help have you turned down lately?",
+        "basis": [
+          "zh:28.3",
+          "zh:28.3.small",
+          "zhengyi:28.3",
+          "wilhelm:28.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The ridge beam is raised. Good fortune. If there is something more: embarrassment.",
+      "essence": {
+        "text": "The beam holds, because it is well supported from below. Someone has taken charge of the situation with other people’s help. The warning is brief: if there is some other purpose behind it, a private advantage, everything becomes smaller. What do you want from this, besides seeing the roof stay up?",
+        "basis": [
+          "zh:28.4",
+          "zh:28.4.small",
+          "zhengyi:28.4",
+          "legge:28.4",
+          "wilhelm:28.4"
+        ]
+      }
+    },
+    {
+      "rendering": "A withered willow puts out flowers; an old woman takes a young husband. No fault, no praise.",
+      "essence": {
+        "text": "Flowers instead of shoots: it is pretty and does not last, says the small image, because the strength went into the blossom and not into the root. The example belongs to its time, and what matters is the difference between renewing and dressing up. In what you are reviving, are you watering the roots or arranging the flowers?",
+        "basis": [
+          "zh:28.5",
+          "zh:28.5.small",
+          "zhengyi:28.5",
+          "wilhelm:28.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Wading too far: the water covers the head. Misfortune; no fault.",
+      "essence": {
+        "text": "Someone went into the water for the sake of others, and it was deeper than their strength. The text does not reproach them, and does not call it a success either. The value of the purpose does not make the river shallower. If the water is already at your neck, call out: who could throw you a rope right now?",
+        "basis": [
+          "zh:28.6",
+          "zh:28.6.small",
+          "zhengyi:28.6",
+          "wilhelm:28.6"
+        ]
+      }
+    }
+  ]
+}

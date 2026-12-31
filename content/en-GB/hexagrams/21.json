@@ -1,0 +1,123 @@
+{
+  "number": 21,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Biting and Joining",
+  "judgement": "Biting and joining. The way is open. It is favourable to bring the case to judgement.",
+  "image": "Thunder and lightning: biting and joining. So the kings of old made the punishments clear and set the laws in order.",
+  "essence": {
+    "text": "Something stands between the teeth and the mouth cannot close. It will not go away by itself, and good manners will not remove it. It has to be bitten through, with a clear eye and with measure, so that what was apart may come together again. The way is open for whoever decides, and decides fairly.",
+    "basis": [
+      "zh:21.judgement",
+      "zh:21.tuan",
+      "wilhelm:21"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The figure is drawn like an open mouth with something hard inside it: the fourth line. The old commentary says that when things do not come together it is because something lies between them. Below there is thunder, which moves; above there is lightning, which shows. Force alone would be cruel, and clarity alone would change nothing.",
+      "basis": [
+        "zh:21.tuan",
+        "zhengyi:21",
+        "wilhelm:21"
+      ]
+    },
+    {
+      "text": "The image speaks of laws and punishments, and wants them to be clear before they are strict. Everybody should know what is not allowed and what follows from it. In the lines, the first and the last receive the sentence and the ones between them pass it. For all of them the work is unpleasant, and some meet poison.",
+      "basis": [
+        "zh:21.image",
+        "wilhelm:21.image",
+        "legge:21"
+      ]
+    },
+    {
+      "text": "Name what is in the way: a lie, an unpaid account, a rule that some respect and others do not. Say it to the person concerned, with facts and without contempt. Decide only what is yours to decide, and no more than is needed. Afterwards let the mouth close. The purpose of biting was to join.",
+      "basis": [
+        "zh:21.judgement",
+        "zh:21.2",
+        "zh:21.3",
+        "zh:21.5"
+      ]
+    }
+  ],
+  "questions": [
+    "What stands between us that nobody has named yet?",
+    "What would be a fair measure, neither soft nor vengeful?",
+    "What will I do on the day after the matter is settled?"
+  ],
+  "lines": [
+    {
+      "rendering": "Feet in the stocks, the toes out of sight. No fault.",
+      "essence": {
+        "text": "A first slip, and the answer comes at once. It hurts little and stops the feet before they go any further down that road. The old commentary sees good fortune in this for someone who might have gone from small things to serious ones. Which early setback, seen from today, saved you a greater one?",
+        "basis": [
+          "zh:21.1",
+          "zh:21.1.small",
+          "zhengyi:21.1",
+          "wilhelm:21.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Biting through soft flesh, until the nose is out of sight. No fault.",
+      "essence": {
+        "text": "The case is plain and the bite goes in easily, too easily. In the heat of being right one goes deeper than was needed and loses one’s nose for things, the fine sense of measure. The judgement was just all the same, and there is no fault. Next time, where could you stop a little earlier and still be clear?",
+        "basis": [
+          "zh:21.2",
+          "zh:21.2.small",
+          "zhengyi:21.2",
+          "wilhelm:21.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Biting old dried meat and coming upon poison. A little embarrassment; no fault.",
+      "essence": {
+        "text": "An old matter that nobody wanted to touch. Whoever takes it up does not quite have the authority for it, and what comes out is stored resentment. It is unpleasant and a little humiliating. Even so it had to be done, and the text does not reproach it. How could you deal with the matter without swallowing the poison?",
+        "basis": [
+          "zh:21.3",
+          "zh:21.3.small",
+          "zhengyi:21.3",
+          "wilhelm:21.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Biting meat dried on the bone, finding metal arrows. It is favourable, in hardship, to stay firm and true: good fortune.",
+      "essence": {
+        "text": "This is the hardest piece, and the adversary is strong. What is found in the bone is what the work itself requires: hardness like metal, straightness like an arrow. Legge recalls that those who went to court left arrows as a pledge of their good faith. What would you put on the table to show that you are being straight?",
+        "basis": [
+          "zh:21.4",
+          "zh:21.4.small",
+          "zhengyi:21.4",
+          "legge:21.4",
+          "wilhelm:21.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Biting dried lean meat, finding yellow metal. Firm and true: danger. No fault.",
+      "essence": {
+        "text": "The one who has the last word is gentle by nature, and here has to be firm. Yellow is the colour of the middle: to lean neither towards pity nor towards anger. The danger does not come from outside; it lies in having power over another person. The small image says that the measure was found. Whom would you ask to check your judgement?",
+        "basis": [
+          "zh:21.5",
+          "zh:21.5.small",
+          "zhengyi:21.5",
+          "wilhelm:21.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The wooden collar on the neck, the ears out of sight. Misfortune.",
+      "essence": {
+        "text": "The warnings came one after another and were not heard. Now the collar covers the ears, as if to show what had long been the case. The small image speaks of an ear that is not clear. This is the end of a road, and it can be read from here while there is still time. Which warning have you heard three times already?",
+        "basis": [
+          "zh:21.6",
+          "zh:21.6.small",
+          "zhengyi:21.6",
+          "wilhelm:21.6"
+        ]
+      }
+    }
+  ]
+}

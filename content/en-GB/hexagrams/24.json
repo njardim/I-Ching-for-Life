@@ -1,0 +1,122 @@
+{
+  "number": 24,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Returning",
+  "judgement": "Returning. The way is open. Going out and coming in without harm; friends come, no fault. It turns back along its road, and on the seventh day it returns. It is favourable to have somewhere to go.",
+  "image": "Thunder within the earth: returning. So on the day of the solstice the kings of old closed the passes; merchants and travellers did not set out, and the sovereign did not visit the regions.",
+  "essence": {
+    "text": "The longest night has passed and the light turns back. One whole line comes in from below, under five open ones: little, and sure. It did not have to be forced and need not be hurried. What was lost is on its way again by its own road. Receive it gently, and give it rest before you give it work.",
+    "basis": [
+      "zh:24.judgement",
+      "zh:24.tuan",
+      "zh:24.image",
+      "wilhelm:24"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The figure belongs to the month of the winter solstice. The dark has grown line by line until there is no light left, and at the seventh step it begins again. Legge reads the seven days so, one for each month. The old commentary asks: is it not in returning that one sees the heart of heaven and earth?",
+      "basis": [
+        "zh:24.tuan",
+        "legge:24",
+        "wilhelm:24.judgement"
+      ]
+    },
+    {
+      "text": "On that day the kings closed the passes and nobody travelled. What is only beginning needs quiet. It is so with health after an illness, and with trust after a quarrel: both can be lost again by asking too much too soon. The strength is there, under the ground, like thunder in winter. It does not need to be proved.",
+      "basis": [
+        "zh:24.image",
+        "wilhelm:24.image"
+      ]
+    },
+    {
+      "text": "The lines count the ways of coming back: at once, gracefully, again and again, alone, with a generous heart. All of them are better than not coming back. If you strayed, the distance is probably smaller than it seems. Turn round where you are. There is no need to go back to the beginning in order to begin.",
+      "basis": [
+        "zh:24.judgement",
+        "zh:24.1",
+        "zh:24.2",
+        "zh:24.5"
+      ]
+    }
+  ],
+  "questions": [
+    "What is coming back to life in me, very quietly?",
+    "What would I need to stop so that it can grow?",
+    "From where could I turn back today?"
+  ],
+  "lines": [
+    {
+      "rendering": "Returning from not far away, without coming to the point of regret. The greatest good fortune.",
+      "essence": {
+        "text": "Everyone strays a little. The good thing here is to have noticed after a few steps, when turning round still costs nothing: one word taken back, one habit stopped in its first week. The small image calls it the way of cultivating oneself. There is no better omen in the whole book. What could you put right today, while it is still small?",
+        "basis": [
+          "zh:24.1",
+          "zh:24.1.small",
+          "zhengyi:24.1",
+          "wilhelm:24.1"
+        ]
+      }
+    },
+    {
+      "rendering": "A fine return. Good fortune.",
+      "essence": {
+        "text": "Coming back always costs something to one’s pride. It gets easier in good company, and this line has the good one right beside it. It bows to what is humane, says the small image, and returns without drama. To follow an example is not weakness. Who, just by being near, makes you want to be better?",
+        "basis": [
+          "zh:24.2",
+          "zh:24.2.small",
+          "zhengyi:24.2",
+          "wilhelm:24.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Returning again and again. Danger; no fault.",
+      "essence": {
+        "text": "One goes off, comes back, goes off again. There is danger in this, because each departure tires the will. And yet the text finds no fault, since each return was also real. Nobody who keeps coming back is lost. What usually takes you off the road, and what is it that brings you back every time?",
+        "basis": [
+          "zh:24.3",
+          "zh:24.3.small",
+          "zhengyi:24.3",
+          "wilhelm:24.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Walking in the middle, returning alone.",
+      "essence": {
+        "text": "Going along with everyone else, someone remembers another bond and turns round, without speeches and without waiting for company. The line promises nothing, neither reward nor reproach. The small image says only that it is to follow the way. What would you do, if you knew that nobody would come with you and that nobody would mind?",
+        "basis": [
+          "zh:24.4",
+          "zh:24.4.small",
+          "zhengyi:24.4",
+          "wilhelm:24.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Returning with generosity. No regret.",
+      "essence": {
+        "text": "No excuses, no small print. Someone examines themselves honestly, admits the mistake and comes back with a whole heart. The small image says that they measure themselves by the middle. An apology made like this humiliates nobody, neither the one who gives it nor the one who receives it. What would you say if you left out the word “but”?",
+        "basis": [
+          "zh:24.5",
+          "zh:24.5.small",
+          "zhengyi:24.5",
+          "wilhelm:24.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Astray in returning. Misfortune; there are disaster and calamity. If the army is set in motion, in the end there is a great defeat, and for the ruler of the land, misfortune. For ten years, no strength to set out.",
+      "essence": {
+        "text": "The moment to turn round came, and passed, and one went on out of stubbornness. To answer with more force only makes the loss greater, and others pay for it too. The line is severe so that it may be read in time. The first step is the simplest one: to stop. What are you still pushing because it would be hard to admit?",
+        "basis": [
+          "zh:24.6",
+          "zh:24.6.small",
+          "zhengyi:24.6",
+          "wilhelm:24.6"
+        ]
+      }
+    }
+  ]
+}

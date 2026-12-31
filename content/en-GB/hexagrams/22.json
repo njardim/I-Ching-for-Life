@@ -1,0 +1,125 @@
+{
+  "number": 22,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Adornment",
+  "judgement": "Adornment. The way is open. In small things, it is favourable to have somewhere to go.",
+  "image": "At the foot of the mountain there is fire: adornment. So the noble one sheds light on everyday affairs, and does not dare to decide lawsuits.",
+  "essence": {
+    "text": "A fire at the foot of a mountain lights up the slopes and makes them beautiful, and does not reach very far. Form has its worth: it brings people together, makes things pleasant, gives a face to what is good. It helps in small matters. For the great ones something else is needed, which no ornament can replace.",
+    "basis": [
+      "zh:22.judgement",
+      "zh:22.tuan",
+      "zh:22.image",
+      "wilhelm:22",
+      "legge:22"
+    ]
+  },
+  "reading": [
+    {
+      "text": "In the lower half an open line comes between two whole ones and lightens them; in the upper half a whole line sets a limit. The old commentary reads there the pattern of the sky, with its seasons, and the pattern of people, with their customs. Look at the first to know the time, it says, and at the second to shape the world.",
+      "basis": [
+        "zh:22.tuan",
+        "wilhelm:22"
+      ]
+    },
+    {
+      "text": "Legge sums up the thought of the figure: ornament has its place, and it comes second to what is solid. That is why the image does not settle lawsuits by this light. Read upwards, the lines go from the adorned foot to white with nothing added, as though all the art led there in the end.",
+      "basis": [
+        "zh:22.image",
+        "legge:22",
+        "wilhelm:22.image",
+        "zh:22.6"
+      ]
+    },
+    {
+      "text": "Care for the way you present things: a well laid table, a sentence that is easy to read, clean clothes for a difficult day. It is a form of respect. Then ask what would be left if you took it all away. If something remains, the ornament suits it. If nothing remains, the work is elsewhere.",
+      "basis": [
+        "zh:22.judgement",
+        "zh:22.1",
+        "zh:22.2",
+        "wilhelm:22"
+      ]
+    }
+  ],
+  "questions": [
+    "What am I making beautiful, and what am I covering up?",
+    "Where would a little care for form help people come together?",
+    "What would this be like without any adornment?"
+  ],
+  "lines": [
+    {
+      "rendering": "Adorning the toes: leaving the carriage and going on foot.",
+      "essence": {
+        "text": "Someone could ride and prefers to walk, because the carriage would not have been come by fairly. It is slower and they arrive dusty. The small image says that it was not right to get in. There is beauty in this, of the kind that nobody sees from the road. Which comfort would you turn down in order to feel at ease with yourself?",
+        "basis": [
+          "zh:22.1",
+          "zh:22.1.small",
+          "zhengyi:22.1",
+          "wilhelm:22.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Adorning the beard.",
+      "essence": {
+        "text": "A beard moves when the chin moves; it does nothing on its own. The line says no more than this and does not judge. To care for one’s appearance is good while it goes along with something that lives. When it becomes an occupation in itself, it is vanity. What does your outward manner go along with at the moment?",
+        "basis": [
+          "zh:22.2",
+          "zh:22.2.small",
+          "zhengyi:22.2",
+          "wilhelm:22.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Adorned, and glistening as if wet. Always firm and true: good fortune.",
+      "essence": {
+        "text": "Everything shines. The company is good, the life is soft, and the light falls well on all of it. Such charm refreshes, and it can also make one sink without noticing. The line does not ask anyone to give it up. It asks for constancy in the midst of it. What do you want to keep doing even on the pleasantest days?",
+        "basis": [
+          "zh:22.3",
+          "zh:22.3.small",
+          "zhengyi:22.3",
+          "wilhelm:22.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Adorned, and all in white. A white horse, as if on wings. Not a robber: a suitor.",
+      "essence": {
+        "text": "Hesitation between splendour and simplicity. Something arrives quickly, dressed in white, and at first it is taken for a threat. The small image grants that there is doubt, and says that in the end there is nothing to complain of. What comes with so little show may be what is most sincere. Whom have you been keeping at the door for lack of a splendid entrance?",
+        "basis": [
+          "zh:22.4",
+          "zh:22.4.small",
+          "zhengyi:22.4",
+          "wilhelm:22.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Adornment in hills and gardens. The roll of silk is thin and small. Embarrassment; good fortune in the end.",
+      "essence": {
+        "text": "Away from the glitter, among hills and gardens, someone would like to offer more than they have. The present is poor and they feel ashamed of it. Legge recalls Confucius: in ceremonies, better sparing than lavish. What counts is what the hand means when it gives. Which modest gift of yours would be welcome today?",
+        "basis": [
+          "zh:22.5",
+          "zh:22.5.small",
+          "zhengyi:22.5",
+          "legge:22.5",
+          "wilhelm:22.5"
+        ]
+      }
+    },
+    {
+      "rendering": "White adornment. No fault.",
+      "essence": {
+        "text": "At the end of adornment there is white. Nothing was taken away for the sake of severity: the thing is now so well made that it needs nothing more. The small image says that whoever is up here has what they wished for. What could you leave as it is, trusting that it is already beautiful enough?",
+        "basis": [
+          "zh:22.6",
+          "zh:22.6.small",
+          "zhengyi:22.6",
+          "wilhelm:22.6"
+        ]
+      }
+    }
+  ]
+}

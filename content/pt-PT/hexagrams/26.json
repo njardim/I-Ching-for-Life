@@ -1,0 +1,127 @@
+{
+  "number": 26,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Retido pelo Grande",
+  "judgement": "Retido pelo grande. É favorável manter firmeza e retidão. Não comer em casa: boa fortuna. É favorável atravessar o grande rio.",
+  "image": "O céu dentro da montanha: retido pelo grande. Assim, a pessoa nobre aprende muitas palavras e feitos do passado, e com eles vai acumulando virtude.",
+  "essence": {
+    "text": "Uma grande força está retida por outra maior ainda e, estando retida, cresce. Não é uma prisão: é um celeiro, um estábulo, uma escola. O que aqui se guarda há de ser preciso para uma travessia. Entretanto, aprenda com quem veio antes, renove-se um pouco cada dia, e sirva para lá da sua porta.",
+    "basis": [
+      "zh:26.judgement",
+      "zh:26.tuan",
+      "zh:26.image",
+      "wilhelm:26",
+      "legge:26"
+    ]
+  },
+  "reading": [
+    {
+      "text": "A palavra quer dizer tanto reter como guardar, explica Legge: o que se contém ganha força. Na nona figura, o pequeno só conseguia atrasar. Aqui a montanha está sobre o céu e detém-no deveras, e por isso não há zanga. O comentário antigo fala de uma luz que se renova todos os dias.",
+      "basis": [
+        "zh:26.tuan",
+        "legge:26",
+        "wilhelm:26"
+      ]
+    },
+    {
+      "text": "Não comer em casa é pôr a sua capacidade ao serviço dos outros, e aceitar deles o que é preciso para viver. A imagem procura o tesouro no que foi dito e feito antes de nós. Wilhelm avisa que não se trata de saber por saber: o antigo tem de ser posto em uso, até ficar outra vez presente.",
+      "basis": [
+        "zh:26.judgement",
+        "zh:26.tuan",
+        "zhengyi:26.judgement",
+        "wilhelm:26.image"
+      ]
+    },
+    {
+      "text": "Leia as linhas como um treino. Primeiro para-se, depois deixa-se que tirem as correias ao carro, depois treina-se com os bons cavalos, dia após dia. Se alguma coisa o retém agora, pergunte para que é que está a ser preparado. No cimo há uma estrada aberta, larga como o céu, e vai querer pernas descansadas.",
+      "basis": [
+        "zh:26.1",
+        "zh:26.2",
+        "zh:26.3",
+        "zh:26.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que estou a guardar, e para que travessia?",
+    "De quem quero conhecer melhor as palavras e os feitos?",
+    "O que poderia praticar todos os dias, nem que fossem dez minutos?"
+  ],
+  "lines": [
+    {
+      "rendering": "Há perigo. É favorável parar.",
+      "essence": {
+        "text": "Há energia e vontade de ir, e pela frente há algo mais forte. A linha não discute quem tem razão. Diz que é bom parar, e a imagem pequena explica porquê: para não ir ao encontro do dano. Parar, aqui, é uma decisão, não é uma derrota. Onde ficaria contente, daqui a um mês, por ter parado hoje?",
+        "basis": [
+          "zh:26.1",
+          "zh:26.1.small",
+          "zhengyi:26.1",
+          "wilhelm:26.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Tiram-se as correias ao eixo do carro.",
+      "essence": {
+        "text": "Na nona figura, a roda desfez-se porque alguém quis passar à força. Aqui as correias tiram-se a tempo e nada se parte. Quem conduz está no meio e sabe esperar. A imagem pequena não encontra de que se queixar. O que poderia desmontar agora, com cuidado, para voltar a montar quando for altura?",
+        "basis": [
+          "zh:26.2",
+          "zh:26.2.small",
+          "zhengyi:26.2",
+          "wilhelm:26.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Bons cavalos a galope. É favorável manter, na dificuldade, firmeza e retidão. Todos os dias, treino de carro e de defesa. É favorável ter para onde ir.",
+      "essence": {
+        "text": "A estrada desimpede-se por fim, e alguém lá à frente quer o mesmo. Os cavalos correm. É justamente agora que a prática faz falta: conduzir bem e saber proteger-se, um pouco cada dia, para que a velocidade não se torne descuido. O que treinaria todas as manhãs, se soubesse que o caminho se vai abrir em breve?",
+        "basis": [
+          "zh:26.3",
+          "zh:26.3.small",
+          "zhengyi:26.3",
+          "wilhelm:26.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Uma tábua nos cornos do touro novo. A melhor fortuna.",
+      "essence": {
+        "text": "Antes de os cornos crescerem, ata-se-lhes uma pequena tábua, e mais tarde ninguém sai ferido. É o momento mais fácil e o mais bondoso: a bravura ainda não fez mal a ninguém e não é preciso castigar. A imagem pequena fala de alegria. Que pequeno hábito seria fácil de corrigir agora, e difícil daqui a um ano?",
+        "basis": [
+          "zh:26.4",
+          "zh:26.4.small",
+          "zhengyi:26.4",
+          "legge:26.4",
+          "wilhelm:26.4"
+        ]
+      }
+    },
+    {
+      "rendering": "As presas de um javali castrado. Boa fortuna.",
+      "essence": {
+        "text": "Não se luta com as presas: vai-se ao que faz o animal investir. Tratada a causa, as presas continuam lá e já não assustam ninguém. É um caminho indireto, mais lento e mais duradouro. A imagem pequena fala de uma bênção. O que alimenta a ira, sua ou de outra pessoa, que continua a combater de frente?",
+        "basis": [
+          "zh:26.5",
+          "zh:26.5.small",
+          "zhengyi:26.5",
+          "legge:26.5",
+          "wilhelm:26.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Que estrada, a do céu! O caminho está aberto.",
+      "essence": {
+        "text": "A retenção cumpriu a sua função. O que esteve guardado tanto tempo encontra pela frente uma estrada sem muros, que atravessa o céu inteiro. A imagem pequena diz simplesmente que o caminho vai longe. Nem agora é preciso ter pressa: basta ir. Para que se anda a preparar há tanto tempo, talvez sem o saber?",
+        "basis": [
+          "zh:26.6",
+          "zh:26.6.small",
+          "zhengyi:26.6",
+          "wilhelm:26.6"
+        ]
+      }
+    }
+  ]
+}

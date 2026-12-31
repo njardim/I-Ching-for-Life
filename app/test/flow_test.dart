@@ -342,23 +342,6 @@ void main() {
     expect(find.text('Prevalece o juízo'), findsOneWidget);
     expect(find.text('E o texto das seis linhas'), findsOneWidget);
   });
-
-  testWidgets('a hexagram without translation says so and shows the Chinese', (
-    tester,
-  ) async {
-    await openApp(
-      tester,
-      coins: [LineValue.youngYang, ...List.filled(5, LineValue.youngYin)],
-    );
-    await tester.tap(find.text('Começar'));
-    await tester.pumpAndSettle();
-    await throwAll(tester);
-    await tester.tap(find.text('Ler'));
-    await tester.pumpAndSettle();
-    expect(find.text('24, Fù'), findsWidgets);
-    expect(find.textContaining('ainda não tem tradução'), findsOneWidget);
-    expect(find.textContaining('反復其道'), findsOneWidget);
-  });
 }
 
 final Finder _figure = find.byType(HexagramFigure);

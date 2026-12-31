@@ -9,11 +9,12 @@ rendering with the Chinese.
 
 ## Textual questions found when comparing the Chinese copies
 
-Status: **open.** The evidence is in `docs/source-comparison.md`.
+Status: 26 line 3 **decided** in Phase 4, the others **open.** The evidence is in
+`docs/source-comparison.md`.
 
 | Place | Readings | Legge | Wilhelm | Proposal |
 |---|---|---|---|---|
-| 26, line 3 | 日閑輿衛 (Gutenberg) or 曰閑輿衛 (Zhengyi, third copy) | "exercising himself daily in his charioteering" | "Täglich übe dich im Wagenfahren und Waffenschutz" | 日: both translators read it |
+| 26, line 3 | 日閑輿衛 (Gutenberg) or 曰閑輿衛 (Zhengyi, third copy) | "exercising himself daily in his charioteering" | "Täglich übe dich im Wagenfahren und Waffenschutz" | 日: both translators read it. **Decided so** |
 | 49, judgement and line 2 | 己日, 巳日 or 已日 | To be read in Phase 4 | To be read in Phase 4 | Decide in Phase 4 |
 | 53, line 6 | 逵 (Gutenberg, third copy) or 陸 (Zhengyi) | "the large heights (beyond)" | "den Wolkenhöhen zu" | 逵: both translators read it |
 
@@ -112,3 +113,34 @@ Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge
 | 20, judgement: 有孚顒若 | "with sincerity and an appearance of dignity (commanding reverent regard)" | "Vertrauensvoll blicken sie zu ihm auf" | Those below see the rite, and all become sincere and grave | "There is sincerity, and a look of reverence": whose it is stays open, as in the Chinese |
 | 20, line 2: 利女貞 | "It would be advantageous if it were (merely) the firm correctness of a female" | "Fördernd für die Beharrlichkeit einer Frau" | Good for a woman, not for a man | "It is favourable for a woman to be firm and true". The small image finds this way of looking poor, and the interpretation speaks of any narrow view, not of women |
 | 20, lines 3, 5 and 6: 我生, 其生 | "his own life(-course)"; in line 6, "his character" | "Betrachtung meines Lebens"; "Betrachtung seines Lebens" | What comes out of me; in line 6, what others see of him | "my life" and "their life": the Chinese changes only that word |
+
+## Hexagrams 21 to 28 (Phase 4)
+
+Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge 1882 (PDF pages
+135-151) and Wilhelm volume 1 (PDF pages 85-106).
+
+| Place | Legge | Wilhelm | Zhengyi | Choice and reason |
+|---|---|---|---|---|
+| 21, judgement: 利用獄 | "It will be advantageous to use legal constraints" | "Fördernd ist es, Gericht walten zu lassen" | Prisons and penalties remove what lies between | "to bring the case to judgement": 獄 is the case and the prison. What matters in the reading is the decision |
+| 21, lines 1, 2 and 6: 滅 | "deprived of his toes"; "bite off the nose" | "daß die Zehen verschwinden"; "daß die Nase verschwindet" | Covered or cut off, as a penalty | "out of sight": 滅 is to vanish, and the feet are in the stocks. Nobody is mutilated in the rendering |
+| 21, line 5: 黃金 | "the yellow gold"; in the note, "yellow metal" | "Erhält gelbes Gold" | Yellow is the middle, metal is the hard | "yellow metal": 金 is metal in the whole book |
+| 22, judgement: 小利有攸往 | "There will be little advantage (however) if it be allowed to advance (and take the lead)" | "Im Kleinen ist es fördernd, etwas zu unternehmen" | Nothing great can be set out for | "In small things, it is favourable to have somewhere to go", with Wilhelm |
+| 22, line 4: 皤如 | "looking as if adorned, but only in white" | "Anmut oder Einfachheit?" | Adorned, or plain white: undecided | "Adorned, and all in white", without Wilhelm's question, which the Chinese does not ask. The hesitation is in the interpretation, from the small image |
+| 23, lines 1 and 2: 蔑貞 | "the destruction of (all) firm correctness" | "Die Beharrlichen werden vernichtet" | What is right is pared away | "What is firm and true is destroyed": the quality, as in Legge, and not the people who have it |
+| 23, line 3: 剝之 | "among the overthrowers" | "Er zersplittert sich mit ihnen" | Among those who strip, the only one in accord with the whole line | "Stripping oneself of it": the small image says that it loses those above and below |
+| 23, line 5: 以宮人寵 | "the favour that lights on the inmates of the palace" | "Durch die Palastdamen kommt Gunst" | Favours them only as one does the people of the palace, so that they do no harm | "with the favour shown to the people of the palace", with Legge and the Zhengyi |
+| 24, line 1: 无祗悔 | "which would not proceed to anything requiring repentance" | "Es bedarf keiner Reue" | 祗 is "great": no great regret | "without coming to the point of regret", with Legge |
+| 24, line 2: 休復 | "the admirable return" | "Ruhige Wiederkehr" | Fine and good (休美) | "A fine return", with Legge and the Zhengyi, as 休命 in the image of 14. In 12 line 5, 休 is "to stop" |
+| 24, line 3: 頻復 | "repeated returns" | "Mehrfache Wiederkehr" | 頻 is to frown: goes back with a heavy face | "Returning again and again", with both translators |
+| 25, name: 无妄 | "entire freedom" from being "insincere" | "Die Unschuld" | No deceit, nothing empty | "Without Falsehood": what the two characters say. In Wilhelm's note it also holds the unexpected, which lines 3 and 5 need |
+| 25, line 2: 不耕獲不菑畬 | "reaps without having ploughed (that he might reap)" | "Wenn man beim Pflügen nicht ans Ernten denkt" | Leaves the beginning to others and does the end | "Not ploughing for the harvest", with both translators |
+| 25, line 5: 勿藥 | "Let him not use medicine" | "gebrauche keine Arznei" | An ill that one did not cause goes away by itself | "use no medicine". It is an image, and the interpretation says so: a real illness needs a doctor |
+| 26, line 2: 輿說輹 | "a carriage with the strap under it removed" | "Dem Wagen werden die Achsenlager abgenommen" | Stops in time and is not to be reproached | "The straps are taken off": on purpose, unlike the wheel that breaks in 9 line 3 |
+| 26, line 3: 日 or 曰 | "exercising himself daily in his charioteering" | "Täglich übe dich im Wagenfahren und Waffenschutz" | 曰, and 閑 is an obstacle | 日, "every day": both translators read it. **Decides the open question at the top of this file** |
+| 26, line 4: 童牛之牿 | "the young bull, (and yet) having the piece of wood over his horns" | "Das Schutzbrett eines jungen Stieres" | Stops the hard at its beginning | "A board on the horns of a young bull" |
+| 26, line 6: 何天之衢 | "in command of the firmament of heaven" | "Man erlangt den Himmelsweg" | 何 is an empty word | "What a highway, heaven's own!": 何 as "what", in an exclamation, and 衢 as the wide road |
+| 27, line 2: 拂經于丘頤 | "contrary to what is proper; or seeking it from the height (above)" | "Vom Wege abweichen, um von dem Hügel Ernährung zu suchen" | Goes against the rule in the place where one stands (丘) | "straying from the rule to seek nourishment on the hill", with both translators |
+| 27, lines 2 and 4: 顛頤 | "looking downwards for nourishment" | "Nach dem Gipfel sich wenden um Ernährung" | Upside down: feeds those below | "Nourishment upside down": 顛 is both the summit and the overturned, and this is what the Zhengyi and Legge read |
+| 28, line 2: 稊 | "producing shoots" | "treibt einen Wurzelsproß" | Fine growth | "puts out new shoots" |
+| 28, line 4: 有它吝 | "If (the subject of it) looks for other (help but that of line one), there will be cause for regret" | "Sind Hintergedanken da, ist es beschämend" | The heart is not wide: it holds to line 1 | "If there is something more: embarrassment": what it is, the Chinese does not say. 它 as in 8 line 1 |
+| 28, line 6: 凶无咎 | "There will be evil, but no ground for blame" | "Unheil. Kein Makel" | The purpose was good and the work failed | Both words, as they stand. The interpretation does not praise the sacrifice: it tells who is in deep water to call for help |
