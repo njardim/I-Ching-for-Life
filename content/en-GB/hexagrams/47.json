@@ -1,0 +1,129 @@
+{
+  "number": 47,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Hemmed In",
+  "judgement": "Hemmed In. The way is open. Firm and true: for the great person, good fortune. No fault. Words are spoken, and are not believed.",
+  "image": "The lake has no water: hemmed in. So the noble one stakes life itself on following their purpose.",
+  "essence": {
+    "text": "The lake has run dry, and one is shut in: means, strength or time are lacking. Explaining will not help much, because nobody is listening. What remains is what no shortage can take: knowing what you want and who you are. The old text says that even here there is a way through. Speak little, save your strength, and accept help from whoever offers it.",
+    "basis": [
+      "zh:47.judgement",
+      "zh:47.tuan",
+      "zh:47.image",
+      "zhengyi:47.judgement",
+      "wilhelm:47.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The character shows a tree inside an enclosure, with no room to spread its branches. The lines show the same: the whole ones are covered or squeezed by the broken ones. The old commentary asks who can be in peril and still keep the gladness, and hemmed in without losing what lets one through. It answers: only the noble one. The gladness here is a discipline, not a mood.",
+      "basis": [
+        "zh:47.tuan",
+        "zhengyi:47.judgement",
+        "wilhelm:47.judgement",
+        "legge:47.judgement"
+      ]
+    },
+    {
+      "text": "The image uses strong words, and they need care. To stake one’s life on a purpose means to give it one’s days, and to stay true to oneself when circumstances cannot be changed. The text does not ask anyone to do themselves harm. And whoever insists on talking, adds the commentary, only comes to the end of the road sooner.",
+      "basis": [
+        "zh:47.image",
+        "wilhelm:47.image",
+        "zh:47.tuan"
+      ]
+    },
+    {
+      "text": "Each line has its own prison: a bare stump, a full table, a rock, a carriage of metal, an apron of office, creepers. Some are hard and others are almost comfortable. The last is the weakest of all, and what holds it is above all a sentence that one repeats to oneself.",
+      "basis": [
+        "zh:47.1",
+        "zh:47.2",
+        "zh:47.3",
+        "zh:47.4",
+        "zh:47.5",
+        "zh:47.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What exactly is missing, and what is still here?",
+    "What am I trying to explain to someone who is not listening?",
+    "Who could help me, if I asked?"
+  ],
+  "lines": [
+    {
+      "rendering": "The buttocks hemmed in on a bare stump. One goes into a dark valley, and for three years nothing is seen.",
+      "essence": {
+        "text": "Someone sat down where there is no comfort and no shelter, and stayed. The valley gets darker, and it begins to look as if there were nothing else. Wilhelm says that the harder thing here is what closes in from within. If your valley has been dark for a long time, do not stay in it alone: tell someone, and ask for help. Who could sit beside you today?",
+        "basis": [
+          "zh:47.1",
+          "zh:47.1.small",
+          "zhengyi:47.1",
+          "wilhelm:47.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Hemmed in amid wine and food. The scarlet apron is just arriving. It is favourable to make offerings. Setting out: misfortune. No fault.",
+      "essence": {
+        "text": "On the outside nothing is missing: there is a table, there is wine. The tightness is within, in days that are all alike and seem to lead nowhere. And help is on its way: the scarlet apron was the ceremonial dress of one who comes from above. It is not the time to run and meet it, but to prepare quietly. What is missing in the midst of so much?",
+        "basis": [
+          "zh:47.2",
+          "zh:47.2.small",
+          "zhengyi:47.2",
+          "legge:47.2",
+          "wilhelm:47.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Hemmed in by rock, leaning on thistles. One goes into the house and does not see one’s wife. Misfortune.",
+      "essence": {
+        "text": "One pushes against something that will not move, leans on something that pricks, and then goes home and finds no one. The line is harsh, and describes a haste that makes everything worse. Wilhelm notes that the rock only hems in those who throw themselves against it. Stopping is already a beginning. What are you leaning on that hurts you, and that you could let go of?",
+        "basis": [
+          "zh:47.3",
+          "zh:47.3.small",
+          "zhengyi:47.3",
+          "wilhelm:47.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Coming slowly, slowly, hemmed in by a carriage of metal. Embarrassment, but it ends well.",
+      "essence": {
+        "text": "Someone wants to help those below, and takes a long time to arrive. The rich carriage gets in the way: the company, the comfort, the things that cannot be refused. It is awkward, and the line does not hide it. But the wish was good, and the small image says that in the end the two are together. What fine carriage is making you late?",
+        "basis": [
+          "zh:47.4",
+          "zh:47.4.small",
+          "zhengyi:47.4",
+          "wilhelm:47.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Nose and feet cut off. Hemmed in by the red apron. Then, little by little, there is gladness. It is favourable to make offerings.",
+      "essence": {
+        "text": "The nose and the feet: hurt above and below, says Wilhelm, with no help from the very people whose duty it was to give it. The Zhengyi reads the line in another way: it was one’s own harshness that drove the others off. In both, the way out is slow, and passes through quiet and patience. Where could you stop forcing, and wait for things to loosen?",
+        "basis": [
+          "zh:47.5",
+          "zh:47.5.small",
+          "zhengyi:47.5",
+          "legge:47.5",
+          "wilhelm:47.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Hemmed in by creepers, on shaky ground. One says: moving brings regret. There is regret. Setting out: good fortune.",
+      "essence": {
+        "text": "Creepers look like ropes, and give way to a firm pull. What still binds is the habit of having been bound, and the sentence that one says to oneself: if I move, I will be sorry. Let the regret come, says the line, and set out all the same. The end of the tightness is nearer than it seems. What do you keep telling yourself, and is it still true?",
+        "basis": [
+          "zh:47.6",
+          "zh:47.6.small",
+          "zhengyi:47.6",
+          "wilhelm:47.6"
+        ]
+      }
+    }
+  ]
+}

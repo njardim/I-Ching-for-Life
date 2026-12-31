@@ -1,0 +1,127 @@
+{
+  "number": 45,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Gathering",
+  "judgement": "Gathering. The way is open. The king comes to his temple. It is favourable to see the great person. The way is open. It is favourable to stay firm and true. A great offering: good fortune. It is favourable to have somewhere to go.",
+  "image": "The lake rises above the earth: gathering. So the noble one puts the weapons in order and guards against the unforeseen.",
+  "essence": {
+    "text": "People, means and wishes are flowing to one place. They will only hold together if there is a centre: something that all of them honour, and someone who can be trusted. The time is good for what no one does alone, and it deserves a generous gesture. Prepare for the unexpected as well, because where much gathers, much can overflow.",
+    "basis": [
+      "zh:45.judgement",
+      "zh:45.tuan",
+      "zh:45.image",
+      "wilhelm:45"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The king comes to the temple of those who came before him. Wilhelm thinks of a family, which gathers around the father and, later, around the memory of its dead. The Zhengyi adds that a crowd without someone to hold it either scatters or falls into disorder. Hence the great person, and hence the large offering, since nothing small would match a moment like this.",
+      "basis": [
+        "zh:45.judgement",
+        "wilhelm:45.judgement",
+        "zhengyi:45.judgement"
+      ]
+    },
+    {
+      "text": "The old commentary says that by looking at what gathers we can know the heart of all things. The image is more cautious: a lake higher than the land may burst its banks. To look after the weapons, here, is to think ahead while everything is going well.",
+      "basis": [
+        "zh:45.tuan",
+        "zh:45.image",
+        "wilhelm:45.image"
+      ]
+    },
+    {
+      "text": "The lines tell how one comes to belong. The first wavers and calls out; the second lets itself be drawn; the third sighs outside the circle and goes on all the same. The fourth and the fifth gather others. The sixth weeps for being alone, and even so there is no fault in it.",
+      "basis": [
+        "zh:45.1",
+        "zh:45.2",
+        "zh:45.3",
+        "zh:45.4",
+        "zh:45.5",
+        "zh:45.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What holds together the people I want to gather?",
+    "Around whom or what am I gathering myself?",
+    "What could overflow, and what can I prepare now?"
+  ],
+  "lines": [
+    {
+      "rendering": "There is sincerity, but not to the end: now confusion, now gathering. One calls out, and with one clasp of the hand there is laughter. Do not grieve. Going on: no fault.",
+      "essence": {
+        "text": "One wants to join and does not quite dare; one moves closer, is swayed by the others and draws back. The small image says that it is the will that has become confused. The way out is simple and takes some courage: to call, plainly. A single hand held out may be enough for tears to turn into laughter. To whom could you say that you would like to come?",
+        "basis": [
+          "zh:45.1",
+          "zh:45.1.small",
+          "zhengyi:45.1",
+          "wilhelm:45.1"
+        ]
+      }
+    },
+    {
+      "rendering": "To be drawn: good fortune, no fault. With sincerity, it is favourable to make even a small offering.",
+      "essence": {
+        "text": "Some meetings are not planned: they draw us, and all we have to do is not resist. Where there is that inner kinship, says Wilhelm, no great preparations or formalities are needed. The spring offering was the plainest of the year, and it was accepted, because it came from the heart. What small and true thing could you bring, without waiting to have more?",
+        "basis": [
+          "zh:45.2",
+          "zh:45.2.small",
+          "zhengyi:45.2",
+          "legge:45.2",
+          "wilhelm:45.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Gathering amid sighs. Nothing is favourable. Going on: no fault. A little embarrassment.",
+      "essence": {
+        "text": "All the others seem to have found one another already, and someone is left at the edge, sighing. To remain there helps nobody. Going on may cost a moment of awkwardness, like that of one who arrives when the conversation has begun, and there is no fault in it. The small image promises someone above who yields and makes room. Which door have you not knocked on out of embarrassment?",
+        "basis": [
+          "zh:45.3",
+          "zh:45.3.small",
+          "zhengyi:45.3",
+          "wilhelm:45.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Great good fortune. No fault.",
+      "essence": {
+        "text": "Someone gathers people around them on behalf of another, without holding the highest place. The small image points out that the position is not quite the right one, and so the good fortune has to be great for nothing to be amiss. Wilhelm says what makes it so: seeking no advantage for oneself. For whom are you really bringing these people together?",
+        "basis": [
+          "zh:45.4",
+          "zh:45.4.small",
+          "zhengyi:45.4",
+          "wilhelm:45.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Gathering, with the position for it. No fault. Where sincerity is lacking: what is great, always firm and true. Regret vanishes.",
+      "essence": {
+        "text": "People come, and some come only because of the place that you occupy. It is not worth being offended. Trust of that kind cannot be demanded; it is earned slowly, by being large of spirit and steady for a long time. The small image admits that the light does not yet show fully. What would you do in the same way even if nobody believed in it yet?",
+        "basis": [
+          "zh:45.5",
+          "zh:45.5.small",
+          "zhengyi:45.5",
+          "legge:45.5",
+          "wilhelm:45.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Sighing and lamenting, tears running down. No fault.",
+      "essence": {
+        "text": "Someone wanted to belong and was left alone, at the top, with nobody near. The line does not ask for a brave face: it lets them weep, and says that there is no fault in it. The small image adds only that they are not at peace up there. Sometimes it is these tears, once seen, that bring the other person back. Who could know how much this hurts you?",
+        "basis": [
+          "zh:45.6",
+          "zh:45.6.small",
+          "zhengyi:45.6",
+          "wilhelm:45.6"
+        ]
+      }
+    }
+  ]
+}

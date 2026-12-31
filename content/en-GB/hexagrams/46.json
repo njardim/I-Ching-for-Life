@@ -1,0 +1,129 @@
+{
+  "number": 46,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Ascent",
+  "judgement": "Ascent. The way is wide open. By it one comes to see the great person; do not grieve. Setting out to the south: good fortune.",
+  "image": "Within the earth, wood grows: ascent. So the noble one, following virtue, gathers what is small until it is high and great.",
+  "essence": {
+    "text": "This is the way a tree goes up: from within the earth, without haste, bending round what stands in its path. Nothing blocks the way, and the effort is worth making. Seek out those who can help you, and do so without fear. The great height that you see in others was made of small things, one upon another.",
+    "basis": [
+      "zh:46.judgement",
+      "zh:46.tuan",
+      "zh:46.image",
+      "wilhelm:46"
+    ]
+  },
+  "reading": [
+    {
+      "text": "What is soft rises when its time comes, says the old commentary. It does not force: it is gentle within and finds open ground above. That is why the text tells us not to grieve. Going to see someone important may be frightening, and Wilhelm answers that here there is nothing to fear, and that one has to get to work.",
+      "basis": [
+        "zh:46.tuan",
+        "zh:46.judgement",
+        "wilhelm:46.judgement"
+      ]
+    },
+    {
+      "text": "The south is the side of light and warmth. For the Zhengyi, to set out in that direction is to leave the shade; Legge says that it means simply going forward, with joy. In both cases the direction is clear: towards where one sees better.",
+      "basis": [
+        "zh:46.judgement",
+        "zhengyi:46.judgement",
+        "legge:46.judgement",
+        "wilhelm:46.judgement"
+      ]
+    },
+    {
+      "text": "The lines climb with the tree. First someone trusts; then a small gift is enough; then a whole town lies open. The fourth stops to give thanks on the mountain, and the fifth goes up one step at a time. The sixth goes on climbing in the dark, and there the text changes its tone: what must not stop is the care, and no longer the climb.",
+      "basis": [
+        "zh:46.1",
+        "zh:46.2",
+        "zh:46.3",
+        "zh:46.4",
+        "zh:46.5",
+        "zh:46.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What small thing, done every day, would take me up?",
+    "Whom do I need to go and see, and what holds me back?",
+    "Do I know where I am climbing to?"
+  ],
+  "lines": [
+    {
+      "rendering": "Ascent that meets with trust: great good fortune.",
+      "essence": {
+        "text": "You are right at the bottom, like a root, and nobody has heard of you yet. But those above, says the small image, want the same thing: there is a kinship, and from it comes trust. With trust, one can begin. Go up with them, without pretending to be further on than you are. Who already believes in you, perhaps more than you do yourself?",
+        "basis": [
+          "zh:46.1",
+          "zh:46.1.small",
+          "zhengyi:46.1",
+          "wilhelm:46.1"
+        ]
+      }
+    },
+    {
+      "rendering": "With sincerity, it is favourable to make even a small offering. No fault.",
+      "essence": {
+        "text": "Someone strong and a little rough, with few manners and little to give. It does not matter, says the line: what is true in them is noticed, and the plain gift is accepted. The small image even speaks of joy. There is no need to dress the thing up to be received. What would you present today, if you stopped waiting for it to look better?",
+        "basis": [
+          "zh:46.2",
+          "zh:46.2.small",
+          "zhengyi:46.2",
+          "wilhelm:46.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Ascending into an empty town.",
+      "essence": {
+        "text": "No wall, no guard, no one to say no. Everything that usually holds one back has gone, and the climb is strangely easy. The small image says: no reason to doubt. Notice, though, that the line does not promise good fortune. Wilhelm wonders how long such ease will last, and advises using it now. What is open to you today that may not be open tomorrow?",
+        "basis": [
+          "zh:46.3",
+          "zh:46.3.small",
+          "zhengyi:46.3",
+          "legge:46.3",
+          "wilhelm:46.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The king makes an offering on Mount Qi. Good fortune, no fault.",
+      "essence": {
+        "text": "Mount Qi stood in the homeland of the house of Zhou, before it ruled the world. The one who has climbed goes back there, and gives thanks. The Zhengyi reads it as an open hand: others are coming up as well, and it is better to welcome them than to bar the way. To which place, or to whom, do you owe a word of thanks on your way up?",
+        "basis": [
+          "zh:46.4",
+          "zh:46.4.small",
+          "zhengyi:46.4",
+          "legge:46.4",
+          "wilhelm:46.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Firm and true: good fortune. Climbing the steps.",
+      "essence": {
+        "text": "You are nearly there, and just here lies the temptation to skip a few steps. Wilhelm recommends the opposite: to go slowly, almost hesitating, and stay sober in the middle of success. The small image says that what one wanted is greatly fulfilled. The steps are there to be used, one after another. Which step would you like to skip, and what does it hold up?",
+        "basis": [
+          "zh:46.5",
+          "zh:46.5.small",
+          "zhengyi:46.5",
+          "legge:46.5",
+          "wilhelm:46.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Ascent in the dark. It is favourable to be firm and true without cease.",
+      "essence": {
+        "text": "One climbs because one has always climbed, without seeing where to. Wilhelm says that such a person knows only how to go forward, never how to go back, and wears themselves out. The small image sees the riches shrinking. What the line asks to continue without rest is something else: being conscientious, day after day. What would happen if you stopped on this landing for a while?",
+        "basis": [
+          "zh:46.6",
+          "zh:46.6.small",
+          "zhengyi:46.6",
+          "wilhelm:46.6"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "number": 51,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Trovão",
+  "judgement": "Trovão. O caminho está aberto. Vem o trovão: temor e tremor! Depois risos e conversa: ah, ah! O trovão assusta cem léguas em redor, e não caem da mão a colher e o vinho perfumado.",
+  "image": "Trovão sobre trovão: trovão. Assim, a pessoa nobre, com temor e respeito, põe a vida em ordem e examina-a.",
+  "essence": {
+    "text": "Alguma coisa abala: uma notícia, um acontecimento, uma mudança súbita. O medo é natural, e não precisa de se esconder. Deixe-o passar, e ficará mais desperto o olhar. Depois volta o riso. O que importa é não deixar cair o que lhe é sagrado enquanto tudo treme, e fazer do abalo uma ocasião para olhar para a sua vida.",
+    "basis": [
+      "zh:51.judgement",
+      "zh:51.tuan",
+      "zh:51.image",
+      "wilhelm:51"
+    ]
+  },
+  "reading": [
+    {
+      "text": "A cena é num templo. Alguém segura a colher e o vinho da oferenda quando um trovão abala a terra a cem léguas. Todos têm medo, e essa pessoa também, mas a mão não larga. Wilhelm vê nisto a seriedade interior contra a qual ressaltam os terrores de fora. Segundo o comentário antigo, a quem é capaz disto pode confiar-se também o que é de todos.",
+      "basis": [
+        "zh:51.judgement",
+        "zh:51.tuan",
+        "zhengyi:51.judgement",
+        "wilhelm:51.judgement"
+      ]
+    },
+    {
+      "text": "O medo traz bênção, diz o mesmo comentário: quem apanhou um susto aprende uma medida. A imagem não nos manda procurar trovões. Diz apenas que, quando vierem, podemos servir-nos deles para perguntar o que na nossa vida não está como devia.",
+      "basis": [
+        "zh:51.tuan",
+        "zh:51.image",
+        "wilhelm:51.image"
+      ]
+    },
+    {
+      "text": "Seis pessoas ouvem o mesmo trovão. Uma treme e depois ri; outra perde tudo e sobe aos montes; outra fica aturdida e, ao mexer-se, nada de mau lhe acontece. A quarta atola-se na lama. A quinta vai e vem, com que fazer. A sexta treme, e faz bem em parar.",
+      "basis": [
+        "zh:51.1",
+        "zh:51.2",
+        "zh:51.3",
+        "zh:51.4",
+        "zh:51.5",
+        "zh:51.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que me abalou, e o que é que acordou?",
+    "O que quero manter nas mãos, aconteça o que acontecer?",
+    "O que na minha vida ando a adiar olhar?"
+  ],
+  "lines": [
+    {
+      "rendering": "Vem o trovão: temor e tremor! Em seguida, risos e conversa: ah, ah! Boa fortuna.",
+      "essence": {
+        "text": "O trovão apanha-lhe a casa em primeiro lugar, e por um momento parece que está pior do que os outros. Depois passa, e vem o riso, aquele que se segue a um grande susto. A imagem pequena diz que um medo assim traz bênção, porque depois se sabe melhor como agir. O que lhe ensinou o último susto, quando já se podia rir dele?",
+        "basis": [
+          "zh:51.1",
+          "zh:51.1.small",
+          "zhengyi:51.1",
+          "wilhelm:51.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Vem o trovão: perigo. Ah, perdeu-se o tesouro! Sobe-se aos nove montes. Não corra atrás dele: em sete dias está de volta.",
+      "essence": {
+        "text": "Há uma perda verdadeira, e a linha não faz pouco dela. Diz: vá para um sítio seguro, lá em cima, e deixe ficar o que não pode levar. Correr agora atrás disso seria voltar para dentro da tempestade. Sete dias são uma volta inteira, e o que é seu tem a sua maneira de regressar. Para que lugar seguro poderia subir hoje?",
+        "basis": [
+          "zh:51.2",
+          "zh:51.2.small",
+          "zhengyi:51.2",
+          "legge:51.2",
+          "wilhelm:51.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Trovão que deixa em aturdimento. Mexer-se com o trovão: nenhuma calamidade.",
+      "essence": {
+        "text": "Fica-se ali sem saber que fazer, e tudo parece acontecer muito longe. É uma reação comum a um abalo. A linha sugere uma coisa pequena: mexa-se. Não para fugir, nem para resolver tudo, mas para que o próprio abalo se faça passo. Wilhelm diz que quem se põe em movimento por dentro atravessa o golpe. Qual é o passo mais pequeno que pode dar agora?",
+        "basis": [
+          "zh:51.3",
+          "zh:51.3.small",
+          "zhengyi:51.3",
+          "wilhelm:51.3"
+        ]
+      }
+    },
+    {
+      "rendering": "O trovão afunda-se na lama.",
+      "essence": {
+        "text": "O abalo veio e não deu em nada. Nada resiste, nada cede, tudo é espesso e lento, e a energia perde-se ali. A imagem pequena diz que a luz ainda não chega longe. A linha não louva nem censura, nem sequer traz um presságio. Descreve a lama, e quem a vê pode deixar de esbracejar. O que está a tornar tudo tão pegajoso à sua volta?",
+        "basis": [
+          "zh:51.4",
+          "zh:51.4.small",
+          "zhengyi:51.4",
+          "wilhelm:51.4"
+        ]
+      }
+    },
+    {
+      "rendering": "O trovão vai e volta: perigo. Ah, nada se perdeu, e há que fazer.",
+      "essence": {
+        "text": "Não é um abalo, são uns atrás dos outros, sem tempo para respirar. E no entanto fazem-se as contas, e não falta nada de essencial. A imagem pequena explica-o: a tarefa está no meio, e quem fica no meio não perde nada de grande. Wilhelm diz o mesmo: manter-se no centro do movimento, para não andar aos baldões. Qual é a tarefa que lhe dá chão?",
+        "basis": [
+          "zh:51.5",
+          "zh:51.5.small",
+          "zhengyi:51.5",
+          "wilhelm:51.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Trovão que deixa a tremer, com os olhos a saltar de um lado para o outro. Avançar: infortúnio. O trovão não cai sobre a própria pessoa, cai sobre o vizinho: sem culpa. Entre parentes por casamento há falatório.",
+      "essence": {
+        "text": "Num estado destes não se vê direito, e qualquer decisão sairia mal. A linha pede uma só coisa: não faça nada para já. Ver o que aconteceu ao lado é aviso que chegue, diz a imagem pequena. Outros, ainda tomados pelo susto, talvez falem da sua calma. Deixe-os falar. O que pode esperar até as mãos lhe deixarem de tremer?",
+        "basis": [
+          "zh:51.6",
+          "zh:51.6.small",
+          "zhengyi:51.6",
+          "wilhelm:51.6"
+        ]
+      }
+    }
+  ]
+}

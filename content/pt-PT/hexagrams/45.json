@@ -1,0 +1,127 @@
+{
+  "number": 45,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Reunião",
+  "judgement": "Reunião. O caminho está aberto. O rei vem ao seu templo. É favorável ver quem é grande. O caminho está aberto. É favorável manter firmeza e retidão. Uma grande oferenda: boa fortuna. É favorável ter para onde ir.",
+  "image": "O lago ergue-se acima da terra: reunião. Assim, a pessoa nobre põe as armas em ordem e acautela-se contra o imprevisto.",
+  "essence": {
+    "text": "Pessoas, meios e desejos correm para um mesmo lugar. Só se manterão juntos se houver um centro: alguma coisa que todos honrem, e alguém em quem se confie. O tempo é bom para o que ninguém faz sozinho, e merece um gesto largo. Prepare-se também para o inesperado, porque onde muito se junta, muito pode transbordar.",
+    "basis": [
+      "zh:45.judgement",
+      "zh:45.tuan",
+      "zh:45.image",
+      "wilhelm:45"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O rei vem ao templo dos que o precederam. Wilhelm pensa numa família, que se junta à volta do pai e, mais tarde, à volta da memória dos seus mortos. O Zhengyi acrescenta que uma multidão sem quem a segure ou se dispersa ou cai na desordem. Daí quem é grande, e daí a oferenda larga, pois nada de pequeno estaria à altura de um momento assim.",
+      "basis": [
+        "zh:45.judgement",
+        "wilhelm:45.judgement",
+        "zhengyi:45.judgement"
+      ]
+    },
+    {
+      "text": "O comentário antigo diz que, olhando para o que se junta, se conhece o coração de todas as coisas. A imagem é mais prudente: um lago acima da terra pode romper as margens. Cuidar das armas, aqui, é pensar adiante enquanto tudo corre bem.",
+      "basis": [
+        "zh:45.tuan",
+        "zh:45.image",
+        "wilhelm:45.image"
+      ]
+    },
+    {
+      "text": "As linhas contam como se chega a pertencer. A primeira hesita e chama; a segunda deixa-se levar; a terceira suspira fora do círculo e segue na mesma. A quarta e a quinta juntam os outros. A sexta chora por estar só, e nem por isso há nela culpa.",
+      "basis": [
+        "zh:45.1",
+        "zh:45.2",
+        "zh:45.3",
+        "zh:45.4",
+        "zh:45.5",
+        "zh:45.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que mantém juntas as pessoas que quero reunir?",
+    "À volta de quem ou de quê me estou a juntar?",
+    "O que poderia transbordar, e o que posso preparar já?"
+  ],
+  "lines": [
+    {
+      "rendering": "Há sinceridade, mas não até ao fim: ora confusão, ora reunião. Chama-se em voz alta e, com um aperto de mão, vem o riso. Não se aflija. Ir adiante: sem culpa.",
+      "essence": {
+        "text": "Quer-se entrar e não se ousa bem; chega-se perto, ouve-se este e aquele e volta-se atrás. A imagem pequena diz que é a vontade que se baralhou. A saída é simples e pede alguma coragem: chamar, com clareza. Uma só mão estendida pode bastar para que as lágrimas se tornem riso. A quem poderia dizer que gostava de vir?",
+        "basis": [
+          "zh:45.1",
+          "zh:45.1.small",
+          "zhengyi:45.1",
+          "wilhelm:45.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Deixar-se levar: boa fortuna, sem culpa. Com sinceridade, é favorável fazer mesmo uma oferenda pequena.",
+      "essence": {
+        "text": "Há encontros que não se planeiam: puxam por nós, e basta não resistir. Onde existe esse parentesco interior, diz Wilhelm, não são precisos grandes preparativos nem formalidades. A oferenda da primavera era a mais simples do ano, e era aceite, porque vinha do coração. Que coisa pequena e verdadeira poderia levar, sem esperar por ter mais?",
+        "basis": [
+          "zh:45.2",
+          "zh:45.2.small",
+          "zhengyi:45.2",
+          "legge:45.2",
+          "wilhelm:45.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Reunião entre suspiros. Nada há de favorável. Ir adiante: sem culpa. Um pequeno embaraço.",
+      "essence": {
+        "text": "Os outros parecem ter-se já encontrado todos, e alguém fica à beira, a suspirar. Continuar ali não ajuda ninguém. Ir adiante pode custar um momento sem jeito, como o de quem chega com a conversa começada, e não há culpa nisso. A imagem pequena promete alguém, em cima, que cede e dá lugar. A que porta não bateu por vergonha?",
+        "basis": [
+          "zh:45.3",
+          "zh:45.3.small",
+          "zhengyi:45.3",
+          "wilhelm:45.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Grande boa fortuna. Sem culpa.",
+      "essence": {
+        "text": "Alguém junta gente à sua volta em nome de outra pessoa, sem ocupar o lugar mais alto. A imagem pequena lembra que a posição não é bem a certa, e por isso a fortuna tem de ser grande para que nada fique torto. Wilhelm diz o que a torna assim: não procurar vantagem própria. Para quem está, na verdade, a juntar estas pessoas?",
+        "basis": [
+          "zh:45.4",
+          "zh:45.4.small",
+          "zhengyi:45.4",
+          "wilhelm:45.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Reunião, com lugar para isso. Sem culpa. Onde falta sinceridade: grandeza, e sempre firmeza e retidão. O arrependimento desaparece.",
+      "essence": {
+        "text": "As pessoas vêm, e algumas vêm só por causa do lugar que ocupa. Não vale a pena ofender-se. Uma confiança dessas não se exige; ganha-se devagar, com largueza e constância, durante muito tempo. A imagem pequena admite que a luz ainda não se vê por inteiro. O que faria da mesma maneira, mesmo que ainda ninguém acreditasse?",
+        "basis": [
+          "zh:45.5",
+          "zh:45.5.small",
+          "zhengyi:45.5",
+          "legge:45.5",
+          "wilhelm:45.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Suspirar e lamentar, com lágrimas a correr. Sem culpa.",
+      "essence": {
+        "text": "Alguém quis pertencer e ficou a sós, lá em cima, sem ninguém por perto. A linha não pede boa cara: deixa chorar, e diz que nisso não há culpa. A imagem pequena acrescenta apenas que ali em cima não há sossego. Às vezes são estas lágrimas, quando alguém as vê, que trazem o outro de volta. Quem poderia saber como isto lhe dói?",
+        "basis": [
+          "zh:45.6",
+          "zh:45.6.small",
+          "zhengyi:45.6",
+          "wilhelm:45.6"
+        ]
+      }
+    }
+  ]
+}

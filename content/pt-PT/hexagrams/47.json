@@ -1,0 +1,129 @@
+{
+  "number": 47,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Em Aperto",
+  "judgement": "Em Aperto. O caminho está aberto. Firmeza e retidão: para quem é grande, boa fortuna. Sem culpa. Dizem-se palavras, e ninguém acredita nelas.",
+  "image": "O lago não tem água: em aperto. Assim, a pessoa nobre empenha a própria vida em seguir o seu propósito.",
+  "essence": {
+    "text": "O lago secou, e está-se fechado: faltam meios, forças ou tempo. Explicar de pouco serve, porque ninguém está a ouvir. Resta aquilo que nenhuma falta consegue tirar: saber o que se quer e quem se é. O texto antigo diz que mesmo aqui há passagem. Fale pouco, poupe as forças e aceite a ajuda de quem a oferecer.",
+    "basis": [
+      "zh:47.judgement",
+      "zh:47.tuan",
+      "zh:47.image",
+      "zhengyi:47.judgement",
+      "wilhelm:47.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O carácter mostra uma árvore dentro de um recinto, sem espaço para estender os ramos. As linhas mostram o mesmo: as inteiras estão cobertas ou apertadas pelas partidas. O comentário antigo pergunta quem é capaz de estar em risco e guardar a alegria, em aperto e sem perder aquilo que deixa passar. E responde: só a pessoa nobre. A alegria é aqui uma disciplina, e não uma disposição.",
+      "basis": [
+        "zh:47.tuan",
+        "zhengyi:47.judgement",
+        "wilhelm:47.judgement",
+        "legge:47.judgement"
+      ]
+    },
+    {
+      "text": "A imagem usa palavras fortes, que pedem cuidado. Empenhar a vida num propósito é dar-lhe os seus dias, e continuar fiel a si quando as circunstâncias não se podem mudar. O texto não pede a ninguém que se faça mal. E quem teima em falar, acrescenta o comentário, só chega mais depressa ao fim da estrada.",
+      "basis": [
+        "zh:47.image",
+        "wilhelm:47.image",
+        "zh:47.tuan"
+      ]
+    },
+    {
+      "text": "Cada linha tem a sua prisão: um cepo nu, uma mesa cheia, uma rocha, um carro de metal, um avental de cerimónia, trepadeiras. Umas são duras e outras quase confortáveis. A última é a mais fraca de todas, e o que nela prende é sobretudo uma frase que se repete por dentro.",
+      "basis": [
+        "zh:47.1",
+        "zh:47.2",
+        "zh:47.3",
+        "zh:47.4",
+        "zh:47.5",
+        "zh:47.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que falta ao certo, e o que ainda cá está?",
+    "O que ando a tentar explicar a quem não está a ouvir?",
+    "Quem me poderia ajudar, se eu pedisse?"
+  ],
+  "lines": [
+    {
+      "rendering": "As nádegas em aperto num cepo nu. Entra-se num vale escuro, e durante três anos nada se vê.",
+      "essence": {
+        "text": "Alguém sentou-se onde não há conforto nem abrigo, e por ali ficou. O vale escurece, e começa a parecer que não há mais nada. Wilhelm diz que o mais duro, aqui, é o que se fecha por dentro. Se o seu vale está escuro há muito tempo, não fique lá a sós: conte a alguém, e peça ajuda. Quem poderia hoje sentar-se ao seu lado?",
+        "basis": [
+          "zh:47.1",
+          "zh:47.1.small",
+          "zhengyi:47.1",
+          "wilhelm:47.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Em aperto entre vinho e comida. O avental escarlate vem a chegar. É favorável fazer oferendas. Avançar: infortúnio. Sem culpa.",
+      "essence": {
+        "text": "Por fora não falta nada: há mesa, há vinho. O aperto é por dentro, em dias todos iguais que parecem não dar para lado nenhum. E a ajuda já vem: o avental escarlate era o traje de cerimónia de quem chega de cima. Não é altura de correr ao seu encontro, mas de se preparar em silêncio. O que lhe falta no meio de tanto?",
+        "basis": [
+          "zh:47.2",
+          "zh:47.2.small",
+          "zhengyi:47.2",
+          "legge:47.2",
+          "wilhelm:47.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Em aperto contra a rocha, com apoio em cardos. Entra-se em casa e não se vê a mulher. Infortúnio.",
+      "essence": {
+        "text": "Empurra-se o que não se move, procura-se apoio no que pica, e depois volta-se a casa e não se encontra ninguém. A linha é dura, e descreve uma pressa que piora tudo. Wilhelm nota que a rocha só aperta quem se atira contra ela. Parar já é um começo. Em que se está a apoiar que lhe faz doer, e que poderia largar?",
+        "basis": [
+          "zh:47.3",
+          "zh:47.3.small",
+          "zhengyi:47.3",
+          "wilhelm:47.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Vir devagar, devagar, em aperto por causa de um carro de metal. Embaraço, mas acaba bem.",
+      "essence": {
+        "text": "Alguém quer ajudar quem está em baixo, e demora a chegar. O carro rico mete-se no caminho: as companhias, o conforto, aquilo a que não se pode dizer que não. Não fica bem, e a linha não o esconde. Mas a vontade era boa, e a imagem pequena diz que por fim os dois se juntam. Que belo carro lhe está a causar o atraso?",
+        "basis": [
+          "zh:47.4",
+          "zh:47.4.small",
+          "zhengyi:47.4",
+          "wilhelm:47.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Nariz e pés cortados. Em aperto por causa do avental vermelho. Depois, a pouco e pouco, há alegria. É favorável fazer oferendas.",
+      "essence": {
+        "text": "O nariz e os pés: ferido em cima e em baixo, diz Wilhelm, sem ajuda justamente de quem tinha o dever de a dar. O Zhengyi lê a linha de outra maneira: foi a própria dureza que afastou os outros. Em ambos, a saída é lenta e passa pelo silêncio e pela paciência. Onde poderia deixar de forçar, e esperar que as coisas se soltem?",
+        "basis": [
+          "zh:47.5",
+          "zh:47.5.small",
+          "zhengyi:47.5",
+          "legge:47.5",
+          "wilhelm:47.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Em aperto entre trepadeiras, em chão que treme. Diz-se: mexer-me traz arrependimento. Há arrependimento. Avançar: boa fortuna.",
+      "essence": {
+        "text": "As trepadeiras parecem cordas, e cedem a um puxão firme. O que ainda prende é o hábito de ter estado preso, e a frase que se diz por dentro: se me mexer, arrependo-me. Que venha o arrependimento, diz a linha, e avance na mesma. O fim do aperto está mais perto do que parece. Que frase repete para si, e será que ainda é verdade?",
+        "basis": [
+          "zh:47.6",
+          "zh:47.6.small",
+          "zhengyi:47.6",
+          "wilhelm:47.6"
+        ]
+      }
+    }
+  ]
+}

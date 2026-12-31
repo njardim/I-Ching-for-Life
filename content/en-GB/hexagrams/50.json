@@ -1,0 +1,128 @@
+{
+  "number": 50,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "The Cauldron",
+  "judgement": "The Cauldron. The greatest good fortune. The way is open.",
+  "image": "Above the wood there is fire: the cauldron. So the noble one sets their position right and gives substance to their mandate.",
+  "essence": {
+    "text": "The cauldron turns what is raw into food, and serves the altar and the table. So it is with what you have in your hands: it needs a steady fire, a vessel that stands well, and time. Offer what you have of the best, and use it to nourish people of worth. When everything is in its place, what is common becomes something to celebrate.",
+    "basis": [
+      "zh:50.judgement",
+      "zh:50.tuan",
+      "zh:50.image",
+      "wilhelm:50.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "This hexagram and the Well are the only two named after objects made by human hands. In this one the drawing itself is a cauldron: the broken line below is the feet, the whole ones the belly, the broken line above the handles, and the last line the bar to carry it. Wood feeds the fire, and the fire cooks.",
+      "basis": [
+        "zh:50.tuan",
+        "legge:50.judgement",
+        "wilhelm:50.judgement"
+      ]
+    },
+    {
+      "text": "The old commentary gives it two uses: to make offerings to the Lord on High, and to feed the wise with abundance. The well gives water to everyone; the cauldron cares for those whose work will nourish others. After the change of skin, says the Zhengyi, comes this vessel that makes things new.",
+      "basis": [
+        "zh:50.tuan",
+        "zhengyi:50.judgement",
+        "wilhelm:50.judgement",
+        "zh:50.image"
+      ]
+    },
+    {
+      "text": "The lines go up the vessel. Tip out the old remains; keep what is good away from envy; wait, if nobody can lift it yet. The fourth breaks a leg under too much weight. The last two are the handles and the bar, by which the food at last reaches the table.",
+      "basis": [
+        "zh:50.1",
+        "zh:50.2",
+        "zh:50.3",
+        "zh:50.4",
+        "zh:50.5",
+        "zh:50.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What am I cooking, and for whom?",
+    "What needs to be emptied before I begin again?",
+    "Is the vessel standing firmly on its feet?"
+  ],
+  "lines": [
+    {
+      "rendering": "The cauldron with its feet in the air. It is favourable for getting rid of what has gone bad. Taking a concubine, for the sake of her son. No fault.",
+      "essence": {
+        "text": "An upside-down cauldron looks like a disaster, and it is a cleaning. The old remains come out, and there is room for something new. The other image belongs to a world that is no longer ours: someone of low standing receives honour for what they bring into the house. In both, what seemed out of place turns out well. What would be worth turning upside down?",
+        "basis": [
+          "zh:50.1",
+          "zh:50.1.small",
+          "zhengyi:50.1",
+          "legge:50.1",
+          "wilhelm:50.1"
+        ]
+      }
+    },
+    {
+      "rendering": "The cauldron is full. My counterpart has an ailment, and cannot come near me. Good fortune.",
+      "essence": {
+        "text": "There is something solid inside, and it is yours. Someone near you is unwell with it: Legge and Wilhelm speak of dislike and of envy. The line does not tell you to fight, only says that it does not reach you. The small image asks for care about where one goes with a full vessel. What have you really done, that does not depend on anyone’s opinion?",
+        "basis": [
+          "zh:50.2",
+          "zh:50.2.small",
+          "zhengyi:50.2",
+          "legge:50.2",
+          "wilhelm:50.2"
+        ]
+      }
+    },
+    {
+      "rendering": "The handles of the cauldron have changed, and its going is blocked. The fat of the pheasant is not eaten. When the rain comes, regret wanes. Good fortune in the end.",
+      "essence": {
+        "text": "Inside there is a delicacy, and nobody can lift the vessel to serve it. So it is with someone whose gifts are not seen: the food is good, and it is the handle that is missing. Then it rains, the tension breaks, and things begin to move. Until then, says Wilhelm, take care that there really is something inside. By which handle could others take hold of what you offer?",
+        "basis": [
+          "zh:50.3",
+          "zh:50.3.small",
+          "zhengyi:50.3",
+          "wilhelm:50.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The cauldron breaks a leg. The duke’s meal is spilt, and he himself is spattered. Misfortune.",
+      "essence": {
+        "text": "The weight was more than the leg could bear. Someone took on a task too great for their strength, or handed part of it to those who could not carry it, and now everything is on the floor. The small image asks what has become of trust. The line describes the fall so that it may be seen before it happens. What are you carrying that needs one more leg?",
+        "basis": [
+          "zh:50.4",
+          "zh:50.4.small",
+          "zhengyi:50.4",
+          "wilhelm:50.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The cauldron has yellow handles and a carrying bar of metal. It is favourable to stay firm and true.",
+      "essence": {
+        "text": "Yellow is the colour of the middle, and a handle is hollow so that something can pass through it. Such is the person who leads and lets themselves be helped: open, without airs, and so they find strong people for the work. Wilhelm says that this openness has to be kept up, without being shaken. What advice would you let in today, and from whom?",
+        "basis": [
+          "zh:50.5",
+          "zh:50.5.small",
+          "zhengyi:50.5",
+          "wilhelm:50.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The cauldron has a carrying bar of jade. Great good fortune. Nothing that is not favourable.",
+      "essence": {
+        "text": "Jade is hard, and it has a gentle shine. So is the counsel of someone wise: clear, and with nothing in it that hurts. The small image speaks of the strong and the soft in the right measure. The meal is ready, the vessel can be lifted, and there is enough for everyone. How would you say the same truth with the gentleness of jade?",
+        "basis": [
+          "zh:50.6",
+          "zh:50.6.small",
+          "zhengyi:50.6",
+          "wilhelm:50.6"
+        ]
+      }
+    }
+  ]
+}
