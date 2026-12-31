@@ -92,11 +92,15 @@ class LineFigure extends StatelessWidget {
   final Animation<double>? reveal;
 
   @override
-  Widget build(BuildContext context) => Baked(
-    margin: 8,
-    reveal: reveal,
-    painter: _LinePainter(value, number, Ink.of(context)),
-  );
+  Widget build(BuildContext context) {
+    final line = Baked(
+      margin: 8,
+      reveal: reveal,
+      painter: _LinePainter(value, number, Ink.of(context)),
+    );
+    // Alone while it is brushed, as the coins are.
+    return reveal == null ? line : RepaintBoundary(child: line);
+  }
 }
 
 class _LinePainter extends CustomPainter {
