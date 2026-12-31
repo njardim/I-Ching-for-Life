@@ -144,3 +144,39 @@ Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge
 | 28, line 2: 稊 | "producing shoots" | "treibt einen Wurzelsproß" | Fine growth | "puts out new shoots" |
 | 28, line 4: 有它吝 | "If (the subject of it) looks for other (help but that of line one), there will be cause for regret" | "Sind Hintergedanken da, ist es beschämend" | The heart is not wide: it holds to line 1 | "If there is something more: embarrassment": what it is, the Chinese does not say. 它 as in 8 line 1 |
 | 28, line 6: 凶无咎 | "There will be evil, but no ground for blame" | "Unheil. Kein Makel" | The purpose was good and the work failed | Both words, as they stand. The interpretation does not praise the sacrifice: it tells who is in deep water to call for help |
+
+## Hexagrams 29 to 36 (Phase 4)
+
+Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge 1882 (PDF pages
+152-170) and Wilhelm volume 1 (PDF pages 106-128).
+
+| Place | Legge | Wilhelm | Zhengyi | Choice and reason |
+|---|---|---|---|---|
+| 29, judgement: 習坎 | "Khan, here repeated" | "Das wiederholte Abgründige" | 習 is doubled, and also to practise | "The ravine, again". The second meaning, practice, is in the interpretation. The name is a place with water in it, as Legge's "defile" |
+| 29, line 3: 險且枕 | "All is peril to him and unrest" | "In solcher Gefahr halte zunächst inne" | 枕 is propped up, without rest | "In peril, and with no rest", with Legge and the Zhengyi. Wilhelm's advice to stop is in the interpretation |
+| 29, line 4: 簋貳 | "a subsidiary basket of rice" | "eine Reisschale als Zugabe", correcting "zwei Reisschalen" | Two bowls (二簋之食) | "two bowls of food", with the Zhengyi: 貳 is two |
+| 29, line 4: 納約自牖 | "introduces his important lessons (as his ruler's) intelligence admits" | "Einfach zum Fenster hineingereicht" | What is simplest, handed in by the window | "handed in simply through the window", with Wilhelm and the Zhengyi. Legge's lesson is in the interpretation: one begins with what the other can see |
+| 29, line 5: 祗既平 | "but order will (soon) be brought about" | "Er wird nur bis zum Rand gefüllt" | 祗 is an empty word: only once it is level is there no fault | "Once the water is level, no fault", with the Zhengyi |
+| 30, line 1: 履錯然 | "ready to move with confused steps" | "Die Fußspuren laufen kreuz und quer" | 錯然 is the look of someone careful | "Steps that criss-cross", with both translators. The interpretation tells of the other reading |
+| 30, line 3: 不鼓缶而歌 | "Instead of playing on his instrument of earthenware, and singing to it, he utters the groans" | "Schlagen die Menschen entweder auf den Topf und singen, Oder sie seufzen laut" | Who does not hand over the work and sing ends in lament | "Without beating the clay pot and singing, there is only the lament", with Legge and the Zhengyi. For Wilhelm both are wrong; the interpretation keeps his warning |
+| 30, line 6: 獲匪其醜 | "Where his prisoners were not their associates, he does not punish" | "Und die Nachläufer gefangen zu nehmen" | Those taken are not of his own kind | "those who are taken are not the crowd that follows": 醜 is the crowd. Legge and Wilhelm's note agree that the followers are spared |
+| 31, name: 咸 | "mutual influence" | "Die Einwirkung (Die Werbung)" | 感, to feel, to be moved | "Shared Feeling": the commentary gives 感, and the ordinary meaning of 咸 is "together" |
+| 31, line 3: 執其隨 | "keeping close hold of those whom he follows" | "Hält sich an das, was ihm folgt" | The will is to follow others | "holding on to what one follows", with Legge and the Zhengyi |
+| 31, line 5: 脢 | "the flesh along the spine above the heart" | "im Nacken" | Above the heart and below the mouth | "in the upper back", which all three allow |
+| 32, line 1: 浚恆 | "deeply (desirous) of long continuance" | "Zu rasch Dauer wollen" | Digs to the bottom at the very beginning | "Digging deep for constancy": 浚 is to dig deep. That it is too early is in the interpretation, from the small image |
+| 32, line 6: 振恆 | "exciting himself to long continuance" | "Rastlosigkeit als dauernder Zustand" | Movement taken as what is constant | "Constant agitation", with Wilhelm and the Zhengyi |
+| 33, line 2: 執之 | "holding (his purpose) fast" | A small one holds on to the noble one | Holds those who would leave, by what is central and gentle | "Held with the hide of a yellow ox", without saying who holds whom. The interpretation says that the sources differ |
+| 33, line 4: 好遯 | "retiring notwithstanding his likings" | "Freiwilliger Rückzug" | Leaves what is dear | "Withdrawing from what is dear", with Legge and the Zhengyi |
+| 33, line 4: 小人否 | "a small man cannot attain to this" | "Dem Gemeinen Niedergang" | 否 is bad | "for the small person, no", with Legge: the character is a plain "not" |
+| 33, line 6: 肥遯 | "retiring in a noble way" | "Heiterer Rückzug" | 肥 is ample, at ease (饒裕) | "with room to spare", with the Zhengyi |
+| 34, line 1: 有孚 | "most certainly" | "Das ist gewißlich wahr" | Its misfortune is certain (凶其信矣) | "that is certain", and not "there is sincerity": all three agree. It is an exception in `content/omens.json` |
+| 34, line 3: 用罔 | "one whose rule is not to do so" | "der Edle wirkt nicht so" | 罔 is a net: takes it as a snare for himself | "the noble one does not", with both translators |
+| 34, line 4: 輹 | "the wheel-spokes of a large waggon" | "der Achse eines großen Wagens" | The straps that hold the axle | "the axle straps", as in 26 line 2 |
+| 34, line 5: 易 | "in the ease of his position" | "in Leichtigkeit" | In an easy moment, not in peril | "with ease": all three |
+| 34, line 6: 艱則吉 | "if he realise the difficulty" | "Merkt man die Schwierigkeit, so bringt das Heil" | Keeps to one purpose in hardship | "Seeing how hard it is: good fortune", with both translators |
+| 35, judgement: 康侯 | "a prince who secures the tranquillity (of the people)" | "Der starke Fürst" | 康 is a name of praise | "The worthy lord", with the Zhengyi |
+| 35, line 1: 罔孚 | "If trust be not reposed in him" | "Wenn man kein Vertrauen findet" | Others do not believe yet | "The sincerity goes unseen": 孚 keeps its one term, and what is missing is on the side of the others |
+| 35, line 2: 王母 | "his grandmother"; in the note, literally "the king's mother" | "seiner Ahnfrau" | A mother, who does good within and unseen | "the grandmother", with Legge |
+| 35, line 4: 鼫鼠 | "like a marmot" | "wie ein Hamster" | An animal with five skills and no mastery | "a field rat": 鼠 is a rat or mouse. The interpretation tells of the five skills |
+| 36, line 3: 不可疾貞 | "He should not be eager to make (all) correct (at once)" | "Man darf nicht zu eilig Beharrlichkeit erwarten" | It cannot be put right quickly | "What is firm and true cannot be hurried": all three |
+| 36, line 4: 獲明夷之心 | "he is able to carry out the mind appropriate" to the hexagram | "Man erhält das Herz der Verfinsterung des Lichts" | Learns its mind, and so can leave in time | "reaches the heart of the light wounded", with Wilhelm and the Zhengyi |

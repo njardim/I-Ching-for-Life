@@ -1,0 +1,128 @@
+{
+  "number": 36,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Luz Ferida",
+  "judgement": "Luz ferida. É favorável manter, na dificuldade, firmeza e retidão.",
+  "image": "A luz entra na terra: luz ferida. Assim, a pessoa nobre, ao conduzir a multidão, serve-se da escuridão e continua clara.",
+  "essence": {
+    "text": "O sol foi para baixo da terra. Não se apagou. Quando quem manda não suporta a clareza, tapar a lâmpada não é mentir: é uma maneira de guardar a chama. Conserve o que sabe, escolha a quem o mostra, e mantenha a retidão por dentro. E, se alguém lhe faz mal, procure ajuda, e procure a saída.",
+    "basis": [
+      "zh:36.judgement",
+      "zh:36.tuan",
+      "zh:36.image",
+      "legge:36",
+      "wilhelm:36"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O nome fala de uma ferida: magoaram a luz. O comentário antigo lembra duas pessoas que viveram isto. O rei Wen era claro por dentro e dócil por fora, e assim atravessou grandes provações; o príncipe Ji manteve reta a vontade num mal que estava dentro da própria família. Nenhum deles apagou a luz. Taparam-na, e ela durou mais do que a noite.",
+      "basis": [
+        "zh:36.tuan",
+        "legge:36",
+        "wilhelm:36.judgement"
+      ]
+    },
+    {
+      "text": "Há aqui uma lição também para quem conduz. A pessoa nobre serve-se da escuridão e continua clara, e não precisa de mostrar tudo o que vê. Em tempos assim, diz Wilhelm, nem se entra nos hábitos dos outros nem se arrastam para a luz. Pode deixar-se muita coisa como está, sem se deixar enganar.",
+      "basis": [
+        "zh:36.image",
+        "zhengyi:36.image",
+        "wilhelm:36.image"
+      ]
+    },
+    {
+      "text": "As linhas são maneiras de atravessar uma noite: voar baixo e passar fome, aceitar um cavalo forte, apanhar a causa sem apressar o resto, compreender e partir, ficar e guardar silêncio. Nenhuma delas é cobarde. A última linha é a da própria escuridão, que subiu ao céu e depois caiu. As noites também acabam.",
+      "basis": [
+        "zh:36.1",
+        "zh:36.2",
+        "zh:36.3",
+        "zh:36.4",
+        "zh:36.5",
+        "zh:36.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Que luz preciso agora de proteger?",
+    "Com quem posso ainda falar com inteira clareza?",
+    "É altura de ficar a coberto, ou altura de sair?"
+  ],
+  "lines": [
+    {
+      "rendering": "A luz ferida, em voo, deixa cair as asas. A pessoa nobre a caminho: três dias sem comer. Há para onde ir, e o anfitrião tem que dizer.",
+      "essence": {
+        "text": "Quem vê cedo que está a escurecer parte cedo, e voa baixo. Isso tem um preço: passa-se fome, e quem dá abrigo faz comentários. A imagem pequena diz que é justo, neste caminho, não comer. Nem todos precisam de compreender. Que preço aceita pagar para não viver contra si?",
+        "basis": [
+          "zh:36.1",
+          "zh:36.1.small",
+          "zhengyi:36.1",
+          "legge:36.1",
+          "wilhelm:36.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Luz ferida, atingida na coxa esquerda. A ajuda vem com um cavalo forte. Boa fortuna.",
+      "essence": {
+        "text": "Dói, e atrasa o passo, mas não é o fim. Há um cavalo forte à mão: alguém, ou alguma coisa, que leva enquanto a perna sara. A boa fortuna está em aceitá-lo a tempo, e a ninguém se pede heroísmo por causa de uma ferida. Que ajuda já lá está, selada e à espera, e ainda não aceitou?",
+        "basis": [
+          "zh:36.2",
+          "zh:36.2.small",
+          "zhengyi:36.2",
+          "legge:36.2",
+          "wilhelm:36.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Luz ferida, à caça no sul. Apanha-se a grande cabeça. Firmeza e retidão não se podem apressar.",
+      "essence": {
+        "text": "No sul, onde a luz é mais forte, encontra-se e apanha-se a causa da noite. É um grande êxito, diz a imagem pequena. E logo a linha pede calma: os velhos hábitos não caem com o seu chefe, e endireitar as coisas demora mais do que vencer. O que precisa de tempo para se compor, mesmo agora que o principal está resolvido?",
+        "basis": [
+          "zh:36.3",
+          "zh:36.3.small",
+          "zhengyi:36.3",
+          "legge:36.3",
+          "wilhelm:36.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Entrar pelo lado esquerdo do ventre, chegar ao coração da luz ferida, e sair pela porta e pelo pátio.",
+      "essence": {
+        "text": "Esteve perto o bastante para ver o assunto por dentro, e agora sabe o que o move. Tanto Wilhelm como o Zhengyi entendem que quem viu isto pode sair a tempo, e pela porta da frente. Partir não é trair, quando já não há mais a esperar. O que compreendeu, de tão perto, e já não pode fingir que não sabe?",
+        "basis": [
+          "zh:36.4",
+          "zh:36.4.small",
+          "zhengyi:36.4",
+          "wilhelm:36.4"
+        ]
+      }
+    },
+    {
+      "rendering": "A luz ferida do príncipe Ji. É favorável manter firmeza e retidão.",
+      "essence": {
+        "text": "O príncipe Ji era da família do próprio tirano, e não podia partir. Escondeu o bom senso, fingiu-se louco, e por dentro nunca cedeu. Uma luz assim não se apaga, diz a imagem pequena. Há situações de onde hoje não se pode sair, e pode-se atravessá-las sem ficar igual a elas. Onde guarda a parte de si a que ninguém chega?",
+        "basis": [
+          "zh:36.5",
+          "zh:36.5.small",
+          "wilhelm:36.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Luz não: escuridão. Primeiro subiu ao céu, depois entrou na terra.",
+      "essence": {
+        "text": "É este o destino de quem fere. Subiu tão alto que poderia ter iluminado as terras de todos os lados, diz a imagem pequena, e caiu porque perdeu a regra. Wilhelm acrescenta que a escuridão vive do bem que tapa, e fica sem chão quando acaba de vencer. O que lhe parece agora invencível, e talvez esteja perto do fim?",
+        "basis": [
+          "zh:36.6",
+          "zh:36.6.small",
+          "zhengyi:36.6",
+          "wilhelm:36.6"
+        ]
+      }
+    }
+  ]
+}

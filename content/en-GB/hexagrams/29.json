@@ -1,0 +1,129 @@
+{
+  "number": 29,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "The Ravine",
+  "judgement": "The ravine, again. There is sincerity: in the heart, the way is open. Acting wins esteem.",
+  "image": "Water comes on and on: the ravine, again. So the noble one keeps virtue constant in conduct, and practises the work of teaching.",
+  "essence": {
+    "text": "Danger comes, and then it comes again. Water shows how to pass: it fills each hollow, shrinks from no drop, and stays water all the way down. Keep what is sincere in your heart and practise, because the ravine too can be learned. If the danger is real, tell someone where you are: nobody has to cross it alone.",
+    "basis": [
+      "zh:29.judgement",
+      "zh:29.tuan",
+      "zh:29.image",
+      "wilhelm:29"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The figure is the same one twice: a whole line shut in between two broken ones, like water between steep banks. The old commentary says that water flows on and does not pile up, and that it goes through peril without losing its good faith. Legge sees a mind sharpened by the danger. The way that opens here opens first within.",
+      "basis": [
+        "zh:29.tuan",
+        "zh:shuogua.7",
+        "legge:29",
+        "wilhelm:29.judgement"
+      ]
+    },
+    {
+      "text": "The first word of the judgement means to repeat, and also to practise. The Zhengyi keeps both meanings: the peril is doubled, and one learns to pass through it by practice. The image draws from this a lesson for whoever teaches: what is good becomes character only by being repeated. Water arrives because it keeps on coming.",
+      "basis": [
+        "zh:29.judgement",
+        "zh:29.image",
+        "zhengyi:29.judgement",
+        "wilhelm:29.image"
+      ]
+    },
+    {
+      "text": "Peril has its uses too: heaven is safe, says the commentary, because it cannot be climbed. But the lines ask for no heroic leap. They speak of small gains, of plain food passed in through a window, of water that rises only as far as it must. Look for the lowest edge of the bank, and leave by there.",
+      "basis": [
+        "zh:29.tuan",
+        "zh:29.2",
+        "zh:29.4",
+        "zh:29.5",
+        "wilhelm:29.5"
+      ]
+    }
+  ],
+  "questions": [
+    "What has this danger already taught me?",
+    "What do I want to keep the same inside me, whatever happens outside?",
+    "Who could pass me something simple through the window?"
+  ],
+  "lines": [
+    {
+      "rendering": "The ravine, again, and a fall into a pit within the ravine. Misfortune.",
+      "essence": {
+        "text": "One can also get used to danger the wrong way, until it no longer looks like danger. The small image says that the path has been lost, and from down there nobody is within reach. This is the moment to stop digging and to call out. What have you come to find normal that, seen from outside, is not?",
+        "basis": [
+          "zh:29.1",
+          "zh:29.1.small",
+          "zhengyi:29.1",
+          "wilhelm:29.1"
+        ]
+      }
+    },
+    {
+      "rendering": "In the ravine there is peril. Seek small gains.",
+      "essence": {
+        "text": "You are not out yet, and the line does not pretend that you are. A spring too begins as a thread of water, long before it opens a path. Be content, for today, with what can be had: an hour of rest, one problem fewer, one person on your side. What small gain is within reach right now?",
+        "basis": [
+          "zh:29.2",
+          "zh:29.2.small",
+          "zhengyi:29.2",
+          "wilhelm:29.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Coming and going, ravine upon ravine. In peril, and with no rest: a fall into a pit within the ravine. Not the time to act.",
+      "essence": {
+        "text": "There is danger behind, there is danger ahead, and the place in between gives no rest. Here every effort digs deeper, and the small image says that in the end nothing comes of it. Hard as it is, stay still until a way out shows itself. What are you doing out of sheer restlessness, that you could leave undone today?",
+        "basis": [
+          "zh:29.3",
+          "zh:29.3.small",
+          "zhengyi:29.3",
+          "legge:29.3",
+          "wilhelm:29.3"
+        ]
+      }
+    },
+    {
+      "rendering": "A jar of wine, two bowls of food, in earthenware, handed in simply through the window. In the end, no fault.",
+      "essence": {
+        "text": "In hard times ceremony falls away. A little wine, plain food, clay bowls passed in through the window: it is enough, because it is honest. A window is also where the light comes in, and so one begins with what the other person can already see. What simple thing could you offer today, without waiting for a better occasion?",
+        "basis": [
+          "zh:29.4",
+          "zh:29.4.small",
+          "zhengyi:29.4",
+          "legge:29.4",
+          "wilhelm:29.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The ravine is not full. Once the water is level, no fault.",
+      "essence": {
+        "text": "Water does not heap itself up: it rises as far as the lowest edge, and there it flows away. The end of the danger is close, but it has not come, and the small image says that the centre is not yet great. Do not aim at more than getting out. What would be just enough, now, to leave this behind?",
+        "basis": [
+          "zh:29.5",
+          "zh:29.5.small",
+          "zhengyi:29.5",
+          "legge:29.5",
+          "wilhelm:29.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Bound with cords and ropes, shut in among thorns: three years without finding the way. Misfortune.",
+      "essence": {
+        "text": "The path was lost, and one thing got tangled in another until nothing moves. The three years are long, but the old commentary sees an end to them, when the way back can be sought. Until then, pulling alone only tightens the knots. To whom could you say today, in plain words, that you are stuck?",
+        "basis": [
+          "zh:29.6",
+          "zh:29.6.small",
+          "zhengyi:29.6",
+          "wilhelm:29.6"
+        ]
+      }
+    }
+  ]
+}

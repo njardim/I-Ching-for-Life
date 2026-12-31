@@ -1,0 +1,129 @@
+{
+  "number": 34,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Grande Força",
+  "judgement": "Grande força. É favorável manter firmeza e retidão.",
+  "image": "O trovão no alto do céu: grande força. Assim, a pessoa nobre não pisa onde falta o decoro.",
+  "essence": {
+    "text": "Há aqui força de sobra, e ainda está a subir. É justamente por isso que o julgamento só pede uma coisa: manter firmeza e retidão. Um carneiro de cornos poderosos não abre uma sebe à marrada. Antes de usar a sua força, pergunte para que serve. A força que leva as cargas mais pesadas é a que não se vê.",
+    "basis": [
+      "zh:34.judgement",
+      "zh:34.tuan",
+      "zh:34.image",
+      "wilhelm:34"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Quatro linhas inteiras sobem de baixo, e o trovão soa alto no céu. O comentário antigo diz que o que aqui é grande é também reto, e que no que é reto e grande se vê o coração do céu e da terra. Bastará só a força para conduzir as coisas, pergunta Legge, e responde que não. Precisa de alguma coisa a que servir.",
+      "basis": [
+        "zh:34.tuan",
+        "legge:34",
+        "wilhelm:34.judgement"
+      ]
+    },
+    {
+      "text": "A imagem di-lo com os pés: a pessoa nobre não pisa onde falta o decoro. É mais do que boas maneiras. É saber que terreno não é o seu, mesmo quando ninguém poderia impedir de lá passar. O Zhengyi nota que no auge da prosperidade nasce facilmente a arrogância. É então que mais falta faz olhar para o chão.",
+      "basis": [
+        "zh:34.image",
+        "zhengyi:34.image",
+        "wilhelm:34.image"
+      ]
+    },
+    {
+      "text": "Siga o carneiro pelas linhas. Investe, e os cornos ficam presos. Quando ninguém investe, a sebe abre-se. Um dia perde-se o carneiro, num momento fácil, e não faz falta. No fim está outra vez preso, e só sai quando admite como isto é difícil. Muita da sabedoria, aqui, está em saber quando deixar de empurrar.",
+      "basis": [
+        "zh:34.1",
+        "zh:34.3",
+        "zh:34.4",
+        "zh:34.5",
+        "zh:34.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Para que serve, nisto, a minha força?",
+    "Onde é que ando a marrar contra uma sebe?",
+    "O que aconteceria se empurrasse menos e aguentasse mais tempo?"
+  ],
+  "lines": [
+    {
+      "rendering": "Força nos dedos dos pés. Avançar: infortúnio, isso é certo.",
+      "essence": {
+        "text": "A força chegou aos dedos dos pés, e eles querem correr antes de a cabeça ter pensado. A linha diz que isto acaba mal e, por uma vez, di-lo com certeza. Não há nada de errado na energia. O que falta é um sítio onde a pôr. O que poderia fazer hoje com esse impulso, sem partir ainda?",
+        "basis": [
+          "zh:34.1",
+          "zh:34.1.small",
+          "zhengyi:34.1",
+          "legge:34.1",
+          "wilhelm:34.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Firmeza e retidão: boa fortuna.",
+      "essence": {
+        "text": "Não se diz mais nada, e não é preciso mais. A força está lá e fica no meio, sem se gabar: é a razão que dá a imagem pequena. As portas começam a abrir-se, e é justamente agora que o êxito mais facilmente sobe à cabeça. Entre com calma. O que lhe serve para manter o equilíbrio quando as coisas correm bem?",
+        "basis": [
+          "zh:34.2",
+          "zh:34.2.small",
+          "zhengyi:34.2",
+          "wilhelm:34.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Quem é pequeno usa a força; a pessoa nobre, não. Firmeza e retidão: perigo. Um carneiro marra contra a sebe e prende os cornos.",
+      "essence": {
+        "text": "O carneiro não é mau: só conhece uma maneira de resolver as coisas. Investe, a sebe aguenta, e os cornos que eram o seu orgulho são agora o que o prende. Ter razão não torna isto menos perigoso. A pessoa nobre tem a mesma força, e deixa-a estar. O que anda a tentar romper, e talvez tenha um portão?",
+        "basis": [
+          "zh:34.3",
+          "zh:34.3.small",
+          "zhengyi:34.3",
+          "legge:34.3",
+          "wilhelm:34.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Firmeza e retidão: boa fortuna. O arrependimento desaparece. A sebe abre-se e nada fica preso. Força nas correias do eixo de um grande carro.",
+      "essence": {
+        "text": "A força é a mesma, e o modo é outro. Ninguém investe, e a sebe abre-se. A linha encontra a força onde ninguém olha: por baixo, onde o carro se prende ao eixo e onde a carga assenta dia após dia. A imagem pequena diz que se pode ir adiante. Que parte escondida da sua vida sustenta todo o resto, e como está a ser cuidada?",
+        "basis": [
+          "zh:34.4",
+          "zh:34.4.small",
+          "zhengyi:34.4",
+          "legge:34.4",
+          "wilhelm:34.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Perde-se o carneiro, com facilidade. Sem arrependimento.",
+      "essence": {
+        "text": "Havia em si alguma coisa sempre pronta para a luta, e um dia, sem drama nenhum, já lá não está. A linha não a chora. Quando deixa de haver resistência pela frente, a teimosia é só um peso para carregar. Ao princípio pode parecer estranho, como ficar de mãos vazias. Que dureza poderia perder agora, e não lhe fazer falta?",
+        "basis": [
+          "zh:34.5",
+          "zh:34.5.small",
+          "zhengyi:34.5",
+          "legge:34.5",
+          "wilhelm:34.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Um carneiro marra contra a sebe: não consegue recuar, não consegue passar. Nada há de favorável. Reconhecer a dificuldade: boa fortuna.",
+      "essence": {
+        "text": "Já se foi longe demais para recuar, e a sebe não cede. Puxar com mais força só aperta. A imagem pequena diz que não se pensou bem nisto, e acrescenta que a culpa não dura muito. A saída começa quando se deixa de fingir que está tudo bem. O que lhe custa admitir, e quem poderia dar uma ajuda com os cornos?",
+        "basis": [
+          "zh:34.6",
+          "zh:34.6.small",
+          "zhengyi:34.6",
+          "legge:34.6",
+          "wilhelm:34.6"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "number": 32,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Constância",
+  "judgement": "Constância. O caminho está aberto. Sem culpa. É favorável manter firmeza e retidão. É favorável ter para onde ir.",
+  "image": "Trovão e vento: constância. Assim, a pessoa nobre toma posição e não muda de rumo.",
+  "essence": {
+    "text": "O que dura não é o que está parado. O trovão e o vento nunca deixam de se mover, e a sua companhia é tão antiga como o mundo. A constância viva recomeça todos os dias, no mesmo rumo. Podem mudar os planos, o ritmo e até as opiniões, sem se perder o rumo. Procure o que quer continuar a fazer quando passar a novidade.",
+    "basis": [
+      "zh:32.judgement",
+      "zh:32.tuan",
+      "zh:32.image",
+      "wilhelm:32"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Vistos de fora, trovão e vento parecem o contrário do que dura. O comentário antigo vê mais longe: andam juntos, um chama o outro, e onde uma coisa acaba outra começa, como nas estações. O Zhengyi di-lo com clareza: só o que se adapta ao tempo pode durar muito. Estar simplesmente parado, acrescenta Wilhelm, já é andar para trás.",
+      "basis": [
+        "zh:32.tuan",
+        "zhengyi:32.judgement",
+        "wilhelm:32.judgement"
+      ]
+    },
+    {
+      "text": "Na figura anterior, duas pessoas sentiam-se atraídas. Nesta ficam juntas, e o que conta é o que cada uma faz todos os dias. A imagem dá a medida: a pessoa nobre não muda de rumo. Pode mudar o passo, e a estrada, e o tempo que faz. O rumo é aquilo que se reconhece em alguém ao fim de muitos anos.",
+      "basis": [
+        "zh:32.image",
+        "legge:32",
+        "wilhelm:32.image"
+      ]
+    },
+    {
+      "text": "Quase todas as linhas mostram a constância a correr mal: querê-la funda logo no primeiro dia, largá-la a cada disposição, esperar onde não há caça, obedecer quando era altura de decidir, fazer da agitação um hábito. Só a segunda não tem nada a corrigir. Está no meio, e continua. Talvez o ensinamento seja só esse.",
+      "basis": [
+        "zh:32.1",
+        "zh:32.2",
+        "zh:32.2.small",
+        "zh:32.3",
+        "zh:32.4",
+        "zh:32.5",
+        "zh:32.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que quero ainda fazer daqui a dez anos?",
+    "O que pode mudar sem que eu perca o rumo?",
+    "Isto é constância, ou só teimosia?"
+  ],
+  "lines": [
+    {
+      "rendering": "Escavar fundo à procura de constância. Firmeza e retidão: infortúnio. Nada há de favorável.",
+      "essence": {
+        "text": "É o primeiro dia, e já alguém quer a fundura que só os anos dão. Procurar o fundo logo no começo, diz a imagem pequena. Por melhor que seja a intenção, pedir tudo de uma vez cansa o poço e as pessoas à volta. A que poderia pedir um pouco menos, hoje, para que viva mais tempo?",
+        "basis": [
+          "zh:32.1",
+          "zh:32.1.small",
+          "zhengyi:32.1",
+          "legge:32.1",
+          "wilhelm:32.1"
+        ]
+      }
+    },
+    {
+      "rendering": "O arrependimento desaparece.",
+      "essence": {
+        "text": "O lugar não é o ideal, e mesmo assim não há de que se arrepender. A imagem pequena dá a razão: o meio foi mantido durante muito tempo. Nem façanhas nem excessos, só o mesmo equilíbrio num dia bom e num dia mau. Pouca gente repara. Onde é que já tem, quase sem o saber, esta constância tranquila?",
+        "basis": [
+          "zh:32.2",
+          "zh:32.2.small",
+          "zhengyi:32.2",
+          "wilhelm:32.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Virtude que não é constante: talvez em troca se receba vergonha. Firmeza e retidão: embaraço.",
+      "essence": {
+        "text": "Hoje uma coisa, amanhã outra, conforme sopra o medo ou a esperança. A vergonha vem de um lado para onde não se olhava, e é menos um castigo do que uma consequência: ninguém sabe com que contar. A imagem pequena fala de quem não encontra lugar em parte nenhuma. Que promessa, por pequena que seja, poderia cumprir todos os dias desta semana?",
+        "basis": [
+          "zh:32.3",
+          "zh:32.3.small",
+          "zhengyi:32.3",
+          "wilhelm:32.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Não há caça no campo.",
+      "essence": {
+        "text": "A paciência é grande, e o campo está vazio. Depois de tanto tempo num lugar que não é o seu, pergunta a imagem pequena, como havia de haver caça? Uns esforços falham por falta de persistência, outros por falta do sítio certo. Este é dos segundos. O que anda a esperar onde não está, e onde mais poderia estar?",
+        "basis": [
+          "zh:32.4",
+          "zh:32.4.small",
+          "zhengyi:32.4",
+          "legge:32.4",
+          "wilhelm:32.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Virtude mantida constante, com firmeza e retidão. Para a esposa, boa fortuna; para o marido, infortúnio.",
+      "essence": {
+        "text": "O texto antigo fala da esposa e do marido como o seu tempo os via: uma seguia, o outro tinha de decidir. Leia-os hoje como duas posições que qualquer pessoa pode ocupar. Quando a sua parte é acompanhar, chega a fidelidade. Quando a decisão lhe cabe, não chega ir atrás. Neste assunto, qual das duas é a sua?",
+        "basis": [
+          "zh:32.5",
+          "zh:32.5.small",
+          "zhengyi:32.5",
+          "legge:32.5",
+          "wilhelm:32.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Agitação constante. Infortúnio.",
+      "essence": {
+        "text": "A única coisa que aqui nunca muda é a pressa. No cimo, onde se espera calma, alguém se agita, e por isso em baixo tudo treme. A imagem pequena diz que assim não se consegue nada de grande. O descanso não é um prémio por ter acabado: faz parte do que dura. O que se move em si só porque nunca aprendeu a parar?",
+        "basis": [
+          "zh:32.6",
+          "zh:32.6.small",
+          "zhengyi:32.6",
+          "wilhelm:32.6"
+        ]
+      }
+    }
+  ]
+}

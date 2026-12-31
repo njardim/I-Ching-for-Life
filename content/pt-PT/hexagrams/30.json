@@ -1,0 +1,132 @@
+{
+  "number": 30,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Claridade",
+  "judgement": "Claridade. É favorável manter firmeza e retidão: o caminho está aberto. Criar a vaca: boa fortuna.",
+  "image": "A luz ergue-se duas vezes: claridade. Assim, quem é grande dá continuidade à luz e ilumina os quatro cantos do mundo.",
+  "essence": {
+    "text": "O fogo não tem forma própria: brilha porque se prende a alguma coisa que arde. As pessoas também são assim. Pergunte a que se prende, pois é isso que lhe dá luz, e também o que pode consumir. Crie a vaca: mansidão, paciência, cuidado de todos os dias. A claridade que é bem tratada passa de um dia para o outro.",
+    "basis": [
+      "zh:30.judgement",
+      "zh:30.tuan",
+      "wilhelm:30"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O nome desta figura quer dizer luz, e quer dizer também prender-se. O comentário antigo junta as duas coisas: o sol e a lua prendem-se ao céu, o grão e as árvores prendem-se à terra. Legge confessa que é difícil saber em qual pensavam os autores. Talvez sejam precisas as duas. Nada brilha por si só, e não há nisso vergonha.",
+      "basis": [
+        "zh:30.tuan",
+        "zh:shuogua.7",
+        "legge:30",
+        "wilhelm:30.judgement"
+      ]
+    },
+    {
+      "text": "É por isso que o julgamento fala de uma vaca, forte por fora e mansa por dentro, como diz o Zhengyi. A mansidão, aqui, não é fraqueza: é o que impede a chama de queimar tudo de uma vez. Wilhelm acrescenta que quem aceita aquilo de que depende ganha clareza sem aspereza. A imagem pede o resto: que se dê continuidade à luz.",
+      "basis": [
+        "zh:30.judgement",
+        "zh:30.image",
+        "zhengyi:30.judgement",
+        "wilhelm:30.judgement"
+      ]
+    },
+    {
+      "text": "As linhas podem ler-se como um dia. De manhã os passos cruzam-se; ao meio-dia a luz é amarela, a cor do meio; ao pôr do sol canta-se ou lamenta-se. Depois vêm a labareda que logo morre, as lágrimas que lavam os olhos, o rei que vai à raiz. Pergunte que horas são na sua pergunta.",
+      "basis": [
+        "zh:30.1",
+        "zh:30.2",
+        "zh:30.3",
+        "zh:30.4",
+        "zh:30.5",
+        "zh:30.6",
+        "wilhelm:30.1",
+        "wilhelm:30.2",
+        "wilhelm:30.3"
+      ]
+    }
+  ],
+  "questions": [
+    "A que me prendo, e será que isso me dá luz?",
+    "O que estou a queimar depressa demais?",
+    "Como poderia levar esta clareza até amanhã?"
+  ],
+  "lines": [
+    {
+      "rendering": "Passos que se cruzam. Tratá-los com respeito: sem culpa.",
+      "essence": {
+        "text": "O dia começa e chega tudo ao mesmo tempo: notícias, pedidos, a pressa dos outros. O Zhengyi vê aqui alguém que pisa com cuidado; Legge e Wilhelm veem a confusão. No remédio estão de acordo: respeito, que é estar por inteiro no que se faz. O que merece hoje a sua primeira atenção, antes que o resto comece a puxar?",
+        "basis": [
+          "zh:30.1",
+          "zh:30.1.small",
+          "zhengyi:30.1",
+          "legge:30.1",
+          "wilhelm:30.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Claridade amarela. A melhor fortuna.",
+      "essence": {
+        "text": "O amarelo é a cor do meio. É a luz do meio-dia, que mostra tudo e não encandeia ninguém. A imagem pequena diz que se encontrou o caminho do meio, e a isso não há nada a acrescentar nem nada a provar. Em que parte da sua vida é a luz assim, na justa medida, e como é que cuida dela?",
+        "basis": [
+          "zh:30.2",
+          "zh:30.2.small",
+          "zhengyi:30.2",
+          "wilhelm:30.2"
+        ]
+      }
+    },
+    {
+      "rendering": "A claridade do sol que se põe. Sem bater no pote de barro e cantar, só há o lamento da grande velhice. Infortúnio.",
+      "essence": {
+        "text": "O sol vai-se pondo, como em todos os dias e em todas as vidas. Pode-se pegar num pote velho, marcar o compasso e cantar, ou pode-se passar a tarde em queixas. Wilhelm avisa também contra o barulho que só tapa o medo. Como poderia durar, pergunta a imagem pequena. O que cantaria esta noite, sabendo que a luz se vai embora?",
+        "basis": [
+          "zh:30.3",
+          "zh:30.3.small",
+          "zhengyi:30.3",
+          "legge:30.3",
+          "wilhelm:30.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Súbita, a sua vinda. Arde, morre, é deitada fora.",
+      "essence": {
+        "text": "Arde como palha: grande labareda, muita luz, e logo a seguir nada. A imagem pequena diz que não há lugar que a acolha. Acontece com o entusiasmo, com a ira, com quem chega a querer tudo de uma vez. Um lume que dure precisa de lenha que arda devagar. O que faria mais devagar, para que ainda desse calor daqui a um ano?",
+        "basis": [
+          "zh:30.4",
+          "zh:30.4.small",
+          "zhengyi:30.4",
+          "wilhelm:30.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Lágrimas a correr em torrente, tristeza e lamento. Boa fortuna.",
+      "essence": {
+        "text": "No ponto mais alto da luz alguém chora, e a linha chama-lhe boa fortuna. Não são as queixas do pôr do sol. É ver o que pesa, admiti-lo, e descobrir que outros vêm ajudar. Se a tristeza ficar e não passar, merece companhia e cuidado. O que é que ainda não se permitiu chorar?",
+        "basis": [
+          "zh:30.5",
+          "zh:30.5.small",
+          "zhengyi:30.5",
+          "wilhelm:30.5"
+        ]
+      }
+    },
+    {
+      "rendering": "O rei parte em campanha. Há louvor em quebrar os chefes; quem é apanhado não é a multidão que os segue. Sem culpa.",
+      "essence": {
+        "text": "Há alguma coisa a corrigir, e a clareza mostra onde: na raiz. A imagem pequena diz que o fim é endireitar o país, e não castigar por castigar. Com os hábitos é igual. Vá àquele que manda nos outros, e tenha indulgência com os pequenos, que só vão atrás. Qual deles é o que manda?",
+        "basis": [
+          "zh:30.6",
+          "zh:30.6.small",
+          "zhengyi:30.6",
+          "legge:30.6",
+          "wilhelm:30.6"
+        ]
+      }
+    }
+  ]
+}

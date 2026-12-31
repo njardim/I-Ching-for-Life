@@ -1,0 +1,129 @@
+{
+  "number": 29,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "A Ravina",
+  "judgement": "A ravina, outra vez. Há sinceridade: no coração, o caminho está aberto. Agir ganha apreço.",
+  "image": "A água vem, e volta a vir: a ravina, outra vez. Assim, a pessoa nobre mantém constante a virtude na conduta, e pratica a obra de ensinar.",
+  "essence": {
+    "text": "O perigo vem, e depois vem outra vez. A água mostra como se passa: enche cada cova, não foge de nenhuma queda, e é água até ao fundo. Guarde no coração o que é sincero e pratique, porque também a ravina se aprende. Se o perigo for real, diga a alguém onde está: ninguém tem de a atravessar sem companhia.",
+    "basis": [
+      "zh:29.judgement",
+      "zh:29.tuan",
+      "zh:29.image",
+      "wilhelm:29"
+    ]
+  },
+  "reading": [
+    {
+      "text": "A figura é duas vezes a mesma: uma linha inteira fechada entre duas partidas, como a água entre margens a pique. O comentário antigo diz que a água corre e não se acumula, e que atravessa o risco sem perder a boa-fé. Legge vê um espírito que o perigo afia. O caminho que aqui se abre, abre-se primeiro por dentro.",
+      "basis": [
+        "zh:29.tuan",
+        "zh:shuogua.7",
+        "legge:29",
+        "wilhelm:29.judgement"
+      ]
+    },
+    {
+      "text": "A primeira palavra do julgamento quer dizer repetir, e também praticar. O Zhengyi guarda os dois sentidos: o risco é a dobrar, e aprende-se a passar por ele com a prática. A imagem tira daí uma lição para quem ensina: o que é bom só se torna caráter quando se repete. A água chega porque não deixa de vir.",
+      "basis": [
+        "zh:29.judgement",
+        "zh:29.image",
+        "zhengyi:29.judgement",
+        "wilhelm:29.image"
+      ]
+    },
+    {
+      "text": "O risco também serve para alguma coisa: o céu está seguro, diz o comentário, porque não se pode subir a ele. Mas as linhas não pedem nenhum salto heroico. Falam de pequenos ganhos, de comida simples passada por uma janela, de água que só sobe o necessário. Procure o lado mais baixo da margem, e saia por aí.",
+      "basis": [
+        "zh:29.tuan",
+        "zh:29.2",
+        "zh:29.4",
+        "zh:29.5",
+        "wilhelm:29.5"
+      ]
+    }
+  ],
+  "questions": [
+    "O que já me ensinou este perigo?",
+    "O que quero manter igual dentro de mim, aconteça o que acontecer lá fora?",
+    "Quem me poderia passar alguma coisa simples pela janela?"
+  ],
+  "lines": [
+    {
+      "rendering": "A ravina, outra vez, e a queda numa cova dentro da ravina. Infortúnio.",
+      "essence": {
+        "text": "Também é possível habituar-se mal ao perigo, até ele deixar de parecer perigo. A imagem pequena diz que se perdeu o caminho, e lá do fundo não se alcança ninguém. É o momento de deixar de escavar e de chamar por alguém. O que passou a achar normal e, visto de fora, não o é?",
+        "basis": [
+          "zh:29.1",
+          "zh:29.1.small",
+          "zhengyi:29.1",
+          "wilhelm:29.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Na ravina há risco. Procurar pequenos ganhos.",
+      "essence": {
+        "text": "Ainda não se saiu, e a linha não finge que sim. Também uma nascente começa por ser um fio de água, muito antes de abrir caminho. Contente-se, por hoje, com o que se pode ter: uma hora de descanso, um problema a menos, uma pessoa do seu lado. Que pequeno ganho está agora ao seu alcance?",
+        "basis": [
+          "zh:29.2",
+          "zh:29.2.small",
+          "zhengyi:29.2",
+          "wilhelm:29.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Para cá e para lá, ravina sobre ravina. Em risco, e sem repouso: a queda numa cova dentro da ravina. Não agir.",
+      "essence": {
+        "text": "Há perigo atrás, há perigo à frente, e o sítio do meio não dá descanso. Aqui cada esforço cava mais fundo, e a imagem pequena diz que no fim não se obtém nada. Por muito que custe, fique onde está até aparecer uma saída. O que anda a fazer só por desassossego, e que hoje poderia deixar por fazer?",
+        "basis": [
+          "zh:29.3",
+          "zh:29.3.small",
+          "zhengyi:29.3",
+          "legge:29.3",
+          "wilhelm:29.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Um jarro de vinho, duas tigelas de comida, em loiça de barro, entregues com simplicidade pela janela. No fim, sem culpa.",
+      "essence": {
+        "text": "Em tempos difíceis cai a cerimónia. Um pouco de vinho, comida simples, tigelas de barro passadas pela janela: chega, porque é honesto. Uma janela é também por onde entra a luz, e por isso se começa pelo que a outra pessoa já consegue ver. Que coisa simples poderia oferecer hoje, sem esperar por melhor ocasião?",
+        "basis": [
+          "zh:29.4",
+          "zh:29.4.small",
+          "zhengyi:29.4",
+          "legge:29.4",
+          "wilhelm:29.4"
+        ]
+      }
+    },
+    {
+      "rendering": "A ravina não está cheia. Quando a água ficar ao nível, sem culpa.",
+      "essence": {
+        "text": "A água não se amontoa: sobe até ao bordo mais baixo e por aí se escoa. O fim do perigo está perto, mas ainda não chegou, e a imagem pequena diz que o centro ainda não é grande. Não procure mais do que sair. O que seria agora apenas o bastante para deixar isto para trás?",
+        "basis": [
+          "zh:29.5",
+          "zh:29.5.small",
+          "zhengyi:29.5",
+          "legge:29.5",
+          "wilhelm:29.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Atar com cordas e cabos, encerrar entre espinhos: três anos sem encontrar o caminho. Infortúnio.",
+      "essence": {
+        "text": "Perdeu-se o caminho, e uma coisa foi-se enredando na outra até nada se mexer. Os três anos são longos, mas o comentário antigo vê-lhes um fim, quando já se pode procurar o regresso. Até lá, puxar sem ajuda só aperta os nós. A quem poderia dizer hoje, com palavras simples, que não consegue sair daqui?",
+        "basis": [
+          "zh:29.6",
+          "zh:29.6.small",
+          "zhengyi:29.6",
+          "wilhelm:29.6"
+        ]
+      }
+    }
+  ]
+}

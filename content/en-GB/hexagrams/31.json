@@ -1,0 +1,131 @@
+{
+  "number": 31,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Shared Feeling",
+  "judgement": "Shared feeling. The way is open. It is favourable to stay firm and true. Taking a wife: good fortune.",
+  "image": "On the mountain there is a lake: shared feeling. So the noble one makes room within and receives others.",
+  "essence": {
+    "text": "Two come close, and each is moved by the other. The mountain stays still and, at its top, makes room for a lake. Nobody pushes and nobody performs: what touches people is an open presence. Ask yourself whether you want to win someone over or to meet them. The difference can be felt.",
+    "basis": [
+      "zh:31.judgement",
+      "zh:31.tuan",
+      "zh:31.image",
+      "wilhelm:31"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The old commentary explains the name by another word, which means to feel and to be moved. Legge notes that the two are written alike, except that the second has a heart in it, and he wonders whether the heart was left out on purpose: true influence has no calculation. The strong one is below here, and goes down first to meet the other.",
+      "basis": [
+        "zh:31.tuan",
+        "legge:31",
+        "wilhelm:31"
+      ]
+    },
+    {
+      "text": "The judgement speaks of marriage, where the attraction is easiest to see. The commentary widens it at once: heaven and earth feel one another, and all beings are born; the wise touch people’s hearts, and there is peace in the world. See what moves a being, and you see what it is. This holds for a couple, a friendship, a team.",
+      "basis": [
+        "zh:31.judgement",
+        "zh:31.tuan",
+        "zhengyi:31.judgement",
+        "wilhelm:31.judgement"
+      ]
+    },
+    {
+      "text": "The lines climb the body: toe, calves, thighs, then the heart, the back, the mouth. Low down there is impulse, high up there is talk. Only in the middle is there a whole person, and the advice there is calm: do not run to and fro counting who follows you. Ask your question of the body too. Where do you feel it?",
+      "basis": [
+        "zh:31.1",
+        "zh:31.2",
+        "zh:31.3",
+        "zh:31.4",
+        "zh:31.5",
+        "zh:31.6",
+        "zhengyi:31.4"
+      ]
+    }
+  ],
+  "questions": [
+    "What is it here that truly touches me?",
+    "Am I leaving room for the other person to come in?",
+    "What would I say if I were not trying to convince anyone?"
+  ],
+  "lines": [
+    {
+      "rendering": "Feeling in the big toe.",
+      "essence": {
+        "text": "It is only a beginning: a toe that stirs before the foot has gone anywhere. The intention is already there, turned outwards, as the small image says, and nobody can see it yet. In that there is nothing good or bad. You still have time to find out what you want. What is beginning to stir in you that has no name yet?",
+        "basis": [
+          "zh:31.1",
+          "zh:31.1.small",
+          "zhengyi:31.1",
+          "wilhelm:31.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Feeling in the calves. Misfortune. Staying in place: good fortune.",
+      "essence": {
+        "text": "The calf moves because the foot moves: it decides nothing. To act now would be to go along with a restlessness that is not your own. The line that warns of misfortune also says how to avoid it: stay, and let what is real arrive. What are you about to do only because everything around you is moving?",
+        "basis": [
+          "zh:31.2",
+          "zh:31.2.small",
+          "zhengyi:31.2",
+          "legge:31.2",
+          "wilhelm:31.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Feeling in the thighs, holding on to what one follows. Going on: embarrassment.",
+      "essence": {
+        "text": "The thighs run after a passing mood, or after whoever is in front. There is no harm in following when one has chosen to. What embarrasses is running by reflex, and the small image says that what is held on to is low. Wilhelm sees human freedom in being able to hold back. Whom or what have you been following without having chosen it?",
+        "basis": [
+          "zh:31.3",
+          "zh:31.3.small",
+          "zhengyi:31.3",
+          "wilhelm:31.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Firm and true: good fortune. Regret vanishes. Restless, coming and going: friends follow your thoughts.",
+      "essence": {
+        "text": "Here is the heart. When it is calm and honest, it reaches far without effort. When it goes to and fro, wanting this one or that one to think as it does, it reaches only those who already agreed. The small image says that this light is not yet wide. What would change if, for one day, you stopped steering what others think?",
+        "basis": [
+          "zh:31.4",
+          "zh:31.4.small",
+          "zhengyi:31.4",
+          "legge:31.4",
+          "wilhelm:31.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Feeling in the upper back. No regret.",
+      "essence": {
+        "text": "The back is a part of ourselves that hardly moves and that we never see. What is felt there can be neither displayed nor forced. There is nothing to regret, but the small image finds the purpose slight: whoever cannot be shaken does not move others much either. Where do you protect yourself so well that nothing gets through to you?",
+        "basis": [
+          "zh:31.5",
+          "zh:31.5.small",
+          "zhengyi:31.5",
+          "legge:31.5",
+          "wilhelm:31.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Feeling in the jaws, the cheeks, the tongue.",
+      "essence": {
+        "text": "All the feeling has gone to the mouth. The small image speaks of words that come gushing out. They may be brilliant and still weigh little, if nothing behind them corresponds. The line gives no omen, good or bad: it only shows where the feeling has ended up. What have you been saying often, that would be better done once?",
+        "basis": [
+          "zh:31.6",
+          "zh:31.6.small",
+          "zhengyi:31.6",
+          "legge:31.6",
+          "wilhelm:31.6"
+        ]
+      }
+    }
+  ]
+}
