@@ -8,4 +8,5 @@ reflection. It never connects to the internet.
 - [Source texts and where they come from](sources/README.md)
 - [Comparison of the Chinese texts](docs/source-comparison.md)
 
-Keep this repository private: `sources/` holds scans that are for work only.
+This repository is public, and it has no licence: the code and the texts belong to Cristallumnis.
+The books in `sources/` have their own terms, which are written there. They never ship in the app.

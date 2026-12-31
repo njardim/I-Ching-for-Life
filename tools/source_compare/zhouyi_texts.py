@@ -211,7 +211,7 @@ class _Blocks(HTMLParser):
 
 _SUBCOMMENTARY = re.compile(rf"^[{NOTE_OPEN}\s]*[【\[]+\s*疏")
 _NOTE = re.compile(rf"{NOTE_OPEN}[^{NOTE_CLOSE}]*{NOTE_CLOSE}")
-_TRIGRAMS = re.compile(rf"^\s*(.)下(.)上。?")
+_TRIGRAMS = re.compile(r"^\s*(.)下(.)上。?")
 # Hexagram 1 only: the judgement itself was typeset as if it were a note.
 _MISPLACED_JUDGEMENT = "乾：元、亨、利、貞。"
 

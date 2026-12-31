@@ -336,3 +336,24 @@ owner's own phone. What changed is the owner's choice, except where it says othe
   page of a hexagram would hold the name of the other page.
 - **The coins of the first page begin too.** A screen reader still has only the words for it.
 - **The publisher is shown as "Cristallumnis, Lda., Torres Vedras, Portugal".**
+
+## 2026-12-31: after the owner tried 0.5.1
+
+- **The repository is public**, and the owner chose to leave it so. They were told first that anyone
+  can read and copy the code, the texts and the books in `sources/`, and that the page of the
+  Bochum scans of Wilhelm says "Copyright © OAW 2024" and gives no terms. Section 6.1 of the
+  specification asked for a private one, and was changed. There is no licence file, so nobody
+  receives a right to use what is ours. No key, password or address was found in the history.
+  Making it private again, or deleting a file, does not call back what was already copied.
+- **"Reading" and "Hexagram" are in the middle of the top line, and 2 points larger.** Beside the
+  arrow they seemed to say where the arrow goes.
+- **After the sixth throw the coins open the reading too.** A screen reader still has only the words
+  for it, so that it does not find the same thing twice.
+- **Among several changing lines, the one that prevails says so.** With four or more, none of them
+  prevails (section 3.3): there the section says which text does, and that it is at the start of
+  the reading (our choice, or its absence would look like a fault).
+- **The name of a hexagram is never broken.** The owner saw "Contentamen/to" and asked for a hyphen.
+  A hyphen would need the rules of each language, so the letters get a little smaller instead.
+  This was already meant to happen: the measure forgot that Android enlarges small letters more
+  than large ones, and that the user may have asked for bold text.
+- **Turning the vibration off turns off all of it**, also that of the switches and the topics.
