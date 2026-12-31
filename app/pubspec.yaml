@@ -7,8 +7,6 @@ resolution: workspace
 
 environment:
   sdk: ^3.14.4
-  # Pinned. Change it together with tools/flutter_version.env.
-  flutter: 3.50.4
 
 dependencies:
   flutter:

@@ -83,6 +83,10 @@ jobs:
           adb="$ANDROID_HOME/platform-tools/adb"
           timeout 60 "$adb" wait-for-device
           timeout 300 bash -c "until [ \"\$('$adb' shell getprop sys.boot_completed | tr -d '\r')\" = 1 ]; do sleep 2; done"
+          # Just after it starts, the phone can go offline for some seconds, and then there is
+          # nothing to test on. Wait until it answers five times in a row.
+          export adb
+          timeout 60 bash -c 'n=0; until [ $n = 5 ]; do sleep 1; "$adb" shell true && n=$((n+1)) || n=0; done'
           nohup "$adb" logcat > "$RUNNER_TEMP/phone.log" 2>&1 &
       # Without Impeller, which phones use: with it the emulator itself (not the
       # app) dies as soon as a page has much to draw.

@@ -380,3 +380,19 @@ owner's own phone. What changed is the owner's choice, except where it says othe
   doubts. One doubt stands, 35 line 6, with its reason in `docs/divergences.md`; the rest were mended.
   The owner asked for one agent at most. This does not replace the back-translation of section 8,
   step 2, which is to run once more on the texts that he approves.
+
+## 2026-12-31: how vulnerabilities are looked for and reported
+
+Asked for by the owner, on the model of another repository of theirs. The choices are ours, except
+where it says otherwise.
+
+- **CodeQL does not run in pull requests** (the owner's choice). It runs in `main` when our Kotlin,
+  our Swift or a workflow changes, once a week, and by hand.
+- **CodeQL cannot read Dart**, which is most of the app, and GitHub has nothing of its own that does.
+  There the guard is `flutter analyze`, the tests, and `tools/check_no_network.py`.
+- **Dependabot watches the Dart packages and the actions, not Gradle.** Gradle and its plugins have
+  the versions that our Flutter was made for. A pull request with later ones would ask for something
+  that Flutter does not fully support yet.
+- **The version of Flutter is pinned in the `pubspec.yaml` of the root**, no longer in that of the
+  app. Dependabot reads only the first to choose its Flutter. Without the pin there it would take the
+  newest, which the app refuses, and would stop at the next version of Flutter.
