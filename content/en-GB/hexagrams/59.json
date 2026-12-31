@@ -1,0 +1,127 @@
+{
+  "number": 59,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Scattering",
+  "judgement": "Scattering. The way is open. The king comes to his temple. It is favourable to cross the great river. It is favourable to stay firm and true.",
+  "image": "The wind goes over the water: scattering. So the kings of old made offerings to the Lord on High and raised temples.",
+  "essence": {
+    "text": "Something had hardened, between people or inside you, and it is beginning to loosen. Wind over water, or spring over ice. What dissolves now is what was keeping you apart: pride, resentment, a fear that had turned to stone. It helps to share something greater than the quarrel, a rite, a piece of music, a task done with many hands. With that, one can cross.",
+    "basis": [
+      "zh:59.judgement",
+      "zh:59.tuan",
+      "zh:59.image",
+      "wilhelm:59"
+    ]
+  },
+  "reading": [
+    {
+      "text": "For the Zhengyi and for Legge this is first of all a bad moment: people flee, hearts drift apart. It is then that the king goes to the temple, and the great person does great work. The old commentary sees wood upon water, and says that whoever rides on wood gets across. What scatters us can also carry us, if there is something to sit in together.",
+      "basis": [
+        "zh:59.judgement",
+        "zh:59.tuan",
+        "zhengyi:59.judgement",
+        "legge:59.judgement"
+      ]
+    },
+    {
+      "text": "Wilhelm turns the picture round. What has to be scattered is the selfishness that divides, and so this hexagram prepares the one called Gathering, which has almost the same words. In winter the water stiffens into ice, each block on its own; when the mild air comes, everything flows together again.",
+      "basis": [
+        "wilhelm:59.judgement",
+        "wilhelm:59.image",
+        "zh:59.image"
+      ]
+    },
+    {
+      "text": "The lines loosen one knot at a time. Help at the first sign; the support that one runs to; one’s own self, set aside for a while; the small circle, left for something larger. The fifth sweats, and the fever breaks. The sixth moves away from the blood, and takes others with it.",
+      "basis": [
+        "zh:59.1",
+        "zh:59.2",
+        "zh:59.3",
+        "zh:59.4",
+        "zh:59.5",
+        "zh:59.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What has hardened between me and someone else?",
+    "What could we do together that is greater than the disagreement?",
+    "What do I need to let go of in order to cross?"
+  ],
+  "lines": [
+    {
+      "rendering": "Help comes with a strong horse. Good fortune.",
+      "essence": {
+        "text": "The estrangement is only beginning: a strange silence, a message read the wrong way. This is when it is easiest to put right, and Wilhelm asks for speed and strength, before the clouds become a storm. The small image says that one goes with the current, not against the danger. Do not wait for the perfect sentence. Whom should you call today, before it gets harder?",
+        "basis": [
+          "zh:59.1",
+          "zh:59.1.small",
+          "zhengyi:59.1",
+          "wilhelm:59.1"
+        ]
+      }
+    },
+    {
+      "rendering": "In the scattering, one runs to what gives support. Regret vanishes.",
+      "essence": {
+        "text": "You notice in yourself a growing distance, a bitterness. The line says: run, and run to what holds you up. Wilhelm says that this support is never found in hatred, but in judging others with moderation and good will. The small image adds that so one obtains what one wished for. It may be a friend, a habit, a place. What holds you up when everything comes apart?",
+        "basis": [
+          "zh:59.2",
+          "zh:59.2.small",
+          "zhengyi:59.2",
+          "wilhelm:59.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Scattering one’s own self. No regret.",
+      "essence": {
+        "text": "The task is so large that for a while there is no room for oneself. The small image says that the will is turned outwards. It is a relief too: how heavy it is always to be the centre. This does not mean disappearing, nor letting others use you: only looking at the work, and not in the mirror. What would become lighter if it were not about you?",
+        "basis": [
+          "zh:59.3",
+          "zh:59.3.small",
+          "zhengyi:59.3",
+          "wilhelm:59.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Scattering one’s group. The greatest good fortune. Out of the scattering comes a hill: ordinary people would not think of it.",
+      "essence": {
+        "text": "It costs something to leave one’s own circle, where everyone agrees with us. The line calls it the greatest good fortune. What seemed a loss turns into height: from the small groups that dissolve something larger is formed, says Legge, like a hill seen from everywhere. The small image speaks of a great light. Which circle of yours has become too small for what you want to do?",
+        "basis": [
+          "zh:59.4",
+          "zh:59.4.small",
+          "zhengyi:59.4",
+          "legge:59.4",
+          "wilhelm:59.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Scattering, like sweat, the great proclamation. In the scattering, the king stays in his place: no fault.",
+      "essence": {
+        "text": "When a fever breaks, the body sweats, and one feels better. So it is with a great word, said aloud at the moment when everything was stuck: it gives people something to gather around. The small image recalls that whoever says it must be in the right place, and remain there. What could you say, clearly and only once, that everybody is waiting to hear?",
+        "basis": [
+          "zh:59.5",
+          "zh:59.5.small",
+          "zhengyi:59.5",
+          "wilhelm:59.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Scattering the blood. Going away, keeping far off, getting out: no fault.",
+      "essence": {
+        "text": "Where there is a danger of being hurt, going away is not cowardice, and the line says so three times. The small image explains: it is to be far from harm. Wilhelm adds that one helps one’s own people to get out too. If someone is hurting you, there are people whose work is to help you leave. Who needs you to go with them to the door?",
+        "basis": [
+          "zh:59.6",
+          "zh:59.6.small",
+          "zhengyi:59.6",
+          "wilhelm:59.6"
+        ]
+      }
+    }
+  ]
+}

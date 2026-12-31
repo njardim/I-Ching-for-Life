@@ -1,0 +1,129 @@
+{
+  "number": 57,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Entrada Suave",
+  "judgement": "Entrada Suave. Nas coisas pequenas, o caminho está aberto. É favorável ter para onde ir. É favorável ver quem é grande.",
+  "image": "Vento atrás de vento: entrada suave. Assim, a pessoa nobre dá a conhecer o mandato uma e outra vez, e leva a obra por diante.",
+  "essence": {
+    "text": "Faça como o vento: não empurra a porta, encontra a fresta. O que quer mudar há de mudar a pouco e pouco, dito, mostrado e dito outra vez, sempre no mesmo sentido. A princípio o efeito mal se nota, e dura mais do que um golpe. Mas é preciso saber para onde vai, e ouvir alguém que veja mais longe.",
+    "basis": [
+      "zh:57.judgement",
+      "zh:57.tuan",
+      "zh:57.image",
+      "wilhelm:57.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O trigrama do vento é também o da madeira, cujas raízes entram na terra. Dobrado, fala de uma influência que chega a todos os cantos. Legge lembra a imagem do vento e da erva: quando um sopra, a outra dobra-se. Para o Zhengyi, só se cumpre uma ordem quando os de cima e os de baixo são suaves uns com os outros.",
+      "basis": [
+        "zh:57.judgement",
+        "legge:57.judgement",
+        "wilhelm:57.judgement",
+        "zhengyi:57.judgement"
+      ]
+    },
+    {
+      "text": "Só as coisas pequenas têm êxito, e isso não é defeito. Wilhelm diz que tais efeitos dão menos nas vistas do que os que se obtêm de surpresa, e são mais completos. Precisam de duas condições: tempo, pois o vento atua por não parar, e um só rumo, sem o qual apenas levanta pó.",
+      "basis": [
+        "wilhelm:57.judgement",
+        "wilhelm:57.image",
+        "zh:57.tuan"
+      ]
+    },
+    {
+      "text": "As linhas mostram onde a suavidade se torna fraqueza. A primeira hesita e precisa da ordem de um soldado. A segunda procura debaixo da cama, o que está escondido. A terceira pensa tanto que nunca age, enquanto a quarta sai e volta com caça. A quinta corrige, com três dias antes e três depois. A sexta procura tanto que já não tem com que cortar.",
+      "basis": [
+        "zh:57.1",
+        "zh:57.2",
+        "zh:57.3",
+        "zh:57.4",
+        "zh:57.5",
+        "zh:57.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Onde está a fresta por onde poderia entrar?",
+    "O que preciso de repetir com calma, e durante quanto tempo?",
+    "Isto é suavidade, ou medo de decidir?"
+  ],
+  "lines": [
+    {
+      "rendering": "Avançar, recuar. É favorável ter a firmeza e retidão de um soldado.",
+      "essence": {
+        "text": "Um passo à frente, um passo atrás, e mil razões para cada um. A imagem pequena dá-lhe nome: a vontade está em dúvida. Falta um pouco de disciplina, como a do soldado que se levanta à hora marcada sem perguntar porquê. Bastam ordens pequenas, dadas a si e cumpridas. O que poderia decidir hoje, e não reabrir até à semana que vem?",
+        "basis": [
+          "zh:57.1",
+          "zh:57.1.small",
+          "zhengyi:57.1",
+          "wilhelm:57.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Entrar debaixo da cama. Servir-se de adivinhos e xamãs em grande número: boa fortuna, sem culpa.",
+      "essence": {
+        "text": "Alguma coisa trabalha às escuras: um boato, um rancor antigo, uma influência a que ninguém dá nome. A linha vai procurá-la ao sítio onde as crianças acham que vivem os monstros. Os adivinhos dizem o que é, e os xamãs mandam-na embora. Trazidas à luz, diz Wilhelm, estas coisas perdem o seu poder. O que nunca ousou procurar debaixo da cama?",
+        "basis": [
+          "zh:57.2",
+          "zh:57.2.small",
+          "zhengyi:57.2",
+          "legge:57.2",
+          "wilhelm:57.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Entrar vezes sem conta. Embaraço.",
+      "essence": {
+        "text": "A questão está pensada, e volta-se atrás para a pensar mais uma vez. Em cada volta aparecem dúvidas novas, e no fim nada se faz. A imagem pequena diz que a vontade se esgotou. O Zhengyi vê aqui um sobrolho franzido: alguém que cede contra vontade. De uma maneira ou de outra, é altura de parar. O que já sabe o bastante para poder agir?",
+        "basis": [
+          "zh:57.3",
+          "zh:57.3.small",
+          "zhengyi:57.3",
+          "wilhelm:57.3"
+        ]
+      }
+    },
+    {
+      "rendering": "O arrependimento desaparece. A caçada traz três espécies de caça.",
+      "essence": {
+        "text": "Uma parte para a oferenda, outra para os convidados, outra para a cozinha: uma caçada que desse para as três era uma boa caçada. A suavidade aprendeu a agir, e há mérito nisso. O que traz pode repartir-se da mesma maneira, entre o que é maior do que nós, os outros e a sua própria mesa. Como dividiria o que isto lhe trouxe?",
+        "basis": [
+          "zh:57.4",
+          "zh:57.4.small",
+          "zhengyi:57.4",
+          "legge:57.4",
+          "wilhelm:57.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Firmeza e retidão: boa fortuna. O arrependimento desaparece. Nada que não seja favorável. Não começa bem, mas acaba bem. Três dias antes do sétimo dia, três dias depois do sétimo dia. Boa fortuna.",
+      "essence": {
+        "text": "O que começou mal ainda se pode corrigir, sem deitar tudo abaixo. Na antiga semana de dez dias, o sétimo é o da mudança. Três dias antes, para pensar e avisar; três dias depois, para ver como corre a emenda. Vai-se a pressa, e com ela o arrependimento. O que gostaria de corrigir, e a quem o deve dizer primeiro?",
+        "basis": [
+          "zh:57.5",
+          "zh:57.5.small",
+          "zhengyi:57.5",
+          "legge:57.5",
+          "wilhelm:57.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Entrar debaixo da cama, e perder os haveres e o machado. Firmeza e retidão: infortúnio.",
+      "essence": {
+        "text": "Desceu-se a todos os cantos escuros, percebeu-se tudo, seguiram-se todos os fios, e agora já não há força para decidir. O machado era isso, diz o Zhengyi: o poder de cortar. Teimar em escavar mais só faria mal. Talvez seja altura de sair de debaixo da cama, comer alguma coisa e dormir. O que ainda anda a investigar que já não precisa de resposta?",
+        "basis": [
+          "zh:57.6",
+          "zh:57.6.small",
+          "zhengyi:57.6",
+          "wilhelm:57.6"
+        ]
+      }
+    }
+  ]
+}

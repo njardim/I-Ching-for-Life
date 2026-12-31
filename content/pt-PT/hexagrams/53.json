@@ -1,0 +1,129 @@
+{
+  "number": 53,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Avanço Gradual",
+  "judgement": "Avanço Gradual. A rapariga vai para o seu casamento: boa fortuna. É favorável manter firmeza e retidão.",
+  "image": "Na montanha há uma árvore: avanço gradual. Assim, a pessoa nobre habita no valor e na virtude, e melhora os costumes do povo.",
+  "essence": {
+    "text": "O que está a construir precisa das suas etapas, e nenhuma se pode saltar. Uma árvore na montanha cresce devagar, e é por isso que o vento não a arranca. Um casamento antigo também tinha muitos passos, cada um com o seu rito, e neles duas famílias aprendiam a confiar uma na outra. Avance, um passo depois do outro, e deixe o tempo fazer a sua parte.",
+    "basis": [
+      "zh:53.judgement",
+      "zh:53.tuan",
+      "zh:53.image",
+      "wilhelm:53"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O carácter descrevia primeiro a água que se infiltra na terra: ninguém a vê avançar, e chega ao fundo. O Zhengyi diz que é uma mudança sem pressa. Legge aplica-a a uma carreira, Wilhelm a todos os laços que se querem duradouros, e à maneira de influenciar os outros. A agitação não aguenta muito tempo, escreve ele.",
+      "basis": [
+        "zh:53.judgement",
+        "zh:53.tuan",
+        "zhengyi:53.judgement",
+        "legge:53.judgement",
+        "wilhelm:53.judgement"
+      ]
+    },
+    {
+      "text": "Por dentro está a montanha, que não se mexe; por fora, a madeira, que entra a pouco e pouco. Dessa união, diz o comentário antigo, vem um movimento que não se esgota. E a árvore lá no alto vê-se de longe: quem cresce assim muda o lugar onde vive, e sem pregar.",
+      "basis": [
+        "zh:53.tuan",
+        "zh:53.image",
+        "zhengyi:53.image",
+        "wilhelm:53.image"
+      ]
+    },
+    {
+      "text": "As seis linhas seguem um ganso-bravo, a ave que voa em ordem e que, dizia-se, é fiel ao seu par. Deixa a água pela margem, depois pela rocha, o planalto, a árvore, o alto da colina. No fim vai tão alto que só as suas penas voltam à terra, e servem para os ritos.",
+      "basis": [
+        "zh:53.1",
+        "zh:53.2",
+        "zh:53.3",
+        "zh:53.4",
+        "zh:53.5",
+        "zh:53.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Em que etapa estou de facto, e qual quero saltar?",
+    "O que cresceu em mim sem eu dar por isso?",
+    "O que daria tempo a este laço para criar raiz?"
+  ],
+  "lines": [
+    {
+      "rendering": "O ganso-bravo avança a pouco e pouco até à margem. Para quem é jovem, perigo; há falatório. Sem culpa.",
+      "essence": {
+        "text": "Os primeiros passos fora da água são sempre os mais desajeitados. Está-se a sós, ninguém vem ao nosso encontro, e há quem critique. A imagem pequena é clara: há perigo, e no que é justo não há culpa. Wilhelm vê até nisso uma vantagem, porque a dificuldade não deixa ir depressa demais. Que comentários poderia deixar de levar consigo?",
+        "basis": [
+          "zh:53.1",
+          "zh:53.1.small",
+          "zhengyi:53.1",
+          "wilhelm:53.1"
+        ]
+      }
+    },
+    {
+      "rendering": "O ganso-bravo avança a pouco e pouco até à rocha. Come e bebe com alegria. Boa fortuna.",
+      "essence": {
+        "text": "Enfim chão firme, e que comer. Depois da incerteza vem uma primeira segurança, e é justo gozá-la. Dizia-se do ganso-bravo que, quando encontra alimento, chama os outros. A imagem pequena acrescenta uma nota sóbria: não se come sem dar nada em troca, isto é, a refeição foi merecida. Com quem gostaria de partilhar o que alcançou?",
+        "basis": [
+          "zh:53.2",
+          "zh:53.2.small",
+          "zhengyi:53.2",
+          "wilhelm:53.2"
+        ]
+      }
+    },
+    {
+      "rendering": "O ganso-bravo avança a pouco e pouco até ao planalto. O marido parte e não volta; a mulher está grávida e não chega a dar à luz. Infortúnio. É favorável afastar salteadores.",
+      "essence": {
+        "text": "O planalto é seco, e não é lugar para um ganso: foi longe demais, e cedo demais. As imagens são duras, e são do texto antigo; não falam dos filhos de ninguém. Mostram o que fica por acabar quando alguém se atira a uma luta e deixa os seus para trás. A força que há serve para proteger, e não para atacar. O que deixou para trás com a pressa?",
+        "basis": [
+          "zh:53.3",
+          "zh:53.3.small",
+          "zhengyi:53.3",
+          "wilhelm:53.3"
+        ]
+      }
+    },
+    {
+      "rendering": "O ganso-bravo avança a pouco e pouco até à árvore. Talvez encontre um ramo plano. Sem culpa.",
+      "essence": {
+        "text": "Um ganso não consegue agarrar-se a um ramo: tem os pés feitos para a água. Mas, se o ramo for plano, pode lá ficar um tempo. Assim é quando a vida nos leva a um sítio que não nos serve. A imagem pequena fala de ceder com suavidade, e Wilhelm de ser sagaz. Onde está o ramo plano na situação em que se encontra?",
+        "basis": [
+          "zh:53.4",
+          "zh:53.4.small",
+          "zhengyi:53.4",
+          "legge:53.4",
+          "wilhelm:53.4"
+        ]
+      }
+    },
+    {
+      "rendering": "O ganso-bravo avança a pouco e pouco até ao alto da colina. Durante três anos a mulher não concebe. No fim, nada consegue impedi-lo. Boa fortuna.",
+      "essence": {
+        "text": "Lá no alto é-se visto por todos e compreendido por poucos. Alguma coisa ou alguém se meteu entre duas pessoas que se pertencem, e durante muito tempo nada cresce entre elas. É uma imagem antiga para uma união que espera. A imagem pequena diz que por fim se alcança o que se desejava. Que mal-entendido poderia desfazer, antes que dure mais um ano?",
+        "basis": [
+          "zh:53.5",
+          "zh:53.5.small",
+          "zhengyi:53.5",
+          "wilhelm:53.5"
+        ]
+      }
+    },
+    {
+      "rendering": "O ganso-bravo avança a pouco e pouco até às grandes alturas. As suas penas podem servir nos ritos. Boa fortuna.",
+      "essence": {
+        "text": "A ave já não procura onde pousar. Passa, muito alto, e o que dela cai é belo o bastante para servir nas danças sagradas. Wilhelm vê aqui uma vida completa, para a qual os outros olham como para uma luz. A imagem pequena diz que já nada a pode baralhar. O que gostaria de deixar a quem vier depois de si?",
+        "basis": [
+          "zh:53.6",
+          "zh:53.6.small",
+          "zhengyi:53.6",
+          "wilhelm:53.6"
+        ]
+      }
+    }
+  ]
+}

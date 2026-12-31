@@ -1,0 +1,131 @@
+{
+  "number": 54,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "The Younger Sister Marries",
+  "judgement": "The Younger Sister Marries. Setting out: misfortune. Nothing is favourable.",
+  "image": "Above the lake there is thunder: the younger sister marries. So the noble one looks to the lasting end, and knows what wears out.",
+  "essence": {
+    "text": "You are entering a situation in which you do not make the rules, drawn by feeling and not by an agreement between equals. Pushing for more would only go badly. It is not a verdict on what you feel. It is an invitation to see the place that you really have, to act there with tact, and to think of how this could last.",
+    "basis": [
+      "zh:54.judgement",
+      "zh:54.tuan",
+      "zh:54.image",
+      "zhengyi:54.judgement",
+      "wilhelm:54.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "In old China a noble bride was accompanied by a younger sister or a cousin, who became a second wife. The text speaks of that custom without questioning it, and as its time spoke. What remains for us is the position, which anyone may occupy: someone who comes in late, without a title, and depends on the goodwill of others.",
+      "basis": [
+        "zh:54.judgement",
+        "zhengyi:54.judgement",
+        "legge:54.judgement",
+        "wilhelm:54.judgement"
+      ]
+    },
+    {
+      "text": "The judgement is severe, and the old commentary surprises: this union is also the great bond of heaven and earth, without which nothing would be born. Wilhelm draws the lesson. What is founded on duty has rules to hold it; what is founded on affection lasts only through tact. So one should have the end in view from the beginning.",
+      "basis": [
+        "zh:54.tuan",
+        "zh:54.image",
+        "wilhelm:54.judgement",
+        "wilhelm:54.image"
+      ]
+    },
+    {
+      "text": "The lines give this position different faces. One accepts it and finds a way to walk; another keeps faith alone; another waits for a better day. The fifth, a princess, has plainer sleeves than her companion and is worth no less. The last goes through the gestures without anything inside.",
+      "basis": [
+        "zh:54.1",
+        "zh:54.2",
+        "zh:54.3",
+        "zh:54.4",
+        "zh:54.5",
+        "zh:54.6"
+      ]
+    }
+  ],
+  "questions": [
+    "What place do I really have here?",
+    "What am I accepting that I would not accept if I thought ahead?",
+    "What would make this last, and do I want it to?"
+  ],
+  "lines": [
+    {
+      "rendering": "The younger sister marries as second wife. With a lame foot, one can tread. Setting out: good fortune.",
+      "essence": {
+        "text": "The place is a secondary one, and there is no pretending otherwise. Even so, one can walk, and even go far, like someone who limps and gets there. Wilhelm thinks of the adviser without a title, who holds back in public and accomplishes much through goodness. The small image speaks of constancy. What can you do well from where you are, without waiting for another place?",
+        "basis": [
+          "zh:54.1",
+          "zh:54.1.small",
+          "zhengyi:54.1",
+          "wilhelm:54.1"
+        ]
+      }
+    },
+    {
+      "rendering": "With one eye, one can see. It is favourable for one who lives apart to be firm and true.",
+      "essence": {
+        "text": "Two people should see together, like two eyes. Here one is missing: they left, or let someone down, or died. The one who remains still sees, with less light, and does not give up being who they are. The small image says that what is constant has not changed. It is a quiet strength, and nobody has to applaud it. What do you still see clearly, even alone?",
+        "basis": [
+          "zh:54.2",
+          "zh:54.2.small",
+          "zhengyi:54.2",
+          "wilhelm:54.2"
+        ]
+      }
+    },
+    {
+      "rendering": "The younger sister waits to marry; she goes back, and marries as second wife.",
+      "essence": {
+        "text": "Someone wants something so badly that they accept it on terms that do not become them. Legge and Wilhelm read here a lowly position, the Zhengyi a wait. The line does not condemn, and gives no omen: it simply shows the exchange, so that each may judge. Wishing is not wrong; it is worth knowing what one is paying. What are you giving away so as not to go without?",
+        "basis": [
+          "zh:54.3",
+          "zh:54.3.small",
+          "zhengyi:54.3",
+          "legge:54.3",
+          "wilhelm:54.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The younger sister lets the date go by. A late marriage has its time.",
+      "essence": {
+        "text": "Everybody says that it is late. She would rather wait than give herself to what is not right, and the small image confirms that the delay is deliberate: she is waiting for something in order to act. The line gives no date, it says only that the time exists. It holds for a marriage, for a job, for a book. What do you prefer to do late, and well?",
+        "basis": [
+          "zh:54.4",
+          "zh:54.4.small",
+          "zhengyi:54.4",
+          "wilhelm:54.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The sovereign Yi gives his younger sister in marriage. The sleeves of the princess are not as fine as those of the second wife. The moon is almost full. Good fortune.",
+      "essence": {
+        "text": "She has the highest rank, and comes in simple clothes; her companion is better dressed, and it does not trouble her. The moon is almost full, and does not try to outshine the sun. The small image says that true nobility goes with her, in the middle, wherever she goes. What could you leave at home, because you no longer need to show it?",
+        "basis": [
+          "zh:54.5",
+          "zh:54.5.small",
+          "zhengyi:54.5",
+          "legge:54.5",
+          "wilhelm:54.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The woman holds a basket with nothing in it. The man stabs a sheep, and there is no blood. Nothing is favourable.",
+      "essence": {
+        "text": "Everything is in place for the ceremony, and it is all empty: the basket, the sacrifice, perhaps the promise. Two people carry out the form so that nobody will notice. The line does not get angry, it only says that nothing good comes of it. It would be more honest to stop, and to talk about what is missing. Which gesture are you repeating without anything inside?",
+        "basis": [
+          "zh:54.6",
+          "zh:54.6.small",
+          "zhengyi:54.6",
+          "legge:54.6",
+          "wilhelm:54.6"
+        ]
+      }
+    }
+  ]
+}

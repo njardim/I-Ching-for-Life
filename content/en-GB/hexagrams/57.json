@@ -1,0 +1,129 @@
+{
+  "number": 57,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Gentle Entering",
+  "judgement": "Gentle Entering. In small things, the way is open. It is favourable to have somewhere to go. It is favourable to see the great person.",
+  "image": "Wind following upon wind: gentle entering. So the noble one makes the mandate known again and again, and carries out the work.",
+  "essence": {
+    "text": "Do as the wind does: it does not push the door, it finds the crack. What you want to change will change little by little, by being told, shown and told again, always in the same direction. The effect is hardly noticed at first, and it lasts longer than a blow. But you need to know where you are going, and to listen to someone who sees further.",
+    "basis": [
+      "zh:57.judgement",
+      "zh:57.tuan",
+      "zh:57.image",
+      "wilhelm:57.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The trigram of the wind is also that of wood, whose roots enter the soil. Doubled, it speaks of an influence that goes into every corner. Legge recalls the image of the wind and the grass: when one blows, the other bends. For the Zhengyi an order is obeyed only when those above and those below are gentle with each other.",
+      "basis": [
+        "zh:57.judgement",
+        "legge:57.judgement",
+        "wilhelm:57.judgement",
+        "zhengyi:57.judgement"
+      ]
+    },
+    {
+      "text": "Only small things succeed, and it is not a defect. Wilhelm says that such effects are less striking than those obtained by surprise, and more complete. They need two conditions: time, since the wind works by not stopping, and a single direction, without which it only raises dust.",
+      "basis": [
+        "wilhelm:57.judgement",
+        "wilhelm:57.image",
+        "zh:57.tuan"
+      ]
+    },
+    {
+      "text": "The lines show where gentleness turns into weakness. The first hesitates and needs a soldier’s order. The second looks under the bed, for what is hidden. The third thinks so much that it never acts, while the fourth goes out and comes back with game. The fifth corrects, with three days before and three after. The sixth searches for so long that it has nothing left to cut with.",
+      "basis": [
+        "zh:57.1",
+        "zh:57.2",
+        "zh:57.3",
+        "zh:57.4",
+        "zh:57.5",
+        "zh:57.6"
+      ]
+    }
+  ],
+  "questions": [
+    "Where is the crack through which I could enter?",
+    "What do I need to repeat calmly, and for how long?",
+    "Is this gentleness, or fear of deciding?"
+  ],
+  "lines": [
+    {
+      "rendering": "Advancing, retreating. It is favourable to be firm and true, like a soldier.",
+      "essence": {
+        "text": "One step forward, one step back, and a thousand reasons for each. The small image names it: the will is in doubt. What is needed is a little discipline, like that of a soldier who gets up at the appointed hour without asking why. Small orders, given to oneself and obeyed, are enough. What could you decide today, and not reopen until next week?",
+        "basis": [
+          "zh:57.1",
+          "zh:57.1.small",
+          "zhengyi:57.1",
+          "wilhelm:57.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Entering beneath the bed. Making use of diviners and shamans in great number: good fortune, no fault.",
+      "essence": {
+        "text": "Something is working in the dark: a rumour, an old resentment, an influence that nobody names. The line goes to look for it in the place where children think that monsters live. The diviners say what it is, and the shamans send it away. Once brought into the light, says Wilhelm, such things lose their power. What have you never dared to look for under the bed?",
+        "basis": [
+          "zh:57.2",
+          "zh:57.2.small",
+          "zhengyi:57.2",
+          "legge:57.2",
+          "wilhelm:57.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Entering again and again. Embarrassment.",
+      "essence": {
+        "text": "The matter has been thought through, and one goes back to think it through once more. With each round come new doubts, and in the end nothing is done. The small image says that the will has run out. The Zhengyi sees a frown here: someone who gives way against their own wish. Either way, it is time to stop. What do you already know well enough to act on?",
+        "basis": [
+          "zh:57.3",
+          "zh:57.3.small",
+          "zhengyi:57.3",
+          "wilhelm:57.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Regret vanishes. The hunt brings in three kinds of game.",
+      "essence": {
+        "text": "One part for the offering, one for the guests, one for the kitchen: a hunt that gave enough for all three was a good one. Gentleness has learned to act, and there is merit in it. What you bring back can be shared in the same way, between what is greater than you, the others, and your own table. How would you divide what this has brought you?",
+        "basis": [
+          "zh:57.4",
+          "zh:57.4.small",
+          "zhengyi:57.4",
+          "legge:57.4",
+          "wilhelm:57.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Firm and true: good fortune. Regret vanishes. Nothing that is not favourable. It does not begin well, but it ends well. Three days before the seventh day, three days after the seventh day. Good fortune.",
+      "essence": {
+        "text": "What began badly can still be put right, without tearing everything down. In the old week of ten days, the seventh is the one of change. Three days before it, to think and to give notice; three days after it, to see how the correction is doing. The haste goes, and the regret with it. What would you like to correct, and whom should you tell first?",
+        "basis": [
+          "zh:57.5",
+          "zh:57.5.small",
+          "zhengyi:57.5",
+          "legge:57.5",
+          "wilhelm:57.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Entering beneath the bed, and losing belongings and axe. Firm and true: misfortune.",
+      "essence": {
+        "text": "One has gone down into every dark corner, understood everything, followed every thread, and now there is no strength left to decide. The axe was that, says the Zhengyi: the power to cut. To insist on digging further would only harm. It may be time to come out from under the bed, eat something, and sleep. What are you still investigating that no longer needs an answer?",
+        "basis": [
+          "zh:57.6",
+          "zh:57.6.small",
+          "zhengyi:57.6",
+          "wilhelm:57.6"
+        ]
+      }
+    }
+  ]
+}

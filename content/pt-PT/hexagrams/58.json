@@ -1,0 +1,125 @@
+{
+  "number": 58,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Alegria",
+  "judgement": "Alegria. O caminho está aberto. É favorável manter firmeza e retidão.",
+  "image": "Lago ligado a lago: alegria. Assim, a pessoa nobre reúne-se com amigos, para conversar e praticar em conjunto.",
+  "essence": {
+    "text": "Há aqui alegria, e ela abre portas. A verdadeira é firme por dentro e suave por fora: não lisonjeia, não precisa de público, e não desaparece quando a festa acaba. Cresce quando se partilha, como dois lagos que se alimentam um ao outro. Procure boa companhia, converse, aprendam alguma coisa juntos. E repare que alegria o coração guarda, e qual o deixa vazio.",
+    "basis": [
+      "zh:58.judgement",
+      "zh:58.tuan",
+      "zh:58.image",
+      "wilhelm:58.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Na figura, duas linhas inteiras estão por baixo de uma partida: força por dentro, brandura à superfície. O comentário antigo faz disto a medida. A alegria sem força torna-se lisonja; a força sem alegria torna-se violência. Quando se conduz as pessoas com alegria, acrescenta, elas esquecem o cansaço, e perante a dificuldade até esquecem o medo.",
+      "basis": [
+        "zh:58.tuan",
+        "zhengyi:58.judgement",
+        "wilhelm:58.judgement"
+      ]
+    },
+    {
+      "text": "A imagem é das mais simples do livro: amigos que conversam e praticam. Um lago isolado acaba por secar, escreve Wilhelm; dois que comunicam enchem-se um ao outro. Assim é com o saber. Quem estuda a sós, diz ele, fica com alguma coisa de pesado e de parcial, e entre amigos o mesmo estudo torna-se leve.",
+      "basis": [
+        "zh:58.image",
+        "wilhelm:58.image"
+      ]
+    },
+    {
+      "text": "As linhas separam uma alegria da outra. A primeira nada pede; a segunda é sincera. A terceira vai buscar-se fora, para encher um vazio. A quarta pesa e escolhe. A quinta confia naquilo que a corrói, e a sexta deixa-se levar.",
+      "basis": [
+        "zh:58.1",
+        "zh:58.2",
+        "zh:58.3",
+        "zh:58.4",
+        "zh:58.5",
+        "zh:58.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que me dá alegria quando ninguém está a ver?",
+    "Com quem aprendo melhor, e quando foi a nossa última conversa?",
+    "A que chamo alegria que é só distração?"
+  ],
+  "lines": [
+    {
+      "rendering": "Alegria em harmonia. Boa fortuna.",
+      "essence": {
+        "text": "É uma alegria sossegada, quase sem palavras, que nada pede a ninguém. Wilhelm diz que está livre de simpatias e antipatias, e que nessa liberdade está a sua boa fortuna. A imagem pequena acrescenta que ainda nenhuma dúvida entrou na maneira de agir. Encontra-se em coisas muito pequenas: uma mesa limpa, um passeio, uma hora sem pressa. O que lhe tem bastado ultimamente?",
+        "basis": [
+          "zh:58.1",
+          "zh:58.1.small",
+          "zhengyi:58.1",
+          "wilhelm:58.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Alegria com sinceridade. Boa fortuna. O arrependimento desaparece.",
+      "essence": {
+        "text": "À sua volta há prazeres mais fáceis, e quem convide para eles. Não são precisos sermões nem zangas: basta não fingir gosto no que não dá gosto. Por fim ninguém insiste, diz Wilhelm. A imagem pequena fala de confiar na própria vontade. Que riso seu não é bem verdadeiro, e o que aconteceria sem ele?",
+        "basis": [
+          "zh:58.2",
+          "zh:58.2.small",
+          "zhengyi:58.2",
+          "wilhelm:58.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Alegria que se vai buscar fora. Infortúnio.",
+      "essence": {
+        "text": "Quando há um vazio por dentro, os prazeres vêm enchê-lo, e há sempre mais um à disposição. Wilhelm é direto: quem precisa de distração encontra-a sempre, e de cada vez perde um pouco mais de si. A linha não condena que as pessoas se divirtam. Fala daquilo para que corremos para não estarmos connosco. O que aparece quando desliga tudo?",
+        "basis": [
+          "zh:58.3",
+          "zh:58.3.small",
+          "zhengyi:58.3",
+          "legge:58.3",
+          "wilhelm:58.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Pesar a alegria, ainda sem sossego. Afastar o mal traz júbilo.",
+      "essence": {
+        "text": "Entre dois prazeres, um que lisonjeia e outro que alimenta, alguém hesita, e na hesitação não há paz. A paz vem com a escolha, diz Wilhelm, e não antes. O mal é aquilo que já sabemos que nos prejudica. Se ele puder mais do que a sua vontade, procure ajuda: também nisso há júbilo. O que já pesou, e só falta escolher?",
+        "basis": [
+          "zh:58.4",
+          "zh:58.4.small",
+          "zhengyi:58.4",
+          "wilhelm:58.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Sinceridade para com o que despoja: há perigo.",
+      "essence": {
+        "text": "Confia, e é uma bela qualidade; mas confia em alguma coisa ou em alguém que a pouco e pouco desgasta. Até as melhores pessoas passam por isto, diz Wilhelm, e o que as protege é vê-lo. Se alguém perto de si lhe tira valor dia após dia, não tem o dever de ficar. Quanto lhe custa esta confiança?",
+        "basis": [
+          "zh:58.5",
+          "zhengyi:58.5",
+          "wilhelm:58.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Alegria que se deixa levar.",
+      "essence": {
+        "text": "Não há aqui presságio, nem bom nem mau. Alguém largou as rédeas, e o que vem a seguir depende de quem puxa. O Zhengyi é mais benévolo: uma pessoa sossegada, que só se alegra quando outra a vem buscar. A imagem pequena diz que a luz ainda não se vê. De uma maneira ou de outra, a pergunta é quem segura a corda. Quem anda a escolher os seus prazeres?",
+        "basis": [
+          "zh:58.6",
+          "zh:58.6.small",
+          "zhengyi:58.6",
+          "legge:58.6",
+          "wilhelm:58.6"
+        ]
+      }
+    }
+  ]
+}
