@@ -49,7 +49,7 @@
   ],
   "lines": [
     {
-      "rendering": "Larga a sua tartaruga sagrada e contempla os meus queixos a mastigar. Infortúnio.",
+      "rendering": "Deixaste a tua tartaruga sagrada e ficas a olhar para os meus queixos a mastigar. Infortúnio.",
       "essence": {
         "text": "Julgava-se que a tartaruga vivia do ar, sem precisar de ninguém. Ter uma coisa dessas em casa e ficar a olhar para o prato alheio é uma triste troca. A imagem pequena diz que nada há nisso de nobre. Comparar apaga o que se tem. Que dom seu pôs de lado enquanto olhava para o de outra pessoa?",
         "basis": [
@@ -77,7 +77,7 @@
     {
       "rendering": "Desviar-se do alimento. Firmeza e retidão: infortúnio. Durante dez anos, não agir. Nada há de favorável.",
       "essence": {
-        "text": "Vai-se de um prazer a outro, e continua-se com fome. O que não alimenta não sacia, por isso quer-se mais, e ser constante nisto só o agrava. Os dez anos dizem quanto pode durar depois de se instalar. Se se reconhece aqui, procure ajuda cedo. O que consome que o deixa mais vazio?",
+        "text": "Vai-se de um prazer a outro, e continua-se com fome. O que não alimenta não sacia, por isso quer-se mais, e ser constante nisto só o agrava. Os dez anos dizem quanto pode durar depois de se instalar. Se se reconhece aqui, procure ajuda cedo. O que consome que só aumenta o vazio?",
         "basis": [
           "zh:27.3",
           "zh:27.3.small",
@@ -99,7 +99,7 @@
       }
     },
     {
-      "rendering": "Desviar-se da regra. Ficar onde se está, com firmeza e retidão: boa fortuna. Não é possível atravessar o grande rio.",
+      "rendering": "Desviar-se da regra. Ficar onde se está, com firmeza e retidão: boa fortuna. Não se deve atravessar o grande rio.",
       "essence": {
         "text": "Esta pessoa devia alimentar outras e não tem com quê. Sabe-o, e volta-se para alguém mais sábio, que não tem título nenhum. Não é a ordem habitual das coisas, e é honesto. O rio pode esperar: não é altura de grandes empresas. Em que assunto seria um alívio dizer que precisa de orientação?",
         "basis": [

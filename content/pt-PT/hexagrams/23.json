@@ -6,7 +6,7 @@
   "judgement": "Despojamento. Não é favorável ter para onde ir.",
   "image": "A montanha assenta na terra: despojamento. Assim, quem está em cima é generoso com quem está em baixo, e mantém segura a casa.",
   "essence": {
-    "text": "O que sustentava as coisas vai-se desfazendo, peça a peça, a partir de baixo. Cinco linhas abertas subiram e só uma inteira resta no alto. Não é altura de lançar nada. É altura de estar quieto, reforçar a base, cuidar de quem está lá em baixo, e guardar o único fruto que ficou.",
+    "text": "O que sustentava as coisas vai-se desfazendo, peça a peça, a partir de baixo. Cinco linhas partidas subiram e só uma inteira resta no alto. Não é altura de lançar nada. É altura de estar quieto, reforçar a base, cuidar de quem está lá em baixo, e guardar o único fruto que ficou.",
     "basis": [
       "zh:23.judgement",
       "zh:23.tuan",
@@ -47,7 +47,7 @@
   ],
   "lines": [
     {
-      "rendering": "A cama é despojada pelos pés. Destrói-se a firmeza e retidão: infortúnio.",
+      "rendering": "O despojamento chega aos pés da cama. Destrói-se a firmeza e retidão: infortúnio.",
       "essence": {
         "text": "Começa onde ninguém olha. A cama continua no sítio e quem dorme está a dormir, mas os pés vão cedendo. A imagem pequena diz que a ruína vem de baixo: pequenas deslealdades, consertos adiados, uma frase nas costas de alguém. Pouco se consegue pela força. Que pé da cama já ouviu ranger?",
         "basis": [
@@ -59,7 +59,7 @@
       }
     },
     {
-      "rendering": "A cama é despojada pela armação. Destrói-se a firmeza e retidão: infortúnio.",
+      "rendering": "O despojamento chega à armação da cama. Destrói-se a firmeza e retidão: infortúnio.",
       "essence": {
         "text": "O estrago chegou à armação e já custa mais desviar os olhos. O pior, aqui, é estar só: a imagem pequena diz que não há ninguém do seu lado. Teimar em ter razão, sem ninguém por perto, só faz partir mais cedo. É altura de se desviar e procurar companhia. Com quem poderia falar disto ainda hoje?",
         "basis": [
@@ -71,7 +71,7 @@
       }
     },
     {
-      "rendering": "Despojar-se disso. Sem culpa.",
+      "rendering": "No despojamento, sem culpa.",
       "essence": {
         "text": "No meio de uma companhia que deita tudo abaixo, alguém está preso por outro laço ao que ainda está de pé lá em cima. Sai do jogo. Isso custa-lhe a simpatia de quem está à volta, diz a imagem pequena, e não há nisso culpa. Que roda teria de deixar para ser fiel a quem importa?",
         "basis": [
@@ -83,7 +83,7 @@
       }
     },
     {
-      "rendering": "A cama é despojada até à pele. Infortúnio.",
+      "rendering": "O despojamento passa da cama à pele. Infortúnio.",
       "essence": {
         "text": "Já não é a cama, é o corpo. A linha não junta conselho nem consolo, e assim é mais honesta: há dias em que aquilo que se temia chegou. O que se pode fazer é deixar de fingir, procurar abrigo e deixar-se ajudar. Se é aí que está, quem devia sabê-lo hoje?",
         "basis": [
@@ -95,9 +95,9 @@
       }
     },
     {
-      "rendering": "Uma enfiada de peixes: com o favor que se dá à gente do palácio. Nada que não seja favorável.",
+      "rendering": "Uma enfiada de peixes: o favor que se dá às damas do palácio. Nada que não seja favorável.",
       "essence": {
-        "text": "O que empurrava para cima contra a última linha inteira muda de direção. As linhas abertas alinham-se atrás desta como peixes numa enfiada e viram-se para o alto como amigas. Ninguém teve de ser vencido. A imagem pequena diz que no fim não há queixa. Quem, dos que trabalham contra si, se poderia ganhar dando-lhe um lugar?",
+        "text": "O que empurrava para cima contra a última linha inteira muda de direção. As linhas partidas alinham-se atrás desta como peixes numa enfiada e viram-se para o alto como amigas. Ninguém teve de ser vencido. A imagem pequena diz que no fim não há queixa. Quem, dos que trabalham contra si, se poderia ganhar dando-lhe um lugar?",
         "basis": [
           "zh:23.5",
           "zh:23.5.small",
@@ -108,9 +108,9 @@
       }
     },
     {
-      "rendering": "Um grande fruto, por comer. A pessoa nobre ganha um carro; quem é pequeno despoja a cabana.",
+      "rendering": "Um grande fruto, por comer. A pessoa nobre ganha uma carruagem; quem é pequeno despoja a cabana.",
       "essence": {
-        "text": "Depois de tanto se perder, ainda há um fruto no ramo. Quando cair, é para crescer. O povo leva a pessoa nobre como num carro; quem vivia de destruir acaba sem teto. O fim do despojamento é já o princípio de outra coisa. Que semente leva do que está a acabar?",
+        "text": "Depois de tanto se perder, ainda há um fruto no ramo. Quando cair, é para crescer. O povo leva a pessoa nobre como numa carruagem; quem vivia de destruir acaba sem teto. O fim do despojamento é já o princípio de outra coisa. Que semente leva do que está a acabar?",
         "basis": [
           "zh:23.6",
           "zh:23.6.small",

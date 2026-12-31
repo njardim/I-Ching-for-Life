@@ -3,8 +3,8 @@
   "language": "en-GB",
   "status": "draft",
   "name": "Adornment",
-  "judgement": "Adornment. The way is open. In small things, it is favourable to have somewhere to go.",
-  "image": "At the foot of the mountain there is fire: adornment. So the noble one sheds light on everyday affairs, and does not dare to decide lawsuits.",
+  "judgement": "Adornment. The way is open. In small things, it is favourable to go towards a goal.",
+  "image": "Below the mountain there is fire: adornment. So the noble one sheds light on the many affairs of government, and does not dare to decide lawsuits.",
   "essence": {
     "text": "A fire at the foot of a mountain lights up the slopes and makes them beautiful, and does not reach very far. Form has its worth: it brings people together, makes things pleasant, gives a face to what is good. It helps in small matters. For the great ones something else is needed, which no ornament can replace.",
     "basis": [
@@ -17,7 +17,7 @@
   },
   "reading": [
     {
-      "text": "In the lower half an open line comes between two whole ones and lightens them; in the upper half a whole line sets a limit. The old commentary reads there the pattern of the sky, with its seasons, and the pattern of people, with their customs. Look at the first to know the time, it says, and at the second to shape the world.",
+      "text": "In the lower half a broken line comes between two whole ones and lightens them; in the upper half a whole line sets a limit. The old commentary reads there the pattern of the sky, with its seasons, and the pattern of people, with their customs. Look at the first to know the time, it says, and at the second to shape the world.",
       "basis": [
         "zh:22.tuan",
         "wilhelm:22"
@@ -85,7 +85,7 @@
       }
     },
     {
-      "rendering": "Adorned, and all in white. A white horse, as if on wings. Not a robber: a suitor.",
+      "rendering": "Adorned, and all in white. A white horse, swift as a bird. Not a robber: a suitor.",
       "essence": {
         "text": "Hesitation between splendour and simplicity. Something arrives quickly, dressed in white, and at first it is taken for a threat. The small image grants that there is doubt, and says that in the end there is nothing to complain of. What comes with so little show may be what is most sincere. Whom have you been keeping at the door for lack of a splendid entrance?",
         "basis": [
@@ -97,9 +97,9 @@
       }
     },
     {
-      "rendering": "Adornment in hills and gardens. The roll of silk is thin and small. Embarrassment; good fortune in the end.",
+      "rendering": "Adornment in the garden on the hill. The bundle of silk is scanty. Embarrassment; good fortune in the end.",
       "essence": {
-        "text": "Away from the glitter, among hills and gardens, someone would like to offer more than they have. The present is poor and they feel ashamed of it. Legge recalls Confucius: in ceremonies, better sparing than lavish. What counts is what the hand means when it gives. Which modest gift of yours would be welcome today?",
+        "text": "Away from the glitter, in a garden on a hill, someone would like to offer more than they have. The present is poor and they feel ashamed of it. Legge recalls Confucius: in ceremonies, better sparing than lavish. What counts is what the hand means when it gives. Which modest gift of yours would be welcome today?",
         "basis": [
           "zh:22.5",
           "zh:22.5.small",

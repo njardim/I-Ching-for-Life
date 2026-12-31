@@ -4,7 +4,7 @@
   "status": "draft",
   "name": "Contentamento",
   "judgement": "Contentamento. É favorável instituir senhores feudais e pôr o exército em marcha.",
-  "image": "O trovão irrompe da terra: contentamento. Assim, os antigos reis faziam música para honrar a virtude, e ofereciam-na com esplendor ao Senhor do Alto, na companhia dos antepassados.",
+  "image": "O trovão irrompe da terra: contentamento. Assim, os antigos reis faziam música para honrar a virtude, e ofereciam-na com esplendor ao Senhor do Alto e, a par dele, aos antepassados.",
   "essence": {
     "text": "Alguma coisa se soltou, e as pessoas movem-se com gosto na mesma direção. É boa altura para repartir tarefas e começar o que pede muitas mãos. A alegria vem de ir com as coisas e não contra elas. As linhas deixam um aviso: quem se instala no contentamento, ou se gaba dele, depressa o perde.",
     "basis": [
@@ -80,9 +80,9 @@
       }
     },
     {
-      "rendering": "A fonte do contentamento. Grande é o ganho. Não duvide: os amigos juntam-se como o cabelo num alfinete.",
+      "rendering": "A fonte do contentamento. Grande é o ganho. Não duvide: os amigos juntam-se como o cabelo num gancho.",
       "essence": {
-        "text": "Os outros estão contentes por causa do que daqui vem. A única linha inteira dá à figura o seu movimento, e as restantes juntam-se-lhe como o cabelo num alfinete, que prende sem apertar. O que as atrai é a confiança: esta pessoa não suspeita, não conta os favores e é a primeira a confiar. Quem viria, se chamasse sem reservas?",
+        "text": "Os outros estão contentes por causa do que daqui vem. A única linha inteira dá à figura o seu movimento, e as restantes juntam-se-lhe como o cabelo num gancho, que prende sem apertar. O que as atrai é a confiança: esta pessoa não suspeita, não conta os favores e é a primeira a confiar. Quem viria, se chamasse sem reservas?",
         "basis": [
           "zh:16.4",
           "zh:16.4.small",
@@ -92,7 +92,7 @@
       }
     },
     {
-      "rendering": "Firmeza e retidão na doença: dura, e não morre.",
+      "rendering": "Firmeza e retidão na doença: vai durando, e não morre.",
       "essence": {
         "text": "Todos festejam, e aqui alguém vive com um peso que não alivia. Não se cura, e não mata. Wilhelm observa que um peso destes pode conservar: impede que se gastem as forças em entusiasmos vazios. O centro não se perdeu, diz a imagem pequena. O que protegeu em si uma dificuldade longa?",
         "basis": [

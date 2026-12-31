@@ -3,8 +3,8 @@
   "formulas": [
     { "zh": "利涉大川", "tone": "good", "pt-PT": "é favorável atravessar o grande rio", "en-GB": "it is favourable to cross the great river" },
     { "zh": "利見大人", "tone": "good", "pt-PT": "é favorável ver quem é grande", "en-GB": "it is favourable to see the great person" },
-    { "zh": "利有攸往", "tone": "good", "pt-PT": "é favorável ter para onde ir", "en-GB": "it is favourable to have somewhere to go" },
-    { "zh": "无不利", "tone": "good", "pt-PT": "nada que não seja favorável", "en-GB": "nothing that is not favourable" },
+    { "zh": "利有攸往", "tone": "good", "pt-PT": "é favorável ter para onde ir", "en-GB": "it is favourable to go towards a goal" },
+    { "zh": "无不利", "tone": "good", "pt-PT": "nada que não seja favorável", "en-GB": "there is nothing unfavourable" },
     { "zh": "无攸利", "tone": "bad", "pt-PT": "nada há de favorável", "en-GB": "nothing is favourable" },
     { "zh": "元亨", "tone": "good", "pt-PT": "o caminho está todo aberto", "en-GB": "the way is wide open" },
     { "zh": "亨", "tone": "good", "pt-PT": "o caminho está aberto", "en-GB": "the way is open" },
@@ -35,6 +35,7 @@
     "en-GB": ["\\w*favourabl\\w*", "\\w*fortun\\w*", "luck\\w*", "fault\\w*", "regret\\w*", "embarrass\\w*", "danger\\w*", "sincer\\w*", "firm", "true", "way is", "time to act"]
   },
   "exceptions": [
+    { "place": "3.judgement", "ignore": "勿用有攸往", "reason": "'Do not set out for anywhere': 用 belongs to the sentence, and what follows is to be done." },
     { "place": "4.3", "ignore": "勿用娶女", "reason": "'Do not take this woman in marriage': 用 belongs to the sentence, so this is not the formula 勿用." },
     { "place": "7.6", "ignore": "小人勿用", "reason": "'Do not employ small people': 用 has an object here." },
     { "place": "11.3", "ignore": "孚", "reason": "Here 孚 is what is certain, the change of 往 and 復, and not somebody's sincerity." },
@@ -42,10 +43,12 @@
     { "place": "14.3", "ignore": "亨", "reason": "Here 亨 is 享, 'to make an offering', and not the way that is open." },
     { "place": "15.3", "ignore": "有終", "reason": "'Carries it through to the end', as in the judgement, and then 吉: this is not the formula 終吉." },
     { "place": "17.6", "ignore": "亨", "reason": "Here 亨 is 享, 'to make an offering', as in 14.3." },
+    { "place": "33.1", "ignore": "勿用有攸往", "reason": "'Do not set out for anywhere', as in the judgement of 3: one sentence, for Legge, Wilhelm and the Zhengyi." },
     { "place": "34.1", "ignore": "有孚", "reason": "Here 有孚 says that the misfortune is certain, for the Zhengyi and both translators, and not that somebody is sincere." },
     { "place": "44.judgement", "ignore": "勿用取女", "reason": "'Do not take this woman in marriage', as in 4.3: 用 belongs to the sentence." },
     { "place": "44.1", "ignore": "孚", "reason": "Here 孚 says what the lean pig is sure to do, and nobody's sincerity." },
     { "place": "46.4", "ignore": "亨", "reason": "Here 亨 is 享, 'to make an offering', as in 14.3." },
+    { "place": "62.4", "ignore": "勿用", "reason": "'Not to be used for what is lasting, firm and true', for Legge and the Zhengyi: 用 belongs to the sentence." },
     { "place": "63.3", "ignore": "小人勿用", "reason": "'Do not employ small people', as in 7.6: 用 has an object here." }
   ]
 }

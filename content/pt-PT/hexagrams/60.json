@@ -47,7 +47,7 @@
   ],
   "lines": [
     {
-      "rendering": "Não sair do pátio junto à porta. Sem culpa.",
+      "rendering": "Não ir além do pátio interior. Sem culpa.",
       "essence": {
         "text": "Há momentos em que ficar em casa é a decisão certa. O caminho, por agora, está fechado, e a linha elogia quem o percebe a tempo: recolhe-se, fala pouco e prepara-se. Não é medo nem desistência; é saber distinguir uma porta aberta de uma porta fechada. O que ganharia em guardar silêncio sobre isto mais algum tempo?",
         "basis": [
@@ -59,7 +59,7 @@
       }
     },
     {
-      "rendering": "Não sair do pátio junto ao portão. Infortúnio.",
+      "rendering": "Não ir além do pátio exterior. Infortúnio.",
       "essence": {
         "text": "A mesma prudência, agora, é um erro. O portão está aberto e a hora de sair chegou; continuar a hesitar seria deixar passar a ocasião. A linha é dura de propósito: chama infortúnio à espera que perdeu a razão de ser. Que passo pequeno e concreto pode dar antes que a cautela se torne hábito?",
         "basis": [

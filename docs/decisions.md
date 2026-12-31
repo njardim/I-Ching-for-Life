@@ -275,5 +275,41 @@ seeing how many people each choice reaches.
 - **The Chinese is cut where the rendering is cut.** The punctuation of the Gutenberg copy is
   modern. Where it goes against the reading we follow, `CUTS` in `tools/content/build_classic.py`
   moves it, and the script checks that no character changes.
+- **The line of yin is "broken" and "partida"** in every text. Before it was "open" and "aberta" in
+  some and "broken" in others.
+- **Learn has three parts and sixteen sections**: consulting, reading a hexagram, and the book. Each
+  section opens on its own, so the page is also its index. Two new drawings: the eight trigrams,
+  and hexagram 63 with the places numbered. Every section has a `basis`, as the hexagrams do, and a
+  test keeps true what Learn says that we counted in the Chinese.
+- **Learn says that the rule of the prevailing text is a help and not the book's**: Wilhelm reads
+  every line that changes (volume 1, PDF page 303). The rule stands, as section 3.3 gives it.
+- **Learn does not touch the modern readings by philologists.** Section 6.2 would allow them, with a
+  label, but no book in `sources/` holds them.
+- **A reading saved when its hexagram had only the Chinese** still shows that as "the text then",
+  and says why. The page of the reading shows the texts of today.
 - **11, line 4: 不戒以孚 is now "unwarned, in sincerity"** (it was "in good faith"), so that 孚 has
   one word. The owner had read the earlier wording at Gate A.
+- **Every text was translated back by someone who had not seen the work** (specification 8, step 2):
+  four checkers, half of a language each, wrote down what our words say before opening the
+  Chinese, and then compared. 514 texts in each language. In Portuguese, 1 error and 14 doubts;
+  in English, 2 errors and 22 doubts. All were looked up in the sources and settled: most were
+  mended, in both languages where both had them, and the few that stay are in
+  `docs/divergences.md`. The checkers were not people, so this does not replace a reader of
+  classical Chinese.
+- **257 English renderings were written again**, most of them because the same checkers heard the
+  Baynes translation in them (specification 6.1). Part of the likeness was Wilhelm's German, which is in `sources/`,
+  and part is forced by a short Chinese line. Where another honest wording existed, it was taken,
+  from the Chinese, Legge or the Zhengyi. No copy of Baynes was opened to compare.
+- **The mended renderings were translated back a second time** by two new checkers: 79 in Portuguese
+  and 263 in English. No error; 6 doubts and 4 doubts. 25 and 27 renderings were mended after it,
+  from the sources, and those last ones have not been translated back again. The whole check of
+  section 8, step 2 is to be run once more on the texts that the owner approves.
+- **Two voices in the book speak to someone as "tu"** in Portuguese: 27 line 1 (爾) and 61 line 2
+  (吾與爾). Legge puts the first between quotation marks. The app still speaks to the reader in the
+  third person.
+- **Two English omen terms changed after Gate A**, for the same reason: 利有攸往 is "it is favourable
+  to go towards a goal" (it was "to have somewhere to go") and 无不利 is "there is nothing
+  unfavourable" (it was "nothing that is not favourable"). The meaning and the Portuguese stay.
+  **For the owner to confirm at Gate B.**
+- **勿用 is an omen only when it stands alone.** In 3 judgement, 33 line 1 and 62 line 4 it opens a
+  sentence ("not the time to set out"), and the exceptions in `content/omens.json` say so.

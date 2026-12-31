@@ -4,7 +4,7 @@
   "status": "draft",
   "name": "The Army",
   "judgement": "The army, firm and true. With a seasoned elder: good fortune, no fault.",
-  "image": "Water in the midst of the earth: the army. So the noble one makes room for the people and sustains the multitude.",
+  "image": "In the earth there is water: the army. So the noble one makes room for the people and sustains the multitude.",
   "essence": {
     "text": "Much strength is gathered here, and it needs order, a just reason and someone of experience at its head. Like water under the ground, it is not seen, but it is there when it is called for. Do not mobilise it lightly. If the cause is right and the direction clear, people follow, and good fortune comes with no fault.",
     "basis": [
@@ -61,7 +61,7 @@
       }
     },
     {
-      "rendering": "In the midst of the army. Good fortune, no fault. Three times the king bestows his mandate.",
+      "rendering": "At the centre of the army. Good fortune, no fault. Three times the king confers his mandate.",
       "essence": {
         "text": "The one who leads is not on a hill looking on; they share bread and weather with the others. From there comes their authority, and the trust of those above them, given more than once. The honour, says the commentary, belongs to the whole host. With whom do you need to spend time before asking them for anything else?",
         "basis": [
@@ -73,7 +73,7 @@
       }
     },
     {
-      "rendering": "Perhaps the army carries corpses in its carts. Misfortune.",
+      "rendering": "It may be that the army carts its dead. Misfortune.",
       "essence": {
         "text": "A harsh picture, and it is meant to be: the carts come back with the fallen. The old commentators see in it someone who took command without having the strength or the place for it. It shows where a badly led effort ends, so that it can be stopped sooner. What are you pressing on with only because it has already cost so much?",
         "basis": [
@@ -98,7 +98,7 @@
       }
     },
     {
-      "rendering": "There is game in the field. It is favourable to seize it; no fault. The eldest son leads the army; the younger ones carry corpses in the carts. Firm and true: misfortune.",
+      "rendering": "Game has come into the field. It is favourable to catch it; no fault. The eldest son leads the army; the younger ones cart the dead. Firm and true: misfortune.",
       "essence": {
         "text": "The game has left the woods and is trampling the crops: to respond is legitimate. But the line asks who will do it. With one experienced head, the matter is settled; with many people striking out on their own, even a just cause ends badly. Is the problem that you have the right to act, or that nobody has agreed on how?",
         "basis": [

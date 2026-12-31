@@ -3,7 +3,7 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Passo",
-  "judgement": "Passo sobre a cauda do tigre. Ele não morde. O caminho está aberto.",
+  "judgement": "Pisar a cauda do tigre. Ele não morde. O caminho está aberto.",
   "image": "Em cima o céu, em baixo o lago: passo. Assim, a pessoa nobre distingue o alto do baixo e assenta a vontade do povo.",
   "essence": {
     "text": "Anda muito perto de algo bem mais forte do que quem caminha. É possível fazê-lo, e sem um arranhão, se cada passo for cortês, atento e bem-disposto. Não é altura de bravatas nem de fugir. Saiba qual é o seu lugar, respeite o do outro e pouse o pé com cuidado: o caminho está aberto.",
@@ -69,7 +69,7 @@
       }
     },
     {
-      "rendering": "Com um só olho pode-se ver, com um pé coxo pode-se andar. Passo sobre a cauda do tigre: ele morde. Infortúnio. Um homem de armas faz de grande soberano.",
+      "rendering": "Com um só olho pode-se ver, com um pé coxo pode-se andar. Pisar a cauda do tigre: ele morde. Infortúnio. Um homem de armas faz de grande soberano.",
       "essence": {
         "text": "Ver um pouco não é ver com clareza, e coxear não chega para acompanhar os outros. O mal não vem da fraqueza, vem de fingir que ela não existe. A linha mostra alguém que se mete em mais do que as forças permitem, e mostra-o a tempo de parar. Que ajuda tornaria seguro este passo?",
         "basis": [
@@ -82,7 +82,7 @@
       }
     },
     {
-      "rendering": "Passo sobre a cauda do tigre, com cautela, com cautela. No fim, boa fortuna.",
+      "rendering": "Pisar a cauda do tigre, com cautela, com cautela. No fim, boa fortuna.",
       "essence": {
         "text": "A mesma cauda, o mesmo tigre, e outro desfecho. O que muda é a cautela: alguém tem força para levar isto até ao fim e não confia só nela. Cada pé experimenta o chão antes de receber o peso, e assim se cumpre o que se queria. Que precaução lhe permitiria continuar com mais sossego?",
         "basis": [

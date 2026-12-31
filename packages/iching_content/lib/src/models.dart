@@ -205,17 +205,25 @@ final class TrigramText {
   final List<String> basis;
 }
 
-/// A titled part of a page such as Learn or About.
+/// A titled section of a page such as Learn or About.
 @immutable
 final class PageSection {
-  /// Reads `{"title": …, "text": […]}`, with a `"figure"` if it has one.
+  /// Reads `{"title": …, "text": […]}`, with a `"figure"` if it has one, a
+  /// `"part"` if one begins with it and a `"basis"` if it teaches something.
   PageSection.fromJson(Json json)
-    : title = json['title']! as String,
+    : part = json['part'] as String?,
+      title = json['title']! as String,
       paragraphs = List.unmodifiable((json['text']! as List).cast<String>()),
       figure = switch (json['figure']) {
         null => null,
         final name => PageFigure.values.byName(name as String),
-      };
+      },
+      basis = List.unmodifiable(
+        (json['basis'] as List? ?? const []).cast<String>(),
+      );
+
+  /// The title of the part of the page that begins with this section.
+  final String? part;
 
   /// Its title.
   final String title;
@@ -225,6 +233,9 @@ final class PageSection {
 
   /// What the app draws after them.
   final PageFigure? figure;
+
+  /// Where it comes from. Only the sections of Learn have it.
+  final List<String> basis;
 }
 
 /// A drawing that explains a [PageSection].
@@ -234,4 +245,10 @@ enum PageFigure {
 
   /// The four sums of three coins and the line that each one gives.
   lineValues,
+
+  /// The eight trigrams, with what each one stands for.
+  trigrams,
+
+  /// The six places of a hexagram, numbered, with every line in its own.
+  linePlaces,
 }

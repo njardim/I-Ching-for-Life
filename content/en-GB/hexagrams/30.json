@@ -4,7 +4,7 @@
   "status": "draft",
   "name": "Radiance",
   "judgement": "Radiance. It is favourable to stay firm and true: the way is open. Rearing the cow: good fortune.",
-  "image": "Brightness rises twice: radiance. So the great person carries the light on, and shines upon the four quarters.",
+  "image": "Light upon light comes up: radiance. So the great person carries the brightness on, and shines on every side.",
   "essence": {
     "text": "Fire has no shape of its own: it shines because it holds on to something that burns. People are like that too. Ask what you hold on to, for that is what gives you light, and also what may use you up. Rear the cow: gentleness, patience, daily care. A brightness that is looked after passes from one day to the next.",
     "basis": [
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "text": "The lines can be read as a day. In the morning the steps criss-cross; at noon the light is yellow, the colour of the middle; at sunset one sings or one laments. Then come the blaze that dies at once, the tears that wash the eyes, the king who goes to the root. Ask what time of day it is in your question.",
+      "text": "The lines can be read as a day. In the morning the steps are tangled; at noon the light is yellow, the colour of the middle; at sunset one sings or one laments. Then come the blaze that dies at once, the tears that wash the eyes, the king who goes to the root. Ask what time of day it is in your question.",
       "basis": [
         "zh:30.1",
         "zh:30.2",
@@ -54,9 +54,9 @@
   ],
   "lines": [
     {
-      "rendering": "Steps that criss-cross. Treat them with respect: no fault.",
+      "rendering": "The steps are tangled. With reverence, no fault.",
       "essence": {
-        "text": "The day begins and everything arrives at once: news, requests, other people’s hurry. The Zhengyi sees here someone who treads with care; Legge and Wilhelm see the bustle. On the remedy they agree: respect, which is to be wholly present in what one is doing. What deserves your first attention today, before all the rest starts pulling at you?",
+        "text": "The day begins and everything arrives at once: news, requests, other people’s hurry. The Zhengyi sees here someone who treads with care; Legge and Wilhelm see the bustle. On the remedy they agree: reverence, which is to be wholly present in what one is doing. What deserves your first attention today, before all the rest starts pulling at you?",
         "basis": [
           "zh:30.1",
           "zh:30.1.small",
@@ -79,7 +79,7 @@
       }
     },
     {
-      "rendering": "The radiance of the setting sun. Without beating the clay pot and singing, there is only the lament of great age. Misfortune.",
+      "rendering": "The radiance of the declining sun. Unless one drums on the clay jar and sings, there is only the lament of great age. Misfortune.",
       "essence": {
         "text": "The sun is going down, as it does on every day and in every life. One can take an old pot, beat time on it and sing, or one can spend the evening complaining. Wilhelm also warns against the noise that only covers up fear. How could it last, asks the small image. What would you sing tonight, knowing that the light is leaving?",
         "basis": [
@@ -92,7 +92,7 @@
       }
     },
     {
-      "rendering": "Sudden, its coming. It blazes up, it dies, it is thrown away.",
+      "rendering": "Abruptly it arrives: burning, dead, cast off.",
       "essence": {
         "text": "It flares like straw: a great blaze, much light, and a moment later nothing. The small image says that no place will take it in. It happens with enthusiasm, with anger, with whoever arrives wanting everything at once. A fire that is to last needs wood that burns slowly. What would you do more slowly, so that it still gives warmth a year from now?",
         "basis": [
@@ -104,7 +104,7 @@
       }
     },
     {
-      "rendering": "Tears pouring down, sorrow and lament. Good fortune.",
+      "rendering": "Tears in torrents, grief and sighs. Good fortune.",
       "essence": {
         "text": "At the height of the light someone weeps, and the line calls it good fortune. This is not the complaining of the sunset. It is seeing what weighs, admitting it, and finding that others come to help. If the sadness stays and does not pass, it deserves company and care. What have you not yet allowed yourself to weep for?",
         "basis": [

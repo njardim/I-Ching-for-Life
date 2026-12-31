@@ -7,6 +7,7 @@ import '../paint/baked.dart';
 import '../paint/coin.dart';
 import '../theme.dart';
 import 'hexagram.dart';
+import 'passage.dart';
 
 /// The two sides of the coin, each with its name and what it counts.
 class CoinSides extends StatelessWidget {
@@ -152,6 +153,79 @@ class _LineValuesState extends State<LineValues> {
             ],
           ),
           if (large) name,
+        ],
+      ),
+    );
+  }
+}
+
+/// The eight trigrams in the order of the family: the father and the three
+/// sons, the mother and the three daughters.
+class EightTrigrams extends StatelessWidget {
+  /// All eight.
+  const EightTrigrams({super.key});
+
+  static const List<Trigram> _family = [
+    ...[Trigram.heaven, Trigram.thunder, Trigram.water, Trigram.mountain],
+    ...[Trigram.earth, Trigram.wind, Trigram.fire, Trigram.lake],
+  ];
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      for (final trigram in _family)
+        Padding(
+          padding: const EdgeInsets.only(top: 18),
+          child: TrigramEntry(trigram),
+        ),
+    ],
+  );
+}
+
+/// Hexagram 63, the only one with every line in its own place, with the number
+/// of each place beside it.
+class LinePlaces extends StatelessWidget {
+  /// From 6, at the top, to 1.
+  const LinePlaces({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final phrases = Texts.of(context).phrases;
+    final lines = stableLines(Hexagram.byNumber(63));
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 14),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          for (var place = lineCount; place >= 1; place--)
+            Semantics(
+              label:
+                  '${phrases(Phrase.line, {'n': place})}, '
+                  '${phrases(phraseOf(lines[place - 1]))}',
+              excludeSemantics: true,
+              child: Row(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  SizedBox(
+                    width: 34,
+                    child: MediaQuery.withClampedTextScaling(
+                      maxScaleFactor: 1.4,
+                      child: Text(
+                        '$place',
+                        style: ink.text(20, color: ink.soft, height: 1.2),
+                      ),
+                    ),
+                  ),
+                  SizedBox(
+                    height: 34,
+                    width: 190,
+                    child: LineFigure(lines[place - 1], number: place),
+                  ),
+                ],
+              ),
+            ),
         ],
       ),
     );

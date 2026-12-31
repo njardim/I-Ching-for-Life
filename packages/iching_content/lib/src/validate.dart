@@ -82,6 +82,23 @@ List<String> checkBasis(List<String> basis, String place, {int? hexagram}) => [
       '$place: unknown source $source',
 ];
 
+final _pageBasis = RegExp(
+  r'^(?:app|spec:\d+\.\d+|(?:zh|zhengyi):xugua|zh:xici[12]\.\d+'
+  r'|(?:legge|wilhelm):pdf\.\d+)$',
+);
+
+/// Checks that a section of Learn names its sources, and names them well.
+///
+/// Besides those of a hexagram it may name the commentaries on the whole book,
+/// a page of the scan of Legge or of Wilhelm's first volume, a section of the
+/// specification, or `app`, for what the app itself does.
+List<String> checkPageBasis(List<String> basis, String place) => [
+  if (basis.isEmpty) '$place: a section with no basis',
+  for (final source in basis)
+    if (!_basis.hasMatch(source) && !_pageBasis.hasMatch(source))
+      '$place: unknown source $source',
+];
+
 /// Checks every text inside [json], whatever its shape: forbidden words and
 /// careless typing.
 List<String> checkWording(Json json, Lexicon lexicon, String file) => [

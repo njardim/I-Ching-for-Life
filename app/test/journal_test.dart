@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/services.dart';
@@ -313,6 +314,54 @@ void main() {
     await press(tester, find.text('See the text as it is now'));
     expect(find.text('Line 3 prevails'), findsOneWidget);
     expect(find.text('Medida'), findsNothing);
+  });
+
+  testWidgets('a reading saved before its texts were written shows them now', (
+    tester,
+  ) async {
+    // Up to version 0.4.0 most hexagrams had only the Chinese.
+    final phone = await openApp(tester);
+    final chinese =
+        jsonDecode(File('../content/classic.json').readAsStringSync()) as Map;
+    final journal = Journal.open('${phone.folder.path}/journal.db');
+    journal.save(
+      Consultation.old(
+        reading: Reading([
+          LineValue.youngYang,
+          ...List.filled(5, LineValue.youngYin),
+        ]),
+        day: Day.parse('2026-12-20'),
+      ),
+      const Remarks(question: 'Volto?'),
+      now: Moment(DateTime(2026, 12, 20, 12)),
+      contentVersion: '0.4.0',
+      language: 'pt-PT',
+      texts: {
+        'classic/24': jsonEncode((chinese['hexagrams'] as Map)['24']),
+        for (final name in ['thunder', 'earth'])
+          'trigram/$name': jsonEncode(
+            ((jsonDecode(
+                  File('../content/pt-PT/trigrams.json').readAsStringSync(),
+                ) as Map)['trigrams']
+                as Map)[name],
+          ),
+      },
+    );
+    journal.close();
+    await openJournal(tester);
+    await press(tester, find.text('Volto?'));
+    expect(find.text('Regresso'), findsWidgets);
+    expect(find.textContaining('ainda não tinha tradução'), findsNothing);
+    await tester.ensureVisible(find.text('Ver o texto da altura'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.text('Ver o texto da altura'));
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 200)),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Regresso'), findsNothing);
+    expect(find.textContaining('ainda não tinha tradução'), findsWidgets);
+    expect(find.textContaining('反復其道'), findsOneWidget);
   });
 
   group('finding', () {

@@ -59,14 +59,7 @@ class HexagramsScreen extends StatelessWidget {
                   Expanded(
                     child: WholeWords(
                       nameOf(hexagram, texts),
-                      ink.text(
-                        21,
-                        height: 1.2,
-                        // Until Phase 4, those with a text stand out.
-                        color: texts.hexagrams.containsKey(hexagram.number)
-                            ? ink.ink
-                            : ink.soft,
-                      ),
+                      ink.text(21, height: 1.2),
                     ),
                   ),
                   ExcludeSemantics(

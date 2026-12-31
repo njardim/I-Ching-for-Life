@@ -47,7 +47,7 @@
   ],
   "lines": [
     {
-      "rendering": "Not leaving the courtyard by the door. No fault.",
+      "rendering": "Not going beyond the inner courtyard. No fault.",
       "essence": {
         "text": "Sometimes staying in is the right decision. The way is closed for now, and the line speaks well of the person who sees it in time, keeps quiet and makes ready. This is neither fear nor giving up; it is knowing an open road from a blocked one. What might you gain by keeping this to yourself a little longer?",
         "basis": [
@@ -59,7 +59,7 @@
       }
     },
     {
-      "rendering": "Not leaving the courtyard by the gate. Misfortune.",
+      "rendering": "Not going beyond the outer courtyard. Misfortune.",
       "essence": {
         "text": "The same caution is now a mistake. The gate stands open and the hour for going out has come; to linger would be to let the moment pass. The line is blunt on purpose: it calls misfortune a wait that has lost its reason. What small, definite step could you take before caution hardens into habit?",
         "basis": [

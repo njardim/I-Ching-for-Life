@@ -3,8 +3,8 @@
   "language": "en-GB",
   "status": "draft",
   "name": "Already Across",
-  "judgement": "Already across. In small things, the way is open. It is favourable to stay firm and true. At the beginning, good fortune; at the end, disorder.",
-  "image": "Water above fire: already across. So the noble one thinks of trouble to come, and guards against it beforehand.",
+  "judgement": "Already across. In small things, the way is open. It is favourable to stay firm and true. It starts in good fortune and finishes in disorder.",
+  "image": "Above the fire there is water: already across. So the noble one thinks of trouble to come, and guards against it beforehand.",
   "essence": {
     "text": "The river is behind you. What was difficult is done, and each thing is in its place. It is a moment to be glad, and also the moment when attention begins to slacken. What is left are small things: finishing, caring, repairing in time. Order is not kept by itself. Whoever knows that everything changes looks after what they have, without fear and without falling asleep.",
     "basis": [
@@ -63,9 +63,9 @@
       }
     },
     {
-      "rendering": "The woman loses the curtain of her carriage. Do not run after it: in seven days it is back.",
+      "rendering": "The woman’s carriage screen is lost. Do not chase it: in seven days it is back.",
       "essence": {
-        "text": "Without the curtain the journey stops: what protected you, or showed who you are, is missing. It may be somebody’s trust, a post, a good name. The line advises not to run after it nor to beg for it. What is truly ours, says Wilhelm, cannot be lost for long. Six lines pass, and with the seventh day another time begins. What would you do with these days of waiting?",
+        "text": "Without the screen the journey stops: what protected you, or showed who you are, is missing. It may be somebody’s trust, a post, a good name. The line advises not to run after it nor to beg for it. What is truly ours, says Wilhelm, cannot be lost for long. Six lines pass, and with the seventh day another time begins. What would you do with these days of waiting?",
         "basis": [
           "zh:63.2",
           "zh:63.2.small",
@@ -102,7 +102,7 @@
       }
     },
     {
-      "rendering": "The neighbour in the east slaughters an ox. It is not worth as much as the small offering of the neighbour in the west, who truly receives the blessing.",
+      "rendering": "The neighbour in the east kills an ox. It is not equal to the plain offering of the neighbour in the west, who truly receives the blessing.",
       "essence": {
         "text": "When there is plenty it is easy to give a lot and be somewhere else in thought. The small offering, made at the right time and with a whole heart, is worth more. The small image says precisely that: what counts is the moment. It holds for a feast, a present, a conversation. What could you give that is small, and entirely yours?",
         "basis": [

@@ -3,7 +3,7 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Reunião",
-  "judgement": "Reunião. O caminho está aberto. O rei vem ao seu templo. É favorável ver quem é grande. O caminho está aberto. É favorável manter firmeza e retidão. Uma grande oferenda: boa fortuna. É favorável ter para onde ir.",
+  "judgement": "Reunião. O caminho está aberto. O rei vem ao seu templo. É favorável ver quem é grande. O caminho está aberto. É favorável manter firmeza e retidão. Oferecer um animal grande: boa fortuna. É favorável ter para onde ir.",
   "image": "O lago ergue-se acima da terra: reunião. Assim, a pessoa nobre põe as armas em ordem e acautela-se contra o imprevisto.",
   "essence": {
     "text": "Pessoas, meios e desejos correm para um mesmo lugar. Só se manterão juntos se houver um centro: alguma coisa que todos honrem, e alguém em quem se confie. O tempo é bom para o que ninguém faz sozinho, e merece um gesto largo. Prepare-se também para o inesperado, porque onde muito se junta, muito pode transbordar.",
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "text": "As linhas contam como se chega a pertencer. A primeira hesita e chama; a segunda deixa-se levar; a terceira suspira fora do círculo e segue na mesma. A quarta e a quinta juntam os outros. A sexta chora por estar só, e nem por isso há nela culpa.",
+      "text": "As linhas contam como se chega a pertencer. A primeira hesita e chama; a segunda deixa-se conduzir; a terceira suspira fora do círculo e segue na mesma. A quarta e a quinta juntam os outros. A sexta chora por estar só, e nem por isso há nela culpa.",
       "basis": [
         "zh:45.1",
         "zh:45.2",
@@ -62,7 +62,7 @@
       }
     },
     {
-      "rendering": "Deixar-se levar: boa fortuna, sem culpa. Com sinceridade, é favorável fazer mesmo uma oferenda pequena.",
+      "rendering": "Deixar-se conduzir: boa fortuna, sem culpa. Com sinceridade, é favorável fazer uma oferenda, mesmo pequena.",
       "essence": {
         "text": "Há encontros que não se planeiam: puxam por nós, e basta não resistir. Onde existe esse parentesco interior, diz Wilhelm, não são precisos grandes preparativos nem formalidades. A oferenda da primavera era a mais simples do ano, e era aceite, porque vinha do coração. Que coisa pequena e verdadeira poderia levar, sem esperar por ter mais?",
         "basis": [
@@ -99,7 +99,7 @@
       }
     },
     {
-      "rendering": "Reunião, com lugar para isso. Sem culpa. Onde falta sinceridade: grandeza, e sempre firmeza e retidão. O arrependimento desaparece.",
+      "rendering": "Reunião, com a posição para isso. Sem culpa. Onde os outros ainda não respondem com sinceridade: grandeza duradoura, firmeza e retidão. O arrependimento desaparece.",
       "essence": {
         "text": "As pessoas vêm, e algumas vêm só por causa do lugar que ocupa. Não vale a pena ofender-se. Uma confiança dessas não se exige; ganha-se devagar, com largueza e constância, durante muito tempo. A imagem pequena admite que a luz ainda não se vê por inteiro. O que faria da mesma maneira, mesmo que ainda ninguém acreditasse?",
         "basis": [

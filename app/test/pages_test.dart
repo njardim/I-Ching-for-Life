@@ -3,6 +3,8 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/device.dart';
 import 'package:iching/widgets/coin_table.dart';
+import 'package:iching/widgets/controls.dart';
+import 'package:iching/widgets/passage.dart';
 import 'package:iching_core/iching_core.dart';
 
 import 'support.dart';
@@ -155,6 +157,26 @@ void main() {
     for (final page in [learn, settings, about]) {
       await touch(find.text(page));
       await look(page);
+      if (page == learn) {
+        // Its sections open one by one, and the page grows.
+        final sections = find.byType(FoldingSection);
+        expect(sections, findsWidgets);
+        for (var i = 0; i < sections.evaluate().length; i++) {
+          final title = find.descendant(
+            of: sections.at(i),
+            matching: find.byType(Press),
+          );
+          await touch(title);
+          // Back to the top, or a title above is half out of sight.
+          await tester.drag(
+            find.byType(SingleChildScrollView),
+            const Offset(0, 9999),
+          );
+          await tester.pumpAndSettle();
+          await look('$page, section ${i + 1}');
+          await touch(title);
+        }
+      }
       if (page == about) {
         await touch(find.text(licences));
         await look('licences');

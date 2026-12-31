@@ -4,7 +4,7 @@
   "status": "draft",
   "name": "Beholding",
   "judgement": "Beholding. The hands are washed, the offering is not yet made. There is sincerity, and a look of reverence.",
-  "image": "The wind passes over the earth: beholding. So the kings of old visited the regions, beheld the people and set up their teaching.",
+  "image": "The wind passes over the earth: beholding. So the early kings toured the regions, beheld the people and set up their teaching.",
   "essence": {
     "text": "There is a moment, in the old rite, when the hands are clean and nothing has yet been offered. Everything is gathered there. This figure asks for that kind of attention: to look deeply before acting, and to know that one is also being looked at. What a person is, seen from afar, teaches more than their speeches.",
     "basis": [
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "text": "The lines go through ways of looking: like a child, through a crack in the door, at one’s own life. Each sees something, and each leaves something out. Before you decide, change places. Go and see for yourself, as the kings did. Then turn your eyes on what your presence does to the people around you.",
+      "text": "The lines go through ways of looking: like a child, from behind a door, at one’s own life. Each sees something, and each leaves something out. Before you decide, change places. Go and see for yourself, as the kings did. Then turn your eyes on what your presence does to the people around you.",
       "basis": [
         "zh:20.image",
         "zh:20.1",
@@ -60,9 +60,9 @@
       }
     },
     {
-      "rendering": "Beholding through a crack. It is favourable for a woman to be firm and true.",
+      "rendering": "Beholding with a stolen glance. It is favourable for a woman to be firm and true.",
       "essence": {
-        "text": "Through a crack in the door a strip of the world can be seen, and it is easy to take it for the whole. The line speaks from an age that kept women indoors, and even so its small image is not satisfied with this way of looking. Today the crack can be a screen, a habit, a grievance. What would you see if you opened the door?",
+        "text": "From behind a door only a strip of the world can be seen, and it is easy to take it for the whole. The line speaks from an age that kept women indoors, and even so its small image is not satisfied with this way of looking. Today the door can be a screen, a habit, a grievance. What would you see if you opened it?",
         "basis": [
           "zh:20.2",
           "zh:20.2.small",
@@ -109,7 +109,7 @@
       }
     },
     {
-      "rendering": "Beholding their life. For the noble one, no fault.",
+      "rendering": "Someone’s life is beheld. For that person, if noble, no fault.",
       "essence": {
         "text": "Only one word changes from the line before: no longer my life, but a life seen from outside. Whoever has left the stage is still being looked at, says the old commentary. Wilhelm sees here a sage who has let go of themselves and contemplates life as such. What would you notice in your own story if it belonged to somebody else?",
         "basis": [

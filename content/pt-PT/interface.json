@@ -72,7 +72,7 @@
     "threeQuestions": "Três perguntas para pensar",
     "lowerTrigram": "Em baixo: {name}",
     "upperTrigram": "Em cima: {name}",
-    "notWritten": "Este hexagrama ainda não tem tradução nesta versão de teste. O original chinês está completo.",
+    "notWritten": "Quando esta leitura foi guardada, este hexagrama ainda não tinha tradução. O original chinês está completo.",
     "readOn": "Continuar a leitura",
     "dateOfReading": "Leitura de {date}",
     "finish": "Terminar",

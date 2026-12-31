@@ -34,28 +34,50 @@ class TextScreen extends StatelessWidget {
   }
 }
 
-List<Widget> _sections(BuildContext context, List<PageSection> sections) => [
-  for (final section in sections) ...[
-    const SizedBox(height: 22),
-    Semantics(
-      header: true,
-      child: Text(
-        section.title,
-        style: Ink.of(context).text(23, strong: true, height: 1.25),
-      ),
-    ),
-    const SizedBox(height: 2),
-    for (final paragraph in section.paragraphs) Paragraph(paragraph),
-    ...switch (section.figure) {
-      null => const [],
-      PageFigure.coinSides => const [CoinSides()],
-      PageFigure.lineValues => const [LineValues()],
-    },
-  ],
+/// The sections one after the other, or, when the page has parts, the parts
+/// with their sections closed: then the page is its own index.
+List<Widget> _sections(BuildContext context, List<PageSection> sections) {
+  final hasParts = sections.any((section) => section.part != null);
+  return [
+    for (final section in sections) ...[
+      if (section.part case final part?) ...[
+        const SizedBox(height: 26),
+        _title(context, part),
+        const SizedBox(height: 4),
+      ],
+      if (hasParts)
+        FoldingSection(title: section.title, children: _body(section))
+      else ...[
+        const SizedBox(height: 22),
+        _title(context, section.title),
+        const SizedBox(height: 2),
+        ..._body(section),
+      ],
+    ],
+  ];
+}
+
+Widget _title(BuildContext context, String title) => Semantics(
+  header: true,
+  child: Text(
+    title,
+    style: Ink.of(context).text(23, strong: true, height: 1.25),
+  ),
+);
+
+List<Widget> _body(PageSection section) => [
+  for (final paragraph in section.paragraphs) Paragraph(paragraph),
+  ?switch (section.figure) {
+    null => null,
+    PageFigure.coinSides => const CoinSides(),
+    PageFigure.lineValues => const LineValues(),
+    PageFigure.trigrams => const EightTrigrams(),
+    PageFigure.linePlaces => const LinePlaces(),
+  },
 ];
 
 /// The version in `pubspec.yaml`. A test keeps them equal.
-const String appVersion = '0.4.0';
+const String appVersion = '0.5.0';
 
 /// What the app is, privacy, safety, version and licences.
 class AboutScreen extends StatelessWidget {

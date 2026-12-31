@@ -31,7 +31,7 @@
       ]
     },
     {
-      "text": "As linhas estão cheias de escolhas: o rapazinho ou o homem feito, a companhia fácil ou a que pede mais de si. Não se pode ficar com os dois. Olhe para o que tem seguido ultimamente, por hábito ou por cansaço. Depois veja se isso o leva para onde quer ir.",
+      "text": "As linhas estão cheias de escolhas: o rapazinho ou o homem feito, a companhia fácil ou a que pede mais de si. Não se pode ficar com os dois. Olhe para o que tem seguido ultimamente, por hábito ou por cansaço. Depois veja se isso vai dar aonde quer chegar.",
       "basis": [
         "zh:17.judgement",
         "zh:17.2",
@@ -83,9 +83,9 @@
       }
     },
     {
-      "rendering": "Seguir traz ganho. Firmeza e retidão: infortúnio. Há sinceridade no caminho, e com ela clareza: que culpa?",
+      "rendering": "Seguir traz ganho. Firmeza e retidão: infortúnio. Há sinceridade, e segue-se o caminho com clareza: que culpa?",
       "essence": {
-        "text": "Perto do soberano, alguém vai reunindo seguidores seus. Mesmo com boas intenções, é um lugar escorregadio: há quem venha por interesse, e a lisonja sabe bem. Teimar num ganho destes leva ao infortúnio. O que o livra disso é andar às claras, sem nada a esconder do que se quer. Porque o seguem os que o seguem?",
+        "text": "Perto do soberano, alguém vai reunindo seguidores seus. Mesmo com boas intenções, é um lugar escorregadio: há quem venha por interesse, e a lisonja sabe bem. Teimar num ganho destes leva ao infortúnio. O que livra disso é andar às claras, sem nada a esconder do que se quer. Quem vem atrás de si, porque vem?",
         "basis": [
           "zh:17.4",
           "zh:17.4.small",
@@ -108,7 +108,7 @@
       }
     },
     {
-      "rendering": "Seguro e atado, e atado ainda outra vez. O rei faz uma oferenda na montanha do oeste.",
+      "rendering": "Agarrado e atado, e atado ainda outra vez. O rei faz uma oferenda na montanha do oeste.",
       "essence": {
         "text": "Seguir chegou ao seu termo e torna-se um laço que não se desfaz. Os tradutores veem aqui uma lealdade tão funda que é levada à montanha sagrada; o comentário antigo vê alguém que tem de ser atado para seguir. A mesma corda pode ser as duas coisas. O laço em que está a pensar é oferenda ou é prisão?",
         "basis": [

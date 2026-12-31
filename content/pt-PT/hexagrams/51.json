@@ -3,7 +3,7 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Trovão",
-  "judgement": "Trovão. O caminho está aberto. Vem o trovão: temor e tremor! Depois risos e conversa: ah, ah! O trovão assusta cem léguas em redor, e não caem da mão a colher e o vinho perfumado.",
+  "judgement": "Trovão. O caminho está aberto. Vem o trovão: temor e tremor! Risos e conversa: ah, ah! O trovão assusta cem li em redor, e não caem da mão a colher e o vinho perfumado.",
   "image": "Trovão sobre trovão: trovão. Assim, a pessoa nobre, com temor e respeito, põe a vida em ordem e examina-a.",
   "essence": {
     "text": "Alguma coisa abala: uma notícia, um acontecimento, uma mudança súbita. O medo é natural, e não precisa de se esconder. Deixe-o passar, e ficará mais desperto o olhar. Depois volta o riso. O que importa é não deixar cair o que lhe é sagrado enquanto tudo treme, e fazer do abalo uma ocasião para olhar para a sua vida.",
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "A cena é num templo. Alguém segura a colher e o vinho da oferenda quando um trovão abala a terra a cem léguas. Todos têm medo, e essa pessoa também, mas a mão não larga. Wilhelm vê nisto a seriedade interior contra a qual ressaltam os terrores de fora. Segundo o comentário antigo, a quem é capaz disto pode confiar-se também o que é de todos.",
+      "text": "A cena é num templo. Alguém segura a colher e o vinho da oferenda quando um trovão abala a terra léguas em redor. Todos têm medo, e essa pessoa também, mas a mão não larga. Wilhelm vê nisto a seriedade interior contra a qual ressaltam os terrores de fora. Segundo o comentário antigo, a quem é capaz disto pode confiar-se também o que é de todos.",
       "basis": [
         "zh:51.judgement",
         "zh:51.tuan",
@@ -76,7 +76,7 @@
       }
     },
     {
-      "rendering": "Trovão que deixa em aturdimento. Mexer-se com o trovão: nenhuma calamidade.",
+      "rendering": "Trovão que aturde. Mexer-se com o trovão: nenhuma calamidade.",
       "essence": {
         "text": "Fica-se ali sem saber que fazer, e tudo parece acontecer muito longe. É uma reação comum a um abalo. A linha sugere uma coisa pequena: mexa-se. Não para fugir, nem para resolver tudo, mas para que o próprio abalo se faça passo. Wilhelm diz que quem se põe em movimento por dentro atravessa o golpe. Qual é o passo mais pequeno que pode dar agora?",
         "basis": [
