@@ -11,6 +11,7 @@ import '../paint/baked.dart';
 import '../paint/paper.dart';
 import '../theme.dart';
 import 'controls.dart';
+import 'whole_words.dart';
 
 /// Makes the paper once and lends it to every page below.
 class PaperMill extends StatefulWidget {
@@ -117,7 +118,8 @@ class Sheet extends StatelessWidget {
   /// At the start of the top line: the way back, when not given.
   final Widget? leading;
 
-  /// What the page is, beside [leading]: it stays there while the rest scrolls.
+  /// What the page is, in the middle of the top line, where it stays while the
+  /// rest scrolls: beside the arrow it would seem to say where the arrow goes.
   /// For pages that could be taken for one another.
   final String? title;
 
@@ -179,14 +181,17 @@ class Sheet extends StatelessWidget {
                     children: [
                       Padding(
                         padding: const EdgeInsets.fromLTRB(18, 6, 18, 0),
-                        child: Row(
+                        child: Stack(
+                          alignment: Alignment.center,
                           children: [
-                            leading ?? const BackArrow(),
-                            if (title case final title?)
-                              Expanded(child: _TopTitle(title))
-                            else
-                              const Spacer(),
-                            ?trailing,
+                            Row(
+                              children: [
+                                leading ?? const BackArrow(),
+                                const Spacer(),
+                                ?trailing,
+                              ],
+                            ),
+                            if (title case final title?) _TopTitle(title),
                           ],
                         ),
                       ),
@@ -296,6 +301,9 @@ class BackArrow extends StatelessWidget {
   /// Goes back when pressed.
   const BackArrow({super.key});
 
+  /// The width of its target.
+  static const double width = 26 + 2 * 12;
+
   @override
   Widget build(BuildContext context) => Press(
     label: Texts.of(context).phrases(Phrase.back),
@@ -307,8 +315,8 @@ class BackArrow extends StatelessWidget {
   );
 }
 
-/// The title of a page in its top line. Like the arrow beside it, it is there to
-/// find the way, so it grows less than what is there to be read.
+/// The title of a page in its top line. Like the arrow, it is there to find the
+/// way, so it grows less than what is there to be read.
 class _TopTitle extends StatelessWidget {
   const _TopTitle(this.text);
 
@@ -319,7 +327,11 @@ class _TopTitle extends StatelessWidget {
     header: true,
     child: MediaQuery.withClampedTextScaling(
       maxScaleFactor: 1.35,
-      child: Text(text, style: Ink.of(context).text(24, height: 1.1)),
+      child: Padding(
+        // The arrow is as wide as this, and the title never covers it.
+        padding: const EdgeInsets.symmetric(horizontal: BackArrow.width),
+        child: WholeWords(text, Ink.of(context).text(26, height: 1.1)),
+      ),
     ),
   );
 }

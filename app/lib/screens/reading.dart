@@ -222,8 +222,17 @@ class ReadingBody extends StatelessWidget {
           children: [
             if (changing.isEmpty)
               Text(phrases(Phrase.stable), style: ink.text(18.5))
-            else
-              for (final line in changing) LinePassage(cast, line),
+            else ...[
+              if (changing.length > 3) _PrevailsElsewhere(reading),
+              for (final line in changing)
+                LinePassage(
+                  cast,
+                  line,
+                  prevails:
+                      changing.length > 1 &&
+                      reading.prevailing.contains(LineStatement(cast, line)),
+                ),
+            ],
             if (reading.prevailing.any((p) => p is AllLinesStatement))
               LinePassage(cast, null),
           ],
@@ -253,6 +262,41 @@ class ReadingBody extends StatelessWidget {
         const SizedBox(height: 10),
         if (questions != null) ReflectionQuestions(questions),
       ],
+    );
+  }
+}
+
+/// Says, among the lines that change, that none of them prevails, and what does.
+class _PrevailsElsewhere extends StatelessWidget {
+  const _PrevailsElsewhere(this.reading);
+
+  final Reading reading;
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final texts = Texts.of(context);
+    final phrases = texts.phrases;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (final passage in reading.prevailing)
+            Text(
+              prevailingText(passage, reading, texts).title,
+              style: ink.text(18, strong: true),
+            ),
+          Text(
+            [
+              if (reading.prevailing.any((p) => p is LineStatement))
+                phrases(Phrase.prevailsStill),
+              phrases(Phrase.prevailsAtStart),
+            ].join(' '),
+            style: ink.text(18, color: ink.soft, height: 1.4),
+          ),
+        ],
+      ),
     );
   }
 }

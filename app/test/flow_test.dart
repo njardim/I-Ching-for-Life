@@ -91,6 +91,8 @@ void main() {
       // Another page, which says so, with the hexagram at the same place.
       expect(find.text('Hexagrama'), findsOneWidget);
       expect(find.text('Leitura'), findsNothing);
+      // In the middle, away from the arrow.
+      expect(tester.getCenter(find.text('Hexagrama')).dx, closeTo(195, .5));
       expect(tester.getRect(_figure), place);
       expect(tester.getRect(find.text('Medida').first), name);
       expect(find.text(question), findsNothing);
@@ -118,6 +120,88 @@ void main() {
     await tester.tap(find.byType(CoinTable));
     await tester.pumpAndSettle();
     expect(find.byType(RealCastScreen), findsOneWidget);
+  });
+
+  testWidgets('after the sixth throw the coins open the reading', (
+    tester,
+  ) async {
+    final phone = await openApp(tester, coins: _sixtyLine3);
+    await tester.tap(find.text('Começar'));
+    await tester.pumpAndSettle();
+    for (var i = 0; i < 5; i++) {
+      await tester.tap(find.byType(CoinTable));
+      await tester.pumpAndSettle();
+    }
+    await tester.tap(find.byType(CoinTable));
+    await tester.pump(const Duration(milliseconds: 900));
+    // Not before the last line is there to be seen.
+    await tester.tap(find.byType(CoinTable));
+    await tester.pumpAndSettle();
+    expect(find.text('Ler'), findsOneWidget);
+    // Shaking throws, and there is nothing left to throw.
+    phone.shaker.add(null);
+    await tester.pumpAndSettle();
+    expect(find.text('Ler'), findsOneWidget);
+    await tester.tap(find.byType(CoinTable));
+    await tester.pumpAndSettle();
+    expect(find.text('Prevalece a linha 3'), findsOneWidget);
+  });
+
+  group('the changing lines say which one prevails', () {
+    Future<void> open(WidgetTester tester, List<LineValue> lines) async {
+      await openApp(tester, coins: lines);
+      await tester.tap(find.text('Começar'));
+      await tester.pumpAndSettle();
+      await throwAll(tester);
+      await press(tester, find.text('Ler'));
+      await press(tester, find.text('Linhas mutáveis'));
+    }
+
+    const yang = LineValue.youngYang, yin = LineValue.youngYin;
+    const oldYang = LineValue.oldYang, oldYin = LineValue.oldYin;
+    // The first one is always at the start of the reading.
+    final prevails = find.textContaining('Prevalece');
+    final elsewhere = find.textContaining('está no início da leitura');
+
+    testWidgets('with one there is nothing to choose', (tester) async {
+      await open(tester, _sixtyLine3);
+      expect(prevails, findsOneWidget);
+      expect(find.text('Linha 3'), findsOneWidget);
+    });
+
+    testWidgets('with two and three', (tester) async {
+      await open(tester, [yang, yin, oldYang, yin, oldYang, yin]);
+      expect(find.text('Linha 3'), findsOneWidget);
+      expect(find.text('Prevalece a linha 5'), findsNWidgets(2));
+      expect(find.text('Linha 5'), findsNothing);
+      expect(elsewhere, findsNothing);
+      await tester.pumpWidget(const SizedBox());
+      await open(tester, [oldYang, yin, oldYang, yin, oldYang, yin]);
+      expect(find.text('Prevalece a linha 3'), findsNWidgets(2));
+    });
+
+    testWidgets('with four or more it is none of them', (tester) async {
+      await open(tester, [oldYang, yin, oldYang, oldYin, oldYang, yin]);
+      expect(find.text('Prevalece a linha 6'), findsNWidgets(2));
+      expect(
+        find.text(
+          'É uma linha que não muda. '
+          'O texto que prevalece está no início da leitura.',
+        ),
+        findsOneWidget,
+      );
+      for (final line in [1, 3, 4, 5]) {
+        expect(find.text('Linha $line'), findsOneWidget);
+      }
+      await tester.pumpWidget(const SizedBox());
+      await open(tester, List.filled(6, oldYang));
+      expect(find.text('Prevalece o juízo'), findsNWidgets(2));
+      expect(find.text('E o texto das seis linhas'), findsNWidgets(2));
+      expect(
+        find.text('O texto que prevalece está no início da leitura.'),
+        findsOneWidget,
+      );
+    });
   });
 
   testWidgets('each throw is decided at the tap, before it is shown', (

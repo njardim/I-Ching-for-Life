@@ -7,6 +7,7 @@ import '../language.dart';
 import '../theme.dart';
 import 'controls.dart';
 import 'hexagram.dart';
+import 'whole_words.dart';
 
 /// "11, Free Flow", or the pinyin while the hexagram has no text.
 String nameOf(Hexagram hexagram, Library texts) =>
@@ -25,6 +26,7 @@ class PassageText extends StatefulWidget {
     required this.rendering,
     this.essence = const [],
     this.large = false,
+    this.marked = false,
     super.key,
   });
 
@@ -44,8 +46,11 @@ class PassageText extends StatefulWidget {
   /// The interpretation.
   final List<String> essence;
 
-  /// Whether it is the text that prevails.
+  /// Whether it is the text that prevails, where the answer is given.
   final bool large;
+
+  /// Whether its title stands out among others.
+  final bool marked;
 
   @override
   State<PassageText> createState() => _PassageTextState();
@@ -72,7 +77,7 @@ class _PassageTextState extends State<PassageText> {
             widget.title,
             style: ink.text(
               18,
-              color: widget.large ? ink.ink : ink.soft,
+              color: widget.large || widget.marked ? ink.ink : ink.soft,
               strong: true,
             ),
           ),
@@ -253,39 +258,7 @@ class HexagramHeading extends StatelessWidget {
   }
 }
 
-/// A name that gets smaller rather than breaking a word in two.
-class WholeWords extends StatelessWidget {
-  /// [name], at the size of [style] or as large as its longest word allows.
-  const WholeWords(this.name, this.style, {super.key});
-
-  /// What to write.
-  final String name;
-
-  /// How to write it.
-  final TextStyle style;
-
-  @override
-  Widget build(BuildContext context) => LayoutBuilder(
-    builder: (context, constraints) {
-      final painter = TextPainter(
-        text: TextSpan(text: name, style: style),
-        textDirection: Directionality.of(context),
-        textScaler: MediaQuery.textScalerOf(context),
-      )..layout();
-      final longest = painter.minIntrinsicWidth;
-      painter.dispose();
-      final part = constraints.maxWidth / longest;
-      return Text(
-        name,
-        style: part >= 1
-            ? style
-            : style.copyWith(fontSize: style.fontSize! * part * .98),
-      );
-    },
-  );
-}
-
-/// Judgement, image and reading of a hexagram.
+/// Judgement, image and interpretation of a hexagram.
 class HexagramBody extends StatelessWidget {
   /// The texts of [hexagram].
   const HexagramBody(this.hexagram, {super.key});
@@ -344,13 +317,21 @@ class HexagramBody extends StatelessWidget {
 /// One line of a hexagram, or the text of all six of hexagrams 1 and 2.
 class LinePassage extends StatelessWidget {
   /// [line] of [hexagram], or its special statement when null.
-  const LinePassage(this.hexagram, this.line, {super.key});
+  const LinePassage(
+    this.hexagram,
+    this.line, {
+    this.prevails = false,
+    super.key,
+  });
 
   /// Which hexagram.
   final Hexagram hexagram;
 
   /// 1 to 6, or null.
   final int? line;
+
+  /// Whether to say that it is the one that prevails among several.
+  final bool prevails;
 
   @override
   Widget build(BuildContext context) {
@@ -364,7 +345,10 @@ class LinePassage extends StatelessWidget {
       child: PassageText(
         title: line == null
             ? texts.phrases(Phrase.allLines)
-            : texts.phrases(Phrase.line, {'n': line}),
+            : texts.phrases(prevails ? Phrase.prevailsLine : Phrase.line, {
+                'n': line,
+              }),
+        marked: prevails,
         place: '${hexagram.number}.${line ?? 'all'}',
         chinese: line == null ? classic.allLines! : classic.lines[line - 1],
         rendering: written?.rendering,

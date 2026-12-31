@@ -16,6 +16,7 @@ import '../widgets/ink_field.dart';
 import '../widgets/passage.dart';
 import '../widgets/sheet.dart';
 import '../widgets/tags.dart';
+import '../widgets/whole_words.dart';
 import 'backup.dart';
 import 'hexagrams.dart';
 import 'record.dart';

@@ -8,6 +8,7 @@ import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
 import '../widgets/passage.dart';
 import '../widgets/sheet.dart';
+import '../widgets/whole_words.dart';
 
 /// The 64 hexagrams in the order of King Wen.
 class HexagramsScreen extends StatelessWidget {

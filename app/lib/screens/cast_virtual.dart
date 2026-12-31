@@ -230,12 +230,21 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
             ),
           ),
           const SizedBox(height: 14),
-          Press(
-            label: ready ? null : phrases(Phrase.throwCoins),
-            onPressed: _casting.isComplete ? null : _throw,
-            child: SizedBox(
-              height: (height * .235).clamp(150, 230),
-              child: CoinTable(from: _from, to: _to, flight: _flight),
+          // After the last throw the coins open the reading. A screen reader has
+          // the words for that, below.
+          ExcludeSemantics(
+            excluding: ready,
+            child: Press(
+              label: phrases(Phrase.throwCoins),
+              onPressed: ready
+                  ? _read
+                  : _casting.isComplete
+                  ? null
+                  : _throw,
+              child: SizedBox(
+                height: (height * .235).clamp(150, 230),
+                child: CoinTable(from: _from, to: _to, flight: _flight),
+              ),
             ),
           ),
           const SizedBox(height: 10),

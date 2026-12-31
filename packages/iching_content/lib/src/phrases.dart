@@ -68,6 +68,8 @@ enum Phrase {
   prevailsJudgement,
   prevailsTransformed,
   prevailsAllLines,
+  prevailsStill,
+  prevailsAtStart,
   stable,
   castHexagram,
   changingLines,
