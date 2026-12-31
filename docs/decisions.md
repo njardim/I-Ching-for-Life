@@ -308,7 +308,8 @@ seeing how many people each choice reaches.
   third person.
 - **Two English omen terms changed after Gate A**, for the same reason: 利有攸往 (now as in the entry
   of 2026-12-31 below) and 无不利, "there is nothing unfavourable" (it was "nothing that is not
-  favourable"). The meaning and the Portuguese stay. **For the owner to confirm at Gate B.**
+  favourable"). The meaning and the Portuguese stay. Settled by us: see "who answers for which
+  language" below.
 - **勿用 is an omen only when it stands alone.** In 3 judgement, 33 line 1 and 62 line 4 it opens a
   sentence ("do not set out"), and the exceptions in `content/omens.json` say so.
 
@@ -371,8 +372,8 @@ owner's own phone. What changed is the owner's choice, except where it says othe
 - **Two English omen terms follow the Chinese more closely**: 利有攸往 is "it is favourable to have a
   destination" (it was "to go towards a goal", which adds a movement and a purpose), and 勿用 is "do
   not act" (it was "not the time to act", which adds a time). The Portuguese already said "ter para
-  onde ir" and "não agir". The second was read by the owner at Gate A. **Both for the owner to confirm at
-  Gate B.**
+  onde ir" and "não agir". The second was read by the owner at Gate A.
+  Settled by us: see "who answers for which language" below.
 - **What this costs**: some Portuguese sentences are plainer than they were. A test cannot see
   whether two sentences say the same, so this rule is kept by reading.
 - **One checker, who had not seen the work**, then read the 514 renderings of each language against
@@ -396,3 +397,18 @@ where it says otherwise.
 - **The version of Flutter is pinned in the `pubspec.yaml` of the root**, no longer in that of the
   app. Dependabot reads only the first to choose its Flutter. Without the pin there it would take the
   newest, which the app refuses, and would stop at the next version of Flutter.
+
+## 2026-12-31: who answers for which language
+
+- **The owner checks the Portuguese against the English**, and leaves the English against the Chinese
+  to Claude: the measure is to be true to the original. So the English is settled first, and the owner
+  is told of any later change in it.
+- **The English omen terms no longer wait for the owner**: "it is favourable to have a destination"
+  (利有攸往), "do not act" (勿用) and "there is nothing unfavourable" (无不利) stand on the Chinese.
+- **The 514 English renderings were read once more against the Chinese**, by the one who wrote them.
+  One sentence changed: 63 line 2, "The woman loses her carriage screen", where the English had turned
+  the sentence round. Two readings that differ from the Zhengyi and had no row, 11 line 3 and 51 line
+  2, are now in `docs/divergences.md`.
+- **What this does not give**: nobody who reads classical Chinese has gone through the texts. Whether
+  a sinologist does so is still open. The back-translation of section 8, step 2, still has to run on
+  the texts that the owner approves.
