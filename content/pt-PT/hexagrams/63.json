@@ -1,0 +1,129 @@
+{
+  "number": 63,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Travessia Feita",
+  "judgement": "Travessia feita. Nas coisas pequenas, o caminho está aberto. É favorável manter firmeza e retidão. No princípio, boa fortuna; no fim, desordem.",
+  "image": "Água por cima do fogo: travessia feita. Assim, a pessoa nobre pensa no mal que pode vir, e previne-se contra ele.",
+  "essence": {
+    "text": "O rio ficou para trás. O difícil está feito, e cada coisa está no seu lugar. É momento de alegria, e é também quando a atenção começa a afrouxar. O que falta são coisas pequenas: acabar, cuidar, reparar a tempo. A ordem não se mantém por si. Quem sabe que tudo muda trata bem do que tem, sem medo e sem adormecer.",
+    "basis": [
+      "zh:63.judgement",
+      "zh:63.tuan",
+      "zh:63.image",
+      "wilhelm:63.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "É a única figura do livro em que todas as linhas estão no seu lugar: as inteiras nos lugares ímpares, as partidas nos pares. Seria de esperar que fosse a mais feliz. Mas quando tudo está em equilíbrio, escreve Wilhelm, qualquer movimento pode levar de volta à desordem. O Zhengyi diz porque acaba mal: não porque a ordem falhe, mas porque as pessoas param.",
+      "basis": [
+        "zh:63.tuan",
+        "zhengyi:63.judgement",
+        "wilhelm:63.judgement",
+        "legge:63.judgement"
+      ]
+    },
+    {
+      "text": "Água sobre fogo é a panela ao lume. Enquanto ambos guardam a medida, há calor, vapor e comida. Se a água transborda, o fogo apaga-se; se o fogo é forte demais, a água desaparece. É por isso que a pessoa nobre pensa no mal enquanto ele não existe. Wilhelm acrescenta que o declínio de que fala o texto é uma tendência, e não uma lei.",
+      "basis": [
+        "zh:63.image",
+        "wilhelm:63.image"
+      ]
+    },
+    {
+      "text": "As linhas contam o que vem depois do êxito. Uma trava; outra perde uma coisa e não corre atrás dela; outra aprende quanto custa uma guerra longa. A quarta tem trapos à mão para as fugas de água. A quinta oferece pouco, de todo o coração. A sexta volta-se para olhar o rio, e cai lá dentro.",
+      "basis": [
+        "zh:63.1",
+        "zh:63.2",
+        "zh:63.3",
+        "zh:63.4",
+        "zh:63.5",
+        "zh:63.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que alcancei, e como cuido disso?",
+    "Onde é que a minha atenção começou a afrouxar?",
+    "Que pequeno conserto evitaria um grande?"
+  ],
+  "lines": [
+    {
+      "rendering": "Travar as rodas, molhar a cauda. Sem culpa.",
+      "essence": {
+        "text": "Acabou de passar, e todos querem continuar a correr. Trave. Talvez se molhe um pouco, como a raposa que chega à margem ainda com a cauda na água, mas nada de grave acontece. Legge diz que esta é altura de descansar e de estar em sossego. Nem toda a pausa é tempo perdido. O que poderia esperar um pouco, agora que o principal está feito?",
+        "basis": [
+          "zh:63.1",
+          "zh:63.1.small",
+          "zhengyi:63.1",
+          "legge:63.1",
+          "wilhelm:63.1"
+        ]
+      }
+    },
+    {
+      "rendering": "A mulher perde a cortina do seu carro. Não corra atrás dela: em sete dias está de volta.",
+      "essence": {
+        "text": "Sem a cortina, a viagem para: falta o que protegia, ou o que mostrava quem somos. Pode ser a confiança de alguém, um cargo, o bom nome. A linha aconselha a não correr atrás nem mendigar. O que é mesmo nosso, diz Wilhelm, não se perde por muito tempo. Passam seis linhas, e com o sétimo dia começa outro tempo. O que faria com estes dias de espera?",
+        "basis": [
+          "zh:63.2",
+          "zh:63.2.small",
+          "zhengyi:63.2",
+          "legge:63.2",
+          "wilhelm:63.2"
+        ]
+      }
+    },
+    {
+      "rendering": "O Alto Antepassado ataca a terra dos Demónios, e leva três anos a vencê-la. Não empregar quem é pequeno.",
+      "essence": {
+        "text": "O Alto Antepassado é o rei Wu Ding, dos Shang, e os Demónios eram os povos do norte, no nome que lhes davam os inimigos. Mesmo ele, com toda a sua força, levou três anos, e a imagem pequena só fala de cansaço. Antes de começar uma coisa deste tamanho, conte os anos, e escolha bem quem vai consigo. Esta batalha vale três anos da sua vida?",
+        "basis": [
+          "zh:63.3",
+          "zh:63.3.small",
+          "zhengyi:63.3",
+          "legge:63.3",
+          "wilhelm:63.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Para as fugas de água há trapos. Alerta todo o dia.",
+      "essence": {
+        "text": "O barco é bom, mas todos os barcos metem alguma água. Quem o sabe leva trapos e vai olhando para o fundo, sem fazer disso um drama. Wilhelm vê roupas finas que se tornam trapos: fendas depressa remendadas e depressa esquecidas. A imagem pequena fala de uma dúvida que vale a pena ouvir. Que pequena fuga já notou, e ainda não contou a ninguém?",
+        "basis": [
+          "zh:63.4",
+          "zh:63.4.small",
+          "zhengyi:63.4",
+          "legge:63.4",
+          "wilhelm:63.4"
+        ]
+      }
+    },
+    {
+      "rendering": "O vizinho do leste mata um boi. Não vale tanto como a oferenda pequena do vizinho do oeste, que recebe de verdade a bênção.",
+      "essence": {
+        "text": "Quando há fartura é fácil dar muito e ter o pensamento noutro lado. A oferenda pequena, feita na altura certa e de todo o coração, vale mais. A imagem pequena diz isso mesmo: o que conta é o momento. Serve para uma festa, para um presente, para uma conversa. O que poderia dar que fosse pequeno, e inteiramente seu?",
+        "basis": [
+          "zh:63.5",
+          "zh:63.5.small",
+          "zhengyi:63.5",
+          "wilhelm:63.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Molhar a cabeça: perigo.",
+      "essence": {
+        "text": "O rio estava atravessado. Mas há um gosto em parar a admirar o que se venceu, e Wilhelm avisa que quem se volta para olhar o perigo pode lá cair outra vez. A imagem pequena pergunta quanto se aguentaria assim. Se sente um velho hábito a chamar, diga-o a alguém ainda hoje, antes de se chegar à água. O que lhe puxa os olhos para a outra margem?",
+        "basis": [
+          "zh:63.6",
+          "zh:63.6.small",
+          "zhengyi:63.6",
+          "wilhelm:63.6"
+        ]
+      }
+    }
+  ]
+}

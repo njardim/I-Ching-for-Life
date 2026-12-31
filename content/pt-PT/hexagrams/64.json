@@ -1,0 +1,128 @@
+{
+  "number": 64,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Travessia por Fazer",
+  "judgement": "Travessia por fazer. O caminho está aberto. A pequena raposa está quase do outro lado, e molha a cauda. Nada há de favorável.",
+  "image": "Fogo por cima da água: travessia por fazer. Assim, a pessoa nobre tem o cuidado de distinguir as coisas, e de dar a cada uma o seu lugar.",
+  "essence": {
+    "text": "Está perto da outra margem, e é justamente quando é preciso mais cuidado. A raposa jovem corre quando já quase chegou, e molha a cauda; a velha escuta o gelo antes de cada passo. Guarde alguma força para o fim. Ainda nada está no seu lugar, e por isso tudo pode ainda encontrá-lo. O livro acaba aqui, com um começo.",
+    "basis": [
+      "zh:64.judgement",
+      "zh:64.tuan",
+      "zh:64.image",
+      "wilhelm:64.judgement"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Aqui nenhuma linha está no seu lugar, e contudo cada uma responde a outra. O Zhengyi nota que o nome não diz que não se atravessa, só que ainda não se atravessou. Houve quem quisesse que o livro acabasse no hexagrama anterior, diz Legge. Não seria fiel a um livro onde nada de perfeito permanece.",
+      "basis": [
+        "zh:64.tuan",
+        "zhengyi:64.tuan",
+        "legge:64.judgement",
+        "wilhelm:64.judgement"
+      ]
+    },
+    {
+      "text": "O fogo sobe e a água desce: postos assim, afastam-se um do outro e nada se cozinha. A tarefa é olhar para cada coisa, ver o que é, e descobrir onde pode servir, a começar por nós. Wilhelm compara este hexagrama à primavera, que deixa para trás o que o inverno prendia, e chama ao livro um livro do futuro.",
+      "basis": [
+        "zh:64.image",
+        "wilhelm:64.image",
+        "wilhelm:64.judgement"
+      ]
+    },
+    {
+      "text": "As linhas vão da pressa à confiança. A primeira molha a cauda por não conhecer o seu limite. A segunda trava, e faz bem. A terceira não consegue sem ajuda, mas pode atravessar. A quarta luta muito e com força, e a quinta brilha. A sexta bebe com amigos enquanto espera, e só tem de se lembrar de quando parar.",
+      "basis": [
+        "zh:64.1",
+        "zh:64.2",
+        "zh:64.3",
+        "zh:64.4",
+        "zh:64.5",
+        "zh:64.6"
+      ]
+    }
+  ],
+  "questions": [
+    "O que está quase acabado, e ainda precisa de todo o meu cuidado?",
+    "Que coisas da minha vida estão fora do lugar, e qual é o lugar de cada uma?",
+    "O que está a começar aqui?"
+  ],
+  "lines": [
+    {
+      "rendering": "Molhar a cauda: embaraço.",
+      "essence": {
+        "text": "A vontade de fazer depressa alguma coisa que se veja empurra para a água antes de lhe saber a fundura. A imagem pequena diz que não se conhecia o limite. É só uma cauda molhada; ainda se pode voltar atrás e secar. Wilhelm nota que a contenção pouparia a vergonha de falhar. Como poderia saber a fundura do rio, antes de entrar?",
+        "basis": [
+          "zh:64.1",
+          "zh:64.1.small",
+          "zhengyi:64.1",
+          "wilhelm:64.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Travar as rodas. Firmeza e retidão: boa fortuna.",
+      "essence": {
+        "text": "O carro está pronto e a força existe, e mesmo assim segura-se. Wilhelm distingue esta paciência da preguiça: é força com o travão posto e os olhos na outra margem. A imagem pequena diz que quem está no meio age com justeza. Aproveite este tempo para se preparar. O que lhe falta ainda ter pronto para quando chegar o momento?",
+        "basis": [
+          "zh:64.2",
+          "zh:64.2.small",
+          "zhengyi:64.2",
+          "wilhelm:64.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Travessia ainda por fazer. Avançar: infortúnio. É favorável atravessar o grande rio.",
+      "essence": {
+        "text": "A linha parece contradizer-se, e Legge conta que muitos leitores acharam que se tinha perdido um «não». O Zhengyi e Wilhelm encontram uma passagem: sem ninguém e à força, corre mal; com outros que saibam, atravessa-se. Alguém perto de si pode ter a força que lhe falta, e estar à espera de que lha peça. Com quem poderia fazer esta travessia?",
+        "basis": [
+          "zh:64.3",
+          "zh:64.3.small",
+          "zhengyi:64.3",
+          "legge:64.3",
+          "wilhelm:64.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Firmeza e retidão: boa fortuna. O arrependimento desaparece. Com um abalo como de trovão, ataca-se a terra dos Demónios. Em três anos, há recompensas do grande país.",
+      "essence": {
+        "text": "É o momento da luta, e pede toda a sua força. Os Demónios podem ser um hábito, uma injustiça, uma desordem que dura há anos. Não se resolve numa semana, e a linha di-lo com honestidade: três anos. As dúvidas são normais, e vão-se calando pelo caminho. A imagem pequena diz que o propósito se cumpre. O que merece de si um esforço longo?",
+        "basis": [
+          "zh:64.4",
+          "zh:64.4.small",
+          "zhengyi:64.4",
+          "legge:64.4",
+          "wilhelm:64.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Firmeza e retidão: boa fortuna. Sem arrependimento. A luz da pessoa nobre: há sinceridade. Boa fortuna.",
+      "essence": {
+        "text": "Depois da chuva, diz Wilhelm, o sol brilha a dobrar. Alguma coisa em si ficou clara, e as pessoas sentem-no sem que precise de o explicar. Para o Zhengyi, esta luz é de quem é brando, confia em quem é capaz, e deixa trabalhar. Não é uma luz que ofusque; é uma luz com que os outros veem. O que é que a sua luz permite aos outros fazer?",
+        "basis": [
+          "zh:64.5",
+          "zh:64.5.small",
+          "zhengyi:64.5",
+          "wilhelm:64.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Há sinceridade no beber do vinho: sem culpa. Molhar a cabeça: há sinceridade, mas perde-se o que é justo.",
+      "essence": {
+        "text": "A última linha do livro é uma mesa com amigos, mesmo antes de começar um tempo novo. Confiam uns nos outros, o vinho é bom, e não há mal nisso. Só é precisa a medida. A imagem pequena fala de quem não sabe quando parar; se parar se tornou difícil para si, há ajuda, e não é vergonha pedi-la. Com quem gostaria de esperar pelo que aí vem?",
+        "basis": [
+          "zh:64.6",
+          "zh:64.6.small",
+          "zhengyi:64.6",
+          "wilhelm:64.6"
+        ]
+      }
+    }
+  ]
+}
