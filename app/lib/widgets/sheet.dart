@@ -102,10 +102,12 @@ class Sheet extends StatelessWidget {
   const Sheet({
     required this.children,
     this.leading,
+    this.title,
     this.trailing,
     this.fill = false,
     this.rowCount = 0,
     this.row,
+    this.foot,
     super.key,
   });
 
@@ -114,6 +116,10 @@ class Sheet extends StatelessWidget {
 
   /// At the start of the top line: the way back, when not given.
   final Widget? leading;
+
+  /// What the page is, beside [leading]: it stays there while the rest scrolls.
+  /// For pages that could be taken for one another.
+  final String? title;
 
   /// At the end of the top line.
   final Widget? trailing;
@@ -128,6 +134,9 @@ class Sheet extends StatelessWidget {
   /// Builds the rows of a long list below [children], only when they come into
   /// sight.
   final IndexedWidgetBuilder? row;
+
+  /// Below the last row.
+  final Widget? foot;
 
   /// The margin at both sides.
   static const double margin = 30;
@@ -173,7 +182,10 @@ class Sheet extends StatelessWidget {
                         child: Row(
                           children: [
                             leading ?? const BackArrow(),
-                            const Spacer(),
+                            if (title case final title?)
+                              Expanded(child: _TopTitle(title))
+                            else
+                              const Spacer(),
                             ?trailing,
                           ],
                         ),
@@ -187,11 +199,18 @@ class Sheet extends StatelessWidget {
                                     sliver: SliverToBoxAdapter(child: column),
                                   ),
                                   SliverPadding(
-                                    padding: padding.copyWith(top: 0),
+                                    padding: padding.copyWith(
+                                      top: 0,
+                                      bottom: 0,
+                                    ),
                                     sliver: SliverList.builder(
                                       itemCount: rowCount,
                                       itemBuilder: row!,
                                     ),
+                                  ),
+                                  SliverPadding(
+                                    padding: padding.copyWith(top: 0),
+                                    sliver: SliverToBoxAdapter(child: foot),
                                   ),
                                 ],
                               )
@@ -284,6 +303,23 @@ class BackArrow extends StatelessWidget {
     child: Padding(
       padding: const EdgeInsets.all(12),
       child: InkArrow(color: Ink.of(context).ink, back: true),
+    ),
+  );
+}
+
+/// The title of a page in its top line. Like the arrow beside it, it is there to
+/// find the way, so it grows less than what is there to be read.
+class _TopTitle extends StatelessWidget {
+  const _TopTitle(this.text);
+
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    header: true,
+    child: MediaQuery.withClampedTextScaling(
+      maxScaleFactor: 1.35,
+      child: Text(text, style: Ink.of(context).text(24, height: 1.1)),
     ),
   );
 }

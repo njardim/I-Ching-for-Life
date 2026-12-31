@@ -14,7 +14,7 @@ final class Backups {
   const Backups(this._device, this._journal, this._settings);
 
   /// The fewest characters of a new passphrase.
-  static const int shortestPassphrase = 12;
+  static const int shortestPassphrase = 8;
 
   /// The largest file that is read: many times what a full life would write.
   static const int largestFile = 64 * 1024 * 1024;

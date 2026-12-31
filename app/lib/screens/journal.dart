@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
 import 'package:iching_core/iching_core.dart';
@@ -6,6 +8,7 @@ import 'package:iching_journal/iching_journal.dart';
 import '../app.dart';
 import '../language.dart';
 import '../theme.dart';
+import '../widgets/ask_once.dart';
 import '../widgets/calendar.dart';
 import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
@@ -13,6 +16,7 @@ import '../widgets/ink_field.dart';
 import '../widgets/passage.dart';
 import '../widgets/sheet.dart';
 import '../widgets/tags.dart';
+import 'backup.dart';
 import 'hexagrams.dart';
 import 'record.dart';
 
@@ -92,6 +96,11 @@ class _JournalScreenState extends State<JournalScreen> {
         return Sheet(
           rowCount: found.length,
           row: (_, index) => _Row(found[index]),
+          // Not below what a search found, or "delete everything" could be taken
+          // to mean only that.
+          foot: search.isEmpty
+              ? _Keeping(empty: problem == null && records.isEmpty)
+              : null,
           children: [
             const SizedBox(height: 14),
             PageTitle(phrases(Phrase.journal)),
@@ -266,6 +275,124 @@ class _Row extends StatelessWidget {
           ],
         ),
       ),
+    );
+  }
+}
+
+/// What concerns the journal as a whole, below the last reading.
+class _Keeping extends StatelessWidget {
+  const _Keeping({required this.empty});
+
+  /// Whether there is nothing to delete.
+  final bool empty;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    crossAxisAlignment: CrossAxisAlignment.stretch,
+    children: [
+      const SizedBox(height: 18),
+      const Rule(seed: 18),
+      const SizedBox(height: 4),
+      const _BackupLine(),
+      _EraseLine(empty: empty),
+    ],
+  );
+}
+
+/// Opens the page of the backup, and says when the last one was.
+class _BackupLine extends StatelessWidget {
+  const _BackupLine();
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final phrases = Texts.of(context).phrases;
+    return Press(
+      alignment: AlignmentDirectional.centerStart,
+      onPressed: () => unawaited(
+        Navigator.push(context, SheetRoute<void>((_) => const BackupScreen())),
+      ),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 9),
+        child: Row(
+          children: [
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    phrases(Phrase.backup),
+                    style: ink.text(20, height: 1.25),
+                  ),
+                  Text(
+                    lastBackupIn(
+                      phrases,
+                      AppScope.of(context).settings.lastBackup,
+                    ),
+                    style: ink.text(16, color: ink.soft, height: 1.3),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(width: 18),
+            ExcludeSemantics(child: InkArrow(color: ink.soft)),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// Deletes the whole journal, and nothing else. Not there while it is [empty].
+class _EraseLine extends StatefulWidget {
+  const _EraseLine({required this.empty});
+
+  final bool empty;
+
+  @override
+  State<_EraseLine> createState() => _EraseLineState();
+}
+
+class _EraseLineState extends State<_EraseLine> {
+  bool _failed = false;
+
+  Future<void> _erase(AppScope scope, Phrases phrases) async {
+    if (!await askOnce(
+      context,
+      title: phrases(Phrase.eraseTitle),
+      text: phrases(Phrase.eraseText),
+      yes: phrases(Phrase.erase),
+      no: phrases(Phrase.deleteNo),
+    )) {
+      return;
+    }
+    // The pictures of readings that wait for another app to take them.
+    unawaited(scope.device.forgetShared());
+    final deleted = scope.journal.deleteAll();
+    if (mounted) setState(() => _failed = !deleted);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final phrases = Texts.of(context).phrases;
+    final scope = AppScope.of(context, listen: false);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (!widget.empty)
+          TextAction(
+            phrases(Phrase.erase),
+            size: 20,
+            color: ink.soft,
+            onPressed: () => unawaited(_erase(scope, phrases)),
+          ),
+        if (_failed)
+          Semantics(
+            liveRegion: true,
+            child: Text(phrases(Phrase.eraseFailed), style: ink.text(18)),
+          ),
+      ],
     );
   }
 }

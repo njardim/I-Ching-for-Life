@@ -8,6 +8,7 @@ import 'package:iching/screens/hexagrams.dart';
 import 'package:iching/screens/journal.dart';
 import 'package:iching/screens/record.dart';
 import 'package:iching/screens/save.dart';
+import 'package:iching/widgets/hexagram.dart';
 import 'package:iching_core/iching_core.dart';
 import 'package:iching_journal/iching_journal.dart';
 
@@ -130,6 +131,14 @@ void main() {
     expect(find.text('Falei com a Ana'), findsOneWidget);
     expect(find.text('Prevalece a linha 3'), findsOneWidget);
     expect(find.text('Ver o texto da altura'), findsNothing);
+
+    // Whatever is written above the answer, the hexagram stands where it does
+    // on its own page.
+    final figure = find.byType(HexagramFigure);
+    final place = tester.getRect(figure);
+    await press(tester, find.text('Ver este hexagrama'));
+    expect(find.byType(HexagramScreen), findsOneWidget);
+    expect(tester.getRect(figure), place);
   });
 
   testWidgets('leaving a reading offers to save it', (tester) async {

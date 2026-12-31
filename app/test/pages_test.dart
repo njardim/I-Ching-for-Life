@@ -256,7 +256,13 @@ void main() {
     await look('locked');
     device.owner = () => Owner.here;
     await touch(find.text(unlock));
+    await back();
 
+    await touch(find.text(journal));
+    // The end of a list is made only when it comes into sight.
+    await tester.drag(find.byType(CustomScrollView), const Offset(0, -9999));
+    await tester.pumpAndSettle();
+    await look('journal, the end');
     await touch(find.text(backup));
     await look('backup');
     await touch(find.text(makeBackup));

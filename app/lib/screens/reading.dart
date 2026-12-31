@@ -82,16 +82,21 @@ class ReadingScreen extends StatelessWidget {
         if (!didPop) unawaited(_leave(context));
       },
       child: Sheet(
+        title: phrases(Phrase.readingPage),
         children: [
-          if (consultation.isOld)
-            Text(
-              phrases(Phrase.dateOfReading, {
-                'date': phrases.date(consultation.day.asDateTime),
-              }),
-              style: ink.text(17, color: ink.soft),
-            ),
-          if (question.isNotEmpty) QuestionAbove(question),
-          ReadingBody(consultation.reading),
+          ReadingBody(
+            consultation.reading,
+            opening: [
+              if (consultation.isOld)
+                Text(
+                  phrases(Phrase.dateOfReading, {
+                    'date': phrases.date(consultation.day.asDateTime),
+                  }),
+                  style: ink.text(17, color: ink.soft),
+                ),
+              if (question.isNotEmpty) QuestionAsked(question),
+            ],
+          ),
           const SizedBox(height: 18),
           TextAction(
             phrases(Phrase.share),
@@ -132,10 +137,10 @@ class ReadingScreen extends StatelessWidget {
 
 enum _Leaving { save, leave }
 
-/// The question of a reading, above it.
-class QuestionAbove extends StatelessWidget {
+/// The question of a reading, just before the answer.
+class QuestionAsked extends StatelessWidget {
   /// Shows [question].
-  const QuestionAbove(this.question, {super.key});
+  const QuestionAsked(this.question, {super.key});
 
   /// The question.
   final String question;
@@ -153,14 +158,24 @@ class QuestionAbove extends StatelessWidget {
   }
 }
 
-/// The answer: first the text that prevails, and below it everything else for
-/// who wants to go deeper.
+/// The hexagram, the text that prevails, and below it everything else for who
+/// wants to go deeper.
 class ReadingBody extends StatelessWidget {
-  /// Shows [reading], with [remarks] between the answer and the rest.
-  const ReadingBody(this.reading, {this.remarks, super.key});
+  /// Shows [reading], with [opening] between the hexagram and the answer, and
+  /// [remarks] between the answer and the rest.
+  const ReadingBody(
+    this.reading, {
+    this.opening = const [],
+    this.remarks,
+    super.key,
+  });
 
   /// What the coins said.
   final Reading reading;
+
+  /// What is said of this reading before its answer. The hexagram stays above
+  /// it, always at the same height, as on the page of the hexagram.
+  final List<Widget> opening;
 
   /// What the user wrote about it.
   final Widget? remarks;
@@ -187,7 +202,8 @@ class ReadingBody extends StatelessWidget {
           lines: reading.lines,
           onOpen: () => _open(context, cast),
         ),
-        const SizedBox(height: 24),
+        const SizedBox(height: 10),
+        ...opening,
         for (final passage in reading.prevailing) ...[
           _Prevailing(passage: passage, reading: reading),
           const SizedBox(height: 18),

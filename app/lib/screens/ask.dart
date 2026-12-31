@@ -109,13 +109,19 @@ class _AskScreenState extends State<AskScreen> {
         ),
         const Spacer(),
         if (!typing)
-          ExcludeSemantics(
-            child: SizedBox(
-              height: 172,
-              child: CoinTable(
-                from: _coins,
-                to: _coins,
-                flight: kAlwaysCompleteAnimation,
+          // They begin too. A screen reader has the words for it, below.
+          GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            excludeFromSemantics: true,
+            onTap: _begin,
+            child: ExcludeSemantics(
+              child: SizedBox(
+                height: 172,
+                child: CoinTable(
+                  from: _coins,
+                  to: _coins,
+                  flight: kAlwaysCompleteAnimation,
+                ),
               ),
             ),
           ),

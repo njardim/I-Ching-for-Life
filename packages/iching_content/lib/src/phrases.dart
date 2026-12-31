@@ -12,6 +12,8 @@ enum Phrase {
   next,
   skip,
   hexagram,
+  hexagramPage,
+  readingPage,
   line,
   allLines,
   dateFormat,

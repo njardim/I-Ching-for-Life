@@ -4,6 +4,8 @@ import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/device.dart';
+import 'package:iching/screens/cast_real.dart';
+import 'package:iching/screens/cast_virtual.dart';
 import 'package:iching/screens/hexagrams.dart';
 import 'package:iching/widgets/coin_table.dart';
 import 'package:iching/widgets/hexagram.dart';
@@ -79,10 +81,18 @@ void main() {
     await tester.pumpAndSettle();
 
     // By the figure, and by the words, which a screen reader can reach.
+    expect(find.text('Leitura'), findsOneWidget);
+    final place = tester.getRect(_figure);
+    final name = tester.getRect(find.text('Medida').first);
     for (final way in [_figure, find.text('Ver este hexagrama')]) {
       await tester.tap(way);
       await tester.pumpAndSettle();
       expect(find.byType(HexagramScreen), findsOneWidget);
+      // Another page, which says so, with the hexagram at the same place.
+      expect(find.text('Hexagrama'), findsOneWidget);
+      expect(find.text('Leitura'), findsNothing);
+      expect(tester.getRect(_figure), place);
+      expect(tester.getRect(find.text('Medida').first), name);
       expect(find.text(question), findsNothing);
       // Here the lines are stable, and there is nothing more to open.
       expect(
@@ -96,6 +106,18 @@ void main() {
       expect(find.text('Prevalece a linha 3'), findsOneWidget);
       expect(find.textContaining('不節若'), findsOneWidget);
     }
+  });
+
+  testWidgets('the coins of the first page begin too', (tester) async {
+    await openApp(tester);
+    await tester.tap(find.byType(CoinTable));
+    await tester.pumpAndSettle();
+    expect(find.byType(VirtualCastScreen), findsOneWidget);
+    await goBack(tester);
+    await press(tester, find.text('As minhas moedas'));
+    await tester.tap(find.byType(CoinTable));
+    await tester.pumpAndSettle();
+    expect(find.byType(RealCastScreen), findsOneWidget);
   });
 
   testWidgets('each throw is decided at the tap, before it is shown', (

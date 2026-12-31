@@ -94,8 +94,8 @@ class HexagramScreen extends StatelessWidget {
     final phrases = texts.phrases;
     final text = texts.hexagrams[hexagram.number];
     return Sheet(
+      title: phrases(Phrase.hexagramPage),
       children: [
-        const SizedBox(height: 8),
         HexagramHeading(hexagram: hexagram, lines: stableLines(hexagram)),
         const SizedBox(height: 22),
         if (text != null) Paragraph(text.essence.text),

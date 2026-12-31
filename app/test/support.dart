@@ -131,8 +131,11 @@ class FakeDevice implements Device {
   @override
   Future<Uint8List?> pickFile(int most) async => picks();
 
+  /// How many times the shared pictures were deleted.
+  int forgotten = 0;
+
   @override
-  Future<void> forgetEverything() async => saved = {};
+  Future<void> forgetShared() async => forgotten++;
 
   @override
   void play(Sound sound) => played.add(sound);

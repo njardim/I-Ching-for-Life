@@ -151,7 +151,7 @@ Also test:
 5. **Go deeper.** Four sections: **Cast hexagram · Changing lines · Transformed hexagram · Trigrams**. Each opens with the faithful rendering, then the interpretation, with the Chinese original one tap away. Three reflection questions close the reading.
 6. **Save, share or let go.** An unsaved reading stays in memory only and is never written to disk. If the user leaves without saving, ask once.
  
-Other screens: **Journal**, **The 64 hexagrams** (browse and read), **Learn** (how it works, short history, sources), **Settings** (language, theme, sound, haptics, speed, app lock, backup and restore, delete everything), **About and privacy**.
+Other screens: **Journal** (with backup and restore, and delete everything, at its end), **The 64 hexagrams** (browse and read), **Learn** (how it works, short history, sources), **Settings** (language, theme, sound, haptics, speed, app lock), **About and privacy**.
  
 The app opens straight into the question. No account, no sign-up, and an onboarding of at most three skippable screens.
  
@@ -365,7 +365,7 @@ If the owner waives step 3 for a language, record it in `docs/languages.md` and 
   - Say it before creating the file: a lost passphrase cannot be recovered by anyone.
   - "Restore" merges by ID and never deletes what is on the phone.
   - Test that a file made on Android restores on iOS and the reverse, that a wrong passphrase fails cleanly, and that a damaged file never harms the journal.
-  - Settings shows the date of the last backup. After the fifth saved reading, explain once that losing the phone without a backup means losing the journal. Do not nag.
+  - The end of the journal shows the date of the last backup. After the fifth saved reading, explain once that losing the phone without a backup means losing the journal. Do not nag.
   - Privacy text, to this effect: "The app never connects to the internet. If you save your backup in a cloud folder, your cloud provider stores that encrypted file."
 - **At rest:** app sandbox and the system's file protection. Do not add database encryption unless you can name an attack that it stops and these do not.
 - **Optional app lock** with biometrics or device code. When it is on, hide the content in the app switcher.
