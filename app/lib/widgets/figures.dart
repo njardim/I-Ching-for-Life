@@ -73,15 +73,11 @@ class LineValues extends StatefulWidget {
 
 class _LineValuesState extends State<LineValues> {
   // Twelve coins, but only two pictures to make.
-  final Map<CoinFace, Oven> _faces = {
-    for (final face in CoinFace.values) face: Oven(),
-  };
+  final CoinPictures _pictures = CoinPictures();
 
   @override
   void dispose() {
-    for (final oven in _faces.values) {
-      oven.dispose();
-    }
+    _pictures.dispose();
     super.dispose();
   }
 
@@ -123,7 +119,7 @@ class _LineValuesState extends State<LineValues> {
             children: [
               CustomPaint(
                 size: const Size(112, 36),
-                painter: _CoinRowPainter(faces, _faces, pixelRatio, ink),
+                painter: _CoinRowPainter(faces, _pictures, pixelRatio, ink),
               ),
               const SizedBox(width: 14),
               Text(
@@ -233,10 +229,10 @@ class LinePlaces extends StatelessWidget {
 }
 
 class _CoinRowPainter extends CustomPainter {
-  _CoinRowPainter(this.faces, this.ovens, this.pixelRatio, this.ink);
+  _CoinRowPainter(this.faces, this.pictures, this.pixelRatio, this.ink);
 
   final List<CoinFace> faces;
-  final Map<CoinFace, Oven> ovens;
+  final CoinPictures pictures;
   final double pixelRatio;
   final Ink ink;
 
@@ -247,17 +243,7 @@ class _CoinRowPainter extends CustomPainter {
     for (final (i, face) in faces.indexed) {
       final centre = Offset(side / 2 + step * i, side / 2);
       paintCoinShadow(canvas, centre, side / 2, 0, 0, ink);
-      final image = ovens[face]!.bake(
-        CoinPainter(face),
-        Size.square(side),
-        pixelRatio,
-      );
-      canvas.drawImageRect(
-        image,
-        Offset.zero & Size(image.width + 0.0, image.height + 0.0),
-        Rect.fromCircle(center: centre, radius: image.width / pixelRatio / 2),
-        Paint()..filterQuality = FilterQuality.medium,
-      );
+      pictures.draw(canvas, face, centre, side / 2, pixelRatio);
     }
   }
 

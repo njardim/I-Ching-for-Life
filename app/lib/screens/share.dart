@@ -70,7 +70,7 @@ class _ShareScreenState extends State<ShareScreen> {
       await (_asImage
           ? device.shareImage(await _picture())
           : device.shareText(text));
-    } on PlatformException {
+    } on Exception {
       failed = true;
     }
     if (mounted) {
@@ -137,11 +137,7 @@ class _ShareScreenState extends State<ShareScreen> {
         else
           Text(text, style: ink.text(18, height: 1.42)),
         const SizedBox(height: 18),
-        if (_failed)
-          Semantics(
-            liveRegion: true,
-            child: Text(phrases(Phrase.shareFailed), style: ink.text(18)),
-          ),
+        if (_failed) News(phrases(Phrase.shareFailed)),
         Align(
           alignment: AlignmentDirectional.centerEnd,
           child: MainAction(

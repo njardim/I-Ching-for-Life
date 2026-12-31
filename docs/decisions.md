@@ -243,22 +243,21 @@ seeing how many people each choice reaches.
 
 - **The phone does the cipher**, as the specification asks: `javax.crypto` on Android, CryptoKit and
   CommonCrypto on iOS. A file made with other libraries is the judge on both systems.
-- **A passphrase has at least 12 characters**, and the page advises four or five random words. The
-  specification gives no number. The file may end up in a cloud and be attacked without limit of
-  tries, and 8 characters that a person chose do not last there.
+- **A passphrase has at least 8 characters**, and the page advises four or five random words. The
+  specification gives no number. It was 12 until the owner chose 8 on 2026-12-31: see below.
 - **A wrong passphrase and a damaged file give the same message**, because the cipher cannot tell
   them apart. A file that is not ours, or from a newer app, is refused before asking for anything.
 - **A restore only adds.** A reading that is already on the phone stays as it is, even when the file
   has other notes for it. It happens whole or not at all.
 - **The counts of the days, the settings and the language stay out of the file.** A count matters for
   two days on one phone.
-- **The date in Settings is that of the last file that the phone said was written.** Whether a cloud
+- **The date beside "Backup" is that of the last file that the phone said was written.** Whether a cloud
   has sent it is something the app cannot know, having no network.
 - **The notice after the fifth reading** stands once on the page of the reading just saved, with a way
   to the backup, and never comes back. It does not show for who already has a backup.
-- **"Delete everything"** deletes the journal, the counts, the settings, the lock and the shared
-  pictures, and shows the first page again. It also deletes a journal that the app cannot open, which
-  nothing else in the app does. Backups elsewhere are out of its reach, and it says so.
+- **"Delete everything"** deletes the journal, the counts and the shared pictures. Since 2026-12-31
+  it leaves the settings and the lock: see below. It also deletes a journal that the app cannot open,
+  which nothing else in the app does. Backups elsewhere are out of its reach, and it says so.
 - **The page where the user chooses a file closes the app lock**, like any other way out of the app.
 
 ## 2026-12-30: how the texts of the 64 hexagrams are written (Phase 4)
@@ -313,3 +312,48 @@ seeing how many people each choice reaches.
   **For the owner to confirm at Gate B.**
 - **勿用 is an omen only when it stands alone.** In 3 judgement, 33 line 1 and 62 line 4 it opens a
   sentence ("not the time to set out"), and the exceptions in `content/omens.json` say so.
+
+## 2026-12-31: after the owner tried 0.4.0
+
+The fingerprint opened the lock, and a backup took less than a second and came back whole, on the
+owner's own phone. What changed is the owner's choice, except where it says otherwise.
+
+- **A passphrase of 8 characters is enough.** The owner does not want to bother who does not care,
+  and who cares can write a longer one. The cost was said and accepted: the file may end up in a
+  cloud and be attacked without limit of tries, and 8 characters that a person chose do not last
+  there. The advice of four or five random words stays on the page.
+- **Backup and "Delete everything" are at the end of the journal**, no longer in Settings. "Delete
+  everything" deletes the whole journal, with its questions, topics and notes, and leaves every
+  setting as it is, the lock and the date of the last backup too. This departs from sections 4 and 9
+  of the specification, which were changed with it.
+- **They are not there while a search is on** (our choice). Below what a search found, "Delete
+  everything" could be taken to mean only that.
+- **The page of a reading says "Reading" and that of a hexagram says "Hexagram"**, in the top line,
+  which stays while the rest scrolls. The hexagram is the first thing on both, at the same place, so
+  nothing jumps from one to the other: a test compares them. For that, the question, the date and
+  the topics moved below the hexagram, just before the answer.
+- **The part of a hexagram that was called "Reading" is now "Interpretation"** (our choice), or the
+  page of a hexagram would hold the name of the other page.
+- **The coins of the first page begin too.** A screen reader still has only the words for it.
+- **The publisher is shown as "Cristallumnis, Lda., Torres Vedras, Portugal".**
+
+## 2026-12-31: after the owner tried 0.5.1
+
+- **The repository is public**, and the owner chose to leave it so. They were told first that anyone
+  can read and copy the code, the texts and the books in `sources/`, and that the page of the
+  Bochum scans of Wilhelm says "Copyright © OAW 2024" and gives no terms. Section 6.1 of the
+  specification asked for a private one, and was changed. There is no licence file, so nobody
+  receives a right to use what is ours. No key, password or address was found in the history.
+  Making it private again, or deleting a file, does not call back what was already copied.
+- **"Reading" and "Hexagram" are in the middle of the top line, and 2 points larger.** Beside the
+  arrow they seemed to say where the arrow goes.
+- **After the sixth throw the coins open the reading too.** A screen reader still has only the words
+  for it, so that it does not find the same thing twice.
+- **Among several changing lines, the one that prevails says so.** With four or more, none of them
+  prevails (section 3.3): there the section says which text does, and that it is at the start of
+  the reading (our choice, or its absence would look like a fault).
+- **The name of a hexagram is never broken.** The owner saw "Contentamen/to" and asked for a hyphen.
+  A hyphen would need the rules of each language, so the letters get a little smaller instead.
+  This was already meant to happen: the measure forgot that Android enlarges small letters more
+  than large ones, and that the user may have asked for bold text.
+- **Turning the vibration off turns off all of it**, also that of the switches and the topics.

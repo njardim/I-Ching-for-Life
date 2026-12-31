@@ -77,7 +77,7 @@ List<Widget> _body(PageSection section) => [
 ];
 
 /// The version in `pubspec.yaml`. A test keeps them equal.
-const String appVersion = '0.5.0';
+const String appVersion = '0.5.2';
 
 /// What the app is, privacy, safety, version and licences.
 class AboutScreen extends StatelessWidget {
@@ -107,10 +107,7 @@ class AboutScreen extends StatelessWidget {
         const SizedBox(height: 14),
         TextAction(
           phrases(Phrase.licences),
-          onPressed: () => Navigator.push(
-            context,
-            SheetRoute<void>((_) => const LicencesScreen()),
-          ),
+          onPressed: () => openPage<void>(context, const LicencesScreen()),
         ),
       ],
     );

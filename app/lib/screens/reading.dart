@@ -59,11 +59,9 @@ class ReadingScreen extends StatelessWidget {
   }
 
   Future<void> _save(BuildContext context) async {
-    final record = await Navigator.push(
+    final record = await openPage<ReadingRecord>(
       context,
-      SheetRoute<ReadingRecord>(
-        (_) => SaveScreen(consultation: consultation, question: question),
-      ),
+      SaveScreen(consultation: consultation, question: question),
     );
     if (record == null || !context.mounted) return;
     await Navigator.pushReplacement(
@@ -75,35 +73,39 @@ class ReadingScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ink = Ink.of(context);
-    final phrases = Texts.of(context).phrases;
+    final texts = Texts.of(context);
+    final phrases = texts.phrases;
     return PopScope(
       canPop: false,
       onPopInvokedWithResult: (didPop, _) {
         if (!didPop) unawaited(_leave(context));
       },
       child: Sheet(
+        title: phrases(Phrase.readingPage),
         children: [
-          if (consultation.isOld)
-            Text(
-              phrases(Phrase.dateOfReading, {
-                'date': phrases.date(consultation.day.asDateTime),
-              }),
-              style: ink.text(17, color: ink.soft),
-            ),
-          if (question.isNotEmpty) QuestionAbove(question),
-          ReadingBody(consultation.reading),
+          ReadingBody(
+            consultation.reading,
+            opening: [
+              if (consultation.isOld)
+                Text(
+                  phrases(Phrase.dateOfReading, {
+                    'date': phrases.date(consultation.day.asDateTime),
+                  }),
+                  style: ink.text(17, color: ink.soft),
+                ),
+              if (question.isNotEmpty) QuestionAsked(question),
+            ],
+          ),
           const SizedBox(height: 18),
           TextAction(
             phrases(Phrase.share),
             size: 20,
-            onPressed: () => Navigator.push(
+            onPressed: () => openPage<void>(
               context,
-              SheetRoute<void>(
-                (_) => ShareScreen(
-                  reading: consultation.reading,
-                  question: question,
-                  texts: Texts.of(context),
-                ),
+              ShareScreen(
+                reading: consultation.reading,
+                question: question,
+                texts: texts,
               ),
             ),
           ),
@@ -132,10 +134,10 @@ class ReadingScreen extends StatelessWidget {
 
 enum _Leaving { save, leave }
 
-/// The question of a reading, above it.
-class QuestionAbove extends StatelessWidget {
+/// The question of a reading, just before the answer.
+class QuestionAsked extends StatelessWidget {
   /// Shows [question].
-  const QuestionAbove(this.question, {super.key});
+  const QuestionAsked(this.question, {super.key});
 
   /// The question.
   final String question;
@@ -153,22 +155,31 @@ class QuestionAbove extends StatelessWidget {
   }
 }
 
-/// The answer: first the text that prevails, and below it everything else for
-/// who wants to go deeper.
+/// The hexagram, the text that prevails, and below it everything else for who
+/// wants to go deeper.
 class ReadingBody extends StatelessWidget {
-  /// Shows [reading], with [remarks] between the answer and the rest.
-  const ReadingBody(this.reading, {this.remarks, super.key});
+  /// Shows [reading], with [opening] between the hexagram and the answer, and
+  /// [remarks] between the answer and the rest.
+  const ReadingBody(
+    this.reading, {
+    this.opening = const [],
+    this.remarks,
+    super.key,
+  });
 
   /// What the coins said.
   final Reading reading;
+
+  /// What is said of this reading before its answer. The hexagram stays above
+  /// it, always at the same height, as on the page of the hexagram.
+  final List<Widget> opening;
 
   /// What the user wrote about it.
   final Widget? remarks;
 
   /// The page of [hexagram] on top of this one, which waits as it is.
-  void _open(BuildContext context, Hexagram hexagram) => unawaited(
-    Navigator.push(context, SheetRoute<void>((_) => HexagramScreen(hexagram))),
-  );
+  void _open(BuildContext context, Hexagram hexagram) =>
+      unawaited(openPage<void>(context, HexagramScreen(hexagram)));
 
   @override
   Widget build(BuildContext context) {
@@ -187,7 +198,8 @@ class ReadingBody extends StatelessWidget {
           lines: reading.lines,
           onOpen: () => _open(context, cast),
         ),
-        const SizedBox(height: 24),
+        const SizedBox(height: 10),
+        ...opening,
         for (final passage in reading.prevailing) ...[
           _Prevailing(passage: passage, reading: reading),
           const SizedBox(height: 18),
@@ -206,8 +218,17 @@ class ReadingBody extends StatelessWidget {
           children: [
             if (changing.isEmpty)
               Text(phrases(Phrase.stable), style: ink.text(18.5))
-            else
-              for (final line in changing) LinePassage(cast, line),
+            else ...[
+              if (changing.length > 3) _PrevailsElsewhere(reading),
+              for (final line in changing)
+                LinePassage(
+                  cast,
+                  line,
+                  prevails:
+                      changing.length > 1 &&
+                      reading.prevailing.contains(LineStatement(cast, line)),
+                ),
+            ],
             if (reading.prevailing.any((p) => p is AllLinesStatement))
               LinePassage(cast, null),
           ],
@@ -237,6 +258,41 @@ class ReadingBody extends StatelessWidget {
         const SizedBox(height: 10),
         if (questions != null) ReflectionQuestions(questions),
       ],
+    );
+  }
+}
+
+/// Says, among the lines that change, that none of them prevails, and what does.
+class _PrevailsElsewhere extends StatelessWidget {
+  const _PrevailsElsewhere(this.reading);
+
+  final Reading reading;
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final texts = Texts.of(context);
+    final phrases = texts.phrases;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (final passage in reading.prevailing)
+            Text(
+              prevailingText(passage, reading, texts).title,
+              style: ink.text(18, strong: true),
+            ),
+          Text(
+            [
+              if (reading.prevailing.any((p) => p is LineStatement))
+                phrases(Phrase.prevailsStill),
+              phrases(Phrase.prevailsAtStart),
+            ].join(' '),
+            style: ink.text(18, color: ink.soft, height: 1.4),
+          ),
+        ],
+      ),
     );
   }
 }

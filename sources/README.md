@@ -4,8 +4,8 @@ These six files are the evidence for every text in the app (section 6 of
 `docs/SPEC.md`). They are kept exactly as received: never edit them. Their
 checksums are in `SHA256SUMS` and a test compares them.
 
-**Keep this repository private.** The files are for work only and never ship in
-the app.
+The repository is public since 31 December 2026, by the owner's choice, and these
+files with it. The terms of each one are below. They never ship in the app.
 
 All six were supplied by the owner on 27 December 2026 and copied without change.
 The addresses are the ones in the specification. The *Checked* column says what
