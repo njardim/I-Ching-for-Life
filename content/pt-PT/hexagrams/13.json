@@ -1,0 +1,123 @@
+{
+  "number": 13,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Concórdia entre Pessoas",
+  "judgement": "Concórdia entre pessoas, no campo largo: o caminho está aberto. É favorável atravessar o grande rio; é favorável que a pessoa nobre mantenha firmeza e retidão.",
+  "image": "O céu com o fogo: concórdia entre pessoas. Assim, a pessoa nobre reúne por famílias e distingue as coisas.",
+  "essence": {
+    "text": "As pessoas juntam-se porque as chama algo maior do que o interesse de cada uma. O texto põe o encontro no campo largo, onde o chão não é de ninguém e todos podem ver. Um acordo feito à vista aguenta uma grande empresa. O que se faz à porta fechada, entre poucos, acaba por dividir.",
+    "basis": [
+      "zh:13.judgement",
+      "zh:13.tuan",
+      "legge:13",
+      "wilhelm:13"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O fogo sobe para o céu, e por isso as duas metades da figura vão na mesma direção sem serem a mesma coisa. Uma só linha aberta, no segundo lugar, é procurada por cinco inteiras. O comentário antigo vê aqui clareza por dentro e força por fora, e diz que só a pessoa nobre chega ao que todos querem debaixo do céu.",
+      "basis": [
+        "zh:13.tuan",
+        "zhengyi:13",
+        "wilhelm:13"
+      ]
+    },
+    {
+      "text": "Concórdia não é uniformidade. A imagem pede que se distingam as coisas: cada família no seu lugar, cada voz com o seu timbre. As linhas mostram como custa. Há o clã que se fecha, a emboscada por desconfiança, a muralha entre vizinhos e, por fim, dois que choram antes de se encontrarem.",
+      "basis": [
+        "zh:13.image",
+        "wilhelm:13.image",
+        "zh:13.2",
+        "zh:13.5"
+      ]
+    },
+    {
+      "text": "Se quer juntar pessoas, procure primeiro o terreno que não é de nenhuma delas. Diga às claras o que se pretende e porquê. Deixe lugar a quem pensa de outra maneira. Em tal companhia atravessa-se o grande rio, desde que alguém se mantenha no que é justo quando for mais fácil agradar.",
+      "basis": [
+        "zh:13.judgement",
+        "legge:13",
+        "wilhelm:13"
+      ]
+    }
+  ],
+  "questions": [
+    "O que queremos em conjunto que nenhum de nós poderia querer sozinho?",
+    "Quem ficou do lado de fora da porta, e sabe porquê?",
+    "Que diferença poderíamos manter sem nos separarmos?"
+  ],
+  "lines": [
+    {
+      "rendering": "Concórdia à porta. Sem culpa.",
+      "essence": {
+        "text": "Um começo na soleira, onde quem passa pode ver e juntar-se. Ainda não há partidos nem acordos secretos. A imagem pequena pergunta quem poderia censurar alguém que sai à porta para ir ter com os outros. Aquilo que está a começar é coisa que possa contar a qualquer pessoa, tal como é?",
+        "basis": [
+          "zh:13.1",
+          "zh:13.1.small",
+          "zhengyi:13.1",
+          "wilhelm:13.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Concórdia dentro do clã. Embaraço.",
+      "essence": {
+        "text": "Está-se bem entre os seus, e é esse o problema. Um círculo que só concorda consigo próprio vai ficando estreito e, para se manter unido, começa a precisar de quem fique de fora. O texto não condena a pertença; chama-lhe pequena. Que voz falta à sua mesa por ser incómoda?",
+        "basis": [
+          "zh:13.2",
+          "zh:13.2.small",
+          "zhengyi:13.2",
+          "wilhelm:13.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Armas escondidas no mato, uma subida ao alto do monte. Durante três anos, sem se erguer.",
+      "essence": {
+        "text": "A desconfiança tomou o lugar da confiança. Fica-se à espreita, vigia-se o outro de longe e supõe-se que ele faz o mesmo. O rival é forte e o ataque nunca chega; o que passa são os anos. Ninguém é vencido, e ninguém se encontra. De que se anda a proteger há tanto tempo, e quanto lhe custou?",
+        "basis": [
+          "zh:13.3",
+          "zh:13.3.small",
+          "zhengyi:13.3",
+          "wilhelm:13.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Em cima da muralha, sem conseguir atacar. Boa fortuna.",
+      "essence": {
+        "text": "Estava tudo pronto para o assalto, e ele não acontece. A imagem pequena diz que não seria justo, e que o bem vem de se ver em apuros e voltar à regra. Nem todo o fracasso é uma perda: há os que nos livram de ganhar o que não devíamos. O que está hoje contente por não ter conseguido?",
+        "basis": [
+          "zh:13.4",
+          "zh:13.4.small",
+          "zhengyi:13.4",
+          "wilhelm:13.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Concórdia: primeiro choro e lamentos, depois o riso. O grande exército vence, e encontram-se.",
+      "essence": {
+        "text": "Dois que são um para o outro vivem separados por obstáculos que se meteram pelo meio, e isso dói. Não desistem um do outro. É precisa uma luta a sério, das que pedem todas as forças, e depois vem o encontro e o riso. Que laço da sua vida merece que continue a lutar por ele?",
+        "basis": [
+          "zh:13.5",
+          "zh:13.5.small",
+          "zhengyi:13.5",
+          "wilhelm:13.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Concórdia nos arredores. Sem arrependimento.",
+      "essence": {
+        "text": "À beira da povoação, longe das disputas e também do calor. As pessoas fazem companhia umas às outras porque calhou estarem ali. A imagem pequena admite que o desejo ainda não se cumpriu, mas não há nada de que se censurar. Bastaria por agora uma convivência modesta, sem lhe chamar o que ela não é?",
+        "basis": [
+          "zh:13.6",
+          "zh:13.6.small",
+          "zhengyi:13.6",
+          "wilhelm:13.6"
+        ]
+      }
+    }
+  ]
+}

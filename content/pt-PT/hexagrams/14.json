@@ -1,0 +1,123 @@
+{
+  "number": 14,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Grandes Haveres",
+  "judgement": "Grandes haveres. O caminho está todo aberto.",
+  "image": "O fogo no alto do céu: grandes haveres. Assim, a pessoa nobre refreia o mal e exalta o bem, e segue o belo mandato do céu.",
+  "essence": {
+    "text": "Há abundância: de meios, de pessoas, de luz. O que a juntou não foi a força, foi a linha aberta no lugar de honra, tão branda que os fortes a seguem de boa vontade. A abundância mostra tudo, tanto o bem como o mal. A questão já não é como ter, é para que serve o que se tem.",
+    "basis": [
+      "zh:14.judgement",
+      "zh:14.tuan",
+      "legge:14",
+      "wilhelm:14"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O sol está alto e ilumina todas as coisas. Na figura, uma linha aberta ocupa o quinto lugar, o do soberano, e as cinco inteiras respondem-lhe. O comentário antigo junta força e clareza, e acrescenta que quem age de acordo com o céu se move no tempo certo. É por isso que o caminho está todo aberto.",
+      "basis": [
+        "zh:14.tuan",
+        "zhengyi:14",
+        "wilhelm:14"
+      ]
+    },
+    {
+      "text": "Legge avisa que a prosperidade gera orgulho, e que toda a figura trabalha contra isso. Quem está no alto é modesto; quem é forte serve. Wilhelm diz que tal riqueza tem de ser bem administrada. A luz que cai sobre tudo mostra também o que é preciso travar e o que merece ajuda para crescer.",
+      "basis": [
+        "zh:14.image",
+        "legge:14",
+        "wilhelm:14"
+      ]
+    },
+    {
+      "text": "Faça o inventário do que tem, e não só do dinheiro: saúde, tempo, ofício, confiança, um nome. Depois veja o que circula. Um grande carro vale porque leva carga, e o que o duque recebe também oferece. O que fica fechado no celeiro não é de ninguém por muito tempo.",
+      "basis": [
+        "zh:14.judgement",
+        "zh:14.2",
+        "zh:14.3"
+      ]
+    }
+  ],
+  "questions": [
+    "O que tenho em abundância, e a quem aproveita?",
+    "Com que ficaria, se tivesse de dar metade?",
+    "Há perto de mim alguma coisa boa que só precise de um pouco de apoio?"
+  ],
+  "lines": [
+    {
+      "rendering": "Sem contacto com o que faz mal: isso não é culpa. Com a dificuldade presente, sem culpa.",
+      "essence": {
+        "text": "A riqueza está no princípio e nada a pôs ainda à prova. É fácil estar limpo quando não houve ocasião de errar. A linha pede que se tenha a dificuldade presente enquanto tudo corre bem, porque é isso que protege. Que tentação só aparece a quem já tem alguma coisa?",
+        "basis": [
+          "zh:14.1",
+          "zh:14.1.small",
+          "zhengyi:14.1",
+          "wilhelm:14.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Um grande carro para a carga. Tendo para onde ir, sem culpa.",
+      "essence": {
+        "text": "Forte e no meio, esta linha leva muito peso sem se virar. Os haveres valem pelo que permitem mover: gente capaz, meios sólidos, uma carga bem repartida. A imagem pequena diz que, com o peso ao centro, nada se parte. O que consegue hoje carregar, e para onde gostaria de o levar?",
+        "basis": [
+          "zh:14.2",
+          "zh:14.2.small",
+          "zhengyi:14.2",
+          "wilhelm:14.2"
+        ]
+      }
+    },
+    {
+      "rendering": "O duque faz uma oferenda ao Filho do Céu. Quem é pequeno não é capaz.",
+      "essence": {
+        "text": "Quem tem muito tem-no em nome de algo maior. O duque não trata os seus bens como só seus; põe-nos ao serviço de todos. Para quem só sabe guardar, a mesma riqueza faz mal, diz a imagem pequena. Que parte do que tem nunca foi para ficar consigo?",
+        "basis": [
+          "zh:14.3",
+          "zh:14.3.small",
+          "legge:14.3",
+          "wilhelm:14.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Sem se inchar. Sem culpa.",
+      "essence": {
+        "text": "Junto do soberano e rodeado de força, seria fácil exibir-se, ou medir-se com os vizinhos. A imagem pequena louva um olhar claro, que sabe distinguir: o que é meu, o que me foi emprestado, o que pertence ao lugar que ocupo. O que restaria da sua importância sem o cargo?",
+        "basis": [
+          "zh:14.4",
+          "zh:14.4.small",
+          "legge:14.4",
+          "wilhelm:14.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Sinceridade que é correspondida, e dignidade. Boa fortuna.",
+      "essence": {
+        "text": "No lugar mais alto, alguém que confia e em quem, por isso, se confia. Nada é exigido; a verdade de um chama a verdade dos outros. A dignidade impede que este à-vontade se torne desleixo, e não precisa de ameaças. O comentário chama-lhe simples e sem defesas. Na presença de quem se torna mais verdadeiro, e porquê?",
+        "basis": [
+          "zh:14.5",
+          "zh:14.5.small",
+          "zhengyi:14.5",
+          "wilhelm:14.5"
+        ]
+      }
+    },
+    {
+      "rendering": "A ajuda vem do céu. Boa fortuna: nada que não seja favorável.",
+      "essence": {
+        "text": "No auge da abundância, há quem não esteja preso a ela. Honra quem é mais sábio e cumpre a palavra, e a ajuda chega como que por si. Os comentadores leem assim a linha: o céu ajuda quem o acompanha, e as pessoas ajudam quem é verdadeiro. Que ajuda recebeu ultimamente sem a ter pedido?",
+        "basis": [
+          "zh:14.6",
+          "zh:14.6.small",
+          "zhengyi:14.6",
+          "legge:14.6",
+          "wilhelm:14.6"
+        ]
+      }
+    }
+  ]
+}

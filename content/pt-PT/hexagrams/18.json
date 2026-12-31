@@ -1,0 +1,125 @@
+{
+  "number": 18,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Estrago",
+  "judgement": "Estrago. O caminho está todo aberto. É favorável atravessar o grande rio. Três dias antes do primeiro dia, três dias depois do primeiro dia.",
+  "image": "Ao pé da montanha há vento: estrago. Assim, a pessoa nobre sacode o povo e alimenta a virtude.",
+  "essence": {
+    "text": "Alguma coisa se estragou por desleixo. O carácter antigo mostra vermes numa tigela. E, contudo, o caminho está todo aberto, porque o que as pessoas deixaram estragar também as pessoas podem reparar. É trabalho: perceber como se chegou aqui, começar, e cuidar depois do que se começou. O grande rio tem de ser atravessado.",
+    "basis": [
+      "zh:18.judgement",
+      "zh:18.tuan",
+      "zh:18.image",
+      "wilhelm:18"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O duro está em cima e não se mexe; o brando está em baixo e não se queixa. Entre a rigidez e a indiferença, as coisas estragam-se sozinhas. Tanto Legge como Wilhelm lembram o veneno ou os vermes da história do carácter. Não é um destino que se deva esperar que passe, como o bloqueio. Tem uma causa, e por isso tem remédio.",
+      "basis": [
+        "zh:18.tuan",
+        "wilhelm:18",
+        "legge:18"
+      ]
+    },
+    {
+      "text": "O juízo fala de três dias antes e três dias depois do primeiro dia da contagem. O comentário antigo acrescenta que cada fim tem um novo princípio. Antes de começar, olhe para trás e descubra onde a coisa começou a correr mal. Depois de começar, fique por perto, volte a explicar, e cuide de que o velho hábito não regresse.",
+      "basis": [
+        "zh:18.judgement",
+        "zh:18.tuan",
+        "zhengyi:18.judgement",
+        "wilhelm:18.judgement"
+      ]
+    },
+    {
+      "text": "As linhas falam do que os pais e as mães deixaram. Todos recebemos alguma coisa estragada: uma dívida, um silêncio, um modo de tratar as pessoas. Repará-la não é acusá-los. Pede firmeza com umas coisas e ternura com outras, e alguém disposto a dizer: disto trato eu.",
+      "basis": [
+        "zh:18.1",
+        "zh:18.2",
+        "wilhelm:18.image"
+      ]
+    }
+  ],
+  "questions": [
+    "O que tenho visto estragar-se sem o dizer?",
+    "Onde começou, muito antes de se notar?",
+    "Que parte da reparação é minha, e que parte não é?"
+  ],
+  "lines": [
+    {
+      "rendering": "Reparar o estrago deixado pelo pai. Há um filho: para o falecido pai, sem culpa. Perigo; no fim, boa fortuna.",
+      "essence": {
+        "text": "O mal é recente e ainda não foi ao fundo. Alguém da geração seguinte toma conta, e com isso limpa o nome de quem veio antes. A imagem pequena diz que se continua a intenção, mesmo que não o método. Há perigo, porque toda a reforma incomoda. O que guardaria do que lhe deixaram, mudando o resto?",
+        "basis": [
+          "zh:18.1",
+          "zh:18.1.small",
+          "zhengyi:18.1",
+          "wilhelm:18.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Reparar o estrago deixado pela mãe. Não é possível manter firmeza e retidão.",
+      "essence": {
+        "text": "Aqui o estrago veio da fraqueza ou do afeto, e o remédio tem de ser brando. Quem entra com princípios rígidos parte o que queria proteger. Os comentadores falam de se dobrar e de ficar no meio. Pode-se ser claro quanto ao assunto e cuidadoso com a pessoa. Como diria isto a alguém de quem gosta?",
+        "basis": [
+          "zh:18.2",
+          "zh:18.2.small",
+          "zhengyi:18.2",
+          "legge:18.2",
+          "wilhelm:18.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Reparar o estrago deixado pelo pai. Há algum arrependimento; sem grande culpa.",
+      "essence": {
+        "text": "A reparação está a ser feita com mais energia do que tato. Vai dizer-se alguma coisa que não era precisa, alguém vai sentir-se. A linha conta com isso e aprova na mesma: antes ir um pouco longe de mais do que deixar como estava. Depois pede-se desculpa pelo modo e mantém-se o essencial. Onde teve razão, e foi áspero?",
+        "basis": [
+          "zh:18.3",
+          "zh:18.3.small",
+          "zhengyi:18.3",
+          "wilhelm:18.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Tolerar o estrago deixado pelo pai. Ir adiante encontra embaraço.",
+      "essence": {
+        "text": "O estrago está à vista, e deixa-se andar. Pode ser por bondade, por cansaço ou por medo de discutir. Entretanto cresce, e mais tarde será mais difícil explicar por que ninguém falou. A imagem pequena diz que assim nada se alcança. Há quanto tempo chama paciência ao que é, na verdade, fuga?",
+        "basis": [
+          "zh:18.4",
+          "zh:18.4.small",
+          "zhengyi:18.4",
+          "wilhelm:18.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Reparar o estrago deixado pelo pai. Merece louvor.",
+      "essence": {
+        "text": "Uma pessoa sozinha não o conseguiria, e sabe-o. Procura ajuda capaz, reparte a tarefa, e o que estava estragado começa a pôr-se de pé. O louvor é para a maneira como foi feito: pela virtude, diz a imagem pequena, e não pela força. A quem poderia pedir ajuda sem se sentir mais pequeno por isso?",
+        "basis": [
+          "zh:18.5",
+          "zh:18.5.small",
+          "zhengyi:18.5",
+          "wilhelm:18.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Não serve reis nem senhores: tem em alto apreço a sua própria obra.",
+      "essence": {
+        "text": "Fora da azáfama do mundo, alguém cuida de outra coisa. Não é preguiça nem desprezo, e Wilhelm faz questão de o dizer: só quem trabalha de verdade em si, por algo mais alto, tem o direito de se afastar. A imagem pequena chama exemplo a este propósito. Se se retirasse do assunto, para que estaria a trabalhar?",
+        "basis": [
+          "zh:18.6",
+          "zh:18.6.small",
+          "zhengyi:18.6",
+          "legge:18.6",
+          "wilhelm:18.6"
+        ]
+      }
+    }
+  ]
+}

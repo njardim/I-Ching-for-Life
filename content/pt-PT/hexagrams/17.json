@@ -1,0 +1,124 @@
+{
+  "number": 17,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Seguir",
+  "judgement": "Seguir. O caminho está todo aberto; é favorável manter firmeza e retidão. Sem culpa.",
+  "image": "Dentro do lago há trovão: seguir. Assim, a pessoa nobre, ao cair da noite, recolhe-se para descansar em sossego.",
+  "essence": {
+    "text": "Seguir bem é uma arte: saber quando ceder, com quem ir, o que pede a hora. Quem quer ser seguido começa por se adaptar aos outros. O caminho está todo aberto com uma condição, que ninguém perca pelo caminho o que sabe ser justo. Assim pode-se seguir sem vergonha.",
+    "basis": [
+      "zh:17.judgement",
+      "zh:17.tuan",
+      "zh:17.image",
+      "wilhelm:17"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O forte desce e põe-se abaixo do brando: movimento por dentro, alegria por fora. É assim que o comentário antigo explica por que razão os outros seguem. Ninguém é arrastado. A astúcia e a força acordam sempre alguma resistência; o que se faz com alegria é acompanhado com alegria. E tudo, debaixo do céu, segue o seu tempo, diz ele, e chama grande ao sentido disto.",
+      "basis": [
+        "zh:17.tuan",
+        "wilhelm:17"
+      ]
+    },
+    {
+      "text": "A imagem dá o exemplo mais simples. O trovão voltou para dentro do lago e dorme. Quando vem a noite, a pessoa nobre recolhe-se e descansa. Seguir o tempo é também isto: não exigir à noite o que é da manhã, não se gastar contra a estação, e confiar em que a força volta a quem a deixa repousar.",
+      "basis": [
+        "zh:17.image",
+        "wilhelm:17.image",
+        "zhengyi:17.image"
+      ]
+    },
+    {
+      "text": "As linhas estão cheias de escolhas: o rapazinho ou o homem feito, a companhia fácil ou a que pede mais de si. Não se pode ficar com os dois. Olhe para o que tem seguido ultimamente, por hábito ou por cansaço. Depois veja se isso o leva para onde quer ir.",
+      "basis": [
+        "zh:17.judgement",
+        "zh:17.2",
+        "zh:17.3",
+        "legge:17"
+      ]
+    }
+  ],
+  "questions": [
+    "Quem ou o que ando a seguir, e desde quando?",
+    "O que pede esta hora: movimento ou repouso?",
+    "O que teria de largar para ir com a melhor companhia?"
+  ],
+  "lines": [
+    {
+      "rendering": "O que comanda muda. Firmeza e retidão: boa fortuna. Sair à porta ao encontro dos outros dá fruto.",
+      "essence": {
+        "text": "Alguma coisa que decidia por si deixou de decidir: uma regra, um chefe, uma opinião sua. Não é motivo para se perder, se o que é justo continua igual. A linha recomenda sair e falar com gente de toda a espécie, não só com quem já concorda. Quem lhe poderia mostrar o que não se vê de dentro de casa?",
+        "basis": [
+          "zh:17.1",
+          "zh:17.1.small",
+          "zhengyi:17.1",
+          "wilhelm:17.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Preso ao rapazinho, perde o homem feito.",
+      "essence": {
+        "text": "O que está perto e é fácil ocupou o lugar do que valia mais. Ninguém o decidiu com todas as letras; foi acontecendo, dia após dia, porque a companhia menor estava mais à mão. A imagem pequena diz apenas que não se pode ter as duas. O que lhe dá a sua companhia mais fácil, e de que é que o priva?",
+        "basis": [
+          "zh:17.2",
+          "zh:17.2.small",
+          "zhengyi:17.2",
+          "wilhelm:17.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Preso ao homem feito, perde o rapazinho. Ao seguir, encontra-se o que se procura. É favorável ficar onde se está, com firmeza e retidão.",
+      "essence": {
+        "text": "A escolha foi a outra, para o lado do que faz crescer. Há nela uma perda, e a linha não a esconde: velhos prazeres, uma certa leveza, talvez amigos que ficam para trás. O que se procurava aparece. Resta não se agitar, para que seguir alguém mais forte não se torne agarrar-se a ele. O que deixou que valia a pena deixar?",
+        "basis": [
+          "zh:17.3",
+          "zh:17.3.small",
+          "zhengyi:17.3",
+          "wilhelm:17.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Seguir traz ganho. Firmeza e retidão: infortúnio. Há sinceridade no caminho, e com ela clareza: que culpa?",
+      "essence": {
+        "text": "Perto do soberano, alguém vai reunindo seguidores seus. Mesmo com boas intenções, é um lugar escorregadio: há quem venha por interesse, e a lisonja sabe bem. Teimar num ganho destes leva ao infortúnio. O que o livra disso é andar às claras, sem nada a esconder do que se quer. Porque o seguem os que o seguem?",
+        "basis": [
+          "zh:17.4",
+          "zh:17.4.small",
+          "zhengyi:17.4",
+          "legge:17.4",
+          "wilhelm:17.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Sinceridade para com o que é excelente. Boa fortuna.",
+      "essence": {
+        "text": "Mesmo no lugar mais alto se segue alguma coisa. Aqui não é uma pessoa nem um partido: é o que há de bom e de belo, onde quer que se encontre. Quem tem uma estrela assim não precisa de olhar para a multidão para saber por onde ir. A imagem pequena põe-na no lugar certo e ao centro. O que é que nunca lamentou ter seguido?",
+        "basis": [
+          "zh:17.5",
+          "zh:17.5.small",
+          "zhengyi:17.5",
+          "wilhelm:17.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Seguro e atado, e atado ainda outra vez. O rei faz uma oferenda na montanha do oeste.",
+      "essence": {
+        "text": "Seguir chegou ao seu termo e torna-se um laço que não se desfaz. Os tradutores veem aqui uma lealdade tão funda que é levada à montanha sagrada; o comentário antigo vê alguém que tem de ser atado para seguir. A mesma corda pode ser as duas coisas. O laço em que está a pensar é oferenda ou é prisão?",
+        "basis": [
+          "zh:17.6",
+          "zh:17.6.small",
+          "legge:17.6",
+          "wilhelm:17.6",
+          "zhengyi:17.6"
+        ]
+      }
+    }
+  ]
+}

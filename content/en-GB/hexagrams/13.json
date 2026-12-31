@@ -1,0 +1,123 @@
+{
+  "number": 13,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Concord among People",
+  "judgement": "Concord among people, out in the wide country: the way is open. It is favourable to cross the great river; it is favourable for the noble one to be firm and true.",
+  "image": "Heaven and fire together: concord among people. So the noble one gathers by kin and kind, and tells things apart.",
+  "essence": {
+    "text": "People come together because something greater than their own interest calls them. The text sets the meeting in the wide country, where nobody owns the ground and everybody can see. An agreement made in the open can carry a great undertaking. One made behind a door, among a few, ends by dividing.",
+    "basis": [
+      "zh:13.judgement",
+      "zh:13.tuan",
+      "legge:13",
+      "wilhelm:13"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Fire rises towards the sky, and so the two halves of the figure move the same way without being the same thing. A single open line, in the second place, is sought by five whole ones. The old commentary finds here clarity within and strength without, and says that only the noble one can reach what everybody under heaven wants.",
+      "basis": [
+        "zh:13.tuan",
+        "zhengyi:13",
+        "wilhelm:13"
+      ]
+    },
+    {
+      "text": "Concord is not sameness. The image asks for things to be told apart: each kind in its place, each voice with its own sound. The lines show how hard it is. There is the clan that closes in on itself, the ambush out of mistrust, the wall between neighbours, and at last two who weep before they meet.",
+      "basis": [
+        "zh:13.image",
+        "wilhelm:13.image",
+        "zh:13.2",
+        "zh:13.5"
+      ]
+    },
+    {
+      "text": "If you want to bring people together, look first for the ground that belongs to none of them. Say openly what is wanted and why. Leave room for whoever thinks differently. The great river can be crossed in such company, provided somebody keeps to what is right when it becomes easier to please.",
+      "basis": [
+        "zh:13.judgement",
+        "legge:13",
+        "wilhelm:13"
+      ]
+    }
+  ],
+  "questions": [
+    "What do we want together that none of us could want alone?",
+    "Who has been left outside the door, and do they know why?",
+    "Which difference could we keep without coming apart?"
+  ],
+  "lines": [
+    {
+      "rendering": "Concord at the gate. No fault.",
+      "essence": {
+        "text": "A beginning on the threshold, where anyone who passes can see and join. No side has been taken yet, and nobody holds a secret agreement. The small image asks who could find fault with someone who goes out of the gate to meet people. Is what you are starting something you could tell anyone about, just as it is?",
+        "basis": [
+          "zh:13.1",
+          "zh:13.1.small",
+          "zhengyi:13.1",
+          "wilhelm:13.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Concord within the clan. Embarrassment.",
+      "essence": {
+        "text": "It is warm among one’s own, and that is just the trouble. A circle that agrees only with itself grows narrow, and in order to stay close it begins to need people to leave out. The text does not condemn belonging; it calls this small. Whose voice is missing at your table because it would be uncomfortable?",
+        "basis": [
+          "zh:13.2",
+          "zh:13.2.small",
+          "zhengyi:13.2",
+          "wilhelm:13.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Weapons hidden in the thicket, a climb to the top of the high hill. For three years, no rising up.",
+      "essence": {
+        "text": "Mistrust has taken the place of trust. One lies in wait, watches the other from afar, and supposes the other does the same. The rival is strong and the attack never comes; what passes are the years. Nobody is defeated here, and nobody meets. What have you been guarding against for so long, and what has it cost you?",
+        "basis": [
+          "zh:13.3",
+          "zh:13.3.small",
+          "zhengyi:13.3",
+          "wilhelm:13.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Up on the wall, unable to attack. Good fortune.",
+      "essence": {
+        "text": "Everything was ready for the assault, and it does not happen. The small image says that it would not be right, and that good comes from being in straits and turning back to the rule. Not every failure is a loss: some keep us from winning what we should not have. What are you glad, in hindsight, not to have managed?",
+        "basis": [
+          "zh:13.4",
+          "zh:13.4.small",
+          "zhengyi:13.4",
+          "wilhelm:13.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Concord: first weeping and wailing, then laughter. The great army wins through, and they meet.",
+      "essence": {
+        "text": "Two who belong together are kept apart by obstacles that stand between them, and it hurts. They do not give each other up. It takes a real struggle, of the kind that calls for all one’s forces, and then comes the meeting and the laughter. Which bond in your life deserves that you go on fighting for it?",
+        "basis": [
+          "zh:13.5",
+          "zh:13.5.small",
+          "zhengyi:13.5",
+          "wilhelm:13.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Concord in the outskirts. No regret.",
+      "essence": {
+        "text": "At the edge of town, far from the quarrels and also from the warmth. People keep each other company because they happen to be there. The small image admits that the wish is not yet fulfilled, but there is nothing here to reproach oneself with. Could a modest companionship be enough for now, without calling it what it is not?",
+        "basis": [
+          "zh:13.6",
+          "zh:13.6.small",
+          "zhengyi:13.6",
+          "wilhelm:13.6"
+        ]
+      }
+    }
+  ]
+}

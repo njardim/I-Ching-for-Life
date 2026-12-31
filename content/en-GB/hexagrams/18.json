@@ -1,0 +1,125 @@
+{
+  "number": 18,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Decay",
+  "judgement": "Decay. The way is wide open. It is favourable to cross the great river. Three days before the first day, three days after the first day.",
+  "image": "At the foot of the mountain there is wind: decay. So the noble one stirs up the people and nourishes virtue.",
+  "essence": {
+    "text": "Something has gone bad through neglect. The old character shows worms in a bowl. And yet the way is wide open, because what people have let spoil people can also mend. It is work: understand how it came to this, begin, and then look after what was begun. The great river has to be crossed.",
+    "basis": [
+      "zh:18.judgement",
+      "zh:18.tuan",
+      "zh:18.image",
+      "wilhelm:18"
+    ]
+  },
+  "reading": [
+    {
+      "text": "The hard is above and does not move; the soft is below and does not complain. Between stiffness and indifference, things spoil by themselves. Legge and Wilhelm both recall the poison or the worms in the character’s history. This is not a fate that must be waited out, like blockage. It has a cause, and so it can be dealt with.",
+      "basis": [
+        "zh:18.tuan",
+        "wilhelm:18",
+        "legge:18"
+      ]
+    },
+    {
+      "text": "The judgement speaks of three days before and three days after the first day of the count. The old commentary adds that each end has a new beginning. Before you start, look back and find out where it began to go wrong. After you start, stay close, explain again, and make sure the old habit does not return.",
+      "basis": [
+        "zh:18.judgement",
+        "zh:18.tuan",
+        "zhengyi:18.judgement",
+        "wilhelm:18.judgement"
+      ]
+    },
+    {
+      "text": "The lines speak of what fathers and mothers left behind. We all receive something damaged: a debt, a silence, a way of treating people. To mend it is not to accuse them. It takes firmness with some things and tenderness with others, and somebody who is willing to say: this one I will see to.",
+      "basis": [
+        "zh:18.1",
+        "zh:18.2",
+        "wilhelm:18.image"
+      ]
+    }
+  ],
+  "questions": [
+    "What have I been watching go bad without saying so?",
+    "Where did it begin, long before it could be seen?",
+    "What part of the repair is mine, and what part is not?"
+  ],
+  "lines": [
+    {
+      "rendering": "Repairing the decay left by the father. There is a son: for the late father, no fault. Danger; good fortune in the end.",
+      "essence": {
+        "text": "The harm is recent and has not gone deep. Someone of the next generation takes charge, and with that the name of the one who came before is cleared. The small image says that the intention is carried on, even if not the method. There is danger, because every reform disturbs. What would you keep of what you were given, while changing the rest?",
+        "basis": [
+          "zh:18.1",
+          "zh:18.1.small",
+          "zhengyi:18.1",
+          "wilhelm:18.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Repairing the decay left by the mother. One cannot stay firm and true in it.",
+      "essence": {
+        "text": "Here the harm came out of weakness or affection, and the remedy has to be gentle. Whoever goes in with rigid principles breaks what they wanted to save. The commentators speak of bending and of keeping to the middle. One can be clear about the matter and careful with the person. How would you say this to someone you love?",
+        "basis": [
+          "zh:18.2",
+          "zh:18.2.small",
+          "zhengyi:18.2",
+          "legge:18.2",
+          "wilhelm:18.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Repairing the decay left by the father. There is a little regret; no great fault.",
+      "essence": {
+        "text": "The repair is being made with more energy than tact. Something will be said that was not needed, somebody will feel hurt. The line takes this into account and still approves: it is better to go a little too far than to leave it as it was. Then one apologises for the manner and keeps to the substance. Where were you right, and rough?",
+        "basis": [
+          "zh:18.3",
+          "zh:18.3.small",
+          "zhengyi:18.3",
+          "wilhelm:18.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Indulging the decay left by the father. Going on meets embarrassment.",
+      "essence": {
+        "text": "The damage is seen, and it is allowed to go on. It may be from kindness, from fatigue, or for fear of quarrelling. Meanwhile it grows, and later it will be harder to explain why nobody spoke. The small image says that this way nothing is achieved. How long have you been calling patience what is really avoidance?",
+        "basis": [
+          "zh:18.4",
+          "zh:18.4.small",
+          "zhengyi:18.4",
+          "wilhelm:18.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Repairing the decay left by the father. It earns praise.",
+      "essence": {
+        "text": "One person alone could not do it, and knows it. They look for capable help, share the task out, and what was damaged begins to stand again. The praise falls on the way it was done: through character, says the small image, and not through force. Whom could you ask for help without feeling smaller for it?",
+        "basis": [
+          "zh:18.5",
+          "zh:18.5.small",
+          "zhengyi:18.5",
+          "wilhelm:18.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Serving neither kings nor lords: holding one’s own work in high esteem.",
+      "essence": {
+        "text": "Outside the busy world, somebody looks after something else. It is not laziness or contempt, and Wilhelm makes a point of saying so: only those who really work on themselves, for something higher, have the right to step back. The small image calls this purpose an example. If you withdrew from the affair, what would you be working for?",
+        "basis": [
+          "zh:18.6",
+          "zh:18.6.small",
+          "zhengyi:18.6",
+          "legge:18.6",
+          "wilhelm:18.6"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "number": 15,
+  "language": "pt-PT",
+  "status": "draft",
+  "name": "Humildade",
+  "judgement": "Humildade. O caminho está aberto. A pessoa nobre leva as coisas até ao fim.",
+  "image": "Dentro da terra há uma montanha: humildade. Assim, a pessoa nobre tira ao que é muito e acrescenta ao que é pouco, pesa as coisas e reparte-as com igualdade.",
+  "essence": {
+    "text": "Uma montanha escondida na terra: a altura está lá, e ninguém é obrigado a olhar para cima. Humildade, aqui, não é ter-se em pouca conta. É ter peso e não o impor. O caminho abre-se porque uma pessoa assim não encontra resistência, e pode levar até ao fim o que outros deixam a meio.",
+    "basis": [
+      "zh:15.judgement",
+      "zh:15.tuan",
+      "zh:15.image",
+      "wilhelm:15"
+    ]
+  },
+  "reading": [
+    {
+      "text": "O comentário antigo vê a mesma lei em toda a parte. O céu tira ao que está cheio e acrescenta ao modesto; a terra desgasta o que se ergue e corre para o que está em baixo; as pessoas não gostam do inchado e gostam do despretensioso. O alto que é humilde brilha, e o baixo que é humilde não pode ser ignorado.",
+      "basis": [
+        "zh:15.tuan",
+        "wilhelm:15"
+      ]
+    },
+    {
+      "text": "Isto não é moleza. Duas das linhas põem um exército em marcha, e a imagem fala de pesar e nivelar. Quem não quer nada para si pode agir com mão segura quando é preciso corrigir alguma coisa. Wilhelm insiste em que se faça sem ferir ninguém e sem se apoiar na própria superioridade.",
+      "basis": [
+        "zh:15.image",
+        "zh:15.5",
+        "zh:15.6",
+        "wilhelm:15.5"
+      ]
+    },
+    {
+      "text": "Pergunte-se onde ocupa espaço a mais, e onde cala o que devia dizer. As duas coisas têm emenda. Faça bem o trabalho e deixe-o falar. Se vier o louvor, receba-o com simplicidade e reparta-o com quem ajudou. O que falta é acabar o que foi começado.",
+      "basis": [
+        "zh:15.judgement",
+        "zh:15.3",
+        "zhengyi:15"
+      ]
+    }
+  ],
+  "questions": [
+    "Onde confundo ser humilde com esconder-me?",
+    "Quem fez parte do trabalho que leva o meu nome?",
+    "O que precisa de ser equilibrado à minha volta, e o que posso dar para isso?"
+  ],
+  "lines": [
+    {
+      "rendering": "Humilde até na humildade, a pessoa nobre atravessa com ela o grande rio. Boa fortuna.",
+      "essence": {
+        "text": "Atravessa-se melhor o grande rio quando se leva pouco. Quem não põe condições, não espera agradecimentos e nem repara na própria modéstia encontra poucos obstáculos. A imagem pequena fala de cuidar de si a partir de baixo, como quem guarda um rebanho. Que exigência poderia deixar na margem antes de atravessar?",
+        "basis": [
+          "zh:15.1",
+          "zh:15.1.small",
+          "wilhelm:15.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Humildade que se faz ouvir. Firmeza e retidão: boa fortuna.",
+      "essence": {
+        "text": "Quando uma coisa enche o coração, ouve-se na voz. Esta humildade não foi vestida para que a vissem; tornou-se conhecida porque lá estava. A imagem pequena diz que se alcançou no coração. É por isso que pode durar. O que ouvem os outros na sua maneira de falar, quando não está a pensar nisso?",
+        "basis": [
+          "zh:15.2",
+          "zh:15.2.small",
+          "zhengyi:15.2",
+          "wilhelm:15.2"
+        ]
+      }
+    },
+    {
+      "rendering": "A pessoa nobre, humilde no seu labor, leva-o até ao fim. Boa fortuna.",
+      "essence": {
+        "text": "A única linha inteira da figura, e a que trabalha por todas as outras. Tem mérito verdadeiro e não o lembra a ninguém. A imagem pequena diz que todos seguem de bom grado uma pessoa assim. O risco está na fama, que chega antes de a obra estar acabada. O que falta ainda fazer depois dos aplausos?",
+        "basis": [
+          "zh:15.3",
+          "zh:15.3.small",
+          "zhengyi:15.3",
+          "wilhelm:15.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Nada que não seja favorável: humildade em cada gesto.",
+      "essence": {
+        "text": "Entre alguém de grande mérito, em baixo, e um soberano bondoso, em cima, sobra pouco lugar para a vaidade. Humildade, aqui, não é ficar de lado com os braços cruzados. Vê-se no que as mãos fazem: dar o mérito a quem é devido, cumprir a regra, interessar-se pelo trabalho. Que pequeno gesto seu facilita a vida aos outros?",
+        "basis": [
+          "zh:15.4",
+          "zh:15.4.small",
+          "zhengyi:15.4",
+          "wilhelm:15.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Sem riqueza, com os vizinhos. É favorável passar ao ataque. Nada que não seja favorável.",
+      "essence": {
+        "text": "Os vizinhos vêm sem serem pagos, porque confiam em quem os conduz. Com esse apoio pode-se agir, e até com dureza, contra o que se recusa a ser corrigido. A força do golpe não vem do orgulho: dirige-se ao assunto, não à pessoa. Quem teria ao seu lado, se nada tivesse para oferecer?",
+        "basis": [
+          "zh:15.5",
+          "zh:15.5.small",
+          "legge:15.5",
+          "wilhelm:15.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Humildade que se faz ouvir. É favorável pôr o exército em marcha, para corrigir cidade e país.",
+      "essence": {
+        "text": "Todos conhecem a humildade, e mesmo assim o desejo não se cumpriu. Há alguma coisa a corrigir, e o sítio certo para começar é em casa. Legge e Wilhelm leem-no assim: o exército marcha contra a própria cidade. É preciso coragem para aplicar a si o que se pede aos outros. O que anda a adiar na sua própria casa?",
+        "basis": [
+          "zh:15.6",
+          "zh:15.6.small",
+          "legge:15.6",
+          "wilhelm:15.6"
+        ]
+      }
+    }
+  ]
+}
