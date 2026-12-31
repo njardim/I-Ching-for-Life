@@ -25,6 +25,9 @@
     { "zh": "勿用", "tone": "neutral", "pt-PT": "não agir", "en-GB": "not the time to act" },
     { "zh": "不利", "tone": "bad", "pt-PT": "não é favorável", "en-GB": "it is not favourable", "added": "The opposite of 利, so that a reversal is caught." },
     { "zh": "利", "tone": "good", "pt-PT": "é favorável", "en-GB": "it is favourable", "added": "利 in any other company." },
+    { "zh": "无大咎", "tone": "neutral", "pt-PT": "sem grande culpa", "en-GB": "no great fault", "added": "In 18.3 and 44.3." },
+    { "zh": "咎", "tone": "bad", "pt-PT": "culpa", "en-GB": "fault", "added": "咎 in any other company, as in the question 何咎." },
+    { "zh": "孚", "tone": "good", "pt-PT": "sinceridade", "en-GB": "sincerity", "added": "孚 in any other company." },
     { "zh": "貞", "tone": "neutral", "pt-PT": "firmeza e retidão", "en-GB": "firm and true", "added": "貞 in any other company." }
   ],
   "stems": {
@@ -32,6 +35,9 @@
     "en-GB": ["\\w*favourabl\\w*", "\\w*fortun\\w*", "luck\\w*", "fault\\w*", "regret\\w*", "embarrass\\w*", "danger\\w*", "sincer\\w*", "firm", "true", "way is", "time to act"]
   },
   "exceptions": [
-    { "place": "11.6", "ignore": "勿用師", "reason": "'Do not use the army': 用 has an object here, so this is not the formula 勿用." }
+    { "place": "4.3", "ignore": "勿用娶女", "reason": "'Do not take this woman in marriage': 用 belongs to the sentence, so this is not the formula 勿用." },
+    { "place": "7.6", "ignore": "小人勿用", "reason": "'Do not employ small people': 用 has an object here." },
+    { "place": "11.3", "ignore": "孚", "reason": "Here 孚 is what is certain, the change of 往 and 復, and not somebody's sincerity." },
+    { "place": "11.6", "ignore": "勿用師", "reason": "'Do not use the army': 用 has an object here." }
   ]
 }

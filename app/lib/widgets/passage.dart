@@ -222,7 +222,7 @@ class HexagramHeading extends StatelessWidget {
                       ),
                       SizedBox(height: 8 * scale),
                       if (text != null)
-                        _WholeWords(
+                        WholeWords(
                           text.name,
                           ink.text(37 * scale, height: 1.1),
                         ),
@@ -249,10 +249,14 @@ class HexagramHeading extends StatelessWidget {
 }
 
 /// A name that gets smaller rather than breaking a word in two.
-class _WholeWords extends StatelessWidget {
-  const _WholeWords(this.name, this.style);
+class WholeWords extends StatelessWidget {
+  /// [name], at the size of [style] or as large as its longest word allows.
+  const WholeWords(this.name, this.style, {super.key});
 
+  /// What to write.
   final String name;
+
+  /// How to write it.
   final TextStyle style;
 
   @override

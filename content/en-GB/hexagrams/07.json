@@ -1,0 +1,127 @@
+{
+  "number": 7,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "The Army",
+  "judgement": "The army, firm and true. With a seasoned elder: good fortune, no fault.",
+  "image": "Water in the midst of the earth: the army. So the noble one makes room for the people and sustains the multitude.",
+  "essence": {
+    "text": "Much strength is gathered here, and it needs order, a just reason and someone of experience at its head. Like water under the ground, it is not seen, but it is there when it is called for. Do not mobilise it lightly. If the cause is right and the direction clear, people follow, and good fortune comes with no fault.",
+    "basis": [
+      "zh:7.judgement",
+      "zh:7.tuan",
+      "zh:7.image",
+      "wilhelm:7"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Under the earth there is water, unseen and ready: that is how the image shows the strength of a people. The old commentary explains the name by a simple word, many. An army is first of all a crowd, and what makes it more than a crowd is a common order and a right purpose.",
+      "basis": [
+        "zh:7.tuan",
+        "zh:7.image",
+        "wilhelm:7"
+      ]
+    },
+    {
+      "text": "The judgement is short and severe. It asks for uprightness and for someone whose age and bearing command respect without shouting. Even then it says no more than no fault, because moving so many people always costs a great deal. The commentary puts danger inside and compliance outside: this force can heal or poison.",
+      "basis": [
+        "zh:7.judgement",
+        "zh:7.tuan",
+        "wilhelm:7.judgement",
+        "zhengyi:7.judgement"
+      ]
+    },
+    {
+      "text": "Few readers command an army, but many have a team, a family, a project or their own scattered energies to bring together. Begin with the reason: is it clear to everybody, and is it fair? Then give each one a place and a rule that applies to all. And look after people before you need them, because loyalty is not improvised.",
+      "basis": [
+        "zh:7.image",
+        "wilhelm:7.image",
+        "zh:7.1",
+        "zh:7.5"
+      ]
+    }
+  ],
+  "questions": [
+    "Is this cause worth what it is going to ask of other people?",
+    "Who has the experience to lead here, even if it is not you?",
+    "Which rule would have to be the same for everyone?"
+  ],
+  "lines": [
+    {
+      "rendering": "The army sets out by the rules. If they are not good: misfortune.",
+      "essence": {
+        "text": "Everything is decided at the start, in the order given to things before the first step. The line knows no exception: without rules held in common, even a success goes wrong. This is not about rigidity, but about everybody knowing what they are there for and how far they may go. What should be agreed before you begin?",
+        "basis": [
+          "zh:7.1",
+          "zh:7.1.small",
+          "zhengyi:7.1",
+          "wilhelm:7.1"
+        ]
+      }
+    },
+    {
+      "rendering": "In the midst of the army. Good fortune, no fault. Three times the king bestows his mandate.",
+      "essence": {
+        "text": "The one who leads is not on a hill looking on; they share bread and weather with the others. From there comes their authority, and the trust of those above them, given more than once. The honour, says the commentary, belongs to the whole host. With whom do you need to spend time before asking them for anything else?",
+        "basis": [
+          "zh:7.2",
+          "zh:7.2.small",
+          "zhengyi:7.2",
+          "wilhelm:7.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Perhaps the army carries corpses in its carts. Misfortune.",
+      "essence": {
+        "text": "A harsh picture, and it is meant to be: the carts come back with the fallen. The old commentators see in it someone who took command without having the strength or the place for it. It shows where a badly led effort ends, so that it can be stopped sooner. What are you pressing on with only because it has already cost so much?",
+        "basis": [
+          "zh:7.3",
+          "zh:7.3.small",
+          "zhengyi:7.3",
+          "wilhelm:7.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The army halts on the left. No fault.",
+      "essence": {
+        "text": "To camp on the safe side and go no further today: the commentators read this as an orderly withdrawal, and none of them calls it cowardice. Strength that cannot win still knows how to preserve itself. A good retreat has a place to stop and a reason to give. Where would your safe ground be, if you decided to pause?",
+        "basis": [
+          "zh:7.4",
+          "zh:7.4.small",
+          "zhengyi:7.4",
+          "legge:7.4",
+          "wilhelm:7.4"
+        ]
+      }
+    },
+    {
+      "rendering": "There is game in the field. It is favourable to seize it; no fault. The eldest son leads the army; the younger ones carry corpses in the carts. Firm and true: misfortune.",
+      "essence": {
+        "text": "The game has left the woods and is trampling the crops: to respond is legitimate. But the line asks who will do it. With one experienced head, the matter is settled; with many people striking out on their own, even a just cause ends badly. Is the problem that you have the right to act, or that nobody has agreed on how?",
+        "basis": [
+          "zh:7.5",
+          "zh:7.5.small",
+          "zhengyi:7.5",
+          "legge:7.5",
+          "wilhelm:7.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The great sovereign issues his mandate: to found states, to head houses. Do not employ small people.",
+      "essence": {
+        "text": "The effort is over and it is time to share out what was won. The line is cautious: thanks are due to everyone who helped, but responsibility goes only to those who will use it for the good of all. What was gained in a campaign can be lost in the appointments. Whom are you about to trust with something, and why that person?",
+        "basis": [
+          "zh:7.6",
+          "zh:7.6.small",
+          "zhengyi:7.6",
+          "legge:7.6",
+          "wilhelm:7.6"
+        ]
+      }
+    }
+  ]
+}

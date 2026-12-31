@@ -1,0 +1,121 @@
+{
+  "number": 9,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Held by the Small",
+  "judgement": "Held by the small. The way is open. Dense clouds, no rain, from our western outskirts.",
+  "image": "The wind moves across the sky: held by the small. So the noble one refines the beauty of culture and virtue.",
+  "essence": {
+    "text": "Something small is holding back something great, and for now it succeeds. The clouds are thick, the rain does not fall. It is no failure: the way is open, but only gentle means and modest steps have any effect. Use the time to refine what is in your hands, and let the great action wait until the clouds are ready.",
+    "basis": [
+      "zh:9.judgement",
+      "zh:9.tuan",
+      "zh:9.image",
+      "wilhelm:9"
+    ]
+  },
+  "reading": [
+    {
+      "text": "One open line, in the fourth place, holds five whole ones. The old commentary says that it can do so because it stands where it should and the others answer to it. It is a gentle hold, a wind that gathers clouds and cannot yet turn them into rain. The strong are slowed down, not defeated.",
+      "basis": [
+        "zh:9.tuan",
+        "zhengyi:9",
+        "wilhelm:9"
+      ]
+    },
+    {
+      "text": "Clouds from the west and no rain: Legge and Wilhelm both see in this the situation of King Wen, who came from the west and could not yet do the good he intended. He had friendly persuasion and patience, and little else. The judgement calls this an open way. Much can be prepared in a time when nothing great can be done.",
+      "basis": [
+        "zh:9.judgement",
+        "legge:9",
+        "wilhelm:9"
+      ]
+    },
+    {
+      "text": "If a small obstacle keeps you waiting, pushing harder is seldom the answer. Look at the details: the tone of a letter, a habit, a skill that could be better, the way you treat the person who says no. The image speaks of refining culture and virtue, which nobody can hold back. What you improve now is what the rain will find when it comes.",
+      "basis": [
+        "zh:9.image",
+        "zhengyi:9.image",
+        "wilhelm:9.image"
+      ]
+    }
+  ],
+  "questions": [
+    "What small thing is holding you back, and what does it protect?",
+    "Where would gentleness reach further than force?",
+    "Which detail could you improve this week?"
+  ],
+  "lines": [
+    {
+      "rendering": "Returning by one’s own way. What fault could there be in it? Good fortune.",
+      "essence": {
+        "text": "The strong wanted to push forward, met resistance and went back to the road that is theirs. The line almost smiles: what could be wrong with that? Giving up a push is not giving up the journey; it is choosing the pace at which one is free. Which road was yours before you started to force another?",
+        "basis": [
+          "zh:9.1",
+          "zh:9.1.small",
+          "wilhelm:9.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Drawn along into returning. Good fortune.",
+      "essence": {
+        "text": "Seeing others turn round in time, someone goes back with them, and spares themselves a refusal that was certain. The commentary notes that in this they do not lose themselves either. It takes some humility to learn from another person’s experience instead of repeating it. Who has already walked this road, and what did they find?",
+        "basis": [
+          "zh:9.2",
+          "zh:9.2.small",
+          "wilhelm:9.2"
+        ]
+      }
+    },
+    {
+      "rendering": "The carriage loses its spokes. Husband and wife turn their eyes away.",
+      "essence": {
+        "text": "Someone tried to go through by force, thinking the obstacle was weak, and the wheel came apart. Then come the reproaches, at home or among those who ought to pull together. The line shows how it happens so that it can be repaired: first the wheel, then the look. What would have to be said so that you could face each other again?",
+        "basis": [
+          "zh:9.3",
+          "zh:9.3.small",
+          "zhengyi:9.3",
+          "wilhelm:9.3"
+        ]
+      }
+    },
+    {
+      "rendering": "There is sincerity: blood goes, dread departs. No fault.",
+      "essence": {
+        "text": "One against many, in the most exposed place of the figure. What protects it is not strength but sincerity: those above recognise it and lend their support, and the fear of being hurt dissolves. Truth said without self-interest can restrain even the powerful. What would you say, if you were speaking only for the good of the matter?",
+        "basis": [
+          "zh:9.4",
+          "zh:9.4.small",
+          "zhengyi:9.4",
+          "wilhelm:9.4"
+        ]
+      }
+    },
+    {
+      "rendering": "There is sincerity that binds. Rich, with the neighbours.",
+      "essence": {
+        "text": "A firm hand takes another and does not let go, and the wealth of one becomes the wealth of both. The commentary insists: not rich alone. Whoever has more shares it without making others feel it, and receives loyalty in return. With whom could you share what you have, and not only what you have left over?",
+        "basis": [
+          "zh:9.5",
+          "zh:9.5.small",
+          "zhengyi:9.5",
+          "wilhelm:9.5"
+        ]
+      }
+    },
+    {
+      "rendering": "The rain has come, all is at rest: honour the virtue that has built up. For the wife, firm and true: danger. The moon is almost full. If the noble one sets out: misfortune.",
+      "essence": {
+        "text": "At last it rains. Small efforts, added together, have done what force could not. The warning comes with the success: the moon that is nearly full is about to wane, and the weaker side that has prevailed should not boast of it. The wife here is an image of that side. What is already enough, and would be spoilt by one step more?",
+        "basis": [
+          "zh:9.6",
+          "zh:9.6.small",
+          "zhengyi:9.6",
+          "legge:9.6",
+          "wilhelm:9.6"
+        ]
+      }
+    }
+  ]
+}

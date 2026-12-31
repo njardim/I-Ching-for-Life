@@ -1,0 +1,121 @@
+{
+  "number": 6,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Dispute",
+  "judgement": "Dispute. There is sincerity, and it is blocked. Watchful, stopping halfway: good fortune. To the very end: misfortune. It is favourable to see the great person; it is not favourable to cross the great river.",
+  "image": "Heaven and water move in opposite ways: dispute. So the noble one, in whatever they undertake, thinks out the beginning.",
+  "essence": {
+    "text": "You may be right and still find the way blocked. The book does not say who has reason on their side; it says how to conduct a quarrel. Stay alert, be ready to stop halfway, look for someone fair who can listen to both sides. To carry it through to the bitter end costs more than winning is worth.",
+    "basis": [
+      "zh:6.judgement",
+      "zh:6.tuan",
+      "wilhelm:6"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Heaven draws upwards, water runs down: the two halves of this figure move away from each other. The old commentary adds another reading, danger within and hardness without, which is how a quarrelsome temper looks from close by. In both cases the dispute was there before the first word was said.",
+      "basis": [
+        "zh:6.tuan",
+        "zh:6.image",
+        "wilhelm:6"
+      ]
+    },
+    {
+      "text": "The judgement grants that there is sincerity, and that it has met an obstacle. From there it draws a middle way: neither to give in at once nor to go on until one side is crushed. It advises seeing a great person, someone whose fairness both sides accept, and leaving risky ventures for another day, because a divided strength does not carry anyone across.",
+      "basis": [
+        "zh:6.judgement",
+        "zh:6.tuan",
+        "wilhelm:6.judgement"
+      ]
+    },
+    {
+      "text": "The image goes back to the beginning, where most quarrels could have been avoided: an agreement left vague, a duty nobody named. If the dispute is already under way, you can still use the advice. Say clearly what you want and what you would accept, and let go of what only serves to be right.",
+      "basis": [
+        "zh:6.image",
+        "wilhelm:6.image",
+        "zh:6.1"
+      ]
+    }
+  ],
+  "questions": [
+    "What would be enough for you to stop halfway?",
+    "Whom would both sides accept as fair?",
+    "What was left unclear at the beginning?"
+  ],
+  "lines": [
+    {
+      "rendering": "Not drawing the matter out. There is a little talk. Good fortune in the end.",
+      "essence": {
+        "text": "The quarrel has barely begun, and that is the best moment to let it drop. There may be a few sharp words; they pass, and what matters has been made clear. The line does not ask you to keep quiet about everything, only not to feed what can still go out by itself. What could be settled today in one honest sentence?",
+        "basis": [
+          "zh:6.1",
+          "zh:6.1.small",
+          "zhengyi:6.1",
+          "wilhelm:6.1"
+        ]
+      }
+    },
+    {
+      "rendering": "The dispute cannot be won. Going home and out of sight; for the people of the town, three hundred households, no calamity.",
+      "essence": {
+        "text": "The other side is stronger, and to insist out of pride would be to go and fetch the trouble with one’s own hands. Withdrawing in time is no disgrace. The line looks at those around: three hundred households are spared a fight that was not theirs. Who would pay with you if this went on?",
+        "basis": [
+          "zh:6.2",
+          "zh:6.2.small",
+          "zhengyi:6.2",
+          "wilhelm:6.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Living on old virtue. Firm and true: danger. Good fortune in the end. If perhaps in the king’s service, claim no achievement.",
+      "essence": {
+        "text": "What was earned over the years, in work and in character, feeds a person better than a new conquest. Others may dispute it, and holding on is uncomfortable, but it cannot be taken away. The line also advises doing the work well without fighting over who did it. What do you already have that needs no defending?",
+        "basis": [
+          "zh:6.3",
+          "zh:6.3.small",
+          "zhengyi:6.3",
+          "wilhelm:6.3"
+        ]
+      }
+    },
+    {
+      "rendering": "The dispute cannot be won. Turning back to what is mandated; a change, calm, firm and true: good fortune.",
+      "essence": {
+        "text": "This time the other side is not stronger. What is missing is the inner right to go on, and someone notices it. They turn round, change their mind and find a calm that no victory would have given. It takes courage to do this halfway through a quarrel. What do you know, deep down, that you have not yet admitted aloud?",
+        "basis": [
+          "zh:6.4",
+          "zh:6.4.small",
+          "zhengyi:6.4",
+          "wilhelm:6.4"
+        ]
+      }
+    },
+    {
+      "rendering": "Dispute. The greatest good fortune.",
+      "essence": {
+        "text": "In the middle of the figure stands someone fair and upright who can decide. The old commentary explains the good fortune in this way: there is balance, and there is justice. If you are a party, take the matter there; if you are the judge, listen to the end before you speak. Who sees this with clear eyes, and has nothing to gain from it?",
+        "basis": [
+          "zh:6.5",
+          "zh:6.5.small",
+          "zhengyi:6.5",
+          "wilhelm:6.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Perhaps a leather belt is bestowed. Before the morning is over it is stripped away three times.",
+      "essence": {
+        "text": "The one who fought to the end has won, and wears the prize. But what is gained by quarrelling is disputed all over again, and the old commentary adds drily that it earns no respect either. The line shows the price of that victory before it is paid. If you won this tomorrow, what would you have on the day after?",
+        "basis": [
+          "zh:6.6",
+          "zh:6.6.small",
+          "zhengyi:6.6",
+          "wilhelm:6.6"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "number": 4,
+  "language": "en-GB",
+  "status": "draft",
+  "name": "Inexperience",
+  "judgement": "Inexperience. The way is open. It is not I who seek the inexperienced youth; the inexperienced youth seeks me. At the first consultation I answer; a second and a third are disrespect, and to disrespect I give no answer. It is favourable to stay firm and true.",
+  "image": "At the foot of the mountain a spring comes out: inexperience. So the noble one acts with resolve and nourishes virtue.",
+  "essence": {
+    "text": "Not knowing yet is nothing to be ashamed of. A spring that has just come out of the mountain does not know its course, and still it flows. The way is open to those who go looking for a teacher, ask in earnest and take the first answer to heart. Asking again and again until something else is said only clouds the water.",
+    "basis": [
+      "zh:4.judgement",
+      "zh:4.tuan",
+      "zh:4.image",
+      "wilhelm:4"
+    ]
+  },
+  "reading": [
+    {
+      "text": "Below there is danger, above there is a mountain that stops. To stand still in front of something dangerous without knowing what to do: that is how the old commentary pictures inexperience. It does not scold. It says that to feed what is right in someone who does not know yet is the work of the wise.",
+      "basis": [
+        "zh:4.tuan",
+        "wilhelm:4"
+      ]
+    },
+    {
+      "text": "The judgement speaks with the voice of the one who is asked. The learner has to come of their own accord; the teacher does not run after them. The first question, asked sincerely, receives an answer. The second and the third, on the same matter, no longer look for light but for a more pleasant reply, and they get silence. This holds for this book too.",
+      "basis": [
+        "zh:4.judgement",
+        "zh:4.tuan",
+        "wilhelm:4.judgement",
+        "zhengyi:4.judgement"
+      ]
+    },
+    {
+      "text": "The spring fills each hollow on its way before it goes on. Learn like that: without skipping, one thing after another, until it is really yours. If in this matter you are the one who knows, answer clearly, once, and leave the other room to try. If you are the one who does not, say so. It is the shortest way to begin.",
+      "basis": [
+        "zh:4.image",
+        "wilhelm:4.image"
+      ]
+    }
+  ],
+  "questions": [
+    "What do you not know here, and whom have you not asked yet?",
+    "Which answer have you already received and would rather not hear?",
+    "What would you do differently if you allowed yourself to be a beginner?"
+  ],
+  "lines": [
+    {
+      "rendering": "Opening up inexperience. It is favourable to use punishment, and to take off the shackles. Going on in that way: embarrassment.",
+      "essence": {
+        "text": "Learning begins with a rule taken seriously. A little discipline shows that the matter is not a game, and then the shackles must come off: its purpose was to set free. Severity that becomes a habit only shames people and dries up the wish to learn. Which rule still helps you, and which one is now just a chain?",
+        "basis": [
+          "zh:4.1",
+          "zh:4.1.small",
+          "zhengyi:4.1",
+          "legge:4.1",
+          "wilhelm:4.1"
+        ]
+      }
+    },
+    {
+      "rendering": "Bearing with inexperience: good fortune. Taking a wife: good fortune. The son can run the house.",
+      "essence": {
+        "text": "Someone has the strength to lead, and uses it to be patient. Those who do not know are welcome beside them, and nobody is turned away for being clumsy. This is how a son becomes able to run the house: by carrying others, not by shining. Towards whose mistakes could you be a little more generous this week?",
+        "basis": [
+          "zh:4.2",
+          "zh:4.2.small",
+          "zhengyi:4.2",
+          "wilhelm:4.2"
+        ]
+      }
+    },
+    {
+      "rendering": "Do not take this woman in marriage: she sees a man of metal and no longer owns herself. Nothing is favourable.",
+      "essence": {
+        "text": "Dazzled by someone strong or brilliant, a person hands themselves over and is left with nothing of their own. The line uses the image of a hasty marriage, but the pattern is the same in any admiration that asks us to disappear. It advises against building on it. Where are you imitating, when you could be learning?",
+        "basis": [
+          "zh:4.3",
+          "zh:4.3.small",
+          "zhengyi:4.3",
+          "wilhelm:4.3"
+        ]
+      }
+    },
+    {
+      "rendering": "Hemmed in by inexperience: embarrassment.",
+      "essence": {
+        "text": "Here ignorance has closed in on itself. The old commentary says that this line stands alone, far from anything solid: nobody near who knows, and perhaps a stubborn idea that keeps them away. The embarrassment comes from there, and it has a cure. Who, outside your usual circle, could tell you whether this idea stands up?",
+        "basis": [
+          "zh:4.4",
+          "zh:4.4.small",
+          "wilhelm:4.4"
+        ]
+      }
+    },
+    {
+      "rendering": "The inexperienced youth. Good fortune.",
+      "essence": {
+        "text": "The best way of not knowing: the openness of a child who asks because they want to understand. The line stands in the place of honour, and even there it leans on someone who knows more. The old commentary calls this compliance and gentleness. What would you ask today, if you were not worried about looking ignorant?",
+        "basis": [
+          "zh:4.5",
+          "zh:4.5.small",
+          "zhengyi:4.5",
+          "wilhelm:4.5"
+        ]
+      }
+    },
+    {
+      "rendering": "Striking at inexperience. It is not favourable to act as a robber; it is favourable to keep robbers off.",
+      "essence": {
+        "text": "Sometimes ignorance does harm, and a firm answer is needed. The line sets its limit: a blow that protects is one thing, a blow that takes revenge or humiliates is another, and the second turns the teacher into the robber. What exactly do you want to prevent, and what would be more than is needed for that?",
+        "basis": [
+          "zh:4.6",
+          "zh:4.6.small",
+          "zhengyi:4.6",
+          "wilhelm:4.6"
+        ]
+      }
+    }
+  ]
+}

@@ -71,6 +71,7 @@ final class OmenTable {
     final (found, rest) = _scan(
       rendering.toLowerCase(),
       (omen) => omen.terms[language]!,
+      words: true,
     );
     final left = _stems[language]!.allMatches(rest).map((m) => m[0]);
     return [
@@ -82,8 +83,21 @@ final class OmenTable {
     ];
   }
 
+  static final _letter = RegExp(r'\p{L}', unicode: true);
+
   /// The formulas in [text], in order, and what is left without them.
-  (List<Omen>, String) _scan(String text, String Function(Omen) term) {
+  ///
+  /// A term counts only as whole words: "culpado" is not "culpa". Chinese is
+  /// written without spaces, so there a formula counts wherever it stands.
+  (List<Omen>, String) _scan(
+    String text,
+    String Function(Omen) term, {
+    bool words = false,
+  }) {
+    bool stands(int from, int to) =>
+        !words ||
+        (from == 0 || !_letter.hasMatch(text[from - 1])) &&
+            (to == text.length || !_letter.hasMatch(text[to]));
     final byLength = [...omens]
       ..sort((a, b) => term(b).length.compareTo(term(a).length));
     final found = <Omen>[];
@@ -92,10 +106,11 @@ final class OmenTable {
     scan:
     while (i < text.length) {
       for (final omen in byLength) {
-        if (text.startsWith(term(omen), i)) {
+        final end = i + term(omen).length;
+        if (text.startsWith(term(omen), i) && stands(i, end)) {
           found.add(omen);
           rest.write(' ');
-          i += term(omen).length;
+          i = end;
           continue scan;
         }
       }
