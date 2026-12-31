@@ -43,7 +43,7 @@ dart format app packages && flutter analyze
 (cd packages/iching_journal && dart test)             # the journal: records, day count, search
 python3 -m unittest discover -s tools/content         # content/classic.json is up to date
 python3 -m unittest discover -s tools/source_compare  # checksums, table 3.4, report
-python3 tools/source_compare/compare.py               # rewrite the comparison report
+python3 -m unittest discover -s tools/store           # the public pages
 python3 -m unittest tools/test_checks.py
 python3 tools/check_no_network.py                     # needs flutter on the PATH
 (cd app && flutter build apk --release --dart-define=PREVIEW=true)  # needs the Android SDK
@@ -70,11 +70,11 @@ take hours to come, so push finished work.
 - `docs/backup-format.md` the backup file, which Kotlin and Swift must make alike;
   `tools/backup/` has the example that both are tried with.
 - `app/lib/paint/` draws paper, ink and coins; `app/lib/device.dart` is the only door to
-  Kotlin and Swift. `app/tool/draw_icons_test.dart` draws the icons, `tools/fonts/` and
-  `tools/sounds/` make the fonts and sounds.
+  Kotlin and Swift. `app/tool/` draws the icons and the pictures for the stores,
+  `tools/fonts/` and `tools/sounds/` make the fonts and sounds.
 - `sources/` the books, never edited; provenance in `sources/README.md`.
 - `docs/source-comparison.md` **corrections the Chinese text needs before use.**
-- `docs/plan.md` subjects to come back to, outside the phases.
-- `docs/publicar.md` how the owner publishes a version; `.github/workflows/release.yml` makes it.
+- `docs/plan.md` subjects to come back to. `docs/publicar.md` how the owner publishes a version.
+- `store/` the texts that the stores show; `docs/app-review-notes.md` the case for Apple.
 - `docs/decisions.md`, `docs/divergences.md`, `docs/glossary.md`, `docs/dependencies.md`,
   `docs/assets.md`: keep them current in the same pull request as the change.

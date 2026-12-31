@@ -1,6 +1,7 @@
 # Publicar uma versão nova
 
-Guia para o Nuno. A primeira parte repete-se em cada versão; a segunda faz-se uma só vez.
+Guia para o Nuno. A primeira parte repete-se em cada versão; as outras fazem-se uma só vez. O que
+escrever em cada campo das lojas está em [respostas-das-lojas.md](respostas-das-lojas.md).
 
 ## Em cada versão
 

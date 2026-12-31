@@ -430,3 +430,25 @@ where it says otherwise.
 - **The version of Flutter is pinned in the `pubspec.yaml` of the root**, no longer in that of the
   app. Dependabot reads only the first to choose its Flutter. Without the pin there it would take the
   newest, which the app refuses, and would stop at the next version of Flutter.
+
+## 2026-12-31: the material for the stores (Phase 5, second part)
+
+- **One file per field in `store/`, one folder per language**, so that the owner copies and pastes.
+  `store_test.dart` holds the limits of the stores, the words that section 11 forbids and the
+  lexicon of each language. It also wants the first line, the subtitle and the first caption to say
+  that this is a book of wisdom.
+- **The app draws its own pictures**, so they can be made again in a minute when a text changes, and
+  they never show a page that the app does not have. The frame is a line of ink and no maker's phone.
+  The app is drawn 680 points wide on a tablet, narrower than a real one, to be read in a small
+  picture. They are not in the repository: 50 MB that a command makes.
+- **The first picture is a reading and not the coins**, because section 11 wants the book to be
+  evident there: hexagram 61, line 2, the crane that calls from the shade.
+- **The public privacy policy is the text in the app**, read from the same file, and a test compares
+  them. The page adds only who answers and what is done with a message.
+- **Age 13 and over** on both stores (proposed, for the owner to confirm): the old texts name wine,
+  weapons and punishments, and Apple's own definitions put a mention of alcohol at 13+.
+- **Encryption**: only what is in iOS, for which Apple asks for no document (page read on
+  2026-12-31). `ITSAppUsesNonExemptEncryption` is not in Info.plist: it is a declaration by the
+  company, and the owner answers it in App Store Connect the first time.
+- **The notes for Apple say nothing that we cannot show**, and `docs/app-review-notes.md` lists what
+  must not be claimed: that a sinologist checked the texts, or that people alone wrote them.

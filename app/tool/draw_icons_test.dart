@@ -1,4 +1,5 @@
-// Draws the icon of the app for Android and iOS with the brush of the app:
+// Draws the icon of the app for Android, iOS and the page in Google Play with
+// the brush of the app:
 //
 //     cd app && flutter test tool/draw_icons_test.dart
 //
@@ -6,7 +7,6 @@
 // It is written as a test only because that is how Flutter draws without a phone.
 import 'dart:convert';
 import 'dart:io';
-import 'dart:typed_data';
 import 'dart:ui' as ui;
 
 import 'package:flutter/widgets.dart';
@@ -14,6 +14,8 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/paint/brush.dart';
 import 'package:iching/paint/paper.dart';
 import 'package:iching/theme.dart';
+
+import 'png.dart';
 
 /// Draws the three lines around the middle of a square of [side], as wide as
 /// [part] of it.
@@ -62,50 +64,6 @@ Future<ui.Image> _draw(void Function(Canvas canvas) paint, int side) async {
   return drawn;
 }
 
-/// [image] as a PNG without transparency, which is what the App Store takes.
-Future<Uint8List> _opaquePng(ui.Image image) async {
-  final data = await image.toByteData(format: ui.ImageByteFormat.rawRgba);
-  final pixels = data!.buffer.asUint8List();
-  final rows = BytesBuilder();
-  for (var y = 0; y < image.height; y++) {
-    rows.addByte(0); // No filter.
-    for (var x = 0; x < image.width; x++) {
-      final at = (y * image.width + x) * 4;
-      rows.add(Uint8List.sublistView(pixels, at, at + 3));
-    }
-  }
-  final png = BytesBuilder()..add([137, 80, 78, 71, 13, 10, 26, 10]);
-  Uint8List number(int value) =>
-      (ByteData(4)..setUint32(0, value)).buffer.asUint8List();
-  void chunk(String type, List<int> content) {
-    final body = [...ascii.encode(type), ...content];
-    png
-      ..add(number(content.length))
-      ..add(body)
-      ..add(number(_crc(body)));
-  }
-
-  chunk('IHDR', [
-    ...number(image.width),
-    ...number(image.height),
-    ...[8, 2, 0, 0, 0], // Eight bits of red, green and blue.
-  ]);
-  chunk('IDAT', ZLibCodec(level: 9).encode(rows.takeBytes()));
-  chunk('IEND', const []);
-  return png.takeBytes();
-}
-
-int _crc(List<int> bytes) {
-  var crc = 0xFFFFFFFF;
-  for (final byte in bytes) {
-    crc ^= byte;
-    for (var bit = 0; bit < 8; bit++) {
-      crc = (crc >> 1) ^ (crc & 1 == 1 ? 0xEDB88320 : 0);
-    }
-  }
-  return crc ^ 0xFFFFFFFF;
-}
-
 void main() {
   testWidgets('draws the icons', (tester) async {
     Future<void> save(
@@ -116,7 +74,7 @@ void main() {
     }) async {
       final image = await _draw(paint, side);
       final bytes = opaque
-          ? await _opaquePng(image)
+          ? await opaquePng(image)
           : (await image.toByteData(format: ui.ImageByteFormat.png))!.buffer
                 .asUint8List();
       File(path)
@@ -189,6 +147,9 @@ void main() {
           opaque: true,
         );
       }
+
+      // What the Play Console asks for. It rounds the corners itself.
+      await save('build/store/icon-512.png', 512, onPaper);
     });
   }, timeout: const Timeout(Duration(minutes: 5)));
 }
