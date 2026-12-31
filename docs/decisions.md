@@ -380,3 +380,37 @@ owner's own phone. What changed is the owner's choice, except where it says othe
   doubts. One doubt stands, 35 line 6, with its reason in `docs/divergences.md`; the rest were mended.
   The owner asked for one agent at most. This does not replace the back-translation of section 8,
   step 2, which is to run once more on the texts that he approves.
+
+## 2026-12-31: accessibility and speed for version 1 (Phase 5, first part)
+
+- **Every page tells a screen reader that it opened, and its name.** Flutter does this only for the
+  pages of Material, which we do not use, so a blind person was not told that the page had changed.
+  TalkBack says the title. VoiceOver goes to the first thing on the page, as in the apps of Apple.
+- **The "Reduce Motion" of an iPhone counts as the "Remove animations" of Android.** Flutter keeps
+  the two apart, and only the second one stopped our animations.
+- **The lines of a hexagram are heard from the bottom up**, as they are read; a coin that the user
+  turns by hand is said again; and the Chinese is said by a Chinese voice, if the phone has one.
+- **A test version measures itself**: About says how long the app took to open and how many frames
+  of the last cast were late. The specification asks for figures from a phone of the middle range,
+  and the emulators of CI have no real graphics. A version for the stores does not have this code,
+  and the figures never leave the phone.
+- **CI measures the opening** on its two emulators and fails at 2 seconds or more.
+- **The integration test runs on an iPhone simulator too**, with our Swift and the SQLite of the app.
+- **What Apple is told about the disk calls of SQLite**: reason `E174.1`. None of Apple's reasons
+  says exactly what SQLite does, which is to ask on what kind of disk the file is before it writes.
+  SQLCipher, which is SQLite with a cipher and ships in many apps,
+  [declares the same](https://github.com/sqlcipher/sqlcipher/blob/master/sqlcipher-resources/PrivacyInfo.xcprivacy).
+  The answer of an Apple engineer (<https://developer.apple.com/forums/thread/861564>) stays unread:
+  the forum does not open for programs. If Apple objects at the first upload, build SQLite for iOS
+  without those calls (`SQLITE_ENABLE_LOCKING_STYLE=0`).
+
+## 2026-12-31: how a version reaches the stores (Phase 5, first part)
+
+- **The owner starts it by hand**, on the main branch: `.github/workflows/release.yml`, and
+  `docs/publicar.md` says how. It refuses to work while no language is released.
+- **The Android file is downloaded and sent to Google by the owner.** Sending it from CI would need
+  one more key with power over the account, to save one step.
+- **The iOS file goes from CI to App Store Connect**, because it can only be sent from a Mac. Apple
+  keeps the certificate (cloud signing), so the only key is that of App Store Connect.
+- **The keys are secrets of the environment `stores`**, which only the main branch can read. The
+  repository is public, and a pull request never sees them.
