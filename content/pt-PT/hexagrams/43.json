@@ -3,10 +3,10 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Resolução",
-  "judgement": "Resolução. Dá-se a conhecer na corte do rei. Sinceridade no grito; há perigo. Avisar a própria cidade. Não é favorável pegar em armas. É favorável ter para onde ir.",
-  "image": "O lago subiu ao céu: resolução. Assim, a pessoa nobre faz chegar a riqueza a quem está em baixo, e receia instalar-se na sua virtude.",
+  "judgement": "Resolução. Proclama-se na corte do rei. Sinceridade no grito; há perigo. Avisar a própria cidade. Não é favorável pegar em armas. É favorável ter para onde ir.",
+  "image": "O lago subiu ao céu: resolução. Assim, a pessoa nobre reparte a riqueza por quem está em baixo, e receia instalar-se na sua virtude.",
   "essence": {
-    "text": "Só falta resolver uma coisa, e está bem no alto. A força está do seu lado, e é por isso mesmo que não a deve usar às cegas. Diga abertamente o que está errado, comece por si, e não pegue em armas. O que é mau não cai quando se luta no seu terreno. Cai quando o que é bom continua a crescer.",
+    "text": "Só falta resolver uma coisa, e está bem no alto. A força está do seu lado, e é essa a razão para não a usar às cegas. Diga abertamente o que está errado, comece por si, e não pegue em armas. O que é mau não cai quando se luta no seu terreno. Cai quando o que é bom continua a crescer.",
     "basis": [
       "zh:43.judgement",
       "zh:43.tuan",
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "text": "Um lago que subiu ao céu tem de descer, como chuva ou como tromba de água. Por isso a pessoa nobre reparte enquanto ainda junta, e receia instalar-se a admirar uma virtude já ganha. Este aviso tem destinatário. Quem luta pelo que está certo anda sempre perto de julgar que tem razão em tudo.",
+      "text": "Um lago que subiu ao céu tem de descer, como chuva ou como tromba de água. Por isso a pessoa nobre reparte enquanto ainda junta, e receia instalar-se a admirar uma virtude já ganha. Este aviso tem destinatário. Quem luta pelo que é justo anda sempre perto de julgar que tem razão em tudo.",
       "basis": [
         "zh:43.image",
         "zhengyi:43.image",
@@ -64,7 +64,7 @@
       }
     },
     {
-      "rendering": "Um grito de alarme. Ao anoitecer e de noite, armas. Não se aflija.",
+      "rendering": "Alerta, dá-se um grito. Ao anoitecer, de noite, há armas. Não se aflija.",
       "essence": {
         "text": "Quem se preparou não precisa de ter medo. Há gritos, pode haver um ataque de noite, e a linha diz com calma que não há de que se afligir, porque a guarda está posta. A imagem pequena dá a razão: o caminho do meio. Uma coisa é vigiar, outra é viver em alarme. O que poderia deixar pronto hoje, para dormir em paz?",
         "basis": [
@@ -91,7 +91,7 @@
     {
       "rendering": "Sem pele nas nádegas, e custa andar. Deixar-se conduzir como uma ovelha: o arrependimento desaparece. Ouvem-se estas palavras, e não se acredita nelas.",
       "essence": {
-        "text": "Dói estar sentado, dói andar, e mesmo assim insiste-se. O conselho é dado, e é bom: deixe que outra pessoa vá à frente por um tempo. E a linha já sabe a resposta, com algum humor: ouvimos estas palavras, e não acreditamos. A imagem pequena diz que o ouvido não está claro. Que conselho já lhe deram mais do que uma vez, pessoas diferentes?",
+        "text": "Dói estar sentado, dói andar, e mesmo assim insiste-se. O conselho é dado, e é bom: deixar que outra pessoa vá à frente por um tempo. E a linha já sabe a resposta, com algum humor: ouvimos estas palavras, e não acreditamos. A imagem pequena diz que o ouvido não está claro. Que conselho já lhe deram mais do que uma vez, e pessoas diferentes?",
         "basis": [
           "zh:43.4",
           "zh:43.4.small",
@@ -102,9 +102,9 @@
       }
     },
     {
-      "rendering": "Beldroegas: resolução sobre resolução. Caminhar pelo meio: sem culpa.",
+      "rendering": "Beldroegas: resolução sobre resolução. No caminho do meio: sem culpa.",
       "essence": {
-        "text": "A beldroega é tenra e fácil de arrancar, e volta sempre. Também voltam certos hábitos, e certas cedências. O que falta não é força, é vontade de continuar sem ódio até à raiz. A imagem pequena acrescenta que o meio ainda não brilha: resta algum apego. O que arranca todos os anos, deixando sempre a raiz na terra?",
+        "text": "A beldroega é tenra e fácil de arrancar, e volta sempre. Também voltam certos hábitos, e certas cedências. O que falta não é força, mas vontade de continuar sem ódio até à raiz. A imagem pequena acrescenta que o meio ainda não brilha: resta algum apego. O que arranca todos os anos, deixando sempre a raiz na terra?",
         "basis": [
           "zh:43.5",
           "zh:43.5.small",

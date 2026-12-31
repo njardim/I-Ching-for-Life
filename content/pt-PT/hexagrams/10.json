@@ -6,7 +6,7 @@
   "judgement": "Pisar a cauda do tigre. Ele não morde. O caminho está aberto.",
   "image": "Em cima o céu, em baixo o lago: passo. Assim, a pessoa nobre distingue o alto do baixo e assenta a vontade do povo.",
   "essence": {
-    "text": "Anda muito perto de algo bem mais forte do que quem caminha. É possível fazê-lo, e sem um arranhão, se cada passo for cortês, atento e bem-disposto. Não é altura de bravatas nem de fugir. Saiba qual é o seu lugar, respeite o do outro e pouse o pé com cuidado: o caminho está aberto.",
+    "text": "Caminha logo atrás de algo muito mais forte do que quem o segue. É possível fazê-lo, e sem um arranhão, se cada passo for cortês, atento e bem-disposto. Não é altura de bravatas, nem de fugir. Saiba qual é o seu lugar, respeite o do outro e pouse o pé com cuidado: o caminho está aberto.",
     "basis": [
       "zh:10.judgement",
       "zh:10.tuan",
@@ -15,14 +15,14 @@
   },
   "reading": [
     {
-      "text": "O lago, alegre, caminha atrás do vigor do céu: o mais fraco logo atrás do mais forte. O comentário antigo dá a razão por que o tigre não morde. É acolhido com uma alegria que responde à sua força, sem o provocar e sem se rebaixar. As boas maneiras, aqui, são mais do que verniz: tornam possível a proximidade entre desiguais.",
+      "text": "O lago, alegre, caminha atrás do vigor do céu: o mais fraco logo atrás do mais forte. O comentário antigo dá a razão por que o tigre não morde. Vem ao seu encontro uma alegria que responde à sua força, sem o provocar e sem se rebaixar. As boas maneiras, aqui, são mais do que verniz; são o que torna possível a proximidade entre desiguais.",
       "basis": [
         "zh:10.tuan",
         "wilhelm:10"
       ]
     },
     {
-      "text": "O nome da figura é um verbo, pisar, dar um passo, e o juízo usa-o logo: um pé, uma cauda, um tigre. O perigo não fica mais pequeno. O que muda o desfecho é a maneira de andar. Legge recorda que os apêndices antigos ligam esta figura às regras da cortesia, que servem de pedras para passar um terreno difícil.",
+      "text": "O nome da figura é um verbo, pisar, e o juízo usa-o logo: um pé, uma cauda, um tigre. O perigo não fica mais pequeno. O que muda o desfecho é a maneira de andar. Legge recorda que os apêndices antigos ligam esta figura ao decoro, às regras da cortesia que servem de pedras para atravessar terreno perigoso.",
       "basis": [
         "zh:10.judgement",
         "legge:10",
@@ -30,7 +30,7 @@
       ]
     },
     {
-      "text": "Se lida com alguém poderoso, suscetível ou apenas muito diferente de si, não procure o choque nem se torne invisível. Prepare o que quer dizer, escolha o momento, conserve o bom humor. A imagem acrescenta uma nota para quem tem autoridade: as pessoas só ficam em paz com as diferenças de posição quando o mérito e o lugar andam juntos.",
+      "text": "Se lida com alguém poderoso, suscetível ou apenas muito diferente de si, não procure o choque nem se torne invisível. Prepare o que quer dizer, escolha o momento, mantenha o bom humor. A imagem acrescenta algo para quem tem autoridade: as pessoas só ficam em paz com as diferenças de posição quando o mérito e o lugar andam juntos.",
       "basis": [
         "zh:10.image",
         "wilhelm:10.image",
@@ -45,9 +45,9 @@
   ],
   "lines": [
     {
-      "rendering": "Passo simples. Ir adiante: sem culpa.",
+      "rendering": "Passo singelo. Ir adiante: sem culpa.",
       "essence": {
-        "text": "Alguém caminha sem enfeites, atrás do que deseja a sério e sem dever nada a ninguém. Há liberdade nesta simplicidade: quem não precisa de impressionar pode ir em frente sem medo de ficar mal visto. O comentário chama-lhe seguir, a sós, a própria vontade. O que faria aqui, se ninguém o fosse admirar?",
+        "text": "Alguém caminha sem enfeites, atrás do que deseja de verdade e sem dever nada a ninguém. Há liberdade nesta simplicidade: quem não precisa de impressionar pode ir em frente sem medo de perder a face. O comentário chama-lhe caminhar a sós com o próprio desejo. O que faria aqui, se ninguém fosse admirar isso?",
         "basis": [
           "zh:10.1",
           "zh:10.1.small",
@@ -57,9 +57,9 @@
       }
     },
     {
-      "rendering": "O caminho que se pisa é plano e liso. Para quem vive no recolhimento, firmeza e retidão: boa fortuna.",
+      "rendering": "O caminho que se pisa é plano e fácil. Para quem vive à parte, firmeza e retidão: boa fortuna.",
       "essence": {
-        "text": "Um caminho tranquilo, sem testemunhas. Quem o percorre não busca o ruído do mundo nem se deixa desviar por metas brilhantes; por dentro, diz o comentário, não há confusão. Não é isolamento, é saber o que basta. Em que parte da sua vida poderia ter menos e andar melhor?",
+        "text": "Um caminho tranquilo, sem testemunhas. Quem o percorre não busca o ruído do mundo nem se deixa desviar por metas brilhantes; por dentro, diz o comentário, não há confusão. Não é isolamento, mas saber o que basta. Em que parte da sua vida poderia ter menos e andar melhor?",
         "basis": [
           "zh:10.2",
           "zh:10.2.small",
@@ -71,7 +71,7 @@
     {
       "rendering": "Com um só olho pode-se ver, com um pé coxo pode-se andar. Pisar a cauda do tigre: ele morde. Infortúnio. Um homem de armas faz de grande soberano.",
       "essence": {
-        "text": "Ver um pouco não é ver com clareza, e coxear não chega para acompanhar os outros. O mal não vem da fraqueza, vem de fingir que ela não existe. A linha mostra alguém que se mete em mais do que as forças permitem, e mostra-o a tempo de parar. Que ajuda tornaria seguro este passo?",
+        "text": "Ver um pouco não é ver com clareza, e andar a coxear não chega para acompanhar os outros. O mal não vem da fraqueza, mas de fingir que ela não existe. A linha mostra alguém que se mete em mais do que as suas forças permitem, e mostra-o a tempo de parar. Que ajuda tornaria seguro este passo?",
         "basis": [
           "zh:10.3",
           "zh:10.3.small",
@@ -84,7 +84,7 @@
     {
       "rendering": "Pisar a cauda do tigre, com cautela, com cautela. No fim, boa fortuna.",
       "essence": {
-        "text": "A mesma cauda, o mesmo tigre, e outro desfecho. O que muda é a cautela: alguém tem força para levar isto até ao fim e não confia só nela. Cada pé experimenta o chão antes de receber o peso, e assim se cumpre o que se queria. Que precaução lhe permitiria continuar com mais sossego?",
+        "text": "A mesma cauda, o mesmo tigre, e outro desfecho. O que muda é a cautela: alguém tem força para levar isto até ao fim e não confia só nela. Cada pé experimenta o chão antes de receber o peso. Assim se cumpre a intenção. Que precaução lhe permitiria continuar com mais sossego?",
         "basis": [
           "zh:10.4",
           "zh:10.4.small",
@@ -96,7 +96,7 @@
     {
       "rendering": "Passo resoluto. Firmeza e retidão: perigo.",
       "essence": {
-        "text": "A pessoa certa, no lugar certo, e mesmo assim há perigo. Decidir com mão firme é por vezes necessário; o risco está em ganhar-lhe o hábito e deixar de ouvir quem discorda. A linha não proíbe a decisão, pede olhos abertos. Quem ainda lhe pode dizer, sem receio, que se enganou?",
+        "text": "A pessoa certa, no lugar certo, e mesmo assim há perigo. Decidir com mão firme é por vezes necessário; o risco está em ganhar-lhe o hábito e deixar de ouvir quem discorda. A linha não proíbe a decisão, pede olhos abertos. Quem ainda lhe pode dizer, sem medo, que está em erro?",
         "basis": [
           "zh:10.5",
           "zh:10.5.small",
@@ -108,7 +108,7 @@
     {
       "rendering": "Olhar para o caminho pisado e examinar os seus sinais. Quando se fecha o círculo: a melhor fortuna.",
       "essence": {
-        "text": "No fim da estrada, olha-se para trás. Ninguém se conhece só a pensar; o que os nossos passos deixaram diz mais do que as nossas intenções. Se as marcas são boas e o círculo se fecha, há grande motivo de alegria. O que diria de si o último ano, julgado apenas pelas pegadas?",
+        "text": "No fim da estrada, uma pessoa volta-se e olha. Ninguém se conhece só a pensar; o que os nossos passos deixaram diz mais do que as nossas intenções. Se as marcas são boas e o círculo se fecha, há grande motivo de alegria. O que diria de si o último ano, julgado apenas pelas pegadas?",
         "basis": [
           "zh:10.6",
           "zh:10.6.small",

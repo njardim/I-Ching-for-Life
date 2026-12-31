@@ -3,7 +3,7 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Diminuição",
-  "judgement": "Diminuição. Há sinceridade. A melhor fortuna, sem culpa. É possível manter firmeza e retidão. É favorável ter para onde ir. Com que se há de fazer? Duas tigelas podem servir para a oferenda.",
+  "judgement": "Diminuição. Há sinceridade. A melhor fortuna, sem culpa. É possível manter firmeza e retidão. É favorável ter para onde ir. O que se há de usar? Duas tigelas chegam para a oferenda.",
   "image": "No sopé da montanha há um lago: diminuição. Assim, a pessoa nobre refreia a ira e contém o desejo.",
   "essence": {
     "text": "Há um tempo de ter menos, e não é um castigo. Onde há sinceridade, duas tigelas de comida simples são um banquete inteiro. Tire o que está a mais, a começar pela ira e por querer sempre mais, e veja o que fica de pé. Não esconda a simplicidade, e não dê aquilo de que precisa para viver.",
@@ -65,7 +65,7 @@
       }
     },
     {
-      "rendering": "É favorável manter firmeza e retidão. Avançar: infortúnio. Sem se diminuir, traz-se aumento.",
+      "rendering": "É favorável manter firmeza e retidão. Avançar: infortúnio. Não diminuir, mas trazer aumento.",
       "essence": {
         "text": "Há uma maneira de servir que gasta quem serve e não ajuda deveras o outro. Aqui dá-se por se estar inteiro: com dignidade e constância, e sem se dobrar para agradar. A imagem pequena põe o propósito no meio. Wilhelm diz que deitar-se a perder não traz a ninguém proveito que dure. O que pode oferecer aqui sem ficar menos do que é?",
         "basis": [
@@ -78,9 +78,9 @@
       }
     },
     {
-      "rendering": "Três pessoas caminham juntas, e perde-se uma. Uma pessoa caminha a sós, e encontra companhia.",
+      "rendering": "Três pessoas que caminham perdem uma; uma pessoa que caminha a sós ganha um amigo.",
       "essence": {
-        "text": "Onde há três, diz a imagem pequena, instala-se a dúvida. Alguém tem de ceder o lugar, e isso dói, quer se vá, quer se fique. Mas a mesma linha vê quem parte a sós encontrar companhia na estrada. Pode dizer-se de pessoas, e também de planos. O que teria de sair, para que o que fica pudesse ser inteiro?",
+        "text": "Onde há três, diz a imagem pequena, instala-se a dúvida. Alguém tem de ceder o lugar, e isso dói, quer se vá, quer se fique. Mas a mesma linha vê quem parte a sós encontrar um amigo na estrada. Pode dizer-se de pessoas, e também de planos. O que teria de sair, para que o que fica pudesse ser inteiro?",
         "basis": [
           "zh:41.3",
           "zh:41.3.small",
@@ -116,7 +116,7 @@
       }
     },
     {
-      "rendering": "Sem diminuir, traz-se aumento. Sem culpa. Firmeza e retidão: boa fortuna. É favorável ter para onde ir. Ganham-se ajudantes, e não se é de uma casa só.",
+      "rendering": "Não diminuir, mas trazer aumento. Sem culpa. Firmeza e retidão: boa fortuna. É favorável ter para onde ir. Ganham-se ajudantes, e não se é de uma casa só.",
       "essence": {
         "text": "Depois de tanto desbaste, alguma coisa vira: dá-se, e não há menos do que havia. Acontece com o que se sabe, com a alegria, com a confiança. Uma dádiva assim não é de uma casa só, e quem a leva encontra ajudantes em toda a parte. A imagem pequena fala de um grande propósito cumprido. O que tem que cresce quando é partilhado?",
         "basis": [

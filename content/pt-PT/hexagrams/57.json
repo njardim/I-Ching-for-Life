@@ -4,7 +4,7 @@
   "status": "draft",
   "name": "Entrada Suave",
   "judgement": "Entrada suave. Nas coisas pequenas, o caminho está aberto. É favorável ter para onde ir. É favorável ver quem é grande.",
-  "image": "Vento atrás de vento: entrada suave. Assim, a pessoa nobre dá a conhecer o mandato uma e outra vez, e leva a obra por diante.",
+  "image": "Vento atrás de vento: entrada suave. Assim, a pessoa nobre repete o mandato, e leva a obra por diante.",
   "essence": {
     "text": "Faça como o vento: não empurra a porta, encontra a fresta. O que quer mudar há de mudar a pouco e pouco, dito, mostrado e dito outra vez, sempre no mesmo sentido. A princípio o efeito mal se nota, e dura mais do que um golpe. Mas é preciso saber para onde vai, e ouvir alguém que veja mais longe.",
     "basis": [
@@ -88,7 +88,7 @@
       }
     },
     {
-      "rendering": "O arrependimento desaparece. A caçada traz três espécies de caça.",
+      "rendering": "O arrependimento desaparece. A caçada traz caça das três categorias.",
       "essence": {
         "text": "Uma parte para a oferenda, outra para os convidados, outra para a cozinha: uma caçada que desse para as três era uma boa caçada. A suavidade aprendeu a agir, e há mérito nisso. O que traz pode repartir-se da mesma maneira, entre o que é maior do que nós, os outros e a sua própria mesa. Como dividiria o que isto lhe trouxe?",
         "basis": [

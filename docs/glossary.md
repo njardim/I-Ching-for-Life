@@ -17,7 +17,7 @@ explained in `docs/divergences.md`.
 | 大君 | the great sovereign | o grande soberano |
 | 侯 | feudal lords | senhores feudais |
 | 幽人 | one who lives apart | quem vive no recolhimento |
-| 邑人 | the people of the town | a gente da terra |
+| 邑人 | the people of the town | a gente da povoação |
 | 寇 | robber, robbers | salteador, salteadores |
 | 婚媾 | suitor, marriage | pretendente, casamento |
 | 丈夫, 小子 | the grown man, the small boy | o homem feito, o rapazinho |
@@ -31,7 +31,7 @@ explained in `docs/divergences.md`.
 
 | Chinese | English | Portuguese |
 |---|---|---|
-| 有攸往 | somewhere to go; in the omen 利有攸往, to go towards a goal | ter para onde ir |
+| 有攸往 | somewhere to go; in the omen 利有攸往, to have a destination | ter para onde ir |
 | 往 | going on | ir adiante |
 | 征 | setting out | avançar |
 | 尚 | esteem, to honour | apreço, honrar |

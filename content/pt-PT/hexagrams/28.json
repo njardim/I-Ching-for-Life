@@ -6,7 +6,7 @@
   "judgement": "Grande excesso. A trave mestra verga. É favorável ter para onde ir; o caminho está aberto.",
   "image": "O lago cobre as árvores: grande excesso. Assim, a pessoa nobre fica de pé, só, sem medo, e retira-se do mundo sem tristeza.",
   "essence": {
-    "text": "A trave que segura o telhado é grossa ao meio e fraca nas pontas, e verga. O peso é de mais para o que o sustenta. Assim não pode ficar, e é por isso que é preciso mexer-se, depressa e com brandura, antes que parta. Os tempos de exceção pedem o que não é habitual, e permitem-no.",
+    "text": "A trave que segura o telhado é grossa ao meio e fraca nas pontas, e verga. O peso é de mais para o que o sustenta. Assim não pode ficar, e é por isso que é preciso mexer-se, cedo e com brandura, antes que parta. Os tempos de exceção pedem o que não é habitual, e permitem-no.",
     "basis": [
       "zh:28.judgement",
       "zh:28.tuan",
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "Quatro linhas inteiras amontoam-se no meio, com uma aberta em cada ponta. O comentário antigo diz que a raiz e o cimo são fracos. Diz também que a força está no centro e se move com brandura e alegria, e aí está a saída. À força, o telhado viria abaixo. O que ajuda é entender a situação por dentro.",
+      "text": "Quatro linhas inteiras amontoam-se no meio, com uma linha partida em cada ponta. O comentário antigo diz que a raiz e o cimo são fracos. Diz também que a força está no centro e se move com brandura e alegria, e aí está a saída. A força deitaria o telhado abaixo. O que ajuda é entender a situação por dentro.",
       "basis": [
         "zh:28.tuan",
         "wilhelm:28",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "text": "A imagem mostra um bosque debaixo de água. As árvores continuam de pé, embora ninguém as veja. É o retrato de quem consegue estar só sem medo, e passar sem aplausos sem se azedar. Nas linhas, um salgueiro seco dá rebentos e, mais adiante, só flores: há coisas extraordinárias que renovam a vida, e outras que apenas a gastam.",
+      "text": "A imagem mostra um bosque debaixo de água. As árvores continuam de pé, embora ninguém as veja. É o retrato de quem consegue estar só sem medo, e renunciar aos aplausos sem se tornar amargo. Nas linhas, um salgueiro seco dá rebentos e, mais adiante, só flores: há coisas extraordinárias que renovam a vida, e outras que apenas a gastam.",
       "basis": [
         "zh:28.image",
         "wilhelm:28.image",
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "text": "Veja o que está a vergar: um horário, uma família, um orçamento, as suas costas. Não espere por ter a certeza. Tire peso ao meio e reforce as pontas, quer dizer, os começos e as pessoas que estão na margem. Ponha alguma coisa macia por baixo. E não tente carregar tudo sem ajuda, que foi assim que a terceira trave cedeu.",
+      "text": "Veja o que está a vergar: um horário, uma família, um orçamento, as suas costas. Não espere por ter a certeza. Tire peso ao meio e reforce as pontas, quer dizer, os começos e as pessoas que estão na margem. Ponha alguma coisa macia por baixo. E não tente carregar tudo sem ajuda, que foi assim que a terceira trave partiu.",
       "basis": [
         "zh:28.judgement",
         "zh:28.1",
@@ -46,11 +46,11 @@
   "questions": [
     "O que está a suportar mais peso do que aguenta?",
     "O que poderia tirar de cima da trave ainda esta semana?",
-    "Onde ousaria ficar de pé, só?"
+    "Onde ousaria ficar de pé a sós?"
   ],
   "lines": [
     {
-      "rendering": "Erva branca estendida por baixo. Sem culpa.",
+      "rendering": "Erva branca estendida como esteira. Sem culpa.",
       "essence": {
         "text": "Antes de pousar uma coisa pesada, estende-se erva macia no chão. Pode parecer cuidado a mais. Num momento em que tudo pesa tanto, é exatamente o que faz falta, e ninguém o pode censurar. Os começos decidem o resto. O que poderia preparar com mais cuidado do que pareceria necessário?",
         "basis": [
@@ -76,7 +76,7 @@
     {
       "rendering": "A trave mestra verga. Infortúnio.",
       "essence": {
-        "text": "Alguém forte, no lugar de maior peso, avança e não aceita conselhos. A imagem pequena diz que ninguém o pode ajudar. Não é que não haja quem; é que não deixa ninguém aproximar-se. Uma trave não cede por falta de força, cede por falta de apoio. Que oferta de ajuda recusou ultimamente?",
+        "text": "Alguém forte, no lugar de maior peso, avança e não aceita conselhos. A imagem pequena diz que ninguém o pode ajudar. Não é que não haja quem; é que não deixa ninguém aproximar-se. Uma trave não parte por falta de força, mas por falta de apoio. Que oferta de ajuda recusou ultimamente?",
         "basis": [
           "zh:28.3",
           "zh:28.3.small",
@@ -101,7 +101,7 @@
     {
       "rendering": "Um salgueiro seco dá flores; uma mulher velha recebe um marido jovem. Sem culpa, sem louvor.",
       "essence": {
-        "text": "Flores em vez de rebentos: é bonito e não dura, diz a imagem pequena, porque a força foi para a flor e não para a raiz. O exemplo é do seu tempo, e o que importa é a diferença entre renovar e enfeitar. Naquilo que está a reanimar, rega as raízes ou arranja as flores?",
+        "text": "Flores em vez de rebentos: é bonito e não dura, diz a imagem pequena, porque a força foi para a flor e não para a raiz. O exemplo é do seu tempo, e o que importa é a diferença entre renovar e enfeitar. Naquilo que está a reanimar, está a regar as raízes ou a arranjar as flores?",
         "basis": [
           "zh:28.5",
           "zh:28.5.small",

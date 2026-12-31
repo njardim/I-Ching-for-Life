@@ -17,7 +17,7 @@
   },
   "reading": [
     {
-      "text": "A palavra quer dizer tanto reter como guardar, explica Legge: o que se contém ganha força. Na nona figura, o pequeno só conseguia atrasar. Aqui a montanha está sobre o céu e detém-no deveras, e por isso não há zanga. O comentário antigo fala de uma luz que se renova todos os dias.",
+      "text": "A palavra quer dizer tanto reter como guardar, explica Legge: o que se contém ganha força. Na nona figura, o pequeno só conseguia atrasar. Aqui a montanha está sobre o céu e detém-no deveras, e por isso não há contenda. O comentário antigo fala de uma luz que se renova todos os dias.",
       "basis": [
         "zh:26.tuan",
         "legge:26",
@@ -34,7 +34,7 @@
       ]
     },
     {
-      "text": "Leia as linhas como um treino. Primeiro para-se, depois deixa-se que tirem as correias ao carro, depois treina-se com os bons cavalos, dia após dia. Se alguma coisa lhe trava agora o passo, pergunte para que lhe serve esta preparação. No cimo há uma estrada aberta, larga como o céu, e vai querer pernas descansadas.",
+      "text": "Leia as linhas como um treino. Primeiro para-se, depois deixa-se que tirem as correias ao carro, depois treina-se com os bons cavalos, dia após dia. Se alguma coisa lhe trava agora o passo, pergunte para o que é que isso prepara. No cimo há uma estrada aberta, larga como o céu, e vai querer pernas descansadas.",
       "basis": [
         "zh:26.1",
         "zh:26.2",
@@ -86,7 +86,7 @@
       }
     },
     {
-      "rendering": "Uma tábua nos cornos do touro novo. A melhor fortuna.",
+      "rendering": "Uma tábua nos cornos de um touro novo. A melhor fortuna.",
       "essence": {
         "text": "Antes de os cornos crescerem, ata-se-lhes uma pequena tábua, e mais tarde ninguém sai ferido. É o momento mais fácil e o mais bondoso: a bravura ainda não fez mal a ninguém e não é preciso castigar. A imagem pequena fala de alegria. Que pequeno hábito seria fácil de corrigir agora, e difícil daqui a um ano?",
         "basis": [
@@ -99,9 +99,9 @@
       }
     },
     {
-      "rendering": "As presas de um javali castrado. Boa fortuna.",
+      "rendering": "Os dentes de um porco castrado. Boa fortuna.",
       "essence": {
-        "text": "Não se luta com as presas: vai-se ao que faz o animal investir. Tratada a causa, as presas continuam lá e já não assustam ninguém. É um caminho indireto, mais lento e mais duradouro. A imagem pequena fala de uma bênção. O que alimenta a ira, sua ou de outra pessoa, que continua a combater de frente?",
+        "text": "Não se luta com os dentes: vai-se ao que faz o animal investir. Tratada a causa, os dentes continuam lá e já não assustam ninguém. É um caminho indireto, mais lento e mais duradouro. A imagem pequena fala de uma bênção. O que alimenta a ira, sua ou de outra pessoa, que continua a combater de frente?",
         "basis": [
           "zh:26.5",
           "zh:26.5.small",

@@ -3,10 +3,10 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Entrega",
-  "judgement": "Entrega. O caminho está todo aberto; é favorável a firmeza e retidão da égua. A pessoa nobre tem para onde ir: à frente, perde-se; atrás, encontra o seu senhor. É favorável ganhar amigos a sudoeste e perder amigos a nordeste. Calma, firmeza e retidão: boa fortuna.",
+  "judgement": "Entrega. O caminho está todo aberto; é favorável a firmeza e retidão de uma égua. A pessoa nobre tem para onde ir: à frente, alguém se perde; atrás, encontra o seu senhor. É favorável ganhar amigos a sudoeste e perder amigos a nordeste. Calma, firmeza e retidão: boa fortuna.",
   "image": "A forma da terra é entrega. Assim, a pessoa nobre, de virtude ampla, sustenta todas as coisas.",
   "essence": {
-    "text": "Uma força que acolhe, como a terra: não vai à frente, sustenta e leva a bom termo. O caminho está todo aberto para quem segue com constância, à maneira da égua, dócil e incansável. Quem se adianta perde-se; quem escuta primeiro encontra rumo. É tempo de apoiar, de amadurecer e de escolher bem a que se dedica.",
+    "text": "Uma força que recebe, como a terra: não vai à frente, sustenta e leva a bom termo. O caminho está todo aberto para quem segue com constância, à maneira de uma égua, dócil e incansável. Quem corre à frente perde-se; quem escuta primeiro encontra rumo. É tempo de apoiar, de amadurecer e de escolher bem a que se dedica.",
     "basis": [
       "zh:2.judgement",
       "zh:2.tuan",
@@ -15,14 +15,14 @@
   },
   "reading": [
     {
-      "text": "Seis linhas partidas, nenhuma resistência: a figura da terra. O comentário antigo diz que todas as coisas lhe devem o nascimento, porque recebe o que vem do céu. Não é fraqueza: é a força de levar, alimentar e dar corpo ao que, sem ela, ficaria apenas em ideia.",
+      "text": "Seis linhas partidas, sem resistência em parte alguma: a figura da terra. O comentário antigo diz que todas as coisas lhe devem o nascimento, porque recebe o que vem do céu. Isto não é fraqueza. É a força que carrega, alimenta e dá corpo ao que, sem ela, ficaria apenas em ideia.",
       "basis": [
         "zh:2.tuan",
         "wilhelm:2"
       ]
     },
     {
-      "text": "O juízo compara-a a uma égua, que junta a mansidão à resistência de quem percorre grandes distâncias. Ir à frente, neste momento, seria perder o caminho; seguir é encontrá-lo. Há tempos de trabalhar em companhia e tempos de estar só, e ambos têm o seu proveito. O que os reúne é a calma, firme e reta.",
+      "text": "O juízo compara-a a uma égua, que junta a mansidão à resistência de um animal que percorre grandes distâncias. Ir à frente, neste momento, seria perder o caminho; seguir é encontrá-lo. Há tempos de trabalhar em companhia e tempos de estar só, e ambos têm o seu proveito. O que os une é a calma, firme e reta.",
       "basis": [
         "zh:2.judgement",
         "zh:2.tuan",
@@ -30,7 +30,7 @@
       ]
     },
     {
-      "text": "Se está a pensar no próximo passo, experimente escutar antes de decidir. Pergunte o que a situação pede, quem já conhece o terreno, que trabalho discreto está por fazer. Entregar-se não é obedecer a tudo: a terra sustenta, mas tem a sua própria forma. Escolha com cuidado o que merece a sua dedicação, e cuide também do que o sustenta a si.",
+      "text": "Se está a pensar no próximo passo, experimente escutar antes de decidir. Pergunte o que a situação pede, quem já conhece o terreno, que trabalho em que ninguém repara está por fazer. Entregar-se não significa obedecer a tudo: a terra carrega, mas tem a sua própria forma. Escolha com cuidado o que merece a sua dedicação, e cuide também do que lhe dá sustento a si.",
       "basis": [
         "zh:2.image",
         "zh:2.2",
@@ -39,7 +39,7 @@
     }
   ],
   "questions": [
-    "O que lhe pede esta situação, antes do que quer dela?",
+    "O que lhe pede esta situação, antes de lhe pedir alguma coisa a ela?",
     "Quem, ou o quê, merece de facto a sua dedicação?",
     "Onde lhe faria bem deixar de ir à frente?"
   ],
@@ -47,7 +47,7 @@
     {
       "rendering": "Pisa-se a geada: há de vir o gelo duro.",
       "essence": {
-        "text": "Um sinal pequeno, quase nada: a primeira geada debaixo dos pés. A linha ensina a lê-lo, porque o que começa assim cresce por passos até ficar duro como gelo. Não é motivo de alarme; é a vantagem de ter reparado cedo. Que pequena coisa já notou, e o que a impediria de crescer?",
+        "text": "Um sinal pequeno, quase nada: a primeira geada debaixo dos pés. A linha ensina a lê-lo, porque o que começa assim cresce passo a passo até ficar duro como gelo. Não é motivo de alarme. É a vantagem de ter reparado cedo. Que pequena coisa já notou, e o que a impediria de crescer?",
         "basis": [
           "zh:2.1",
           "zh:2.1.small",
@@ -58,7 +58,7 @@
     {
       "rendering": "Reto, quadrado e grande. Sem treino, e ainda assim nada que não seja favorável.",
       "essence": {
-        "text": "A terra não se esforça por ser terra. Reta, assente, espaçosa, faz crescer sem artifício, e tudo lhe corre bem. A linha convida a agir com a mesma naturalidade: sem segundas intenções, sem exibição, a partir do que já é. O que faria neste caso se não tivesse de provar nada a ninguém?",
+        "text": "A terra não se esforça por ser terra. Reta, assente, espaçosa, faz crescer as coisas sem artifício, e tudo lhe corre bem. A linha convida a agir com a mesma simplicidade: sem segundas intenções, sem exibição, a partir do que já é. O que faria aqui se não tivesse de provar nada a ninguém?",
         "basis": [
           "zh:2.2",
           "zh:2.2.small",
@@ -70,7 +70,7 @@
     {
       "rendering": "Beleza guardada por dentro: é possível manter firmeza e retidão. Se acaso serve o rei, não toma a obra para si, mas leva-a ao fim.",
       "essence": {
-        "text": "Tem algo de bom e não precisa de o anunciar já. A linha elogia quem guarda o talento até à hora certa e, chamado a servir, cuida mais de acabar bem a obra do que de ficar com o mérito. O que quer mesmo ver concluído, ainda que o nome na capa seja de outra pessoa?",
+        "text": "Tem algo de bom e não precisa de o anunciar ainda. A linha diz bem de quem guarda um talento até à sua hora e, chamado a servir, se importa mais com acabar bem a obra do que com o mérito. O que quer mesmo ver concluído, ainda que o nome na capa acabe por ser o de outra pessoa?",
         "basis": [
           "zh:2.3",
           "zh:2.3.small",
@@ -82,7 +82,7 @@
     {
       "rendering": "Saco atado. Sem culpa, sem louvor.",
       "essence": {
-        "text": "Nem censura nem aplauso: o saco está atado. Há ocasiões em que dizer menos é a melhor proteção, porque qualquer gesto seria mal entendido. A reserva não é mentira nem submissão; é escolher o que se guarda e com quem se fala. O que convém calar por agora, e a quem de confiança pode dizê-lo?",
+        "text": "Nem censura nem aplauso: o saco está atado. Há ocasiões em que dizer menos é a melhor proteção, porque qualquer gesto seria mal entendido. A reserva não é mentira nem submissão. É escolher o que se guarda e com quem se fala. O que convém calar por agora, e a quem o poderia dizer em segurança?",
         "basis": [
           "zh:2.4",
           "zh:2.4.small",
@@ -93,7 +93,7 @@
     {
       "rendering": "Saia amarela. A melhor fortuna.",
       "essence": {
-        "text": "O amarelo é a cor da terra e do meio; a saia era a peça discreta do traje. A linha louva quem, num lugar de destaque, conserva a simplicidade: o valor está dentro e nota-se sem ser exibido. É daí que vem a melhor fortuna. Como agiria, neste caso, uma autoridade que não precisa de se impor?",
+        "text": "O amarelo é a cor da terra e do meio; a saia era a parte modesta do traje. A linha louva quem, num lugar de destaque, se mantém simples: o valor está dentro e nota-se sem ser exibido. É daí que vem a melhor fortuna. Como agiria, neste caso, uma autoridade que não precisa de se impor?",
         "basis": [
           "zh:2.5",
           "zh:2.5.small",
@@ -105,7 +105,7 @@
     {
       "rendering": "Dragões lutam no descampado. O seu sangue é escuro e amarelo.",
       "essence": {
-        "text": "O que devia acolher quis mandar, e a outra força respondeu. É a imagem de uma disputa levada ao extremo, em que os dois lados se ferem. A linha mostra onde vai dar esse caminho para que se possa sair dele mais cedo. Que disputa já custa mais do que vale, e o que pode largar sem se perder?",
+        "text": "O que devia receber quis mandar, e a outra força respondeu. É a imagem de uma disputa levada ao limite, em que os dois lados se ferem. A linha mostra onde vai dar esse caminho para que se possa sair dele mais cedo. Que disputa já custa mais do que vale, e o que poderia largar sem se perder?",
         "basis": [
           "zh:2.6",
           "zh:2.6.small",
@@ -118,7 +118,7 @@
   "allLines": {
     "rendering": "É favorável manter sempre firmeza e retidão.",
     "essence": {
-      "text": "Quando todas as linhas mudam, a terra torna-se céu: quem soube acolher ganha a força de durar. O texto pede uma só coisa, constância no que é reto, e por muito tempo. Não fala de avanços rápidos, nem de recuos. Que compromisso, mantido com calma, daria firmeza a tudo o resto?",
+      "text": "Quando todas as linhas mudam, a terra torna-se céu: quem soube receber ganha a força de durar. O texto pede uma só coisa, constância no que é reto, e por muito tempo. Não fala de um avanço rápido, nem de um recuo. Que compromisso, mantido com calma, daria firmeza a tudo o resto?",
       "basis": [
         "zh:2.all",
         "zh:2.all.small",

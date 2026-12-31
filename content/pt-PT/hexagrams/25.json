@@ -4,9 +4,9 @@
   "status": "draft",
   "name": "Sem Falsidade",
   "judgement": "Sem falsidade. O caminho está todo aberto; é favorável manter firmeza e retidão. Para quem não é reto há calamidade: não é favorável ter para onde ir.",
-  "image": "O trovão move-se debaixo do céu, e todas as coisas participam do que é sem falsidade. Assim, os antigos reis, com largueza e de acordo com a estação, alimentavam os dez mil seres.",
+  "image": "O trovão move-se debaixo do céu, e todas as coisas participam do que é sem falsidade. Assim, os antigos reis respondiam com abundância a cada estação, e criavam os dez mil seres.",
   "essence": {
-    "text": "Agir como o trovão da primavera: porque é tempo, e sem segundas intenções. Quem se move assim, sem fim escondido e sem máscara, encontra o caminho todo aberto. Mas ser espontâneo não torna bom todo o impulso. Se o que move alguém não é justo, a espontaneidade não o livra do dano.",
+    "text": "Agir como o trovão da primavera: porque é tempo, e sem pensar duas vezes. Quem se move assim, sem fim escondido e sem máscara, encontra o caminho todo aberto. Mas a sinceridade não transforma todo o impulso em algo bom. Se o que nos move não é justo, ser espontâneo não nos livra do dano.",
     "basis": [
       "zh:25.judgement",
       "zh:25.tuan",
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "text": "A figura é honesta quanto a outra coisa. Também corre mal a quem nada fez de mal: desaparece um boi, vem uma doença, e ninguém o quis. Não é um castigo, e não há mensagem escondida por decifrar. Não juntar remorso ao azar é também um modo de viver sem falsidade.",
+      "text": "A figura é honesta quanto a outra coisa. Também corre mal a quem nada fez de mal: desaparece um boi, vem uma doença, e não é obra de ninguém. Não é um castigo, e não há mensagem escondida por decifrar. Não juntar culpa ao infortúnio é também um modo de ser sem falsidade.",
       "basis": [
         "zh:25.3",
         "zh:25.5",
@@ -73,9 +73,9 @@
       }
     },
     {
-      "rendering": "Desastre para quem não tem falsidade: um boi que alguém tinha atado é ganho de quem passa e desastre da gente da terra.",
+      "rendering": "Desastre para quem não tem falsidade: alguém atou um boi; quem passa ganha-o, e o desastre cai sobre a gente da povoação.",
       "essence": {
-        "text": "Alguém passa, leva o boi e vai-se embora; quem ali mora é que paga, e ainda fica sob suspeita. Nenhum deles fez nada. A linha não explica nem justifica: diz que acontece. Há alívio em ouvi-lo. De que se está a acusar, quando foi apenas o boi que levaram?",
+        "text": "Alguém passa, leva o boi e vai-se embora; quem ali mora é que paga, e ainda fica sob suspeita. Nenhum deles fez nada. A linha não explica nem justifica: diz que acontece. Há alívio em ouvi-lo. De que se está a culpar, quando foi apenas o boi que levaram?",
         "basis": [
           "zh:25.3",
           "zh:25.3.small",
@@ -87,7 +87,7 @@
     {
       "rendering": "É possível manter firmeza e retidão. Sem culpa.",
       "essence": {
-        "text": "Muito poucas palavras. É possível: pode-se continuar a ser quem se é. A imagem pequena diz que isto nos pertence de raiz, e Wilhelm acrescenta que o que é de facto nosso não se perde, nem que o deitássemos fora. Não é preciso defendê-lo nem prová-lo a ninguém. O que há em si que não depende do que os outros pensam?",
+        "text": "Muito poucas palavras. É possível: pode-se continuar como se é. A imagem pequena diz que isto nos pertence por natureza, e Wilhelm acrescenta que o que é de facto nosso não se perde, nem que o deitássemos fora. Não é preciso defendê-lo nem prová-lo a ninguém. O que há em si que não depende do que os outros pensam?",
         "basis": [
           "zh:25.4",
           "zh:25.4.small",
@@ -99,7 +99,7 @@
     {
       "rendering": "Doença de quem não tem falsidade: não usar remédios, e há alegria.",
       "essence": {
-        "text": "A doença é uma imagem. É um mal que veio de fora e que nenhuma culpa própria explica; combatê-lo a todo o custo só o pioraria, e passa a seu tempo. A linha não fala do corpo: uma doença verdadeira pede um médico. Que problema ficaria mais pequeno, se deixasse de lhe mexer?",
+        "text": "A doença é uma imagem. É um mal que veio de fora e que nenhuma culpa própria explica; combatê-lo a todo o custo só o pioraria, e ele passa a seu tempo. A linha não fala do corpo: uma doença verdadeira pede um médico. Que problema ficaria mais pequeno, se deixasse de lhe mexer?",
         "basis": [
           "zh:25.5",
           "zh:25.5.small",

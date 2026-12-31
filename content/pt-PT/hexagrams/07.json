@@ -3,10 +3,10 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "O Exército",
-  "judgement": "O exército, com firmeza e retidão. Com alguém de idade e autoridade: boa fortuna, sem culpa.",
-  "image": "Há água no seio da terra: o exército. Assim, a pessoa nobre acolhe o povo e sustenta a multidão.",
+  "judgement": "O exército, com firmeza e retidão. Com alguém mais velho e experiente: boa fortuna, sem culpa.",
+  "image": "Na terra há água: o exército. Assim, a pessoa nobre dá lugar ao povo e sustenta a multidão.",
   "essence": {
-    "text": "Há aqui muita força reunida, e ela precisa de ordem, de um motivo justo e de quem a conduza com experiência. Como a água debaixo da terra, não se vê, mas está lá quando é chamada. Não a mobilize de ânimo leve. Se a causa for justa e a direção clara, as pessoas seguem, e a boa fortuna vem sem culpa.",
+    "text": "Há aqui muita força reunida, e ela precisa de ordem, de uma razão justa e de alguém com experiência à frente. Como a água debaixo da terra, não se vê, mas está lá quando é chamada. Não a mobilize de ânimo leve. Se a causa for justa e a direção clara, as pessoas seguem, e a boa fortuna vem sem culpa.",
     "basis": [
       "zh:7.judgement",
       "zh:7.tuan",
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "Debaixo da terra há água, invisível e disponível: é assim que a imagem mostra a força de um povo. O comentário antigo explica o nome com uma palavra simples, muitos. Um exército é, antes de mais, uma multidão, e o que a torna mais do que isso é uma ordem comum e um propósito justo.",
+      "text": "Debaixo da terra há água, que não se vê e está pronta: é assim que a imagem mostra a força de um povo. O comentário antigo explica o nome com uma palavra simples, muitos. Um exército é, antes de mais, uma multidão, e o que faz dele mais do que uma multidão é uma ordem comum e um propósito justo.",
       "basis": [
         "zh:7.tuan",
         "zh:7.image",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "text": "O juízo é curto e severo. Pede retidão e alguém cuja idade e presença imponham respeito sem gritar. Mesmo assim acrescenta apenas que não há culpa, porque pôr tanta gente em movimento custa sempre muito. O comentário vê perigo por dentro e obediência por fora: esta força tanto pode curar como envenenar.",
+      "text": "O juízo é curto e severo. Pede retidão e alguém cuja idade e porte imponham respeito sem gritar. Mesmo assim, não diz mais do que sem culpa, porque pôr tanta gente em movimento custa sempre muito. O comentário põe o perigo por dentro e a obediência por fora: esta força pode curar ou envenenar.",
       "basis": [
         "zh:7.judgement",
         "zh:7.tuan",
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "text": "Pouca gente comanda exércitos, mas muita tem uma equipa, uma família, um projeto ou as próprias energias dispersas para reunir. Comece pelo motivo: é claro para todos, e é justo? Depois dê a cada um o seu lugar e uma regra que sirva a todos. E cuide das pessoas antes de precisar delas, porque a lealdade não se improvisa.",
+      "text": "Pouca gente que nos lê comanda um exército, mas muita tem uma equipa, uma família, um projeto ou as próprias energias dispersas para reunir. Comece pelo motivo: é claro para todos, e é justo? Depois dê a cada um o seu lugar e uma regra que valha para todos. E cuide das pessoas antes de precisar delas, porque a lealdade não se improvisa.",
       "basis": [
         "zh:7.image",
         "wilhelm:7.image",
@@ -44,14 +44,14 @@
   ],
   "questions": [
     "Esta causa vale o que vai pedir aos outros?",
-    "Quem tem experiência para conduzir isto, mesmo que não seja quem pergunta?",
+    "Quem tem experiência para conduzir isto, mesmo que não seja quem lê?",
     "Que regra teria de ser igual para todos?"
   ],
   "lines": [
     {
       "rendering": "O exército parte segundo as regras. Se não forem boas: infortúnio.",
       "essence": {
-        "text": "Decide-se tudo à partida, na ordem que se dá às coisas antes do primeiro passo. A linha não conhece exceções: sem regras comuns, até um êxito acaba mal. Não se trata de rigidez, mas de todos saberem para que ali estão e até onde podem ir. O que devia ficar combinado antes de começar?",
+        "text": "Decide-se tudo no início, na ordem que se dá às coisas antes do primeiro passo. A linha não conhece exceções: sem regras comuns, até um êxito acaba mal. Não se trata de rigidez, mas de todos saberem para que estão ali e até onde podem ir. O que devia ficar combinado antes de começar?",
         "basis": [
           "zh:7.1",
           "zh:7.1.small",
@@ -61,9 +61,9 @@
       }
     },
     {
-      "rendering": "No meio do exército. Boa fortuna, sem culpa. Três vezes o rei confere o seu mandato.",
+      "rendering": "No centro do exército. Boa fortuna, sem culpa. Três vezes o rei confere o seu mandato.",
       "essence": {
-        "text": "Quem conduz não está no alto de um monte a observar; partilha com os outros o pão e o mau tempo. Vem daí a sua autoridade, e a confiança de quem está acima, dada mais do que uma vez. A honra que recebe é de todos. Com quem precisa de passar tempo antes de lhe pedir mais alguma coisa?",
+        "text": "Quem conduz não está num monte a olhar; partilha com os outros o pão e o tempo que faz. Vem daí a sua autoridade, e a confiança de quem está acima, dada mais do que uma vez. A honra, diz o comentário, é de toda a hoste. Com quem precisa de passar tempo antes de lhe pedir mais alguma coisa?",
         "basis": [
           "zh:7.2",
           "zh:7.2.small",
@@ -73,9 +73,9 @@
       }
     },
     {
-      "rendering": "Talvez o exército leve cadáveres nos carros. Infortúnio.",
+      "rendering": "Talvez o exército leve os seus mortos em carros. Infortúnio.",
       "essence": {
-        "text": "Uma imagem dura, e é para o ser: os carros regressam com os que caíram. Os comentadores antigos veem nela alguém que tomou o comando sem ter força nem lugar para isso. Mostra onde acaba um esforço mal conduzido, para que se possa parar mais cedo. O que continua a fazer só porque já custou tanto?",
+        "text": "Uma imagem dura, e é para o ser: os carros regressam com os que caíram. Os comentadores antigos veem nela alguém que tomou o comando sem ter força nem lugar para isso. Mostra onde acaba um esforço mal conduzido, para que se possa parar mais cedo. Em que está a insistir só porque já custou tanto?",
         "basis": [
           "zh:7.3",
           "zh:7.3.small",
@@ -87,7 +87,7 @@
     {
       "rendering": "O exército detém-se à esquerda. Sem culpa.",
       "essence": {
-        "text": "Acampar do lado seguro e hoje não ir mais longe: os comentadores leem aqui uma retirada em boa ordem, e nenhum lhe chama cobardia. A força que não pode vencer ainda sabe preservar-se. Uma boa retirada tem um lugar onde parar e uma razão para dar. Onde estaria o seu terreno seguro, se decidisse fazer uma pausa?",
+        "text": "Acampar do lado seguro e não ir hoje mais longe: os comentadores leem aqui uma retirada em boa ordem, e nenhum lhe chama cobardia. A força que não pode vencer ainda sabe preservar-se. Uma boa retirada tem um lugar onde parar e uma razão para dar. Onde estaria o seu terreno seguro, se decidisse fazer uma pausa?",
         "basis": [
           "zh:7.4",
           "zh:7.4.small",
@@ -98,9 +98,9 @@
       }
     },
     {
-      "rendering": "Há caça no campo. É favorável apanhá-la; sem culpa. O filho mais velho conduz o exército; os mais novos levam cadáveres nos carros. Firmeza e retidão: infortúnio.",
+      "rendering": "Há caça no campo. É favorável apanhá-la; sem culpa. O filho mais velho conduz o exército; os mais novos levam os mortos em carros. Firmeza e retidão: infortúnio.",
       "essence": {
-        "text": "A caça saiu do mato e anda a pisar as searas: responder é legítimo. Mas a linha pergunta quem o fará. Com uma cabeça experiente, o assunto resolve-se; com muitos a bater cada um para seu lado, até uma causa justa acaba mal. A questão é saber se tem direito a agir, ou é ninguém ter combinado como?",
+        "text": "A caça saiu da mata e anda a pisar as searas: responder é legítimo. Mas a linha pergunta quem o fará. Com uma só cabeça experiente, o assunto resolve-se; com muitos a atacar cada um por sua conta, até uma causa justa acaba mal. O problema é ter ou não o direito de agir, ou é ninguém ter combinado como?",
         "basis": [
           "zh:7.5",
           "zh:7.5.small",
@@ -111,9 +111,9 @@
       }
     },
     {
-      "rendering": "O grande soberano dá o seu mandato: fundar domínios, chefiar casas. Não empregar quem é pequeno.",
+      "rendering": "O grande soberano dá o seu mandato: fundar estados, chefiar casas. Não empregar quem é pequeno.",
       "essence": {
-        "text": "O esforço acabou e é altura de repartir o que se ganhou. A linha é prudente: agradecimento deve-se a todos os que ajudaram, mas a responsabilidade só a quem a use para bem do conjunto. O que se ganha numa campanha pode perder-se nas nomeações. A quem está prestes a confiar alguma coisa, e porquê a essa pessoa?",
+        "text": "O esforço acabou e é altura de repartir o que se ganhou. A linha é prudente: devem-se agradecimentos a todos os que ajudaram, mas a responsabilidade vai só para quem a use para bem de todos. O que se ganha numa campanha pode perder-se nas nomeações. A quem está prestes a confiar alguma coisa, e porquê a essa pessoa?",
         "basis": [
           "zh:7.6",
           "zh:7.6.small",

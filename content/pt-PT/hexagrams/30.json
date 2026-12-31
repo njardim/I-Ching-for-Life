@@ -4,7 +4,7 @@
   "status": "draft",
   "name": "Claridade",
   "judgement": "Claridade. É favorável manter firmeza e retidão: o caminho está aberto. Criar a vaca: boa fortuna.",
-  "image": "A luz ergue-se duas vezes: claridade. Assim, quem é grande dá continuidade à luz e ilumina os quatro cantos do mundo.",
+  "image": "A luz ergue-se duas vezes: claridade. Assim, quem é grande dá continuidade à luz e ilumina por todos os lados.",
   "essence": {
     "text": "O fogo não tem forma própria: brilha porque se prende a alguma coisa que arde. As pessoas também são assim. Pergunte a que se prende, pois é isso que lhe dá luz, e também o que pode consumir. Crie a vaca: mansidão, paciência, cuidado de todos os dias. A claridade que é bem tratada passa de um dia para o outro.",
     "basis": [
@@ -15,7 +15,7 @@
   },
   "reading": [
     {
-      "text": "O nome desta figura quer dizer luz, e quer dizer também prender-se. O comentário antigo junta as duas coisas: o sol e a lua prendem-se ao céu, o grão e as árvores prendem-se à terra. Legge confessa que é difícil saber em qual pensavam os autores. Talvez sejam precisas as duas. Nada brilha por si só, e não há nisso vergonha.",
+      "text": "O nome desta figura quer dizer brilho, e quer dizer também prender-se. O comentário antigo junta as duas coisas: o sol e a lua prendem-se ao céu, o grão e as árvores prendem-se à terra. Legge admite que é difícil dizer em qual dos sentidos pensavam os autores. Talvez sejam precisas as duas. Nada brilha por si só, e não há nisso vergonha.",
       "basis": [
         "zh:30.tuan",
         "zh:shuogua.7",
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "text": "As linhas podem ler-se como um dia. De manhã os passos cruzam-se; ao meio-dia a luz é amarela, a cor do meio; ao pôr do sol canta-se ou lamenta-se. Depois vêm a labareda que logo morre, as lágrimas que lavam os olhos, o rei que vai à raiz. Pergunte que horas são na sua pergunta.",
+      "text": "As linhas podem ler-se como um dia. De manhã os passos enredam-se; ao meio-dia a luz é amarela, a cor do meio; ao pôr do sol canta-se ou lamenta-se. Depois vêm a labareda que logo morre, as lágrimas que lavam os olhos, o rei que vai à raiz. Pergunte que horas são na sua pergunta.",
       "basis": [
         "zh:30.1",
         "zh:30.2",
@@ -54,9 +54,9 @@
   ],
   "lines": [
     {
-      "rendering": "Passos que se cruzam. Tratá-los com respeito: sem culpa.",
+      "rendering": "Os passos enredam-se. Com reverência, sem culpa.",
       "essence": {
-        "text": "O dia começa e chega tudo ao mesmo tempo: notícias, pedidos, a pressa dos outros. O Zhengyi vê aqui alguém que pisa com cuidado; Legge e Wilhelm veem a confusão. No remédio estão de acordo: respeito, que é estar por inteiro no que se faz. O que merece hoje a sua primeira atenção, antes que o resto comece a puxar?",
+        "text": "O dia começa e chega tudo ao mesmo tempo: notícias, pedidos, a pressa dos outros. O Zhengyi vê aqui alguém que pisa com cuidado; Legge e Wilhelm veem a azáfama. No remédio estão de acordo: reverência, que é estar por inteiro no que se faz. O que merece hoje a sua primeira atenção, antes que o resto comece a puxar?",
         "basis": [
           "zh:30.1",
           "zh:30.1.small",
@@ -92,7 +92,7 @@
       }
     },
     {
-      "rendering": "Súbita, a sua vinda. Arde, morre, é deitada fora.",
+      "rendering": "Chega de súbito: arde, morre, é deitado fora.",
       "essence": {
         "text": "Arde como palha: grande labareda, muita luz, e logo a seguir nada. A imagem pequena diz que não há lugar que a acolha. Acontece com o entusiasmo, com a ira, com quem chega a querer tudo de uma vez. Um lume que dure precisa de lenha que arda devagar. O que faria mais devagar, para que ainda desse calor daqui a um ano?",
         "basis": [
@@ -118,7 +118,7 @@
     {
       "rendering": "O rei parte em campanha. Há louvor em quebrar os chefes; quem é apanhado não é a multidão que os segue. Sem culpa.",
       "essence": {
-        "text": "Há alguma coisa a corrigir, e a clareza mostra onde: na raiz. A imagem pequena diz que o fim é endireitar o país, e não castigar por castigar. Com os hábitos é igual. Vá àquele que manda nos outros, e tenha indulgência com os pequenos, que só vão atrás. Qual deles é o que manda?",
+        "text": "Há alguma coisa a pôr em ordem, e a clareza mostra onde: na raiz. A imagem pequena diz que o fim é endireitar o país, e não castigar por castigar. Com os hábitos é igual. Vá àquele que manda nos outros, e tenha indulgência com os pequenos, que só vão atrás. Qual deles é o que manda?",
         "basis": [
           "zh:30.6",
           "zh:30.6.small",

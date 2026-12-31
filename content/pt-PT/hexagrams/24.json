@@ -3,10 +3,10 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Regresso",
-  "judgement": "Regresso. O caminho está aberto. Sair e entrar sem dano; chegam amigos, sem culpa. Volta para trás pela sua estrada e, ao sétimo dia, regressa. É favorável ter para onde ir.",
-  "image": "Trovão dentro da terra: regresso. Assim, no dia do solstício, os antigos reis fechavam as passagens; mercadores e viajantes não se punham a caminho, e o soberano não visitava as regiões.",
+  "judgement": "Regresso. O caminho está aberto. Sair e entrar sem dano; chegam amigos, sem culpa. Volta para trás pela sua estrada, e em sete dias está de novo aqui. É favorável ter para onde ir.",
+  "image": "Trovão dentro da terra: regresso. Assim, no dia do solstício, os antigos reis mandavam fechar as passagens da fronteira; mercadores e viajantes ficavam onde estavam, e o soberano não visitava as regiões.",
   "essence": {
-    "text": "Passou a noite mais longa e a luz volta para trás. Uma linha inteira entra por baixo, sob cinco abertas: é pouco, e é certo. Não foi preciso forçá-la, nem é preciso apressá-la. O que se tinha perdido vem de novo a caminho, pela sua estrada. Receba-o com brandura, e dê-lhe descanso antes de lhe dar trabalho.",
+    "text": "Passou a noite mais longa e a luz volta para trás. Uma linha inteira entra por baixo, sob cinco abertas: pequena, e certa. Não foi preciso forçá-la, nem é preciso apressá-la. O que se tinha perdido vem de novo a caminho, pela sua própria estrada. Receba-o com brandura, e dê-lhe descanso antes de lhe dar trabalho.",
     "basis": [
       "zh:24.judgement",
       "zh:24.tuan",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "text": "Nesse dia os reis fechavam as passagens e ninguém viajava. O que está apenas a começar precisa de sossego. É assim com a saúde depois de uma doença, e com a confiança depois de uma zanga: ambas se podem perder outra vez por se lhes pedir muito e cedo de mais. A força está lá, debaixo da terra, como o trovão no inverno. Não precisa de provas.",
+      "text": "Nesse dia os reis fechavam as passagens e ninguém viajava. O que está apenas a começar precisa de sossego. É assim com a saúde depois de uma doença, e com a confiança depois de uma zanga: ambas se podem perder outra vez por se lhes pedir demasiado, cedo de mais. A força está lá, debaixo da terra, como o trovão no inverno. Não precisa de ser provada.",
       "basis": [
         "zh:24.image",
         "wilhelm:24.image"
@@ -47,9 +47,9 @@
   ],
   "lines": [
     {
-      "rendering": "Regressar de não muito longe, sem chegar ao arrependimento. A melhor fortuna.",
+      "rendering": "Regressar de não muito longe, sem chegar ao ponto do arrependimento. A melhor fortuna.",
       "essence": {
-        "text": "Todos nos desviamos um pouco. O que há aqui de bom é ter-se dado conta ao fim de poucos passos, quando ainda não custa nada voltar: uma palavra retirada, um hábito parado na primeira semana. A imagem pequena chama-lhe a maneira de se cultivar. Não há melhor presságio em todo o livro. O que poderia emendar hoje, enquanto é pequeno?",
+        "text": "Todos nos desviamos um pouco. O que há aqui de bom é ter-se dado conta ao fim de poucos passos, quando ainda não custa nada dar meia-volta: uma palavra retirada, um hábito parado na primeira semana. A imagem pequena chama-lhe a maneira de se cultivar. Não há melhor presságio em todo o livro. O que poderia emendar hoje, enquanto ainda é pequeno?",
         "basis": [
           "zh:24.1",
           "zh:24.1.small",
@@ -73,7 +73,7 @@
     {
       "rendering": "Regressar vezes sem conta. Perigo; sem culpa.",
       "essence": {
-        "text": "Vai-se, volta-se, torna-se a ir. Há nisto perigo, porque cada partida cansa a vontade. E, no entanto, o texto não encontra culpa, já que cada regresso também foi verdadeiro. Quem volta sempre não está perdido. O que costuma desviar os seus passos, e o que é que os traz de volta todas as vezes?",
+        "text": "Vai-se, volta-se, torna-se a ir. Há nisto perigo, porque cada partida cansa a vontade. E, no entanto, o texto não encontra culpa, já que cada regresso também foi verdadeiro. Quem volta sempre não está perdido. O que costuma tirar os seus passos da estrada, e o que é que os traz de volta todas as vezes?",
         "basis": [
           "zh:24.3",
           "zh:24.3.small",
@@ -83,9 +83,9 @@
       }
     },
     {
-      "rendering": "A caminhar pelo meio, regressa só.",
+      "rendering": "No caminho do meio, regressar só.",
       "essence": {
-        "text": "Vai com todos os outros, e a certa altura lembra-se de outro laço e dá meia-volta, sem discursos e sem esperar por companhia. A linha não promete nada, nem prémio nem censura. A imagem pequena diz apenas que é para seguir o caminho. O que faria, se soubesse que ninguém iria consigo e que ninguém se importaria?",
+        "text": "A ir com todos os outros, alguém lembra-se de outro laço e dá meia-volta, sem discursos e sem esperar por companhia. A linha não promete nada, nem prémio nem censura. A imagem pequena diz apenas que é para seguir o caminho. O que faria, se soubesse que ninguém iria consigo e que ninguém se importaria?",
         "basis": [
           "zh:24.4",
           "zh:24.4.small",
@@ -97,7 +97,7 @@
     {
       "rendering": "Regressar com generosidade. Sem arrependimento.",
       "essence": {
-        "text": "Sem desculpas nem letras pequenas. Alguém examina-se com honestidade, admite o erro e volta de coração inteiro. A imagem pequena diz que se mede pelo meio. Um pedido de perdão assim não humilha ninguém, nem quem o faz nem quem o recebe. O que diria, se deixasse de fora a palavra «mas»?",
+        "text": "Sem desculpas nem letras pequenas. Alguém examina-se com honestidade, admite o erro e volta de coração inteiro. A imagem pequena diz que se mede pelo meio. Um pedido de desculpa assim não humilha ninguém, nem quem o faz nem quem o recebe. O que diria, se deixasse de fora a palavra «mas»?",
         "basis": [
           "zh:24.5",
           "zh:24.5.small",
@@ -107,7 +107,7 @@
       }
     },
     {
-      "rendering": "Perdido no regresso. Infortúnio; há desastre e calamidade. Se se põe o exército em marcha, no fim há uma grande derrota e, para o senhor do país, infortúnio. Durante dez anos, sem forças para avançar.",
+      "rendering": "Perdido no regresso. Infortúnio; há desastre e calamidade. Se se põe o exército em marcha, no fim há uma grande derrota e, para o soberano do país, infortúnio. Durante dez anos, sem forças para partir.",
       "essence": {
         "text": "O momento de voltar veio, e passou, e seguiu-se em frente por teimosia. Responder com mais força só aumenta a perda, e outros pagam também. A linha é severa para ser lida a tempo. O primeiro passo é o mais simples: parar. O que continua a empurrar, por ser difícil de admitir?",
         "basis": [

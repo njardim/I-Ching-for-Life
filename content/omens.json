@@ -3,7 +3,7 @@
   "formulas": [
     { "zh": "利涉大川", "tone": "good", "pt-PT": "é favorável atravessar o grande rio", "en-GB": "it is favourable to cross the great river" },
     { "zh": "利見大人", "tone": "good", "pt-PT": "é favorável ver quem é grande", "en-GB": "it is favourable to see the great person" },
-    { "zh": "利有攸往", "tone": "good", "pt-PT": "é favorável ter para onde ir", "en-GB": "it is favourable to go towards a goal" },
+    { "zh": "利有攸往", "tone": "good", "pt-PT": "é favorável ter para onde ir", "en-GB": "it is favourable to have a destination" },
     { "zh": "无不利", "tone": "good", "pt-PT": "nada que não seja favorável", "en-GB": "there is nothing unfavourable" },
     { "zh": "无攸利", "tone": "bad", "pt-PT": "nada há de favorável", "en-GB": "nothing is favourable" },
     { "zh": "元亨", "tone": "good", "pt-PT": "o caminho está todo aberto", "en-GB": "the way is wide open" },
@@ -22,7 +22,7 @@
     { "zh": "厲", "tone": "bad", "pt-PT": "perigo", "en-GB": "danger" },
     { "zh": "凶", "tone": "bad", "pt-PT": "infortúnio", "en-GB": "misfortune" },
     { "zh": "有孚", "tone": "good", "pt-PT": "há sinceridade", "en-GB": "there is sincerity" },
-    { "zh": "勿用", "tone": "neutral", "pt-PT": "não agir", "en-GB": "not the time to act" },
+    { "zh": "勿用", "tone": "neutral", "pt-PT": "não agir", "en-GB": "do not act" },
     { "zh": "不利", "tone": "bad", "pt-PT": "não é favorável", "en-GB": "it is not favourable", "added": "The opposite of 利, so that a reversal is caught." },
     { "zh": "利", "tone": "good", "pt-PT": "é favorável", "en-GB": "it is favourable", "added": "利 in any other company." },
     { "zh": "无大咎", "tone": "neutral", "pt-PT": "sem grande culpa", "en-GB": "no great fault", "added": "In 18.3 and 44.3." },

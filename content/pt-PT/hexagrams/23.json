@@ -4,7 +4,7 @@
   "status": "draft",
   "name": "Despojamento",
   "judgement": "Despojamento. Não é favorável ter para onde ir.",
-  "image": "A montanha assenta na terra: despojamento. Assim, quem está em cima é generoso com quem está em baixo, e mantém segura a casa.",
+  "image": "A montanha assenta na terra: despojamento. Assim, quem está em cima enriquece quem está em baixo, e torna segura a casa.",
   "essence": {
     "text": "O que sustentava as coisas vai-se desfazendo, peça a peça, a partir de baixo. Cinco linhas partidas subiram e só uma inteira resta no alto. Não é altura de lançar nada. É altura de estar quieto, reforçar a base, cuidar de quem está lá em baixo, e guardar o único fruto que ficou.",
     "basis": [
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "No calendário é o fim do outono: as folhas caem e o inverno está perto. O comentário antigo não o lamenta. A pessoa nobre respeita o minguar e o crescer, o cheio e o vazio, porque o céu se move assim. Estar quieto num tempo destes não é cobardia, diz Wilhelm, é sabedoria. Legge acrescenta que quem espera verá uma mudança.",
+      "text": "No calendário é o fim do outono: as folhas caem e o inverno está perto. O comentário antigo não o lamenta. A pessoa nobre respeita o minguar e o crescer, o cheio e o vazio, porque o céu se move assim. Estar quieto num tempo destes não é cobardia, diz Wilhelm, mas sabedoria. Legge acrescenta que quem espera verá uma mudança.",
       "basis": [
         "zh:23.tuan",
         "wilhelm:23",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "text": "A imagem dirige-se a quem ainda está de pé lá em cima. Uma montanha não se aguenta sozinha; aguenta-a a terra larga. Se tem alguma coisa para dar, dê-a para baixo: tempo, salário, explicações, atenção. O que se tira à base para poupar o cume deita abaixo os dois. Uma casa segura começa por quem mora no rés do chão.",
+      "text": "A imagem volta-se para quem ainda está de pé lá em cima. Uma montanha não se aguenta sozinha; aguenta-a a terra larga. Se tem alguma coisa para dar, dê-a para baixo: tempo, salário, explicações, atenção. O que se tira à base para poupar o cume deita abaixo os dois. Uma casa segura começa por quem mora no rés do chão.",
       "basis": [
         "zh:23.image",
         "wilhelm:23.image",
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "text": "Não se apresse a substituir o que cai. Veja o que cai porque chegou a sua hora, o que ainda se pode arranjar, e o que tem de ser guardado a todo o custo. A última linha mostra um grande fruto que ninguém comeu. Tem sementes lá dentro. Pode perder-se muito sem perder isso.",
+      "text": "Não se apresse a substituir o que cai. Veja o que cai porque chegou a sua hora, o que se pode arranjar, e o que tem de ser guardado a todo o custo. A última linha mostra um grande fruto que ninguém comeu. Tem sementes lá dentro. Pode perder-se muito sem perder isso.",
       "basis": [
         "zh:23.judgement",
         "zh:23.3",
@@ -49,7 +49,7 @@
     {
       "rendering": "O despojamento chega aos pés da cama. Destrói-se a firmeza e retidão: infortúnio.",
       "essence": {
-        "text": "Começa onde ninguém olha. A cama continua no sítio e quem dorme está a dormir, mas os pés vão cedendo. A imagem pequena diz que a ruína vem de baixo: pequenas deslealdades, consertos adiados, uma frase nas costas de alguém. Pouco se consegue pela força. Que pé da cama já ouviu ranger?",
+        "text": "Começa onde ninguém olha. A cama continua no sítio e quem dorme está a dormir, mas os pés vão cedendo. A imagem pequena diz que a ruína começa por baixo: pequenas deslealdades, consertos adiados, uma frase nas costas de alguém. Pouco se consegue pela força. Que pé da cama já ouviu ranger?",
         "basis": [
           "zh:23.1",
           "zh:23.1.small",
@@ -61,7 +61,7 @@
     {
       "rendering": "O despojamento chega à armação da cama. Destrói-se a firmeza e retidão: infortúnio.",
       "essence": {
-        "text": "O estrago chegou à armação e já custa mais desviar os olhos. O pior, aqui, é estar só: a imagem pequena diz que não há ninguém do seu lado. Teimar em ter razão, sem ninguém por perto, só faz partir mais cedo. É altura de se desviar e procurar companhia. Com quem poderia falar disto ainda hoje?",
+        "text": "O estrago chegou à armação e já custa mais desviar os olhos. O pior, aqui, é estar só: a imagem pequena diz que não há ninguém do seu lado. Teimar em ter razão, sem ninguém por perto, só faz partir mais cedo. É altura de se desviar e procurar companhia. Com quem poderia falar disto antes do fim do dia?",
         "basis": [
           "zh:23.2",
           "zh:23.2.small",
@@ -71,9 +71,9 @@
       }
     },
     {
-      "rendering": "No despojamento, sem culpa.",
+      "rendering": "Despojamento. Sem culpa.",
       "essence": {
-        "text": "No meio de uma companhia que deita tudo abaixo, alguém está preso por outro laço ao que ainda está de pé lá em cima. Sai do jogo. Isso custa-lhe a simpatia de quem está à volta, diz a imagem pequena, e não há nisso culpa. Que roda teria de deixar para ser fiel a quem importa?",
+        "text": "No meio de uma companhia que deita tudo abaixo, alguém está preso por outro laço ao que ainda está de pé lá em cima. Sai do jogo. Isso custa-lhe a simpatia de quem está à volta, diz a imagem pequena, e não há nisso culpa. Que círculo teria de deixar para ser fiel a quem importa?",
         "basis": [
           "zh:23.3",
           "zh:23.3.small",
@@ -110,7 +110,7 @@
     {
       "rendering": "Um grande fruto, por comer. A pessoa nobre ganha uma carruagem; quem é pequeno despoja a cabana.",
       "essence": {
-        "text": "Depois de tanto se perder, ainda há um fruto no ramo. Quando cair, é para crescer. O povo leva a pessoa nobre como numa carruagem; quem vivia de destruir acaba sem teto. O fim do despojamento é já o princípio de outra coisa. Que semente leva do que está a acabar?",
+        "text": "Depois de tanto se perder, ainda há um fruto no ramo. Quando cair, é para crescer. O povo leva a pessoa nobre como numa carruagem; quem vivia de destruir acaba sem um teto seu. O fim do despojamento é já o princípio de outra coisa. Que semente leva do que está a acabar?",
         "basis": [
           "zh:23.6",
           "zh:23.6.small",
