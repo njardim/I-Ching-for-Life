@@ -24,7 +24,7 @@
       ]
     },
     {
-      "text": "O comentário antigo diz que, olhando para o que se junta, se conhece o coração de todas as coisas. A imagem é mais prudente: um lago acima da terra pode romper as margens. Cuidar das armas, aqui, é pensar adiante enquanto tudo corre bem.",
+      "text": "O comentário antigo diz que, olhando para o que se junta, se pode conhecer o coração de todas as coisas. A imagem é mais prudente: um lago acima da terra pode romper as margens. Cuidar das armas, aqui, é pensar adiante enquanto tudo corre bem.",
       "basis": [
         "zh:45.tuan",
         "zh:45.image",
@@ -50,9 +50,9 @@
   ],
   "lines": [
     {
-      "rendering": "Há sinceridade, mas não até ao fim: ora confusão, ora reunião. Chama-se em voz alta e, com um aperto de mão, vem o riso. Não se aflija. Ir adiante: sem culpa.",
+      "rendering": "Há sinceridade, mas não até ao fim: ora desordem, ora reunião. Dá-se um grito, e um só aperto de mão muda-o em riso. Não se aflija. Ir adiante: sem culpa.",
       "essence": {
-        "text": "Quer-se entrar e não se ousa bem; chega-se perto, ouve-se este e aquele e volta-se atrás. A imagem pequena diz que é a vontade que se baralhou. A saída é simples e pede alguma coragem: chamar, com clareza. Uma só mão estendida pode bastar para que as lágrimas se tornem riso. A quem poderia dizer que gostava de vir?",
+        "text": "Quer-se entrar e não se ousa bem; chega-se mais perto, vacila-se por causa dos outros e recua-se. A imagem pequena diz que é a vontade que se baralhou. A saída é simples e pede alguma coragem: chamar, com clareza. Uma só mão estendida pode bastar para que as lágrimas se tornem riso. A quem poderia dizer que gostava de vir?",
         "basis": [
           "zh:45.1",
           "zh:45.1.small",
@@ -62,7 +62,7 @@
       }
     },
     {
-      "rendering": "Deixar-se conduzir: boa fortuna, sem culpa. Com sinceridade, é favorável fazer uma oferenda, mesmo pequena.",
+      "rendering": "Deixar-se conduzir: boa fortuna, sem culpa. Com sinceridade, é favorável fazer a oferenda simples.",
       "essence": {
         "text": "Há encontros que não se planeiam: puxam por nós, e basta não resistir. Onde existe esse parentesco interior, diz Wilhelm, não são precisos grandes preparativos nem formalidades. A oferenda da primavera era a mais simples do ano, e era aceite, porque vinha do coração. Que coisa pequena e verdadeira poderia levar, sem esperar por ter mais?",
         "basis": [
@@ -75,9 +75,9 @@
       }
     },
     {
-      "rendering": "Reunião entre suspiros. Nada há de favorável. Ir adiante: sem culpa. Um pequeno embaraço.",
+      "rendering": "Reunião, e suspiros. Nada há de favorável. Ir adiante: sem culpa. Um pequeno embaraço.",
       "essence": {
-        "text": "Os outros parecem ter-se já encontrado todos, e alguém fica à beira, a suspirar. Continuar ali não ajuda ninguém. Ir adiante pode custar um momento sem jeito, como o de quem chega com a conversa começada, e não há culpa nisso. A imagem pequena promete alguém, em cima, que cede e dá lugar. A que porta não bateu por vergonha?",
+        "text": "Os outros parecem ter-se já encontrado todos, e alguém fica à beira, a suspirar. Continuar ali não ajuda ninguém. Ir adiante pode custar um momento sem jeito, como o de quem chega com a conversa começada, e não há culpa nisso. A imagem pequena promete alguém, em cima, que cede e dá lugar. A que porta não bateu, por embaraço?",
         "basis": [
           "zh:45.3",
           "zh:45.3.small",
@@ -89,7 +89,7 @@
     {
       "rendering": "Grande boa fortuna. Sem culpa.",
       "essence": {
-        "text": "Alguém junta gente à sua volta em nome de outra pessoa, sem ocupar o lugar mais alto. A imagem pequena lembra que a posição não é bem a certa, e por isso a fortuna tem de ser grande para que nada fique torto. Wilhelm diz o que a torna assim: não procurar vantagem própria. Para quem está, na verdade, a juntar estas pessoas?",
+        "text": "Alguém junta gente à sua volta em nome de outra pessoa, sem ocupar o lugar mais alto. A imagem pequena lembra que a posição não é bem a certa, e por isso a fortuna tem de ser grande para que nada corra mal. Wilhelm diz o que a torna assim: não procurar vantagem própria. Para quem está, na verdade, a juntar estas pessoas?",
         "basis": [
           "zh:45.4",
           "zh:45.4.small",
@@ -99,7 +99,7 @@
       }
     },
     {
-      "rendering": "Reunião, com a posição para isso. Sem culpa. Onde os outros ainda não respondem com sinceridade: grandeza duradoura, firmeza e retidão. O arrependimento desaparece.",
+      "rendering": "Reunião, com a posição para isso. Sem culpa. Onde os outros ainda não respondem com sinceridade: grandeza, duração, firmeza e retidão. O arrependimento desaparece.",
       "essence": {
         "text": "As pessoas vêm, e algumas vêm só por causa do lugar que ocupa. Não vale a pena ofender-se. Uma confiança dessas não se exige; ganha-se devagar, com largueza e constância, durante muito tempo. A imagem pequena admite que a luz ainda não se vê por inteiro. O que faria da mesma maneira, mesmo que ainda ninguém acreditasse?",
         "basis": [
@@ -112,9 +112,9 @@
       }
     },
     {
-      "rendering": "Suspirar e lamentar, com lágrimas a correr. Sem culpa.",
+      "rendering": "Suspiros e lamentos, lágrimas a correr. Sem culpa.",
       "essence": {
-        "text": "Alguém quis pertencer e ficou a sós, lá em cima, sem ninguém por perto. A linha não pede boa cara: deixa chorar, e diz que nisso não há culpa. A imagem pequena acrescenta apenas que ali em cima não há sossego. Às vezes são estas lágrimas, quando alguém as vê, que trazem o outro de volta. Quem poderia saber como isto lhe dói?",
+        "text": "Alguém quis pertencer e ficou a sós, lá em cima, sem ninguém por perto. A linha não pede boa cara: deixa chorar, e diz que nisso não há culpa. A imagem pequena acrescenta apenas que lá em cima não há sossego. Às vezes são estas lágrimas, quando alguém as vê, que trazem o outro de volta. Quem poderia saber como isto lhe dói?",
         "basis": [
           "zh:45.6",
           "zh:45.6.small",

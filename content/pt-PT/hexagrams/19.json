@@ -6,7 +6,7 @@
   "judgement": "Aproximação. O caminho está todo aberto; é favorável manter firmeza e retidão. Quando chega o oitavo mês, há infortúnio.",
   "image": "Acima do lago está a terra: aproximação. Assim, a pessoa nobre ensina e cuida sem se esgotar, e acolhe e protege o povo sem limites.",
   "essence": {
-    "text": "Alguma coisa boa cresce e chega-se mais perto. Duas linhas inteiras sobem de baixo, como a luz depois do solstício de inverno, e o que está em cima inclina-se para as receber. É tempo de se aproximar das pessoas e dos assuntos com cuidado. O juízo lembra o oitavo mês: a estação vira, e é sensato sabê-lo cedo.",
+    "text": "Alguma coisa boa cresce e chega-se mais perto. Duas linhas inteiras empurram a partir de baixo, como a luz depois do solstício de inverno, e o que está em cima inclina-se para ir ao seu encontro. É tempo de se aproximar das pessoas e dos assuntos com cuidado. O juízo lembra o oitavo mês: a estação vira, e é sensato sabê-lo cedo.",
     "basis": [
       "zh:19.judgement",
       "zh:19.tuan",
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "O comentário antigo diz que o forte cresce pouco a pouco, com alegria e sem partir nada. A palavra diz que o que está mais alto se chega ao que está mais baixo, para ver, confortar ou guiar, como explica Legge. No calendário, a figura pertence ao último mês do inverno, quando a luz já começou a voltar.",
+      "text": "O comentário antigo diz que o forte cresce pouco a pouco, com alegria e sem partir nada. A palavra diz que o que está mais alto se aproxima do que está mais baixo, para ver, confortar ou guiar, como explica Legge. No calendário, a figura pertence ao último mês do inverno, quando a luz já começou a voltar.",
       "basis": [
         "zh:19.tuan",
         "wilhelm:19",
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "text": "Aproxime-se de quem precisa de si, e deixe que se aproximem. A imagem junta a fundura do lago e a largueza da terra: ensinar sem secar, dar lugar sem escolher. Não se vem de cima para perto a fim de ser visto. Vem-se para ouvir, para aprender os nomes, e para ficar um pouco mais do que se esperava.",
+      "text": "Aproxime-se de quem precisa de si, e deixe que se aproximem. A imagem junta a fundura do lago e a largueza da terra: ensine sem secar, dê lugar sem escolher. Não se vem de cima, para perto, a fim de ser visto. Vem-se para ouvir, para aprender os nomes, e para ficar um pouco mais do que se esperava.",
       "basis": [
         "zh:19.image",
         "wilhelm:19.image",
@@ -51,7 +51,7 @@
     {
       "rendering": "Aproximar-se em conjunto. Firmeza e retidão: boa fortuna.",
       "essence": {
-        "text": "O bem começa a ganhar terreno e encontra resposta mais acima. Pode-se entrar na corrente que sobe, com outros que querem o mesmo. A única condição é não se deixar levar pelo entusiasmo e guardar o que se tem por justo. Com quem gostaria de fazer este troço, e do que não abriria mão por causa deles?",
+        "text": "O bem começa a ganhar terreno e encontra resposta mais acima. Pode-se entrar na corrente que sobe, juntamente com outros que querem o mesmo. A única condição é não se deixar levar pelo entusiasmo e guardar o que se tem por justo. Com quem gostaria de fazer este troço, e do que não abriria mão por causa deles?",
         "basis": [
           "zh:19.1",
           "zh:19.1.small",
@@ -73,7 +73,7 @@
       }
     },
     {
-      "rendering": "Aproximação adocicada. Nada há de favorável. Quem já se inquietou com isso, sem culpa.",
+      "rendering": "Aproximar-se com doçura. Nada há de favorável. Quem já se inquietou com isso, sem culpa.",
       "essence": {
         "text": "As coisas correm bem e a pessoa acomoda-se: palavras agradáveis, promessas fáceis, algum descuido com os outros. Dessa doçura nada de bom sai. Mas a linha não encerra o assunto. Quem se inquieta com isso já começou a mudar, e a culpa não dura. Onde se tornou a sua amabilidade uma forma de não se envolver?",
         "basis": [

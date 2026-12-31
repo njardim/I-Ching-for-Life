@@ -3,10 +3,10 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Trovão",
-  "judgement": "Trovão. O caminho está aberto. Vem o trovão: temor e tremor! Risos e conversa: ah, ah! O trovão assusta cem li em redor, e não caem da mão a colher e o vinho perfumado.",
-  "image": "Trovão sobre trovão: trovão. Assim, a pessoa nobre, com temor e respeito, põe a vida em ordem e examina-a.",
+  "judgement": "Trovão. O caminho está aberto. Vem o trovão, e como assusta! Conversa e risos a ressoar. O trovão assusta cem li em redor, e não caem da mão a colher e o vinho perfumado.",
+  "image": "Trovão sobre trovão: trovão. Assim, a pessoa nobre, com reverência e temor, corrige a sua conduta e examina-se por dentro.",
   "essence": {
-    "text": "Alguma coisa abala: uma notícia, um acontecimento, uma mudança súbita. O medo é natural, e não precisa de se esconder. Deixe-o passar, e ficará mais desperto o olhar. Depois volta o riso. O que importa é não deixar cair o que lhe é sagrado enquanto tudo treme, e fazer do abalo uma ocasião para olhar para a sua vida.",
+    "text": "Alguma coisa lhe dá um abalo: uma notícia, um acontecimento, uma mudança súbita. O medo é natural, e não precisa de se esconder. Deixe-o passar por si, e ficará com o olhar mais desperto. Depois volta o riso. O que importa é não deixar cair o que lhe é sagrado enquanto tudo treme, e fazer do abalo uma ocasião para olhar para a sua vida.",
     "basis": [
       "zh:51.judgement",
       "zh:51.tuan",
@@ -33,7 +33,7 @@
       ]
     },
     {
-      "text": "Seis pessoas ouvem o mesmo trovão. Uma treme e depois ri; outra perde tudo e sobe aos montes; outra fica aturdida e, ao mexer-se, nada de mau lhe acontece. A quarta atola-se na lama. A quinta vai e vem, com que fazer. A sexta treme, e faz bem em parar.",
+      "text": "Seis pessoas ouvem o mesmo trovão. Uma treme e depois ri; outra perde tudo e sobe aos montes; outra fica aturdida e, ao mexer-se, nada de mau lhe acontece. A quarta atola-se na lama. A quinta vai e vem, com deveres a cumprir. A sexta treme, e faz bem em parar.",
       "basis": [
         "zh:51.1",
         "zh:51.2",
@@ -51,9 +51,9 @@
   ],
   "lines": [
     {
-      "rendering": "Vem o trovão: temor e tremor! Em seguida, risos e conversa: ah, ah! Boa fortuna.",
+      "rendering": "Vem o trovão, e como assusta! Depois, conversa e risos a ressoar. Boa fortuna.",
       "essence": {
-        "text": "O trovão apanha-lhe a casa em primeiro lugar, e por um momento parece que está pior do que os outros. Depois passa, e vem o riso, aquele que se segue a um grande susto. A imagem pequena diz que um medo assim traz bênção, porque depois se sabe melhor como agir. O que lhe ensinou o último susto, quando já se podia rir dele?",
+        "text": "É a si que o trovão apanha primeiro, e por um momento parece que as coisas estão piores para si do que para os outros. Depois passa, e vem o riso, aquele que se segue a um grande susto. A imagem pequena diz que um medo assim traz bênção, porque depois se sabe melhor como agir. O que lhe ensinou o último susto, quando já se podia rir dele?",
         "basis": [
           "zh:51.1",
           "zh:51.1.small",
@@ -63,7 +63,7 @@
       }
     },
     {
-      "rendering": "Vem o trovão: perigo. Ah, perdeu-se o tesouro! Sobe-se aos nove montes. Não corra atrás dele: em sete dias está de volta.",
+      "rendering": "Vem o trovão: perigo. Ah, perdeu-se o tesouro! Sobe-se às nove alturas. Não corra atrás dele: em sete dias está de volta.",
       "essence": {
         "text": "Há uma perda verdadeira, e a linha não faz pouco dela. Diz: vá para um sítio seguro, lá em cima, e deixe ficar o que não pode levar. Correr agora atrás disso seria voltar para dentro da tempestade. Sete dias são uma volta inteira, e o que é seu tem a sua maneira de regressar. Para que lugar seguro poderia subir hoje?",
         "basis": [
@@ -100,9 +100,9 @@
       }
     },
     {
-      "rendering": "O trovão vai e volta: perigo. Ah, nada se perdeu, e há que fazer.",
+      "rendering": "Trovão que vai e vem: perigo. Ah, nada se perde, e há deveres a cumprir.",
       "essence": {
-        "text": "Não é um abalo, são uns atrás dos outros, sem tempo para respirar. E no entanto fazem-se as contas, e não falta nada de essencial. A imagem pequena explica-o: a tarefa está no meio, e quem fica no meio não perde nada de grande. Wilhelm diz o mesmo: manter-se no centro do movimento, para não andar aos baldões. Qual é a tarefa que lhe dá chão?",
+        "text": "Não é um abalo, são uns atrás dos outros, sem tempo para respirar. E no entanto fazem-se as contas, e não falta nada de essencial. A imagem pequena explica-o: a tarefa está no meio, e quem fica no meio não perde nada de grande. Wilhelm diz o mesmo: manter-se no centro do movimento, para não andar aos baldões. Qual é a tarefa que lhe permite continuar de pé?",
         "basis": [
           "zh:51.5",
           "zh:51.5.small",

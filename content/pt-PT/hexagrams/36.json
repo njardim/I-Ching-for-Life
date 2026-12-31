@@ -6,7 +6,7 @@
   "judgement": "Luz ferida. É favorável manter, na dificuldade, firmeza e retidão.",
   "image": "A luz entra na terra: luz ferida. Assim, a pessoa nobre, ao conduzir a multidão, serve-se da escuridão e continua clara.",
   "essence": {
-    "text": "O sol foi para baixo da terra. Não se apagou. Quando quem manda não suporta a clareza, tapar a lâmpada não é mentir: é uma maneira de guardar a chama. Conserve o que sabe, escolha a quem o mostra, e mantenha a retidão por dentro. E, se alguém lhe faz mal, procure ajuda, e procure a saída.",
+    "text": "O sol foi para baixo da terra. Não se apagou. Quando quem manda não suporta a clareza, tapar a lâmpada não é mentir: é uma maneira de guardar a chama. Conserve o que sabe, escolha a quem o mostra, e mantenha-se por dentro no que é reto. E, se alguém lhe faz mal, procure ajuda, e procure a saída.",
     "basis": [
       "zh:36.judgement",
       "zh:36.tuan",
@@ -51,9 +51,9 @@
   ],
   "lines": [
     {
-      "rendering": "A luz ferida, em voo, deixa pender as asas. A pessoa nobre a caminho: três dias sem comer. Há para onde ir, e o anfitrião tem coisas a dizer.",
+      "rendering": "A luz ferida, em voo, deixa pender as asas. A pessoa nobre a caminho: três dias sem comer. Há para onde ir, e o anfitrião tem palavras a dizer.",
       "essence": {
-        "text": "Quem vê cedo que está a escurecer parte cedo, e voa baixo. Isso tem um preço: passa-se fome, e quem dá abrigo faz comentários. A imagem pequena diz que é justo, neste caminho, não comer. Nem todos precisam de compreender. Que preço aceita pagar para não viver contra si?",
+        "text": "Quem vê cedo que está a escurecer parte cedo, e voa baixo. Isso tem um preço: passa-se fome, e quem dá abrigo faz comentários. A imagem pequena diz que é justo, neste caminho, não comer. Nem todos precisam de compreender. Que preço está na disposição de pagar para não viver contra si?",
         "basis": [
           "zh:36.1",
           "zh:36.1.small",
@@ -90,7 +90,7 @@
       }
     },
     {
-      "rendering": "Entrar pelo lado esquerdo do ventre, chegar ao coração da luz ferida, e sair pela porta e pelo pátio.",
+      "rendering": "Entrar pelo lado esquerdo do ventre, ganhar o coração da luz ferida, e sair pela porta e pelo pátio.",
       "essence": {
         "text": "Esteve perto o bastante para ver o assunto por dentro, e agora sabe o que o move. Tanto Wilhelm como o Zhengyi entendem que quem viu isto pode sair a tempo, e pela porta da frente. Partir não é trair, quando já não há mais a esperar. O que compreendeu, de tão perto, e já não pode fingir que não sabe?",
         "basis": [
@@ -113,9 +113,9 @@
       }
     },
     {
-      "rendering": "Luz não: escuridão. Primeiro subiu ao céu, depois entrou na terra.",
+      "rendering": "Não dá luz: é escuridão. Primeiro subiu ao céu, depois entrou na terra.",
       "essence": {
-        "text": "É este o destino de quem fere. Subiu tão alto que poderia ter iluminado as terras de todos os lados, diz a imagem pequena, e caiu porque perdeu a regra. Wilhelm acrescenta que a escuridão vive do bem que tapa, e fica sem chão quando acaba de vencer. O que lhe parece agora invencível, e talvez esteja perto do fim?",
+        "text": "É esta a sorte de quem fere. Subiu tão alto que poderia ter iluminado as terras de todos os lados, diz a imagem pequena, e caiu porque perdeu a regra. Wilhelm acrescenta que a escuridão vive do bem que tapa, e fica sem chão quando acaba de vencer. O que lhe parece agora invencível, e talvez esteja perto do fim?",
         "basis": [
           "zh:36.6",
           "zh:36.6.small",

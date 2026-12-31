@@ -77,7 +77,7 @@ List<Widget> _body(PageSection section) => [
 ];
 
 /// The version in `pubspec.yaml`. A test keeps them equal.
-const String appVersion = '0.5.2';
+const String appVersion = '0.5.3';
 
 /// What the app is, privacy, safety, version and licences.
 class AboutScreen extends StatelessWidget {

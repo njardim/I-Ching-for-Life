@@ -3,10 +3,10 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Aliança",
-  "judgement": "Aliança. Boa fortuna. Voltar à origem e consultar: há grandeza, duração, firmeza e retidão? Sem culpa. Quem não tem sossego começa a vir; para quem chega tarde, infortúnio.",
-  "image": "Há água sobre a terra: aliança. Assim, os antigos reis fundaram os muitos domínios e mantiveram próximos os senhores feudais.",
+  "judgement": "Aliança. Boa fortuna. Voltar à origem e consultar o oráculo: há algo de grande, de duradouro, com firmeza e retidão? Sem culpa. Quem não tem sossego vem a caminho; para quem fica para trás, infortúnio.",
+  "image": "Sobre a terra há água: aliança. Assim, os antigos reis fundaram os inúmeros estados e mantiveram próximos os senhores feudais.",
   "essence": {
-    "text": "As pessoas juntam-se como a água na terra, que enche todos os vazios. Unir-se é bom; mas pergunte primeiro, a sério, se há no centro alguma coisa que dure, em si ou em quem quer acompanhar. Se há, não fique à margem. A proximidade tem a sua hora, e quem chega tarde demais encontra o círculo já feito.",
+    "text": "As pessoas juntam-se como a água no chão, que enche todos os vazios. Unir-se é bom; mas pergunte primeiro, a sério, se há no centro alguma coisa que dure, em si ou em quem gostaria de acompanhar. Se há, não hesite. A proximidade tem a sua hora, e quem chega tarde demais encontra o círculo já feito.",
     "basis": [
       "zh:8.judgement",
       "zh:8.tuan",
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "Cinco linhas partidas reúnem-se em volta de uma única inteira, que ocupa o lugar de quem governa. O comentário antigo explica o nome assim: é ajudar, é estar ao lado. A água sobre o chão faz o mesmo: agarra-se à terra, corre para as covas e não deixa nada de permeio.",
+      "text": "Cinco linhas partidas reúnem-se em volta de uma única inteira, que está no lugar de quem governa. O comentário antigo explica o nome em duas palavras: é ajudar, é estar ao lado. A água sobre o chão faz o mesmo: agarra-se à terra, corre para as suas covas e não deixa nada de permeio.",
       "basis": [
         "zh:8.tuan",
         "zh:8.image",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "text": "O juízo começa pela boa fortuna e logo pede um exame. Ser aquele à volta de quem os outros se juntam é uma tarefa pesada: exige grandeza, constância e retidão. Juntar-se a outra pessoa levanta a mesma pergunta do outro lado. Quem encontra uma resposta honesta nada tem a temer, e os que hesitavam começam a aproximar-se.",
+      "text": "O juízo começa pela boa fortuna e logo pede um exame. Ser aquele à volta de quem os outros se juntam é uma tarefa pesada: exige grandeza, constância e retidão. Juntar-se a outra pessoa põe a mesma pergunta do outro lado. Quem encontra uma resposta honesta nada tem a temer, e quem hesitava começa a chegar.",
       "basis": [
         "zh:8.judgement",
         "zhengyi:8.judgement",
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "text": "O único aviso é sobre a demora. Os laços fazem-se do que se vive em conjunto, e não se pode chegar depois de tudo e esperar o mesmo lugar. Se há alguém de quem quer estar perto, ou um grupo a que gostaria de pertencer, dê agora um passo claro. E, se a companhia lhe deixa dúvidas, olhe-a outra vez antes de se entregar.",
+      "text": "O único aviso é sobre a demora. Os laços fazem-se do que se viveu em conjunto, e não se pode chegar depois de tudo isso e esperar o mesmo lugar. Se há alguém de quem quer estar perto, ou um grupo a que gostaria de pertencer, dê agora um passo claro. E, se a companhia lhe deixa dúvidas, olhe para ela outra vez antes de se entregar.",
       "basis": [
         "zh:8.judgement",
         "wilhelm:8.judgement",
@@ -42,15 +42,15 @@
     }
   ],
   "questions": [
-    "Sobre que coisa duradoura assentaria esta união?",
+    "Sobre que coisa duradoura se construiria esta união?",
     "Quem está a deixar à espera, e para quê?",
-    "Junto de quem continua a ser como é?"
+    "Entre que pessoas continua a ser como é?"
   ],
   "lines": [
     {
-      "rendering": "Há sinceridade na aliança: sem culpa. Há sinceridade, como uma tigela de barro cheia: por fim vem ainda mais. Boa fortuna.",
+      "rendering": "Há sinceridade na aliança: sem culpa. Há sinceridade que enche um pote de barro: por fim vem ainda mais. Boa fortuna.",
       "essence": {
-        "text": "Uma tigela de barro simples, cheia até à borda: é este o aspeto da sinceridade, aqui. Tudo conteúdo, nenhum enfeite. Um laço que começa assim não tem nada a esconder e atrai mais do que se pediu, vindo de onde ninguém olhava. O que poderia oferecer com toda a simplicidade, sem o embrulhar?",
+        "text": "Um simples pote de barro, cheio até cima: é este o aspeto da sinceridade, aqui. Tudo conteúdo, nenhum enfeite. Um laço que começa assim não tem nada a esconder e atrai mais do que se pediu, vindo de lugares para onde ninguém olhava. O que poderia oferecer com toda a simplicidade, sem o embrulhar?",
         "basis": [
           "zh:8.1",
           "zh:8.1.small",
@@ -62,7 +62,7 @@
     {
       "rendering": "Aliança a partir de dentro. Firmeza e retidão: boa fortuna.",
       "essence": {
-        "text": "O laço cresce de um acordo interior, e não da vontade de agradar ou de subir. O comentário antigo di-lo com simplicidade: assim, uma pessoa não se perde a si própria. Não é preciso correr atrás de ninguém; basta responder ao que é mesmo chamado. Em que relação se aproxima dos outros sem se afastar de si?",
+        "text": "O laço cresce de um acordo interior, e não da vontade de agradar ou de subir. O comentário antigo di-lo com simplicidade: é assim que uma pessoa não se perde a si própria. Não é preciso correr atrás de ninguém; basta responder ao que é de facto pedido. Em que relação se sente mais perto dos outros sem estar mais longe de si?",
         "basis": [
           "zh:8.2",
           "zh:8.2.small",
@@ -72,9 +72,9 @@
       }
     },
     {
-      "rendering": "Aliança com quem não convém.",
+      "rendering": "Aliança com quem não se deve fazer aliança.",
       "essence": {
-        "text": "A linha não dá sentença; diz apenas o que vê, e o comentário antigo pergunta se isso não dói. O hábito, o medo de ficar só ou a conveniência podem prender-nos junto de quem não tem a ver connosco. Pode-se ser cortês sem dar confiança, e também se pode sair. Que companhia deixa em si a sensação de ter ficado mais pequeno?",
+        "text": "A linha não dá sentença; só nomeia o que vê, e o comentário antigo pergunta se isso não dói. O hábito, o medo de ficar só ou a conveniência podem prender-nos junto de pessoas com quem não condizemos. Pode-se ser cortês sem dar confiança, e também se pode sair. Que companhia deixa em si a sensação de ter encolhido?",
         "basis": [
           "zh:8.3",
           "zh:8.3.small",
@@ -86,7 +86,7 @@
     {
       "rendering": "Aliança para fora. Firmeza e retidão: boa fortuna.",
       "essence": {
-        "text": "O que se sente por dentro pode agora mostrar-se. O comentário fala de alguém de valor, mais acima, a quem é justo dar apoio às claras. Uma lealdade destas não é lisonja, porque se dirige ao valor da pessoa e continua quando deixa de ser cómoda. Quem respeita, e ainda não lho disse?",
+        "text": "O que se sente por dentro pode agora mostrar-se. O comentário fala de alguém de valor, mais acima, a quem é justo dar apoio às claras. Uma lealdade destas não é lisonja, porque se dá ao valor da pessoa e continua firme quando deixa de convir. Quem respeita, e ainda não lho disse?",
         "basis": [
           "zh:8.4",
           "zh:8.4.small",
@@ -96,9 +96,9 @@
       }
     },
     {
-      "rendering": "Aliança às claras. O rei manda bater a caça de três lados e deixa ir a que foge pela frente. A gente da terra não precisa de aviso. Boa fortuna.",
+      "rendering": "Aliança à vista de todos. O rei manda bater a caça de três lados, e perde a que foge pela frente. A gente da povoação não é posta de sobreaviso. Boa fortuna.",
       "essence": {
-        "text": "Na caçada do rei ficava sempre um lado aberto, e o que fugisse por aí ia em liberdade. Assim faz quem reúne pessoas sem as obrigar: quem vem, vem porque quer, e ninguém vive de sobreaviso. É uma confiança que não precisa de pedir provas. Onde poderia deixar a porta aberta em vez de insistir?",
+        "text": "Na caçada do rei ficava sempre um lado aberto, e o que fugisse por aí ia em liberdade. Assim é com quem reúne pessoas sem as obrigar: quem vem, vem porque quer, e ninguém vive de sobreaviso. Onde poderia deixar a porta aberta em vez de insistir?",
         "basis": [
           "zh:8.5",
           "zh:8.5.small",
@@ -111,7 +111,7 @@
     {
       "rendering": "Aliança sem cabeça. Infortúnio.",
       "essence": {
-        "text": "O que não tem princípio, dizem os comentadores, também não encontra bom fim. Alguém esperou tanto para se comprometer que a hora passou, ou quis a proximidade sem nunca dar o primeiro passo. A linha é severa com o padrão, e é um padrão que se pode quebrar. A quem deve um primeiro passo que tem vindo a adiar?",
+        "text": "O que não tem princípio, dizem os comentadores, também não encontra fim. Alguém esperou tanto para se comprometer que o momento passou, ou quis a proximidade sem nunca dar o primeiro passo. A linha é severa com o padrão, e é um padrão que se pode quebrar. A quem deve um primeiro passo que tem vindo a adiar?",
         "basis": [
           "zh:8.6",
           "zh:8.6.small",

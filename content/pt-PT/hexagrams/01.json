@@ -6,7 +6,7 @@
   "judgement": "Vigor. O caminho está todo aberto; é favorável manter firmeza e retidão.",
   "image": "O movimento do céu é vigoroso. Assim, a pessoa nobre fortalece-se sem cessar.",
   "essence": {
-    "text": "Força inteira, como a do céu, que não se detém. O caminho está todo aberto, e o que decide é a constância: manter o rumo justo quando a energia abunda. É tempo de começar, de criar, de tomar a iniciativa, sabendo em que altura do movimento se está. A força que ignora a sua hora gasta-se contra si própria.",
+    "text": "Força inteira, como a do céu, que nunca deixa de girar. O caminho está todo aberto, e o que decide é a constância: manter o que é justo enquanto a energia abunda. É tempo de começar, de fazer, de dar o primeiro passo, sabendo até onde já chegou o movimento. A força que ignora a sua hora esgota-se.",
     "basis": [
       "zh:1.judgement",
       "zh:1.image",
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "Seis linhas inteiras, sem uma única abertura: a figura do céu, do que age e dá início. O comentário antigo diz que todas as coisas lhe devem o começo. É a imagem da energia no estado mais puro, a que se põe em marcha e não se cansa.",
+      "text": "Seis linhas inteiras, sem uma única abertura: a figura do céu, de tudo o que age e põe as coisas em andamento. O comentário antigo diz que tudo o que existe lhe deve o começo. É a energia no estado mais puro, que se põe em marcha e nunca se cansa.",
       "basis": [
         "zh:1.tuan",
         "zh:1.image",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "text": "O juízo fala de um caminho todo aberto, mas junta-lhe uma condição: firmeza e retidão. A força, por si só, não sabe para onde vai. As linhas contam-no com a história de um dragão que se esconde, aparece, hesita, voa e, por fim, sobe demais. É sempre o mesmo dragão; o que muda é a hora. Cada grau pede uma conduta diferente, e a sabedoria está em reconhecer o seu.",
+      "text": "O juízo fala de um caminho todo aberto e junta-lhe uma condição: manter firmeza e retidão. A força sozinha não sabe para onde vai. As linhas contam isto como a história de um dragão que se esconde, se mostra, hesita, voa e, por fim, sobe demais. O dragão é sempre o mesmo; a hora não. Cada etapa pede a sua própria conduta, e a sabedoria está em reconhecer qual é a sua.",
       "basis": [
         "zh:1.judgement",
         "zh:1.tuan",
@@ -36,7 +36,7 @@
       ]
     },
     {
-      "text": "Se lhe sobra energia, pergunte primeiro em que ponto do percurso está. Talvez convenha preparar em silêncio; talvez seja já altura de se mostrar. Trabalhe com a regularidade do céu, dia após dia, mais do que por arranques. E, quanto mais alto chegar, mais importa continuar ao alcance dos outros: a força que perde o contacto com quem a rodeia fica sem apoio.",
+      "text": "Se lhe sobra energia, pergunte primeiro em que ponto do caminho está. Pode ser tempo de se preparar em silêncio; pode ser já tempo de se mostrar. Trabalhe com a regularidade do céu, dia após dia, e não por arranques. E, quanto mais alto subir, mais importa continuar ao alcance dos outros: a força que perdeu o contacto com eles fica sem apoio.",
       "basis": [
         "zh:1.image",
         "zh:1.wenyan",
@@ -45,15 +45,15 @@
     }
   ],
   "questions": [
-    "Em que fase está, de facto, aquilo que quer começar?",
-    "Que hábito diário daria constância a esta energia?",
+    "A que etapa chegou, de facto, aquilo que quer começar?",
+    "Que hábito diário daria a esta energia um ritmo constante?",
     "Quem lhe diria com franqueza que está a subir depressa demais?"
   ],
   "lines": [
     {
       "rendering": "O dragão está escondido. Não agir.",
       "essence": {
-        "text": "A força existe, mas ainda está debaixo de água. Não é hora de a mostrar: quem age cedo demais gasta o que lhe fará falta depois. O dragão escondido não deixou de ser dragão; espera, forma-se, não precisa que o reconheçam. O que pode preparar em silêncio, enquanto o momento não chega?",
+        "text": "A força está lá, mas ainda está debaixo de água. Não é hora de a mostrar: quem avança cedo demais gasta o que lhe fará falta depois. Um dragão escondido não é menos dragão. Espera, ganha forma e não precisa que o reconheçam. O que pode preparar em silêncio, enquanto o momento não chega?",
         "basis": [
           "zh:1.1",
           "zh:1.1.small",
@@ -65,7 +65,7 @@
     {
       "rendering": "O dragão mostra-se no campo. É favorável ver quem é grande.",
       "essence": {
-        "text": "O que estava escondido começa a ver-se. Ainda não há poder nem cargo; há um campo onde trabalhar, e é a seriedade de todos os dias que faz a diferença. É bom procurar quem tenha grandeza para ensinar, apoiar ou reconhecer. A quem poderia mostrar hoje o que anda a fazer?",
+        "text": "O que estava escondido começa a ver-se. Ainda não há cargo nem poder, só um campo onde trabalhar, e é a seriedade de todos os dias que conta. É bom procurar quem tenha estatura para ensinar, apoiar ou reconhecer o que cresce. A quem poderia mostrar hoje aquilo em que tem trabalhado?",
         "basis": [
           "zh:1.2",
           "zh:1.wenyan",
@@ -74,9 +74,9 @@
       }
     },
     {
-      "rendering": "A pessoa nobre é toda vigor o dia inteiro; à noite continua alerta. Perigo. Sem culpa.",
+      "rendering": "A pessoa nobre é toda vigor o dia inteiro e, ao anoitecer, continua alerta. Perigo. Sem culpa.",
       "essence": {
-        "text": "Dias cheios, noites ainda inquietas. A influência cresce e, com ela, o risco de se deixar arrastar pela própria agitação. A linha não manda parar: pede vigilância, e diz que o perigo, assim reconhecido, não se torna erro. Ao fim do dia, o que merece mesmo a sua preocupação, e o que pode esperar por amanhã?",
+        "text": "Os dias são cheios e os serões ainda inquietos. A influência cresce e, com ela, o risco de se deixar arrastar pela própria atividade. A linha não manda parar. Pede vigilância, e diz que o perigo, visto assim, não tem de se tornar culpa. Ao fim do dia, o que merece mesmo a sua preocupação, e o que pode esperar por amanhã?",
         "basis": [
           "zh:1.3",
           "zh:1.wenyan",
@@ -88,7 +88,7 @@
     {
       "rendering": "Talvez salte, ainda nas águas profundas. Sem culpa.",
       "essence": {
-        "text": "Um passo entre dois mundos: avançar para a visibilidade ou voltar à profundidade. A linha não escolhe por si, e diz que nenhum dos dois é erro se for verdadeiro. Um salto de ensaio também é caminho. Que experiência pequena, da qual possa regressar, lhe mostraria se este é o momento?",
+        "text": "Um passo entre dois mundos: subir à vista de todos ou voltar às águas profundas. A linha não escolhe por si, e não encontra culpa em nenhum dos dois se a escolha for honesta. Um salto de ensaio também é uma maneira de avançar. Que experiência pequena, da qual possa regressar, lhe mostraria se o momento é certo?",
         "basis": [
           "zh:1.4",
           "zh:1.wenyan",
@@ -99,7 +99,7 @@
     {
       "rendering": "O dragão voa no céu. É favorável ver quem é grande.",
       "essence": {
-        "text": "A força encontrou o seu lugar e é vista de longe. O que amadureceu em silêncio tem agora alcance, e o que é semelhante procura-se: quem vibra no mesmo tom aproxima-se. É altura de agir com largueza e de procurar pessoas à altura da tarefa. Para que serve, além de si, o lugar a que chegou?",
+        "text": "A força encontrou o seu lugar e vê-se de longe. O que amadureceu em silêncio chega agora longe, e o semelhante procura o semelhante: quem dá a mesma nota aproxima-se. É tempo de agir com generosidade e de procurar pessoas à altura da tarefa. Para que serve, além de si, o lugar a que chegou?",
         "basis": [
           "zh:1.5",
           "zh:1.wenyan",
@@ -110,7 +110,7 @@
     {
       "rendering": "O dragão subiu demais. Há arrependimento.",
       "essence": {
-        "text": "Subir mais já não é crescer. Quem se eleva até perder o contacto com os outros fica sem conselho e sem apoio, e é isso que traz arrependimento, não a altura em si. O que está cheio não dura. Ainda se pode descer um degrau: a quem deixou de dar ouvidos, e o que pode devolver?",
+        "text": "Subir mais já não é crescer. Quem sobe até perder o contacto com os outros fica sem conselho nem apoio, e é isso, mais do que a altura em si, que traz arrependimento. O que está cheio não dura. Ainda se pode descer um degrau: quem deixou de ouvir, e o que poderia devolver?",
         "basis": [
           "zh:1.6",
           "zh:1.6.small",
@@ -123,7 +123,7 @@
   "allLines": {
     "rendering": "Vê-se um bando de dragões, nenhum à cabeça. Boa fortuna.",
     "essence": {
-      "text": "Muitas forças juntas, e nenhuma quer mandar. É a melhor forma do vigor: firme na decisão, branda no trato. Quando todas as linhas mudam, a figura do céu torna-se a da terra, e a força aprende a ceder sem deixar de ser força. Onde poderia retirar-se da frente para que o conjunto avance?",
+      "text": "Muitas forças juntas, e nenhuma insiste em ir à frente. É o vigor no seu melhor: firme na decisão, brando no trato. Quando todas as linhas mudam, a figura do céu torna-se a da terra, e a força aprende a ceder sem deixar de ser força. Onde poderia retirar-se da frente para que o conjunto se possa mover?",
       "basis": [
         "zh:1.all",
         "zh:1.all.small",

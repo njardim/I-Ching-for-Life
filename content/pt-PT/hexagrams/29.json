@@ -6,7 +6,7 @@
   "judgement": "A ravina, outra vez. Há sinceridade: no coração, o caminho está aberto. Agir ganha apreço.",
   "image": "A água vem, e volta a vir: a ravina, outra vez. Assim, a pessoa nobre mantém constante a virtude na conduta, e pratica a obra de ensinar.",
   "essence": {
-    "text": "O perigo vem, e depois vem outra vez. A água mostra como se passa: enche cada cova, não foge de nenhuma queda, e é água até ao fundo. Guarde no coração o que é sincero e pratique, porque também a ravina se aprende. Se o perigo for real, diga a alguém onde está: ninguém tem de a atravessar sem companhia.",
+    "text": "O perigo vem, e depois vem outra vez. A água mostra como se passa: enche cada cova, não foge de nenhuma queda, e continua a ser água até ao fundo. Guarde no coração o que é sincero e pratique, porque também a ravina se aprende. Se o perigo for real, diga a alguém onde está: ninguém tem de a atravessar sem companhia.",
     "basis": [
       "zh:29.judgement",
       "zh:29.tuan",
@@ -51,7 +51,7 @@
   ],
   "lines": [
     {
-      "rendering": "A ravina, outra vez, e a queda numa cova dentro da ravina. Infortúnio.",
+      "rendering": "A ravina, outra vez, e desce-se à cova que há no fundo. Infortúnio.",
       "essence": {
         "text": "Também é possível habituar-se mal ao perigo, até ele deixar de parecer perigo. A imagem pequena diz que se perdeu o caminho, e lá do fundo não se alcança ninguém. É o momento de deixar de escavar e de chamar por alguém. O que passou a achar normal e, visto de fora, não o é?",
         "basis": [
@@ -75,9 +75,9 @@
       }
     },
     {
-      "rendering": "Para cá e para lá, ravina sobre ravina. Em risco, e sem repouso: a queda numa cova dentro da ravina. Não agir.",
+      "rendering": "Vá-se por onde for, uma ravina. Em risco, e sem repouso: desce-se à cova que há no fundo. Não agir.",
       "essence": {
-        "text": "Há perigo atrás, há perigo à frente, e o sítio do meio não dá descanso. Aqui cada esforço cava mais fundo, e a imagem pequena diz que no fim não se obtém nada. Por muito que custe, fique onde está até aparecer uma saída. O que anda a fazer só por desassossego, e que hoje poderia deixar por fazer?",
+        "text": "Há perigo atrás, há perigo à frente, e o sítio do meio não dá descanso. Aqui cada esforço cava mais fundo, e a imagem pequena diz que no fim não se obtém nada. Por muito que custe, fique onde está até se mostrar uma saída. O que anda a fazer só por puro desassossego, e que hoje poderia deixar por fazer?",
         "basis": [
           "zh:29.3",
           "zh:29.3.small",
@@ -88,7 +88,7 @@
       }
     },
     {
-      "rendering": "Um jarro de vinho, duas tigelas de comida, em loiça de barro, entregues com simplicidade pela janela. No fim, sem culpa.",
+      "rendering": "Um jarro de vinho, duas tigelas de comida, tudo em barro simples; um penhor singelo, passado pela janela. No fim, sem culpa.",
       "essence": {
         "text": "Em tempos difíceis cai a cerimónia. Um pouco de vinho, comida simples, tigelas de barro passadas pela janela: chega, porque é honesto. Uma janela é também por onde entra a luz, e por isso se começa pelo que a outra pessoa já consegue ver. Que coisa simples poderia oferecer hoje, sem esperar por melhor ocasião?",
         "basis": [
@@ -114,7 +114,7 @@
       }
     },
     {
-      "rendering": "Atar com cordas e cabos, encerrar entre espinhos: três anos sem encontrar saída. Infortúnio.",
+      "rendering": "Preso com corda preta e posto num matagal de espinhos: durante três anos, sem saída. Infortúnio.",
       "essence": {
         "text": "Perdeu-se o caminho, e uma coisa foi-se enredando na outra até nada se mexer. Os três anos são longos, mas o comentário antigo vê-lhes um fim, quando já se pode procurar o regresso. Até lá, puxar sem ajuda só aperta os nós. A quem poderia dizer hoje, com palavras simples, que não consegue sair daqui?",
         "basis": [

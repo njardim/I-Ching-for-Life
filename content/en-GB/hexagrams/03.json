@@ -3,7 +3,7 @@
   "language": "en-GB",
   "status": "draft",
   "name": "Breaking Ground",
-  "judgement": "Breaking ground. The way is wide open; it is favourable to stay firm and true. Not the time to set out, even with somewhere to go. It is favourable to establish feudal lords.",
+  "judgement": "Breaking ground. The way is wide open; it is favourable to stay firm and true. Do not set out, even with somewhere to go. It is favourable to establish feudal lords.",
   "image": "Clouds and thunder: breaking ground. So the noble one sorts the threads and weaves them.",
   "essence": {
     "text": "A shoot pushes against hard earth: everything wants to begin and nothing runs smoothly yet. The difficulty belongs to the birth; it is no sign of a mistake. The way is wide open for those who hold their course without rushing off. Before setting out, put some order into what lies around you, and find people who can help.",
@@ -72,7 +72,7 @@
     {
       "rendering": "Pursuing the deer without a forester, one only gets deeper into the forest. The noble one sees what is stirring: better to let go. Going on: embarrassment.",
       "essence": {
-        "text": "Without someone who knows the woods, the deer only leads its pursuer further in among the trees. Giving up here is not weakness. It is noticing in time that desire has taken the place of knowledge, and the line would rather lose the prey than end in embarrassment. What are you chasing without anyone who knows the ground?",
+        "text": "Without someone who knows the forest, the deer only leads its pursuer further in among the trees. Giving up here is not weakness. It is noticing in time that desire has taken the place of knowledge, and the line would rather lose the prey than end in embarrassment. What are you chasing without anyone who knows the ground?",
         "basis": [
           "zh:3.3",
           "zh:3.3.small",

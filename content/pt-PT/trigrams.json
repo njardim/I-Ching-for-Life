@@ -7,7 +7,7 @@
       "image": "o céu",
       "quality": "vigor",
       "lower": "Em baixo, a força vem de dentro: há energia e vontade a subir desde a raiz da situação.",
-      "upper": "Em cima, a força está à vista: um poder, uma exigência ou um ideal domina o horizonte.",
+      "upper": "Em cima, a força está à vista: um poder, uma exigência ou um ideal enche o horizonte.",
       "basis": [
         "zh:shuogua.7",
         "zh:shuogua.10",
@@ -29,9 +29,9 @@
     "fire": {
       "name": "Fogo",
       "image": "o fogo",
-      "quality": "clareza que se apoia",
+      "quality": "clareza que precisa de apoio",
       "lower": "Em baixo, a clareza está dentro: vê-se bem, desde que haja em que se apoiar.",
-      "upper": "Em cima, a clareza está à vista: o que rodeia ilumina, mostra e também expõe.",
+      "upper": "Em cima, a clareza está à vista: o que rodeia ilumina as coisas, e também as expõe.",
       "basis": [
         "zh:shuogua.7",
         "zh:shuogua.5",
@@ -77,7 +77,7 @@
       "name": "Montanha",
       "image": "a montanha",
       "quality": "paragem",
-      "lower": "Em baixo, a paragem está dentro: há calma, reserva, um limite próprio.",
+      "lower": "Em baixo, a paragem está dentro: há quietude, reserva, um limite próprio.",
       "upper": "Em cima, a paragem está à vista: algo detém o movimento e obriga a parar.",
       "basis": [
         "zh:shuogua.7",

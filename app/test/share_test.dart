@@ -72,7 +72,7 @@ void main() {
     await send(tester);
     final text = phone.shared.single as String;
     expect(text, startsWith('60, Medida (節, Jié)\n\nPrevalece a linha 3\n'));
-    expect(text, contains('Quem não guarda medida'));
+    expect(text, contains('Sem medida, depois suspiros'));
     expect(text, contains('Linhas mutáveis: 3'));
     expect(text, contains('Hexagrama transformado: 5, '));
     expect(text, endsWith('\n\nI Ching for Life'));

@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "Quatro linhas inteiras sobem de baixo, e o trovão soa alto no céu. O comentário antigo diz que o que aqui é grande é também reto, e que no que é reto e grande se vê o coração do céu e da terra. Bastará só a força para conduzir as coisas, pergunta Legge, e responde que não. Precisa de alguma coisa a que servir.",
+      "text": "Quatro linhas inteiras sobem de baixo, e o trovão soa alto no céu. O comentário antigo diz que o que aqui é grande é também reto, e que no que é reto e grande se vê o coração do céu e da terra. Bastará só a força para conduzir os assuntos, pergunta Legge, e responde que não. Precisa de alguma coisa a que servir.",
       "basis": [
         "zh:34.tuan",
         "legge:34",
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "text": "Siga o carneiro pelas linhas. Investe, e os cornos ficam presos. Quando ninguém investe, a sebe abre-se. Um dia perde-se o carneiro, num momento fácil, e não faz falta. No fim está outra vez preso, e só sai quando admite como isto é difícil. Muita da sabedoria, aqui, está em saber quando deixar de empurrar.",
+      "text": "Siga o carneiro pelas linhas. Investe, e os cornos ficam presos. Quando ninguém investe, a sebe abre-se. Um dia o carneiro perde-se, num momento fácil, e não faz falta. No fim está outra vez preso, e só sai admitindo como isto é difícil. Muita da sabedoria, aqui, está em saber quando deixar de empurrar.",
       "basis": [
         "zh:34.1",
         "zh:34.3",
@@ -100,7 +100,7 @@
       }
     },
     {
-      "rendering": "Perde-se o carneiro, com facilidade. Sem arrependimento.",
+      "rendering": "Perde-se o carneiro quando tudo é fácil. Sem arrependimento.",
       "essence": {
         "text": "Havia em si alguma coisa sempre pronta para a luta, e um dia, sem drama nenhum, já lá não está. A linha não a chora. Quando deixa de haver resistência pela frente, a teimosia é só um peso para carregar. Ao princípio pode parecer estranho, como ficar de mãos vazias. Que dureza poderia perder agora, e não lhe fazer falta?",
         "basis": [

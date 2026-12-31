@@ -17,14 +17,14 @@
   },
   "reading": [
     {
-      "text": "Na metade de baixo, uma linha partida entra entre duas inteiras e torna-as mais leves; na de cima, uma linha inteira põe um limite. O comentário antigo lê aí o desenho do céu, com as suas estações, e o desenho das pessoas, com os seus costumes. Olhe-se para o primeiro para saber o tempo, diz, e para o segundo para dar forma ao mundo.",
+      "text": "Na metade de baixo, uma linha partida entra entre duas inteiras e torna-as mais leves; na de cima, uma linha inteira põe um limite. O comentário antigo lê aí o padrão do céu, com as suas estações, e o padrão das pessoas, com os seus costumes. Olhe-se para o primeiro para saber o tempo, diz, e para o segundo para dar forma ao mundo.",
       "basis": [
         "zh:22.tuan",
         "wilhelm:22"
       ]
     },
     {
-      "text": "Legge resume o pensamento da figura: o ornamento tem o seu lugar, e vem depois do que é sólido. Por isso a imagem não resolve processos a esta luz. Lidas de baixo para cima, as linhas vão do pé adornado ao branco sem mais nada, como se toda a arte levasse ali.",
+      "text": "Legge resume o pensamento da figura: o ornamento tem o seu lugar, e vem depois do que é sólido. Por isso a imagem não resolve processos a esta luz. Lidas de baixo para cima, as linhas vão do pé adornado ao branco sem mais nada, como se toda a arte levasse, no fim, até ali.",
       "basis": [
         "zh:22.image",
         "legge:22",
@@ -49,7 +49,7 @@
   ],
   "lines": [
     {
-      "rendering": "Adorna os dedos dos pés: deixa a carruagem e vai a pé.",
+      "rendering": "Adornar os dedos dos pés: deixar a carruagem e ir a pé.",
       "essence": {
         "text": "Alguém podia ir de carruagem e prefere andar, porque a carruagem não teria sido obtida com justiça. É mais lento, e chega-se com pó. A imagem pequena diz que não era justo subir. Há nisto uma beleza, daquelas que ninguém vê da estrada. Que conforto recusaria para se sentir em paz consigo?",
         "basis": [
@@ -61,7 +61,7 @@
       }
     },
     {
-      "rendering": "Adorna a barba.",
+      "rendering": "Adornar a barba.",
       "essence": {
         "text": "A barba mexe-se quando o queixo se mexe; sozinha não faz nada. A linha não diz mais do que isto, e não julga. Cuidar da aparência é bom enquanto acompanha alguma coisa viva. Quando se torna uma ocupação em si, é vaidade. O que acompanha, neste momento, a sua maneira de se mostrar?",
         "basis": [
@@ -73,9 +73,9 @@
       }
     },
     {
-      "rendering": "Adornado, e reluzente como molhado. Sempre firmeza e retidão: boa fortuna.",
+      "rendering": "Adornado, e reluzente como coisa molhada. Sempre firmeza e retidão: boa fortuna.",
       "essence": {
-        "text": "Tudo brilha. A companhia é boa, a vida é macia, e a luz fica bem em tudo. Um encanto assim refresca, e também pode fazer que alguém se afunde sem dar por isso. A linha não pede que se renuncie a ele. Pede constância no meio dele. O que quer continuar a fazer, mesmo nos dias mais agradáveis?",
+        "text": "Tudo brilha. A companhia é boa, a vida é macia, e a luz fica bem em tudo. Um encanto assim refresca, e também pode fazer que alguém se afunde sem dar por isso. A linha não pede a ninguém que renuncie a ele. Pede constância no meio dele. O que quer continuar a fazer, mesmo nos dias mais agradáveis?",
         "basis": [
           "zh:22.3",
           "zh:22.3.small",
@@ -85,9 +85,9 @@
       }
     },
     {
-      "rendering": "Adornado, e todo em branco. Um cavalo branco, como se voasse. Não é um salteador: é um pretendente.",
+      "rendering": "Adornado, e todo em branco. Um cavalo branco, veloz como uma ave. Não é um salteador: é um pretendente.",
       "essence": {
-        "text": "Hesita-se entre o esplendor e a simplicidade. Alguma coisa chega depressa, vestida de branco, e de início toma-se por ameaça. A imagem pequena admite que há dúvida, e diz que no fim não há de que se queixar. O que vem com tão pouco aparato pode ser o mais sincero. Quem tem deixado à porta por não entrar com brilho?",
+        "text": "Hesitação entre o esplendor e a simplicidade. Alguma coisa chega depressa, vestida de branco, e de início toma-se por ameaça. A imagem pequena admite que há dúvida, e diz que no fim não há de que se queixar. O que vem com tão pouco aparato pode ser o mais sincero. Quem tem deixado à porta por não ter feito uma entrada esplêndida?",
         "basis": [
           "zh:22.4",
           "zh:22.4.small",
@@ -97,9 +97,9 @@
       }
     },
     {
-      "rendering": "Adorno nas colinas e nos jardins. O rolo de seda é magro e pequeno. Embaraço; no fim, boa fortuna.",
+      "rendering": "Adorno no jardim da colina. O rolo de seda é escasso. Embaraço; no fim, boa fortuna.",
       "essence": {
-        "text": "Longe do brilho, entre colinas e jardins, alguém gostaria de oferecer mais do que tem. O presente é pobre, e isso envergonha. Legge lembra Confúcio: nas cerimónias, antes a parcimónia do que o excesso. O que conta é o que a mão quer dizer quando dá. Que presente modesto seu seria hoje bem recebido?",
+        "text": "Longe do brilho, num jardim de uma colina, alguém gostaria de oferecer mais do que tem. O presente é pobre, e isso envergonha. Legge lembra Confúcio: nas cerimónias, antes a parcimónia do que o excesso. O que conta é o que a mão quer dizer quando dá. Que presente modesto seu seria hoje bem recebido?",
         "basis": [
           "zh:22.5",
           "zh:22.5.small",

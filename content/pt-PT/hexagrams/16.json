@@ -4,7 +4,7 @@
   "status": "draft",
   "name": "Contentamento",
   "judgement": "Contentamento. É favorável instituir senhores feudais e pôr o exército em marcha.",
-  "image": "O trovão irrompe da terra: contentamento. Assim, os antigos reis faziam música para honrar a virtude, e ofereciam-na com esplendor ao Senhor do Alto e, a par dele, aos antepassados.",
+  "image": "O trovão irrompe da terra: contentamento. Assim, os antigos reis compunham música em louvor da virtude, e ofereciam-na em toda a plenitude ao Senhor do Alto, com os antepassados a seu lado.",
   "essence": {
     "text": "Alguma coisa se soltou, e as pessoas movem-se com gosto na mesma direção. É boa altura para repartir tarefas e começar o que pede muitas mãos. A alegria vem de ir com as coisas e não contra elas. As linhas deixam um aviso: quem se instala no contentamento, ou se gaba dele, depressa o perde.",
     "basis": [
@@ -22,14 +22,14 @@
       ]
     },
     {
-      "text": "A imagem é de música. Depois da longa tensão do inverno ouve-se o primeiro trovão, e o coração fica mais leve. Os antigos reis deram forma a essa força: fizeram dela música, ofereceram-na ao alto e chamaram os seus mortos a ouvi-la. A alegria que se partilha e tem medida une as pessoas. A que só quer mais desperdiça-se.",
+      "text": "A imagem é de música. Depois da longa tensão do inverno ouve-se o primeiro trovão, e o coração fica mais leve. Os antigos reis deram forma a essa força: fizeram dela música, ofereceram-na ao alto e chamaram os seus mortos a ouvi-la. A alegria que se partilha e tem medida une as pessoas. A alegria que só quer mais desperdiça-se.",
       "basis": [
         "zh:16.image",
         "wilhelm:16.image"
       ]
     },
     {
-      "text": "Se sente o vento pelas costas, use-o para algo que sirva a mais gente. Procure quem possa tomar conta de cada parte. E guarde um canto de sobriedade: a segunda linha, inabalável como pedra no meio da festa, vê o primeiro sinal de mudança e não espera pela noite.",
+      "text": "Se sente o vento pelas costas, use-o para algo que sirva a mais gente do que a si. Procure pessoas que possam, cada uma, tomar conta de uma parte. E guarde um canto de sobriedade: a segunda linha, inabalável como pedra no meio da festa, vê o primeiro sinal de mudança e não espera pela noite.",
       "basis": [
         "zh:16.judgement",
         "zh:16.2",
@@ -46,7 +46,7 @@
     {
       "rendering": "Contentamento que se faz ouvir. Infortúnio.",
       "essence": {
-        "text": "No lugar mais baixo, alguém tem um amigo poderoso e faz questão de que se saiba. A alegria é emprestada, e a gabarolice gasta-a. As mesmas palavras que na humildade davam boa fortuna trazem aqui o contrário: o que numa merece ser ouvido é ruído na outra. De que gostaria tanto como gosta, se ninguém soubesse?",
+        "text": "No lugar mais baixo, alguém tem um amigo poderoso e faz questão de que se saiba. A alegria é emprestada, e a gabarolice gasta-a. As mesmas palavras que na humildade davam boa fortuna trazem aqui o contrário: o que numa merece ser ouvido é ruído na outra. De que gostaria exatamente o mesmo, se ninguém soubesse?",
         "basis": [
           "zh:16.1",
           "zh:16.1.small",
@@ -58,7 +58,7 @@
     {
       "rendering": "Inabalável como pedra, sem esperar pelo fim do dia. Firmeza e retidão: boa fortuna.",
       "essence": {
-        "text": "No meio da boa disposição geral, alguém mantém a cabeça fria. Não lisonjeia quem está acima nem despreza quem está abaixo, e repara no primeiro pequeno sinal de que as coisas estão a virar. Quando ele chega, não o discute: move-se nesse mesmo dia. Que sinal já viu e finge não ver?",
+        "text": "No meio da boa disposição geral, alguém mantém a cabeça fria. Não lisonjeia quem está acima nem despreza quem está abaixo, e repara no primeiro pequeno sinal de que as coisas estão a virar. Quando ele chega, não o discute: move-se nesse mesmo dia. Que sinal já viu, e finge que não vê?",
         "basis": [
           "zh:16.2",
           "zh:16.2.small",
@@ -80,9 +80,9 @@
       }
     },
     {
-      "rendering": "A fonte do contentamento. Grande é o ganho. Não duvide: os amigos juntam-se como o cabelo num gancho.",
+      "rendering": "Daqui vem o contentamento. Grande é o ganho. Não duvide: os amigos juntam-se, como um gancho prende o cabelo.",
       "essence": {
-        "text": "Os outros estão contentes por causa do que daqui vem. A única linha inteira dá à figura o seu movimento, e as restantes juntam-se-lhe como o cabelo num gancho, que prende sem apertar. O que as atrai é a confiança: esta pessoa não suspeita, não conta os favores e é a primeira a confiar. Quem viria, se chamasse sem reservas?",
+        "text": "Os outros estão contentes por causa do que daqui vem. A única linha inteira dá à figura o seu movimento, e as restantes juntam-se à sua volta como um gancho prende o cabelo, sem apertar. O que as atrai é a confiança: esta pessoa não suspeita, não conta os favores e é a primeira a confiar. Quem viria, se chamasse sem reservas?",
         "basis": [
           "zh:16.4",
           "zh:16.4.small",
@@ -94,7 +94,7 @@
     {
       "rendering": "Firmeza e retidão na doença: vai durando, e não morre.",
       "essence": {
-        "text": "Todos festejam, e aqui alguém vive com um peso que não alivia. Não se cura, e não mata. Wilhelm observa que um peso destes pode conservar: impede que se gastem as forças em entusiasmos vazios. O centro não se perdeu, diz a imagem pequena. O que protegeu em si uma dificuldade longa?",
+        "text": "Todos festejam, e aqui alguém vive com um peso que não alivia. Não se cura, e não mata. Wilhelm observa que um peso destes pode conservar: impede que se gastem as forças em entusiasmos vazios. O meio não se perdeu, diz a imagem pequena. O que protegeu em si uma dificuldade longa?",
         "basis": [
           "zh:16.5",
           "zh:16.5.small",
@@ -106,7 +106,7 @@
     {
       "rendering": "Contentamento às escuras. Mesmo consumado, há mudança: sem culpa.",
       "essence": {
-        "text": "A festa durou de mais e já ninguém vê onde está. Mesmo assim, a linha deixa uma porta aberta: por muito longe que as coisas tenham ido, ainda se pode mudar, e então nada fica por censurar. Acordar é melhor do que prolongar. O que deixaria hoje, se não tivesse de justificar por que começou?",
+        "text": "A festa durou de mais e já ninguém vê onde está. Mesmo assim, a linha deixa uma porta aberta: por muito longe que as coisas tenham ido, ainda se pode mudar, e então nada fica por censurar. Acordar é melhor do que prolongar. O que deixaria hoje de fazer, se não tivesse de justificar por que começou?",
         "basis": [
           "zh:16.6",
           "zh:16.6.small",

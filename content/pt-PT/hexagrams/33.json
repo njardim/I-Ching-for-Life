@@ -6,7 +6,7 @@
   "judgement": "Retirada. O caminho está aberto. Nas pequenas coisas, é favorável manter firmeza e retidão.",
   "image": "Debaixo do céu há uma montanha: retirada. Assim, a pessoa nobre mantém à distância quem é pequeno, sem ódio e com gravidade.",
   "essence": {
-    "text": "Há alturas em que avança o que é pequeno, e pôr-se-lhe à frente seria só gastar-se. Retirar-se, então, não é fugir: é sair com a força inteira, no momento certo e pelo seu pé. A montanha sobe, e o céu está simplesmente fora do seu alcance. Escolha o que deixar, e vá sem ódio.",
+    "text": "Há alturas em que avança o que é pequeno, e pôr-se no seu caminho seria só gastar-se. Retirar-se, então, não é fugir: é sair com a força inteira, no momento certo e pelo seu pé. A montanha sobe, e o céu está simplesmente fora do seu alcance. Escolha o que deixar, e vá sem ódio.",
     "basis": [
       "zh:33.judgement",
       "zh:33.tuan",
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "Duas linhas partidas sobem de baixo: o pequeno ganha terreno. O comentário antigo diz que é retirando-se que se mantém o caminho aberto, e que tudo depende de andar com o tempo. Wilhelm distingue-a da fuga, que só se quer pôr em segurança. Quem se retira escolhe a hora e o modo, e continua a fazer bem as pequenas coisas.",
+      "text": "Duas linhas partidas sobem de baixo: o pequeno ganha terreno. O comentário antigo diz que é retirando-se que o caminho se mantém aberto, e que tudo depende de andar com o tempo. Wilhelm distingue-a da fuga, que só se quer pôr em segurança. Quem se retira escolhe a hora e o modo, e continua a agir bem nas pequenas coisas.",
       "basis": [
         "zh:33.judgement",
         "zh:33.tuan",
@@ -26,7 +26,7 @@
       ]
     },
     {
-      "text": "A imagem mostra como se faz. A montanha sobe para o céu, e o céu não se zanga: está apenas longe. Assim a pessoa nobre mantém à distância quem é pequeno, sem ódio. Odiar, diz Wilhelm, ainda é ter parte naquilo, e ata-nos à própria coisa que odiamos. A distância pode ser cortês e completa.",
+      "text": "A imagem mostra como se faz. A montanha sobe para o céu, e o céu não se zanga: está apenas longe. Assim a pessoa nobre mantém à distância quem é pequeno, sem ódio. Odiar, diz Wilhelm, é ainda estar envolvido, e ata-nos à própria coisa que odiamos. A distância pode ser cortês e completa.",
       "basis": [
         "zh:33.image",
         "zhengyi:33.image",
@@ -34,7 +34,7 @@
       ]
     },
     {
-      "text": "As linhas vão de quem parte tarde até quem parte leve. Na cauda há perigo. A meio há laços, uns que sustentam e outros que cansam. Mais acima, alguém deixa o que estima, alguém parte bem, e alguém parte com largueza. Se está a pensar em ir, veja em que ponto se encontra.",
+      "text": "As linhas vão de quem parte tarde até quem parte leve. Na cauda há perigo. A meio há laços, uns que sustentam e outros que desgastam. Mais acima, alguém deixa o que estima, alguém parte bem, e alguém parte com largueza. Se está a pensar em ir, veja em que ponto se encontra.",
       "basis": [
         "zh:33.1",
         "zh:33.2",
@@ -46,7 +46,7 @@
     }
   ],
   "questions": [
-    "O que ando ainda a defender, e já não precisa de mim ali?",
+    "O que ando ainda a defender que já não precisa de mim ali?",
     "O que seria partir bem?",
     "Consigo ir sem raiva?"
   ],
@@ -54,7 +54,7 @@
     {
       "rendering": "A cauda da retirada. Perigo. Não partir, mesmo tendo para onde ir.",
       "essence": {
-        "text": "Os outros já partiram, e ficou-se no fim da fila, com a perseguição mesmo atrás. É tarde para sair com facilidade, e correr agora só chamaria a atenção. A imagem pequena sossega: se não se for, que desastre pode haver? Não seria mais calmo, desta vez, ficar em silêncio e deixar passar?",
+        "text": "Os outros já partiram, e ficou-se no fim da fila, com a perseguição mesmo atrás. É tarde para sair com facilidade, e correr agora só chamaria a atenção. A imagem pequena sossega: se não se for, que desastre pode haver? Não seria mais calmo, desta vez, ficar em sossego e deixar passar?",
         "basis": [
           "zh:33.1",
           "zh:33.1.small",
@@ -67,7 +67,7 @@
     {
       "rendering": "Segurar com couro de boi amarelo. Ninguém o consegue soltar.",
       "essence": {
-        "text": "O amarelo é a cor do meio, e o couro de boi não se rasga. Enquanto tudo se retira, alguma coisa segura: um propósito, uma lealdade, alguém que não larga o que está certo. As fontes não concordam sobre quem segura quem, mas concordam em que é um laço bom e forte. O que quer continuar a segurar, mesmo que parta?",
+        "text": "O amarelo é a cor do meio, e o couro de boi não se rasga. Enquanto tudo se retira, alguma coisa segura: um propósito, uma lealdade, alguém que não larga o que é justo. As fontes não concordam sobre quem segura quem, mas concordam em que é um laço bom e forte. O que quer continuar a segurar, mesmo que parta?",
         "basis": [
           "zh:33.2",
           "zh:33.2.small",
@@ -78,9 +78,9 @@
       }
     },
     {
-      "rendering": "Uma retirada com amarras: aflição, perigo. Ter a cargo servos e servas: boa fortuna.",
+      "rendering": "Uma retirada presa por amarras: aflição, perigo. Cuidar de servos e servas: boa fortuna.",
       "essence": {
-        "text": "Quer ir, e alguma coisa puxa-lhe a manga. A imagem pequena fala de esgotamento, e diz que não é altura para grandes assuntos. O que se pode fazer é cuidar de quem depende de si, com bondade. Ainda não é liberdade, mas já é deixar de andar aos puxões. Que pequena responsabilidade poderia cumprir bem, enquanto não pode sair?",
+        "text": "Quer ir, e alguma coisa puxa-lhe a manga. A imagem pequena fala de esgotamento, e diz que não é altura para grandes assuntos. O que se pode fazer é cuidar de quem depende de si, com bondade. Ainda não é liberdade, mas é uma maneira de deixar de andar aos puxões. Que pequena responsabilidade poderia cumprir bem, enquanto não pode sair?",
         "basis": [
           "zh:33.3",
           "zh:33.3.small",
