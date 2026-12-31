@@ -201,6 +201,8 @@
     "eraseFailed": "Not everything could be deleted. Close the app, open it and try again.",
     "sourceNote": "Note on the sources",
     "testVersion": "Test version. The texts are drafts and have not been reviewed.",
+    "measuredOpening": "On this phone, the app opened in {n} ms.",
+    "measuredCast": "The last cast had {n} frames. Over 17 ms: {late}. The slowest: {worst} ms.",
     "version": "Version {n}",
     "copy": "Copy",
     "cut": "Cut",

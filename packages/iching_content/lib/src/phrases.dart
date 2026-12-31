@@ -214,6 +214,8 @@ enum Phrase {
   // About
   sourceNote,
   testVersion,
+  measuredOpening,
+  measuredCast,
   version,
   // Text editing, by the names of the system
   copy,

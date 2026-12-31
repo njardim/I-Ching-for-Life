@@ -29,6 +29,7 @@ class Press extends StatefulWidget {
     this.selected,
     this.expanded,
     this.toggled,
+    this.live = false,
     this.alignment = Alignment.center,
     super.key,
   });
@@ -50,6 +51,9 @@ class Press extends StatefulWidget {
 
   /// Whether it is on, when it is a switch.
   final bool? toggled;
+
+  /// Whether a screen reader says it again each time it changes.
+  final bool live;
 
   /// Where [child] stands when the target is larger.
   final AlignmentGeometry alignment;
@@ -74,6 +78,7 @@ class _PressState extends State<Press> {
       inMutuallyExclusiveGroup: widget.selected == null ? null : true,
       expanded: widget.expanded,
       toggled: widget.toggled,
+      liveRegion: widget.live,
       excludeSemantics: widget.label != null,
       onTap: onPressed,
       child: FocusableActionDetector(

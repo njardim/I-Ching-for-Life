@@ -50,12 +50,9 @@ python3 tools/check_no_network.py                     # needs flutter on the PAT
 python3 tools/check_android_release.py app/build/app/outputs/flutter-apk/app-release.apk
 ```
 
-`app/integration_test/` runs on a phone: `.github/workflows/device.yml` does it on an Android
-emulator, with the real database and our Kotlin.
-
-iOS cannot be built on Linux. `.github/workflows/ios.yml` builds it on macOS when the app
-changes. The checks are free while the repository is public, but a Mac can take hours to come, so
-push finished work.
+`app/integration_test/` runs on emulated phones, with the real database and our Kotlin or Swift:
+`.github/workflows/device.yml` and `ios.yml`, which also builds iOS, impossible on Linux. A Mac can
+take hours to come, so push finished work.
 
 ## Where things are
 
@@ -78,5 +75,6 @@ push finished work.
 - `sources/` the books, never edited; provenance in `sources/README.md`.
 - `docs/source-comparison.md` **corrections the Chinese text needs before use.**
 - `docs/plan.md` subjects to come back to, outside the phases.
+- `docs/publicar.md` how the owner publishes a version; `.github/workflows/release.yml` makes it.
 - `docs/decisions.md`, `docs/divergences.md`, `docs/glossary.md`, `docs/dependencies.md`,
   `docs/assets.md`: keep them current in the same pull request as the change.

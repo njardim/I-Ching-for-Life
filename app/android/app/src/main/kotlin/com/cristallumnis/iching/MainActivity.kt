@@ -10,6 +10,7 @@ import android.hardware.SensorManager
 import android.media.AudioAttributes
 import android.media.AudioManager
 import android.media.SoundPool
+import android.os.Process
 import android.os.SystemClock
 import io.flutter.FlutterInjector
 import io.flutter.embedding.android.FlutterActivity
@@ -60,6 +61,10 @@ class MainActivity : FlutterActivity() {
                     sharing.forget()
                     result.success(null)
                 }
+                // For the measures of the test versions.
+                "startedAt" -> result.success(
+                    System.currentTimeMillis() - SystemClock.elapsedRealtime() + Process.getStartElapsedRealtime(),
+                )
                 // Only iOS covers the app.
                 "uncover" -> result.success(null)
                 "play" -> {

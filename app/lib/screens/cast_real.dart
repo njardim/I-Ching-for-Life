@@ -73,7 +73,7 @@ class _RealCastScreenState extends State<RealCastScreen>
     final done = throws.length >= _line;
     final height = MediaQuery.sizeOf(context).height;
     final open = MainAction(phrases(Phrase.read), onPressed: read);
-    return page([
+    return page(Phrase.realCoins, [
       if (widget.question.isNotEmpty)
         Padding(
           padding: const EdgeInsets.only(bottom: 14),
@@ -184,6 +184,8 @@ class _RealCastScreenState extends State<RealCastScreen>
         CoinFace.yin => Phrase.coinYin,
         CoinFace.yang => Phrase.coinYang,
       }),
+      // A screen reader says each new face.
+      live: face != null,
       onPressed: () => _turn(coin),
       child: SizedBox.square(
         dimension: 96,
