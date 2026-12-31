@@ -4,6 +4,9 @@ publish_to: none
 
 environment:
   sdk: ^3.14.4
+  # Pinned. Change it together with tools/flutter_version.env. It is here, and not in app/, because
+  # Dependabot reads only this file to know which Flutter to use.
+  flutter: 3.50.4
 
 # One lock file for the whole repository.
 workspace:
