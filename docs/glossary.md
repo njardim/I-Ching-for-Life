@@ -16,7 +16,7 @@ explained in `docs/divergences.md`.
 | 后 | the sovereign | o soberano |
 | 大君 | the great sovereign | o grande soberano |
 | 侯 | feudal lords | senhores feudais |
-| 幽人 | one who lives apart | quem vive no recolhimento |
+| 幽人 | one who lives apart | quem vive à parte |
 | 邑人 | the people of the town | a gente da povoação |
 | 寇 | robber, robbers | salteador, salteadores |
 | 婚媾 | suitor, marriage | pretendente, casamento |

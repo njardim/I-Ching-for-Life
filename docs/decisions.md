@@ -331,3 +331,8 @@ seeing how many people each choice reaches.
   Gate B.**
 - **What this costs**: some Portuguese sentences are plainer than they were. A test cannot see
   whether two sentences say the same, so this rule is kept by reading.
+- **One checker, who had not seen the work**, then read the 514 renderings of each language against
+  the Chinese and against each other, and the 317 interpretations that had changed: 2 errors and 24
+  doubts. One doubt stands, 35 line 6, with its reason in `docs/divergences.md`; the rest were mended.
+  The owner asked for one agent at most. This does not replace the back-translation of section 8,
+  step 2, which is to run once more on the texts that he approves.

@@ -183,6 +183,7 @@ Read for each: the Chinese with the 彖 and the small images, the Zhengyi, Legge
 | 35, line 1: 罔孚 | "If trust be not reposed in him" | "Wenn man kein Vertrauen findet" | Others do not believe yet | "Sincerity is not yet trusted": 孚 keeps its one term, and what is missing is on the side of the others |
 | 35, line 2: 王母 | "his grandmother"; in the note, literally "the king's mother" | "seiner Ahnfrau" | A mother, who does good within and unseen | "the grandmother", with Legge |
 | 35, line 4: 鼫鼠 | "like a marmot" | "wie ein Hamster" | An animal with five skills and no mastery | "a field rat": 鼠 is a rat or mouse. The interpretation tells of the five skills |
+| 35, line 6: 伐邑 | "he only uses them to punish the (rebellious people of his own) city" | "Um sein eignes Gebiet zu strafen" | Must attack its town (其邑) before it submits | "to attack one’s own town": the Chinese has only the town, and all three make it one's own |
 | 36, line 3: 不可疾貞 | "He should not be eager to make (all) correct (at once)" | "Man darf nicht zu eilig Beharrlichkeit erwarten" | It cannot be put right quickly | "What is firm and true cannot be hurried": all three |
 | 36, line 3: 大首 | "the great chief (of the darkness)" | "ihr großes Haupt" | The dark ruler, line 6 | "The great chief", with Legge and the Zhengyi |
 | 36, line 4: 獲明夷之心 | "he is able to carry out the mind appropriate" to the hexagram | "Man erhält das Herz der Verfinsterung des Lichts" | Learns its mind, and so can leave in time | "gains the heart of the wounded light", with Wilhelm and the Zhengyi |
