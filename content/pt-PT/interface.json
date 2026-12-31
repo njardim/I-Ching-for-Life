@@ -201,6 +201,8 @@
     "eraseFailed": "Não foi possível apagar tudo. Feche a aplicação, abra-a e tente outra vez.",
     "sourceNote": "Nota sobre as fontes",
     "testVersion": "Versão de teste. Os textos são rascunhos por rever.",
+    "measuredOpening": "Neste telemóvel, a aplicação abriu em {n} ms.",
+    "measuredCast": "O último lançamento teve {n} imagens. Passaram de 17 ms: {late}. A mais lenta: {worst} ms.",
     "version": "Versão {n}",
     "copy": "Copiar",
     "cut": "Cortar",

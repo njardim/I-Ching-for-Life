@@ -4,6 +4,7 @@ import 'package:iching_content/iching_content.dart';
 
 import '../app_name.dart';
 import '../language.dart';
+import '../measures.dart';
 import '../theme.dart';
 import '../widgets/controls.dart';
 import '../widgets/figures.dart';
@@ -77,7 +78,7 @@ List<Widget> _body(PageSection section) => [
 ];
 
 /// The version in `pubspec.yaml`. A test keeps them equal.
-const String appVersion = '0.5.3';
+const String appVersion = '0.6.0';
 
 /// What the app is, privacy, safety, version and licences.
 class AboutScreen extends StatelessWidget {
@@ -103,6 +104,9 @@ class AboutScreen extends StatelessWidget {
             phrases(Phrase.testVersion),
             style: ink.text(18, color: ink.soft),
           ),
+        if (isPreview)
+          for (final words in measures.words(phrases))
+            Text(words, style: ink.text(18, color: ink.soft)),
         ..._sections(context, texts.pages[ContentPage.about]!),
         const SizedBox(height: 14),
         TextAction(

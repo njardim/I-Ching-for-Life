@@ -9,6 +9,7 @@ import 'package:iching_journal/iching_journal.dart';
 import '../app.dart';
 import '../device.dart';
 import '../language.dart';
+import '../measures.dart';
 import '../theme.dart';
 import '../widgets/coin_table.dart';
 import '../widgets/controls.dart';
@@ -72,6 +73,7 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
   void initState() {
     super.initState();
     _flight.addListener(_onFlight);
+    if (isPreview) measures.castBegins();
   }
 
   @override
@@ -92,6 +94,7 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
 
   @override
   void dispose() {
+    if (isPreview) measures.castEnds();
     unawaited(_shakes?.cancel());
     _flight.dispose();
     _brush.dispose();

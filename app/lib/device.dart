@@ -79,6 +79,10 @@ abstract interface class Device {
   /// other app to read.
   Future<void> forgetShared();
 
+  /// When the phone began to open the app. Null where it does not say: only
+  /// Android does.
+  Future<DateTime?> startedAt();
+
   /// Plays a sound, unless the phone is silenced.
   void play(Sound sound);
 
@@ -161,6 +165,17 @@ final class PhoneDevice implements Device {
 
   @override
   Future<void> forgetShared() => _calls.invokeMethod('forgetShared');
+
+  @override
+  Future<DateTime?> startedAt() async {
+    try {
+      return DateTime.fromMillisecondsSinceEpoch(
+        (await _calls.invokeMethod<int>('startedAt'))!,
+      );
+    } on MissingPluginException {
+      return null;
+    }
+  }
 
   @override
   void play(Sound sound) => _calls

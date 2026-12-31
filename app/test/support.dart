@@ -138,6 +138,9 @@ class FakeDevice implements Device {
   Future<void> forgetShared() async => forgotten++;
 
   @override
+  Future<DateTime?> startedAt() async => null;
+
+  @override
   void play(Sound sound) => played.add(sound);
 
   @override
