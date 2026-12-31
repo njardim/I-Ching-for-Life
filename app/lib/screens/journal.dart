@@ -73,10 +73,7 @@ class _JournalScreenState extends State<JournalScreen> {
   }
 
   Future<void> _choose(void Function(int? number) set) async {
-    final number = await Navigator.push(
-      context,
-      SheetRoute<int>((_) => const HexagramsScreen.choose()),
-    );
+    final number = await openPage<int>(context, const HexagramsScreen.choose());
     if (number == null || !mounted) return;
     setState(() => set(number == HexagramsScreen.anyHexagram ? null : number));
   }
@@ -148,10 +145,7 @@ class _JournalScreenState extends State<JournalScreen> {
     final phrases = texts.phrases;
     Widget label(Phrase phrase) => Padding(
       padding: const EdgeInsets.only(top: 10),
-      child: Text(
-        phrases(phrase),
-        style: ink.text(18, color: ink.soft, strong: true),
-      ),
+      child: PartTitle(phrases(phrase)),
     );
     Widget hexagram(Phrase phrase, int? number, void Function(int?) set) =>
         Column(
@@ -192,9 +186,9 @@ class _JournalScreenState extends State<JournalScreen> {
                 }),
               ),
             Calendar(
-              selected: (day ?? _today).asDateTime,
-              today: _today.asDateTime,
-              onSelected: (day) => setState(() => _days[end] = Day.of(day)),
+              selected: day ?? _today,
+              today: _today,
+              onSelected: (day) => setState(() => _days[end] = day),
             ),
           ],
         ],
@@ -236,10 +230,7 @@ class _Row extends StatelessWidget {
     final cast = consultation.reading.cast;
     final asked = remarks.question.isNotEmpty;
     return Press(
-      onPressed: () => Navigator.push(
-        context,
-        SheetRoute<void>((_) => RecordScreen(record.id)),
-      ),
+      onPressed: () => openPage<void>(context, RecordScreen(record.id)),
       child: Padding(
         padding: const EdgeInsets.symmetric(vertical: 10),
         child: Row(
@@ -310,9 +301,7 @@ class _BackupLine extends StatelessWidget {
     final phrases = Texts.of(context).phrases;
     return Press(
       alignment: AlignmentDirectional.centerStart,
-      onPressed: () => unawaited(
-        Navigator.push(context, SheetRoute<void>((_) => const BackupScreen())),
-      ),
+      onPressed: () => unawaited(openPage<void>(context, const BackupScreen())),
       child: Padding(
         padding: const EdgeInsets.symmetric(vertical: 9),
         child: Row(
@@ -388,11 +377,7 @@ class _EraseLineState extends State<_EraseLine> {
             color: ink.soft,
             onPressed: () => unawaited(_erase(scope, phrases)),
           ),
-        if (_failed)
-          Semantics(
-            liveRegion: true,
-            child: Text(phrases(Phrase.eraseFailed), style: ink.text(18)),
-          ),
+        if (_failed) News(phrases(Phrase.eraseFailed)),
       ],
     );
   }

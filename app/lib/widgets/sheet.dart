@@ -363,6 +363,34 @@ class PageTitle extends StatelessWidget {
   );
 }
 
+/// The title of one part of a page.
+class PartTitle extends StatelessWidget {
+  /// Shows [text].
+  const PartTitle(this.text, {this.color, super.key});
+
+  /// The title.
+  final String text;
+
+  /// Its colour: soft, unless given.
+  final Color? color;
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    return Semantics(
+      header: true,
+      child: Text(
+        text,
+        style: ink.text(18, color: color ?? ink.soft, strong: true),
+      ),
+    );
+  }
+}
+
+/// Opens [page] on top of the others, and gives what it closes with.
+Future<T?> openPage<T>(BuildContext context, Widget page) =>
+    Navigator.push(context, SheetRoute<T>((_) => page));
+
 /// A page that comes in by fading, as paper has no direction to slide from.
 class SheetRoute<T> extends PageRouteBuilder<T> {
   /// A route to the page that [builder] makes.
@@ -375,10 +403,7 @@ class SheetRoute<T> extends PageRouteBuilder<T> {
             MediaQuery.disableAnimationsOf(context)
             ? child
             : FadeTransition(
-                opacity: CurvedAnimation(
-                  parent: animation,
-                  curve: Curves.easeOut,
-                ),
+                opacity: animation.drive(CurveTween(curve: Curves.easeOut)),
                 child: child,
               ),
       );

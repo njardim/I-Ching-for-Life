@@ -8,7 +8,6 @@ import 'models.dart';
 enum Phrase {
   // Shared
   back,
-  close,
   next,
   skip,
   hexagram,
@@ -85,7 +84,6 @@ enum Phrase {
   lowerTrigram,
   upperTrigram,
   notWritten,
-  readOn,
   dateOfReading,
   finish,
   leaveTitle,
@@ -156,7 +154,6 @@ enum Phrase {
   shareNever,
   shareFailed,
   // Contents and settings
-  newQuestion,
   allHexagrams,
   learn,
   settings,

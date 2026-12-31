@@ -1,4 +1,3 @@
-import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
 import 'package:iching_journal/iching_journal.dart';
@@ -55,7 +54,7 @@ class TagPicker extends StatelessWidget {
           Press(
             toggled: chosen.contains(tag),
             onPressed: () {
-              HapticFeedback.selectionClick();
+              tick(context);
               onChanged(
                 chosen.contains(tag)
                     ? chosen.difference({tag})

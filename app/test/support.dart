@@ -119,7 +119,7 @@ class FakeDevice implements Device {
   bool Function() keeps = () => true;
 
   /// The file that the user chooses when asked.
-  Uint8List? Function() picks = () => null;
+  FutureOr<Uint8List?> Function() picks = () => null;
 
   @override
   Future<bool> keepFile(String name, Uint8List file) async {

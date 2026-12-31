@@ -7,6 +7,7 @@ import 'package:iching_core/iching_core.dart';
 import 'package:iching_journal/iching_journal.dart';
 
 import 'app_name.dart';
+import 'backup.dart';
 import 'device.dart';
 import 'journal.dart';
 import 'language.dart';
@@ -56,6 +57,9 @@ class AppScope extends InheritedNotifier<Settings> {
 
   /// What the user chose.
   Settings get settings => notifier!;
+
+  /// The way to a backup and back.
+  Backups get backups => Backups(device, journal, settings);
 
   /// The scope around [context]. With [listen] false, the caller is not built
   /// again when a setting changes.

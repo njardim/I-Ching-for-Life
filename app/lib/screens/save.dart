@@ -113,13 +113,7 @@ class _SaveScreenState extends State<SaveScreen> {
     final texts = Texts.of(context);
     final phrases = texts.phrases;
     final consultation = widget.record?.consultation ?? widget.consultation!;
-    Widget label(Phrase phrase) => Semantics(
-      header: true,
-      child: Text(
-        phrases(phrase),
-        style: ink.text(18, color: ink.soft, strong: true),
-      ),
-    );
+    Widget label(Phrase phrase) => PartTitle(phrases(phrase));
     return PopScope(
       canPop: false,
       onPopInvokedWithResult: (didPop, _) {
@@ -167,11 +161,7 @@ class _SaveScreenState extends State<SaveScreen> {
           ),
           const Rule(seed: 9),
           const SizedBox(height: 18),
-          if (_failed)
-            Semantics(
-              liveRegion: true,
-              child: Text(phrases(Phrase.saveFailed), style: ink.text(18)),
-            ),
+          if (_failed) News(phrases(Phrase.saveFailed)),
           Align(
             alignment: AlignmentDirectional.centerEnd,
             child: MainAction(phrases(Phrase.save), onPressed: _save),

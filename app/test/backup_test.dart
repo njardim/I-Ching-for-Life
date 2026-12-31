@@ -253,6 +253,29 @@ void main() {
     expect(readingsOf(phone), hasLength(1));
   });
 
+  testWidgets('two taps open the page of the system once', (tester) async {
+    final phone = FakeDevice();
+    fill(phone, 1);
+    await openApp(tester, device: phone);
+    await openBackup(tester);
+    var opened = 0;
+    var answer = Completer<Uint8List?>();
+    phone.picks = () {
+      opened++;
+      return answer.future;
+    };
+    final restore = find.text('Restaurar uma cópia');
+    await tester.ensureVisible(restore);
+    await tester.tap(restore);
+    await tester.tap(restore);
+    expect(opened, 1);
+    answer.complete(null);
+    await tester.pumpAndSettle();
+    answer = Completer()..complete(null);
+    await press(tester, restore);
+    expect(opened, 2);
+  });
+
   testWidgets('there is nothing to back up in an empty journal', (
     tester,
   ) async {

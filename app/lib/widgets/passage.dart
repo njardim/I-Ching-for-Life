@@ -7,6 +7,7 @@ import '../language.dart';
 import '../theme.dart';
 import 'controls.dart';
 import 'hexagram.dart';
+import 'sheet.dart';
 import 'whole_words.dart';
 
 /// "11, Free Flow", or the pinyin while the hexagram has no text.
@@ -71,16 +72,9 @@ class _PassageTextState extends State<PassageText> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Semantics(
-          header: true,
-          child: Text(
-            widget.title,
-            style: ink.text(
-              18,
-              color: widget.large || widget.marked ? ink.ink : ink.soft,
-              strong: true,
-            ),
-          ),
+        PartTitle(
+          widget.title,
+          color: widget.large || widget.marked ? ink.ink : null,
         ),
         const SizedBox(height: 4),
         if (widget.rendering case final rendering?)
@@ -202,38 +196,33 @@ class HexagramHeading extends StatelessWidget {
         const SizedBox(width: 22),
         Expanded(
           flex: 13,
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Semantics(
-                header: true,
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    ExcludeSemantics(
-                      child: MediaQuery.withNoTextScaling(
-                        child: Text(
-                          hexagram.chinese,
-                          maxLines: 1,
-                          softWrap: false,
-                          style: ink.chinese(
-                            (hexagram.chinese.length > 1 ? 66 : 88) * scale,
-                            height: 1.1,
-                          ),
-                        ),
+          child: Semantics(
+            header: true,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                ExcludeSemantics(
+                  child: MediaQuery.withNoTextScaling(
+                    child: Text(
+                      hexagram.chinese,
+                      maxLines: 1,
+                      softWrap: false,
+                      style: ink.chinese(
+                        (hexagram.chinese.length > 1 ? 66 : 88) * scale,
+                        height: 1.1,
                       ),
                     ),
-                    SizedBox(height: 8 * scale),
-                    if (text != null)
-                      WholeWords(text.name, ink.text(37 * scale, height: 1.1)),
-                    Text(
-                      '${hexagram.number}, ${hexagram.pinyin}',
-                      style: ink.text(18, color: ink.soft),
-                    ),
-                  ],
+                  ),
                 ),
-              ),
-            ],
+                SizedBox(height: 8 * scale),
+                if (text != null)
+                  WholeWords(text.name, ink.text(37 * scale, height: 1.1)),
+                Text(
+                  '${hexagram.number}, ${hexagram.pinyin}',
+                  style: ink.text(18, color: ink.soft),
+                ),
+              ],
+            ),
           ),
         ),
       ],
@@ -300,13 +289,7 @@ class HexagramBody extends StatelessWidget {
         ),
         if (text != null) ...[
           const SizedBox(height: 10),
-          Semantics(
-            header: true,
-            child: Text(
-              phrases(Phrase.meaning),
-              style: ink.text(18, color: ink.soft, strong: true),
-            ),
-          ),
+          PartTitle(phrases(Phrase.meaning)),
           for (final part in text.reading) Paragraph(part.text),
         ],
       ],
@@ -450,12 +433,9 @@ class ReflectionQuestions extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Semantics(
-          header: true,
-          child: Text(
-            Texts.of(context).phrases(Phrase.threeQuestions),
-            style: ink.text(18, color: ink.green, strong: true),
-          ),
+        PartTitle(
+          Texts.of(context).phrases(Phrase.threeQuestions),
+          color: ink.green,
         ),
         for (final question in questions)
           Padding(

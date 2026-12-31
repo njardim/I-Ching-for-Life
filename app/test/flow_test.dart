@@ -408,6 +408,39 @@ void main() {
     expect(find.textContaining('Leitura de'), findsNothing);
   });
 
+  testWidgets('whichever coin came first, leaving asks', (tester) async {
+    await openApp(
+      tester,
+      device: FakeDevice({'welcomed': true, 'realCoins': true}),
+    );
+    await tester.tap(find.text('Começar'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.bySemanticsLabel('Moeda por indicar').last);
+    await tester.pumpAndSettle();
+    await goBack(tester);
+    expect(find.text('Deixar este lançamento?'), findsOneWidget);
+  });
+
+  testWidgets('an old reading can go back to January 1900', (tester) async {
+    await openApp(
+      tester,
+      device: FakeDevice({'welcomed': true, 'realCoins': true}),
+      size: const Size(390, 1500),
+      now: DateTime(1901, 2, 3),
+    );
+    await tester.tap(find.text('Começar'));
+    await tester.pumpAndSettle();
+    await press(tester, find.text('É uma leitura antiga'));
+    await press(tester, find.text('1900'));
+    expect(find.text('fevereiro 1900'), findsOneWidget);
+    for (var i = 0; i < 2; i++) {
+      await press(tester, find.bySemanticsLabel('Mês anterior'));
+      expect(find.text('janeiro 1900'), findsOneWidget);
+    }
+    await press(tester, find.text('1'));
+    expect(find.text('Data da leitura: 1 de janeiro de 1900'), findsOneWidget);
+  });
+
   testWidgets('an old reading starts on today and never goes past it', (
     tester,
   ) async {

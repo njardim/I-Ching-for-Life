@@ -19,8 +19,8 @@ class ContentsScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final ink = Ink.of(context);
     final phrases = Texts.of(context).phrases;
-    Widget entry(Phrase phrase, WidgetBuilder page) => Press(
-      onPressed: () => Navigator.push(context, SheetRoute<void>(page)),
+    Widget entry(Phrase phrase, Widget page) => Press(
+      onPressed: () => openPage<void>(context, page),
       child: Padding(
         padding: const EdgeInsets.symmetric(vertical: 9),
         child: Row(
@@ -38,14 +38,11 @@ class ContentsScreen extends StatelessWidget {
         const SizedBox(height: 14),
         PageTitle(phrases(Phrase.contents)),
         const SizedBox(height: 26),
-        entry(Phrase.journal, (_) => const JournalScreen()),
-        entry(Phrase.allHexagrams, (_) => const HexagramsScreen()),
-        entry(
-          Phrase.learn,
-          (_) => const TextScreen(ContentPage.learn, Phrase.learn),
-        ),
-        entry(Phrase.settings, (_) => const SettingsScreen()),
-        entry(Phrase.about, (_) => const AboutScreen()),
+        entry(Phrase.journal, const JournalScreen()),
+        entry(Phrase.allHexagrams, const HexagramsScreen()),
+        entry(Phrase.learn, const TextScreen(ContentPage.learn, Phrase.learn)),
+        entry(Phrase.settings, const SettingsScreen()),
+        entry(Phrase.about, const AboutScreen()),
       ],
     );
   }

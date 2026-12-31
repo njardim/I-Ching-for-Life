@@ -59,11 +59,9 @@ class ReadingScreen extends StatelessWidget {
   }
 
   Future<void> _save(BuildContext context) async {
-    final record = await Navigator.push(
+    final record = await openPage<ReadingRecord>(
       context,
-      SheetRoute<ReadingRecord>(
-        (_) => SaveScreen(consultation: consultation, question: question),
-      ),
+      SaveScreen(consultation: consultation, question: question),
     );
     if (record == null || !context.mounted) return;
     await Navigator.pushReplacement(
@@ -75,7 +73,8 @@ class ReadingScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ink = Ink.of(context);
-    final phrases = Texts.of(context).phrases;
+    final texts = Texts.of(context);
+    final phrases = texts.phrases;
     return PopScope(
       canPop: false,
       onPopInvokedWithResult: (didPop, _) {
@@ -101,14 +100,12 @@ class ReadingScreen extends StatelessWidget {
           TextAction(
             phrases(Phrase.share),
             size: 20,
-            onPressed: () => Navigator.push(
+            onPressed: () => openPage<void>(
               context,
-              SheetRoute<void>(
-                (_) => ShareScreen(
-                  reading: consultation.reading,
-                  question: question,
-                  texts: Texts.of(context),
-                ),
+              ShareScreen(
+                reading: consultation.reading,
+                question: question,
+                texts: texts,
               ),
             ),
           ),
@@ -181,9 +178,8 @@ class ReadingBody extends StatelessWidget {
   final Widget? remarks;
 
   /// The page of [hexagram] on top of this one, which waits as it is.
-  void _open(BuildContext context, Hexagram hexagram) => unawaited(
-    Navigator.push(context, SheetRoute<void>((_) => HexagramScreen(hexagram))),
-  );
+  void _open(BuildContext context, Hexagram hexagram) =>
+      unawaited(openPage<void>(context, HexagramScreen(hexagram)));
 
   @override
   Widget build(BuildContext context) {

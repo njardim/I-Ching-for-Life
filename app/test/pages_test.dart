@@ -149,8 +149,20 @@ void main() {
     await touch(find.text(contents));
     await look('contents');
     await touch(find.text(hexagrams));
-    await look('hexagrams');
-    await touch(find.textContaining('60, '));
+    // Its rows are made only when they come into sight.
+    final list = find.byType(CustomScrollView);
+    final rows = find.descendant(of: list, matching: find.byType(Scrollable));
+    final all = tester.state<ScrollableState>(rows);
+    while (true) {
+      await look('hexagrams, from ${all.position.pixels}');
+      if (all.position.extentAfter == 0) break;
+      await tester.drag(list, const Offset(0, -400));
+      await tester.pumpAndSettle();
+    }
+    expect(find.textContaining('64, '), findsOneWidget);
+    final sixty = find.textContaining('60, ');
+    await tester.scrollUntilVisible(sixty, -100, scrollable: rows);
+    await touch(sixty);
     await look('hexagram');
     await back();
     await back();

@@ -118,7 +118,6 @@ class _LockLineState extends State<_LockLine> {
 
   @override
   Widget build(BuildContext context) {
-    final ink = Ink.of(context);
     final phrases = Texts.of(context).phrases;
     final scope = AppScope.of(context);
     return Column(
@@ -130,11 +129,7 @@ class _LockLineState extends State<_LockLine> {
           value: scope.settings.lock,
           onChanged: (on) => unawaited(_turn(scope, on: on)),
         ),
-        if (_noCode)
-          Semantics(
-            liveRegion: true,
-            child: Text(phrases(Phrase.lockNoCode), style: ink.text(18)),
-          ),
+        if (_noCode) News(phrases(Phrase.lockNoCode)),
       ],
     );
   }

@@ -180,24 +180,20 @@ class _RecordScreenState extends State<RecordScreen> {
       const Rule(seed: 9),
       TextAction(
         phrases(Phrase.share),
-        onPressed: () => Navigator.push(
+        onPressed: () => openPage<void>(
           context,
-          SheetRoute<void>(
-            (_) => ShareScreen(
-              reading: reading,
-              question: remarks.question,
-              // What the user sees is what is shared.
-              texts: then ?? texts,
-            ),
+          ShareScreen(
+            reading: reading,
+            question: remarks.question,
+            // What the user sees is what is shared.
+            texts: then ?? texts,
           ),
         ),
       ),
       TextAction(
         phrases(Phrase.edit),
-        onPressed: () => Navigator.push(
-          context,
-          SheetRoute<ReadingRecord>((_) => SaveScreen.change(record)),
-        ),
+        onPressed: () =>
+            openPage<ReadingRecord>(context, SaveScreen.change(record)),
       ),
       if (then != null)
         TextAction(
@@ -235,10 +231,7 @@ class _AboutBackup extends StatelessWidget {
           Text(phrases(Phrase.backupNotice), style: ink.text(18, height: 1.4)),
           TextAction(
             phrases(Phrase.backup),
-            onPressed: () => Navigator.push(
-              context,
-              SheetRoute<void>((_) => const BackupScreen()),
-            ),
+            onPressed: () => openPage<void>(context, const BackupScreen()),
           ),
           const Rule(seed: 24),
         ],
@@ -260,13 +253,7 @@ class _Notes extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Semantics(
-            header: true,
-            child: Text(
-              Texts.of(context).phrases(Phrase.notes),
-              style: ink.text(18, color: ink.soft, strong: true),
-            ),
-          ),
+          PartTitle(Texts.of(context).phrases(Phrase.notes)),
           const SizedBox(height: 4),
           Text(notes, style: ink.text(18.5, height: 1.45)),
         ],
@@ -284,14 +271,10 @@ class ProblemText extends StatelessWidget {
   final JournalProblem problem;
 
   @override
-  Widget build(BuildContext context) => Semantics(
-    liveRegion: true,
-    child: Text(
-      Texts.of(context).phrases(switch (problem) {
-        JournalProblem.closed => Phrase.journalClosed,
-        JournalProblem.newer => Phrase.journalNewer,
-      }),
-      style: Ink.of(context).text(19),
-    ),
+  Widget build(BuildContext context) => News(
+    Texts.of(context).phrases(switch (problem) {
+      JournalProblem.closed => Phrase.journalClosed,
+      JournalProblem.newer => Phrase.journalNewer,
+    }),
   );
 }

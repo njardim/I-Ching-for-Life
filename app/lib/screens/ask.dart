@@ -43,13 +43,11 @@ class _AskScreenState extends State<AskScreen> {
     FocusManager.instance.primaryFocus?.unfocus();
     final question = _question.text.trim();
     final real = AppScope.of(context, listen: false).settings.realCoins;
-    final finished = await Navigator.push<bool>(
+    final finished = await openPage<bool>(
       context,
-      SheetRoute(
-        (_) => real
-            ? RealCastScreen(question: question)
-            : VirtualCastScreen(question: question),
-      ),
+      real
+          ? RealCastScreen(question: question)
+          : VirtualCastScreen(question: question),
     );
     // After a reading the page starts again. After a cast that was left, the
     // question is still there.
@@ -77,10 +75,7 @@ class _AskScreenState extends State<AskScreen> {
         child: TextAction(
           phrases(Phrase.contents),
           color: ink.soft,
-          onPressed: () => Navigator.push(
-            context,
-            SheetRoute<void>((_) => const ContentsScreen()),
-          ),
+          onPressed: () => openPage<void>(context, const ContentsScreen()),
         ),
       ),
       children: [
@@ -100,11 +95,9 @@ class _AskScreenState extends State<AskScreen> {
         TextAction(
           phrases(Phrase.askHow),
           size: 17,
-          onPressed: () => Navigator.push(
+          onPressed: () => openPage<void>(
             context,
-            SheetRoute<void>(
-              (_) => const TextScreen(ContentPage.asking, Phrase.askHow),
-            ),
+            const TextScreen(ContentPage.asking, Phrase.askHow),
           ),
         ),
         const Spacer(),
