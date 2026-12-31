@@ -56,9 +56,7 @@ class MainActivity : FlutterActivity() {
                 "unseal" -> cipher(call, result) { open(it) }
                 "keepFile" -> files.keep(call.argument("name")!!, call.argument("file")!!, result)
                 "pickFile" -> files.pick(call.arguments as Int, result)
-                "forgetEverything" -> {
-                    settings().edit().clear().apply()
-                    lock.hidePages(false)
+                "forgetShared" -> {
                     sharing.forget()
                     result.success(null)
                 }

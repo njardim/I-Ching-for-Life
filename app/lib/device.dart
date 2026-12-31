@@ -75,9 +75,9 @@ abstract interface class Device {
   /// `large`.
   Future<Uint8List?> pickFile(int most);
 
-  /// Forgets the settings and all else that the phone keeps for the app, but
-  /// not the folder of the journal.
-  Future<void> forgetEverything();
+  /// Deletes the pictures given to share, which stay a little while for the
+  /// other app to read.
+  Future<void> forgetShared();
 
   /// Plays a sound, unless the phone is silenced.
   void play(Sound sound);
@@ -160,7 +160,7 @@ final class PhoneDevice implements Device {
       _calls.invokeMethod('pickFile', most);
 
   @override
-  Future<void> forgetEverything() => _calls.invokeMethod('forgetEverything');
+  Future<void> forgetShared() => _calls.invokeMethod('forgetShared');
 
   @override
   void play(Sound sound) => _calls

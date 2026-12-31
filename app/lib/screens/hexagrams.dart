@@ -8,6 +8,7 @@ import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
 import '../widgets/passage.dart';
 import '../widgets/sheet.dart';
+import '../widgets/whole_words.dart';
 
 /// The 64 hexagrams in the order of King Wen.
 class HexagramsScreen extends StatelessWidget {
@@ -25,9 +26,10 @@ class HexagramsScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final ink = Ink.of(context);
     final texts = Texts.of(context);
     return Sheet(
+      rowCount: Hexagram.all.length,
+      row: (context, index) => _row(context, Hexagram.all[index]),
       children: [
         const SizedBox(height: 14),
         PageTitle(
@@ -42,40 +44,41 @@ class HexagramsScreen extends StatelessWidget {
             size: 21,
             onPressed: () => Navigator.pop(context, anyHexagram),
           ),
-        for (final hexagram in Hexagram.all)
-          Press(
-            onPressed: () => _choosing
-                ? Navigator.pop(context, hexagram.number)
-                : Navigator.push(
-                    context,
-                    SheetRoute<void>((_) => HexagramScreen(hexagram)),
-                  ),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(vertical: 8),
-              child: Row(
-                children: [
-                  ExcludeSemantics(child: SmallHexagram(hexagram.pattern)),
-                  const SizedBox(width: 18),
-                  Expanded(
-                    child: WholeWords(
-                      nameOf(hexagram, texts),
-                      ink.text(21, height: 1.2),
-                    ),
-                  ),
-                  ExcludeSemantics(
-                    // An ornament here: the name has the room.
-                    child: MediaQuery.withNoTextScaling(
-                      child: Text(
-                        hexagram.chinese,
-                        style: ink.chinese(24, height: 1.2),
-                      ),
-                    ),
-                  ),
-                ],
+      ],
+    );
+  }
+
+  Widget _row(BuildContext context, Hexagram hexagram) {
+    final ink = Ink.of(context);
+    final texts = Texts.of(context);
+    return Press(
+      onPressed: () => _choosing
+          ? Navigator.pop(context, hexagram.number)
+          : openPage<void>(context, HexagramScreen(hexagram)),
+      child: Padding(
+        padding: const EdgeInsets.symmetric(vertical: 8),
+        child: Row(
+          children: [
+            ExcludeSemantics(child: SmallHexagram(hexagram.pattern)),
+            const SizedBox(width: 18),
+            Expanded(
+              child: WholeWords(
+                nameOf(hexagram, texts),
+                ink.text(21, height: 1.2),
               ),
             ),
-          ),
-      ],
+            ExcludeSemantics(
+              // An ornament here: the name has the room.
+              child: MediaQuery.withNoTextScaling(
+                child: Text(
+                  hexagram.chinese,
+                  style: ink.chinese(24, height: 1.2),
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
     );
   }
 }
@@ -94,8 +97,8 @@ class HexagramScreen extends StatelessWidget {
     final phrases = texts.phrases;
     final text = texts.hexagrams[hexagram.number];
     return Sheet(
+      title: phrases(Phrase.hexagramPage),
       children: [
-        const SizedBox(height: 8),
         HexagramHeading(hexagram: hexagram, lines: stableLines(hexagram)),
         const SizedBox(height: 22),
         if (text != null) Paragraph(text.essence.text),

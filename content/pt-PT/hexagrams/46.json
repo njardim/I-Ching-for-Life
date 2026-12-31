@@ -6,7 +6,7 @@
   "judgement": "Subida. O caminho está todo aberto. Por ela se chega a ver quem é grande; não se aflija. Avançar para sul: boa fortuna.",
   "image": "Dentro da terra cresce uma árvore: subida. Assim, a pessoa nobre, seguindo a virtude, junta o que é pequeno até ficar alto e grande.",
   "essence": {
-    "text": "É assim que uma árvore sobe: de dentro da terra, sem pressa, contornando o que lhe aparece pela frente. Nada barra o caminho, e o esforço vale a pena. Procure quem lhe pode dar a mão, e faça-o sem medo. A grande altura que vê nos outros fez-se de coisas pequenas, umas sobre as outras.",
+    "text": "É assim que uma árvore sobe: de dentro da terra, sem pressa, contornando o que lhe aparece pela frente. Nada barra o caminho, e o esforço vale a pena. Procure quem pode ajudar, e faça-o sem medo. A grande altura que vê nos outros fez-se de coisas pequenas, umas sobre as outras.",
     "basis": [
       "zh:46.judgement",
       "zh:46.tuan",
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "O que é brando sobe quando chega o seu tempo, diz o comentário antigo. Não força: é suave por dentro e encontra em cima terreno aberto. Por isso o texto pede que não nos aflijamos. Ir ter com alguém importante pode meter medo, e Wilhelm responde que aqui não há que temer, e que é preciso deitar mãos ao trabalho.",
+      "text": "O que é brando sobe quando chega o seu tempo, diz o comentário antigo. Não força: é suave por dentro e encontra em cima terreno aberto. É por isso que o texto diz que não nos aflijamos. Ir ter com alguém importante pode meter medo, e Wilhelm responde que aqui não há que temer, e que é preciso deitar mãos ao trabalho.",
       "basis": [
         "zh:46.tuan",
         "zh:46.judgement",
@@ -51,9 +51,9 @@
   ],
   "lines": [
     {
-      "rendering": "Subida que encontra confiança: grande boa fortuna.",
+      "rendering": "Subir com a confiança de outros: grande boa fortuna.",
       "essence": {
-        "text": "Está mesmo em baixo, como uma raiz, e ainda ninguém ouviu falar de si. Mas os de cima, diz a imagem pequena, querem o mesmo: há um parentesco, e dele vem a confiança. Com confiança, já se pode começar. Suba com eles, sem fingir que vai mais adiante do que vai. Quem é que já acredita em si, talvez mais do que o seu próprio juízo?",
+        "text": "Está mesmo em baixo, como uma raiz, e ainda ninguém ouviu falar de si. Mas os de cima, diz a imagem pequena, querem o mesmo: há um parentesco, e dele vem a confiança. Com confiança, já se pode começar. Suba com eles, sem fingir que vai mais adiante do que vai. Quem é que já acredita em si, talvez mais do que a própria pessoa que pergunta?",
         "basis": [
           "zh:46.1",
           "zh:46.1.small",
@@ -63,7 +63,7 @@
       }
     },
     {
-      "rendering": "Com sinceridade, é favorável fazer uma oferenda, mesmo pequena. Sem culpa.",
+      "rendering": "Com sinceridade, é favorável fazer a oferenda simples. Sem culpa.",
       "essence": {
         "text": "Alguém forte e um pouco rude, com poucas maneiras e pouco para dar. Não faz mal, diz a linha: o que há de verdadeiro nota-se, e a oferta simples é aceite. A imagem pequena fala até de alegria. Não é preciso enfeitar a coisa para que a recebam. O que apresentaria hoje, se deixasse de esperar que tivesse melhor aspeto?",
         "basis": [
@@ -90,7 +90,7 @@
     {
       "rendering": "O rei faz uma oferenda no monte Qi. Boa fortuna, sem culpa.",
       "essence": {
-        "text": "O monte Qi ficava na terra da casa de Zhou, antes de ela governar o mundo. Quem subiu volta lá, e agradece. O Zhengyi lê nisto uma mão aberta: há outros a subir também, e mais vale recebê-los do que barrar-lhes o caminho. A que lugar, ou a quem, deve uma palavra de gratidão nesta subida?",
+        "text": "O monte Qi ficava na terra natal da casa de Zhou, antes de ela governar o mundo. Quem subiu volta lá, e agradece. O Zhengyi lê nisto uma mão aberta: há outros a subir também, e mais vale recebê-los do que barrar-lhes o caminho. A que lugar, ou a quem, deve uma palavra de gratidão nesta subida?",
         "basis": [
           "zh:46.4",
           "zh:46.4.small",
@@ -103,7 +103,7 @@
     {
       "rendering": "Firmeza e retidão: boa fortuna. Subir os degraus.",
       "essence": {
-        "text": "Está quase lá, e é precisamente aqui que apetece saltar uns degraus. Wilhelm recomenda o contrário: ir devagar, quase a hesitar, e manter a sobriedade no meio do êxito. A imagem pequena diz que o que se queria se cumpre em grande. Os degraus existem para se usarem, um a seguir ao outro. Que degrau gostaria de saltar, e o que é que ele sustenta?",
+        "text": "Está quase lá, e é precisamente aqui que está a tentação de saltar uns degraus. Wilhelm recomenda o contrário: ir devagar, quase a hesitar, e manter a sobriedade no meio do êxito. A imagem pequena diz que o que se queria se cumpre em grande. Os degraus existem para se usarem, um a seguir ao outro. Que degrau gostaria de saltar, e o que é que ele sustenta?",
         "basis": [
           "zh:46.5",
           "zh:46.5.small",
@@ -116,7 +116,7 @@
     {
       "rendering": "Subida às escuras. É favorável manter, sem cessar, firmeza e retidão.",
       "essence": {
-        "text": "Sobe-se porque sempre se subiu, sem ver para onde. Wilhelm diz que quem assim faz só sabe avançar, nunca recuar, e se esgota. A imagem pequena vê a riqueza a minguar. O que a linha pede que continue sem descanso é outra coisa: a consciência em cada gesto, dia após dia. O que aconteceria se parasse um pouco neste patamar?",
+        "text": "Sobe-se porque sempre se subiu, sem ver para onde. Wilhelm diz que quem assim faz só sabe avançar, nunca recuar, e se esgota. A imagem pequena vê a riqueza a minguar. O que a linha pede que continue sem descanso é outra coisa: agir com consciência, dia após dia. O que aconteceria se parasse um pouco neste patamar?",
         "basis": [
           "zh:46.6",
           "zh:46.6.small",

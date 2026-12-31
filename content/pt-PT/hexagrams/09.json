@@ -3,10 +3,10 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Retido pelo Pequeno",
-  "judgement": "Retido pelo pequeno. O caminho está aberto. Nuvens densas, sem chuva, dos nossos arredores a oeste.",
+  "judgement": "Retido pelo pequeno. O caminho está aberto. Nuvens densas que não dão chuva, vindas dos nossos arredores a oeste.",
   "image": "O vento passa no céu: retido pelo pequeno. Assim, a pessoa nobre apura a beleza da cultura e da virtude.",
   "essence": {
-    "text": "Algo pequeno segura algo grande e, por agora, consegue. As nuvens estão densas e a chuva não cai. Não é um fracasso: o caminho está aberto, mas só têm efeito os meios brandos e os passos modestos. Aproveite para apurar o que tem nas mãos, e deixe a grande ação esperar até as nuvens estarem prontas.",
+    "text": "Algo pequeno está a reter algo grande e, por agora, consegue. As nuvens estão densas, a chuva não cai. Não é um fracasso: o caminho está aberto, mas só têm efeito os meios brandos e os passos modestos. Aproveite o tempo para apurar o que tem nas mãos, e deixe a grande ação esperar até as nuvens estarem prontas.",
     "basis": [
       "zh:9.judgement",
       "zh:9.tuan",
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "Uma linha partida, no quarto lugar, segura cinco inteiras. O comentário antigo diz que o consegue porque está onde deve estar e as outras lhe respondem. É uma mão branda, um vento que junta nuvens e ainda não as pode fazer chover. Os fortes ficam mais lentos, não vencidos.",
+      "text": "Uma linha partida, no quarto lugar, retém cinco inteiras. O comentário antigo diz que o consegue porque está onde deve estar e as outras lhe respondem. É uma mão branda, um vento que junta nuvens e ainda não as pode transformar em chuva. Os fortes ficam mais lentos, não vencidos.",
       "basis": [
         "zh:9.tuan",
         "zhengyi:9",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "text": "Nuvens do oeste e nenhuma chuva: Legge e Wilhelm veem aqui a situação do rei Wen, que vinha do oeste e ainda não podia fazer o bem que queria. Tinha a persuasão amiga e a paciência, e pouco mais. O juízo chama a isto um caminho aberto. Há muito que se pode preparar num tempo em que nada de grande se pode fazer.",
+      "text": "Nuvens do oeste e nenhuma chuva: tanto Legge como Wilhelm veem nisto a situação do rei Wen, que vinha do oeste e ainda não podia fazer o bem que pretendia. Tinha a persuasão amiga e a paciência, e pouco mais. O juízo chama a isto um caminho aberto. Há muito que se pode preparar num tempo em que nada de grande se pode fazer.",
       "basis": [
         "zh:9.judgement",
         "legge:9",
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "text": "Se um pequeno obstáculo faz esperar, empurrar com mais força raramente resolve. Olhe para os pormenores: o tom de uma carta, um hábito, um ofício que pode melhorar, a maneira como trata quem lhe diz que não. A imagem fala de apurar a cultura e a virtude, coisa que ninguém pode reter. O que melhorar agora é o que a chuva há de encontrar quando vier.",
+      "text": "Se um pequeno obstáculo obriga a esperar, empurrar com mais força raramente é a resposta. Olhe para os pormenores: o tom de uma carta, um hábito, uma competência que poderia ser melhor, a maneira como trata a pessoa que diz que não. A imagem fala de apurar a cultura e a virtude, e isso ninguém pode reter. O que melhorar agora é o que a chuva há de encontrar quando vier.",
       "basis": [
         "zh:9.image",
         "zhengyi:9.image",
@@ -41,15 +41,15 @@
     }
   ],
   "questions": [
-    "Que coisa pequena lhe trava o passo, e o que protege ela?",
-    "Onde iria a brandura mais longe do que a força?",
+    "Que coisa pequena lhe está a travar o passo, e o que protege ela?",
+    "Onde chegaria a brandura mais longe do que a força?",
     "Que pormenor poderia melhorar esta semana?"
   ],
   "lines": [
     {
       "rendering": "Regressar pelo próprio caminho. Que culpa poderia haver nisso? Boa fortuna.",
       "essence": {
-        "text": "O forte quis avançar, encontrou resistência e voltou à estrada que é a sua. A linha quase sorri: que mal poderia haver nisso? Desistir de um empurrão não é desistir da viagem; é escolher o passo em que se anda em liberdade. Que caminho era o seu, antes de começar a forçar outro?",
+        "text": "O forte quis avançar à força, encontrou resistência e voltou à estrada que é a sua. A linha quase sorri: que mal poderia haver nisso? Desistir de um empurrão não é desistir da viagem; é escolher o passo em que se anda em liberdade. Que caminho era o seu, antes de começar a forçar outro?",
         "basis": [
           "zh:9.1",
           "zh:9.1.small",
@@ -60,7 +60,7 @@
     {
       "rendering": "Regressar, deixando-se conduzir. Boa fortuna.",
       "essence": {
-        "text": "Ao ver que outros voltaram atrás a tempo, alguém regressa com eles e poupa-se a uma recusa certa. O comentário nota que, assim, também não se perde a si próprio. É preciso alguma humildade para aprender com a experiência alheia em vez de a repetir. Quem já andou por esta estrada, e o que encontrou?",
+        "text": "Ao ver que outros voltaram atrás a tempo, alguém volta com eles e poupa-se a uma recusa certa. O comentário nota que, nisto, também não se perde a si próprio. É preciso alguma humildade para aprender com a experiência alheia em vez de a repetir. Quem já andou por esta estrada, e o que encontrou?",
         "basis": [
           "zh:9.2",
           "zh:9.2.small",
@@ -71,7 +71,7 @@
     {
       "rendering": "O carro perde os raios das rodas. Marido e mulher desviam os olhos um do outro.",
       "essence": {
-        "text": "Alguém quis passar à força, julgando fraco o obstáculo, e a roda desfez-se. Vêm depois as recriminações, em casa ou entre quem devia puxar para o mesmo lado. A linha mostra como acontece para que se possa reparar: primeiro a roda, depois o olhar. O que faltaria dizer para voltarem a encarar-se?",
+        "text": "Alguém tentou passar à força, julgando fraco o obstáculo, e a roda desfez-se. Vêm depois as recriminações, em casa ou entre quem devia puxar para o mesmo lado. A linha mostra como acontece para que se possa reparar: primeiro a roda, depois o olhar. O que teria de ser dito para voltarem a encarar-se?",
         "basis": [
           "zh:9.3",
           "zh:9.3.small",
@@ -83,7 +83,7 @@
     {
       "rendering": "Há sinceridade: o sangue vai-se, o temor sai. Sem culpa.",
       "essence": {
-        "text": "Uma contra muitas, no lugar mais exposto da figura. O que a protege não é a força, é a sinceridade: quem está acima reconhece-a e dá-lhe apoio, e o medo de sair ferido desfaz-se. A verdade dita sem interesse próprio consegue conter até os poderosos. O que diria, se falasse apenas pelo bem do assunto?",
+        "text": "Uma contra muitas, no lugar mais exposto da figura. O que a protege não é a força, mas a sinceridade: quem está acima reconhece-a e dá-lhe apoio, e o medo de se ferir desfaz-se. A verdade dita sem interesse próprio consegue conter até os poderosos. O que diria, se falasse apenas pelo bem do assunto?",
         "basis": [
           "zh:9.4",
           "zh:9.4.small",
@@ -95,7 +95,7 @@
     {
       "rendering": "Há sinceridade que une. Riqueza, com os vizinhos.",
       "essence": {
-        "text": "Uma mão firme segura outra e não a larga, e a riqueza de uma passa a ser das duas. O comentário insiste: não ser rico sozinho. Quem tem mais reparte sem o fazer pesar, e recebe lealdade em troca. Com quem poderia repartir o que tem, e não só o que lhe sobra?",
+        "text": "Uma mão firme segura outra e não a larga, e a riqueza de uma passa a ser das duas. O comentário insiste: não ser rico sozinho. Quem tem mais reparte sem o fazer sentir aos outros, e recebe lealdade em troca. Com quem poderia repartir o que tem, e não só o que lhe sobra?",
         "basis": [
           "zh:9.5",
           "zh:9.5.small",
@@ -107,7 +107,7 @@
     {
       "rendering": "Já choveu, já tudo repousa: honrar a virtude que se acumulou. Para a esposa, firmeza e retidão: perigo. A lua está quase cheia. Se a pessoa nobre avança: infortúnio.",
       "essence": {
-        "text": "Finalmente chove. Pequenos esforços, somados, fizeram o que a força não conseguia. Com o êxito vem o aviso: a lua quase cheia está prestes a minguar, e o lado mais fraco, que prevaleceu, não deve gabar-se disso. A esposa é aqui a imagem desse lado. O que já é bastante, e se estragaria com mais um passo?",
+        "text": "Por fim, chove. Pequenos esforços, somados, fizeram o que a força não conseguia. Com o êxito vem o aviso: a lua quase cheia está prestes a minguar, e o lado mais fraco, que prevaleceu, não se deve gabar disso. A esposa é aqui a imagem desse lado. O que já é bastante, e se estragaria com mais um passo?",
         "basis": [
           "zh:9.6",
           "zh:9.6.small",

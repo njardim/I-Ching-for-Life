@@ -6,7 +6,7 @@
   "judgement": "Inexperiência. O caminho está aberto. Não sou eu que procuro o jovem inexperiente; é o jovem inexperiente que me procura. À primeira consulta respondo; à segunda e à terceira há desrespeito, e ao desrespeito não respondo. É favorável manter firmeza e retidão.",
   "image": "No sopé da montanha brota uma nascente: inexperiência. Assim, a pessoa nobre age com decisão e alimenta a virtude.",
   "essence": {
-    "text": "Ainda não saber não é vergonha nenhuma. A nascente que acaba de brotar da montanha não conhece o seu curso e, mesmo assim, corre. O caminho está aberto a quem procura um mestre, pergunta a sério e leva consigo a primeira resposta. Perguntar outra vez até ouvir outra coisa só turva a água.",
+    "text": "Ainda não saber não é motivo de vergonha. Uma nascente que acaba de brotar da montanha não conhece o seu curso e, mesmo assim, corre. O caminho está aberto a quem procura um mestre, pergunta a sério e leva a peito a primeira resposta. Perguntar outra e outra vez até ouvir outra coisa só turva a água.",
     "basis": [
       "zh:4.judgement",
       "zh:4.tuan",
@@ -16,14 +16,14 @@
   },
   "reading": [
     {
-      "text": "Em baixo há perigo, em cima uma montanha que detém. Ficar parado diante do que é perigoso, sem saber o que fazer: é assim que o comentário antigo retrata a inexperiência. Não ralha. Diz que alimentar o que é justo em quem ainda não sabe é obra de sábios.",
+      "text": "Em baixo há perigo, em cima uma montanha que detém. Ficar parado diante do que é perigoso, sem saber o que fazer: é assim que o comentário antigo retrata a inexperiência. Não ralha. Diz que alimentar o que é reto em quem ainda não sabe é obra de sábios.",
       "basis": [
         "zh:4.tuan",
         "wilhelm:4"
       ]
     },
     {
-      "text": "O juízo fala com a voz de quem é consultado. Quem aprende tem de vir por si; o mestre não corre atrás dele. A primeira pergunta, feita com sinceridade, recebe resposta. A segunda e a terceira, sobre o mesmo, já não procuram luz, procuram uma resposta mais agradável, e encontram silêncio. Isto vale também para este livro.",
+      "text": "O juízo fala com a voz de quem é consultado. Quem aprende tem de vir por si; o mestre não corre atrás dele. A primeira pergunta, feita com sinceridade, recebe resposta. A segunda e a terceira, sobre o mesmo, já não procuram luz, mas uma resposta mais agradável, e encontram silêncio. Isto vale também para este livro.",
       "basis": [
         "zh:4.judgement",
         "zh:4.tuan",
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "text": "A nascente enche cada cova do caminho antes de seguir adiante. Aprenda assim: sem saltar, uma coisa depois da outra, até ser mesmo sua. Se neste assunto é quem sabe, responda com clareza, uma vez, e deixe ao outro espaço para tentar. Se é quem não sabe, diga-o. É a maneira mais curta de começar.",
+      "text": "A nascente enche cada cova no seu caminho antes de seguir adiante. Aprenda assim: sem saltar etapas, uma coisa depois da outra, até ser mesmo sua. Se neste assunto é quem sabe, responda com clareza, uma vez, e deixe ao outro espaço para tentar. Se é quem não sabe, diga-o. É a maneira mais curta de começar.",
       "basis": [
         "zh:4.image",
         "wilhelm:4.image"
@@ -40,7 +40,7 @@
     }
   ],
   "questions": [
-    "O que é que ainda não sabe, e a quem ainda não perguntou?",
+    "O que é que ainda não sabe aqui, e a quem ainda não perguntou?",
     "Que resposta já recebeu e preferia não ter ouvido?",
     "O que faria de outra maneira, se se permitisse ser principiante?"
   ],
@@ -48,7 +48,7 @@
     {
       "rendering": "Abrir a inexperiência. É favorável usar o castigo, e tirar as grilhetas. Ir adiante dessa maneira: embaraço.",
       "essence": {
-        "text": "Aprender começa por levar uma regra a sério. Um pouco de disciplina mostra que o assunto não é brincadeira, e depois as grilhetas têm de sair: o fim era libertar. A severidade que se torna hábito só envergonha e seca a vontade de aprender. Que regra ainda lhe serve, e qual já não passa de uma corrente?",
+        "text": "Aprender começa por levar uma regra a sério. Um pouco de disciplina mostra que o assunto não é brincadeira, e depois as grilhetas têm de sair: o seu fim era libertar. A severidade que se torna hábito só envergonha as pessoas e seca a vontade de aprender. Que regra ainda lhe serve, e qual já não passa de uma corrente?",
         "basis": [
           "zh:4.1",
           "zh:4.1.small",
@@ -61,7 +61,7 @@
     {
       "rendering": "Acolher a inexperiência: boa fortuna. Receber esposa: boa fortuna. O filho sabe governar a casa.",
       "essence": {
-        "text": "Alguém tem força para dirigir e usa-a para ter paciência. Quem não sabe é bem-vindo ao seu lado, e ninguém é mandado embora por falta de jeito. É assim que um filho se torna capaz de governar a casa: a amparar os outros, e não a brilhar. Com os erros de quem poderia ser mais generoso esta semana?",
+        "text": "Alguém tem força para dirigir e usa-a para ter paciência. Quem não sabe é bem-vindo ao seu lado, e ninguém é mandado embora por falta de jeito. É assim que um filho se torna capaz de governar a casa: a carregar os outros, e não a brilhar. Com os erros de quem poderia ter um pouco mais de generosidade esta semana?",
         "basis": [
           "zh:4.2",
           "zh:4.2.small",
@@ -73,7 +73,7 @@
     {
       "rendering": "Não tomar esta mulher por esposa: vê um homem de metal e deixa de ser dona de si. Nada há de favorável.",
       "essence": {
-        "text": "Perante alguém forte ou brilhante, uma pessoa entrega-se por inteiro e fica sem nada de seu. A linha usa a imagem de um casamento precipitado, mas o padrão é o mesmo em qualquer admiração que nos peça para desaparecer. Desaconselha construir sobre ela. Onde anda a imitar, quando podia estar a aprender?",
+        "text": "Deslumbrada por alguém forte ou brilhante, uma pessoa entrega-se e fica sem nada de seu. A linha usa a imagem de um casamento precipitado, mas o padrão é o mesmo em qualquer admiração que nos peça para desaparecer. Desaconselha construir sobre ela. Onde anda a imitar, quando podia estar a aprender?",
         "basis": [
           "zh:4.3",
           "zh:4.3.small",
@@ -85,7 +85,7 @@
     {
       "rendering": "Em aperto na inexperiência: embaraço.",
       "essence": {
-        "text": "Aqui a ignorância fechou-se sobre si própria. O comentário antigo diz que esta linha está só, longe do que é sólido: não há por perto quem saiba, e talvez seja uma ideia teimosa que afasta quem poderia ajudar. É daí que vem o embaraço, e tem remédio. Quem, fora do círculo do costume, lhe poderia dizer se essa ideia se aguenta?",
+        "text": "Aqui a ignorância fechou-se sobre si própria. O comentário antigo diz que esta linha está só, longe do que é sólido: não há por perto quem saiba, e talvez uma ideia teimosa que mantém longe quem sabe. É daí que vem o embaraço, e tem remédio. Quem, fora do círculo do costume, lhe poderia dizer se essa ideia se aguenta?",
         "basis": [
           "zh:4.4",
           "zh:4.4.small",
@@ -96,7 +96,7 @@
     {
       "rendering": "O jovem inexperiente. Boa fortuna.",
       "essence": {
-        "text": "A melhor maneira de não saber: a abertura de uma criança que pergunta porque quer compreender. Esta linha ocupa o lugar de honra e, mesmo aí, apoia-se em quem sabe mais. O comentário antigo chama-lhe docilidade e brandura. O que perguntaria hoje, se não lhe importasse parecer ignorante?",
+        "text": "A melhor maneira de não saber: a abertura de uma criança que pergunta porque quer compreender. A linha está no lugar de honra e, mesmo aí, apoia-se em quem sabe mais. O comentário antigo chama a isto docilidade e brandura. O que perguntaria hoje, se não lhe importasse parecer ignorante?",
         "basis": [
           "zh:4.5",
           "zh:4.5.small",
@@ -108,7 +108,7 @@
     {
       "rendering": "Bater na inexperiência. Não é favorável fazer de salteador; é favorável afastar os salteadores.",
       "essence": {
-        "text": "Às vezes a ignorância faz estragos e é preciso uma resposta firme. A linha põe-lhe um limite: uma coisa é o golpe que protege, outra o que se vinga ou humilha, e este faz do mestre um salteador. O que quer exatamente impedir, e o que já seria mais do que o necessário para isso?",
+        "text": "Às vezes a ignorância faz mal e é preciso uma resposta firme. A linha põe-lhe um limite: uma coisa é o golpe que protege, outra o que se vinga ou humilha, e este faz do mestre um salteador. O que quer exatamente impedir, e o que já seria mais do que o necessário para isso?",
         "basis": [
           "zh:4.6",
           "zh:4.6.small",

@@ -112,6 +112,7 @@ class _RecordScreenState extends State<RecordScreen> {
           records.where((record) => record.id == widget.id).firstOrNull ??
           _record;
       return Sheet(
+        title: Texts.of(context).phrases(Phrase.readingPage),
         children: [
           if (record != null)
             ..._content(context, record)
@@ -133,36 +134,42 @@ class _RecordScreenState extends State<RecordScreen> {
         _shownThen.isNotEmpty &&
         (record.language != texts.language.code ||
             !mapEquals(_shownThen, textsOfReading(reading, texts)));
-    return [
-      if (widget.justSaved)
-        Semantics(
-          liveRegion: true,
-          child: Text(
-            phrases(Phrase.saved),
-            style: ink.text(17, color: ink.green, strong: true),
+    final opening = Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        if (widget.justSaved)
+          Semantics(
+            liveRegion: true,
+            child: Text(
+              phrases(Phrase.saved),
+              style: ink.text(17, color: ink.green, strong: true),
+            ),
           ),
-        ),
-      if (_explains) const _AboutBackup(),
-      WhenItWas(consultation),
-      if (remarks.tags.isNotEmpty)
-        Text(
-          namesOfTags(remarks.tags, phrases),
-          style: ink.text(17, color: ink.green),
-        ),
-      const SizedBox(height: 14),
-      if (remarks.question.isNotEmpty) QuestionAbove(remarks.question),
-      if (then != null)
-        Padding(
-          padding: const EdgeInsets.only(bottom: 14),
-          child: Text(
-            phrases(Phrase.textThenNote),
+        if (_explains) const _AboutBackup(),
+        WhenItWas(consultation),
+        if (remarks.tags.isNotEmpty)
+          Text(
+            namesOfTags(remarks.tags, phrases),
             style: ink.text(17, color: ink.green),
           ),
-        ),
+        const SizedBox(height: 14),
+        if (remarks.question.isNotEmpty) QuestionAsked(remarks.question),
+        if (then != null)
+          Padding(
+            padding: const EdgeInsets.only(bottom: 14),
+            child: Text(
+              phrases(Phrase.textThenNote),
+              style: ink.text(17, color: ink.green),
+            ),
+          ),
+      ],
+    );
+    return [
       Texts(
         library: then ?? texts,
         child: ReadingBody(
           reading,
+          opening: [Texts(library: texts, child: opening)],
           remarks: remarks.notes.isEmpty
               ? null
               // The user's own words stay among the words of today.
@@ -173,24 +180,20 @@ class _RecordScreenState extends State<RecordScreen> {
       const Rule(seed: 9),
       TextAction(
         phrases(Phrase.share),
-        onPressed: () => Navigator.push(
+        onPressed: () => openPage<void>(
           context,
-          SheetRoute<void>(
-            (_) => ShareScreen(
-              reading: reading,
-              question: remarks.question,
-              // What the user sees is what is shared.
-              texts: then ?? texts,
-            ),
+          ShareScreen(
+            reading: reading,
+            question: remarks.question,
+            // What the user sees is what is shared.
+            texts: then ?? texts,
           ),
         ),
       ),
       TextAction(
         phrases(Phrase.edit),
-        onPressed: () => Navigator.push(
-          context,
-          SheetRoute<ReadingRecord>((_) => SaveScreen.change(record)),
-        ),
+        onPressed: () =>
+            openPage<ReadingRecord>(context, SaveScreen.change(record)),
       ),
       if (then != null)
         TextAction(
@@ -228,10 +231,7 @@ class _AboutBackup extends StatelessWidget {
           Text(phrases(Phrase.backupNotice), style: ink.text(18, height: 1.4)),
           TextAction(
             phrases(Phrase.backup),
-            onPressed: () => Navigator.push(
-              context,
-              SheetRoute<void>((_) => const BackupScreen()),
-            ),
+            onPressed: () => openPage<void>(context, const BackupScreen()),
           ),
           const Rule(seed: 24),
         ],
@@ -253,13 +253,7 @@ class _Notes extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Semantics(
-            header: true,
-            child: Text(
-              Texts.of(context).phrases(Phrase.notes),
-              style: ink.text(18, color: ink.soft, strong: true),
-            ),
-          ),
+          PartTitle(Texts.of(context).phrases(Phrase.notes)),
           const SizedBox(height: 4),
           Text(notes, style: ink.text(18.5, height: 1.45)),
         ],
@@ -277,14 +271,10 @@ class ProblemText extends StatelessWidget {
   final JournalProblem problem;
 
   @override
-  Widget build(BuildContext context) => Semantics(
-    liveRegion: true,
-    child: Text(
-      Texts.of(context).phrases(switch (problem) {
-        JournalProblem.closed => Phrase.journalClosed,
-        JournalProblem.newer => Phrase.journalNewer,
-      }),
-      style: Ink.of(context).text(19),
-    ),
+  Widget build(BuildContext context) => News(
+    Texts.of(context).phrases(switch (problem) {
+      JournalProblem.closed => Phrase.journalClosed,
+      JournalProblem.newer => Phrase.journalNewer,
+    }),
   );
 }

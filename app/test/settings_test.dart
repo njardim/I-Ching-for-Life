@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/theme.dart';
@@ -50,6 +51,27 @@ void main() {
     await press(tester, find.text('Same as system').first);
     expect(find.text('Definições'), findsOneWidget);
     expect(phone.saved['language'], isNull);
+  });
+
+  testWidgets('without vibration no switch vibrates', (tester) async {
+    var touches = 0;
+    tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(
+      SystemChannels.platform,
+      (call) async {
+        if (call.method.startsWith('Haptic')) touches++;
+        return null;
+      },
+    );
+    await openApp(tester);
+    await press(tester, find.text('Índice'));
+    await press(tester, find.text('Definições'));
+    await press(tester, find.text('Som'));
+    expect(touches, 1);
+    await press(tester, find.text('Vibração'));
+    await press(tester, find.text('Som'));
+    expect(touches, 1);
+    await press(tester, find.text('Vibração'));
+    expect(touches, 2, reason: 'it shows what was turned on');
   });
 
   testWidgets('damaged settings fall back to the first values', (tester) async {

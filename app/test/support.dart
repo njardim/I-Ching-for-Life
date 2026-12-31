@@ -119,7 +119,7 @@ class FakeDevice implements Device {
   bool Function() keeps = () => true;
 
   /// The file that the user chooses when asked.
-  Uint8List? Function() picks = () => null;
+  FutureOr<Uint8List?> Function() picks = () => null;
 
   @override
   Future<bool> keepFile(String name, Uint8List file) async {
@@ -131,8 +131,11 @@ class FakeDevice implements Device {
   @override
   Future<Uint8List?> pickFile(int most) async => picks();
 
+  /// How many times the shared pictures were deleted.
+  int forgotten = 0;
+
   @override
-  Future<void> forgetEverything() async => saved = {};
+  Future<void> forgetShared() async => forgotten++;
 
   @override
   void play(Sound sound) => played.add(sound);

@@ -4,7 +4,7 @@
   "status": "draft",
   "name": "O Viajante",
   "judgement": "O viajante. Nas coisas pequenas, o caminho está aberto. Para quem viaja, firmeza e retidão: boa fortuna.",
-  "image": "Na montanha há fogo: o viajante. Assim, a pessoa nobre é clara e prudente ao aplicar as penas, e não deixa arrastar os processos.",
+  "image": "Na montanha há fogo: o viajante. Assim, a pessoa nobre aplica as penas com clareza e cuidado, e não deixa processos pendentes.",
   "essence": {
     "text": "Está de passagem, num lugar, num trabalho ou numa fase que não é a sua casa. Não espere dela grandes feitos: bastam os pequenos, e correm bem. Tenha cortesia, peça pouco, escolha com cuidado onde dorme e com quem anda. O que não pode faltar é o que leva por dentro, que na estrada é a única casa.",
     "basis": [
@@ -52,7 +52,7 @@
   ],
   "lines": [
     {
-      "rendering": "O viajante ocupa-se de ninharias, e é assim que atrai o desastre.",
+      "rendering": "O viajante é pequeno e mesquinho: é assim que atrai o desastre.",
       "essence": {
         "text": "Longe de casa e com pouca segurança, é fácil ficar pequeno: regatear tudo, fazer figuras para agradar. Wilhelm diz que isso não traz amigos, traz desdém. Quanto mais baixo é o lugar que nos dão, mais precisamos de guardar a nossa própria dignidade. O que anda a fazer só para agradar, e depois lhe deixa a sensação de valer menos?",
         "basis": [
@@ -89,7 +89,7 @@
       }
     },
     {
-      "rendering": "O viajante descansa num abrigo, e ganha haveres e um machado. O meu coração não está contente.",
+      "rendering": "O viajante detém-se num abrigo, e ganha haveres e um machado. O meu coração não está contente.",
       "essence": {
         "text": "Encontrou um lugar, tem de que viver, e até uma ferramenta para limpar o terreno. E mesmo assim o coração não sossega, porque é preciso estar sempre de guarda, e porque isto não é a sua casa. A linha deixa o viajante dizê-lo na primeira pessoa, sem dar conselhos. É permitido ter saudades. O que teria de haver aqui para pousar o machado?",
         "basis": [
@@ -103,7 +103,7 @@
     {
       "rendering": "Atirar a um faisão: perde-se uma flecha. No fim, louvor e um mandato.",
       "essence": {
-        "text": "Antigamente, quem chegava a uma corte estrangeira levava um faisão de presente. Custa uma flecha, e a flecha não volta. Em troca vêm amigos, uma boa palavra, e um lugar onde ser útil. Vale a pena pagar um preço para se apresentar bem numa terra nova. O que gostaria de gastar para que fiquem a saber quem é?",
+        "text": "Antigamente, quem chegava a uma corte estrangeira levava um faisão de presente. Custa uma flecha, e a flecha não volta. Em troca vêm amigos, uma boa palavra, e um lugar onde ser útil. Vale a pena pagar um preço para se apresentar bem numa terra nova. O que se dispõe a gastar para que fiquem a saber quem é?",
         "basis": [
           "zh:56.5",
           "zh:56.5.small",
@@ -114,7 +114,7 @@
       }
     },
     {
-      "rendering": "Arde o ninho da ave. O viajante primeiro ri, e depois grita e chora. Perde-se o boi, com facilidade. Infortúnio.",
+      "rendering": "Arde o ninho da ave. O viajante primeiro ri, e depois grita e chora. Perde-se o boi quando tudo é fácil. Infortúnio.",
       "essence": {
         "text": "Lá no alto, com todo o conforto, a rir, alguém se esqueceu de que era hóspede. O boi é a brandura que se adapta, e perdeu-se sem ninguém dar por isso. A imagem pequena acrescenta que ninguém veio avisar. O fogo está na imagem antiga, e o riso ainda hoje se pode baixar. Onde começou a sentir-se tão em casa que já não agradece?",
         "basis": [

@@ -3,10 +3,10 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Avanço",
-  "judgement": "Avanço. O nobre senhor é honrado com cavalos em grande número e, num só dia, é recebido três vezes.",
+  "judgement": "Avanço. Ao digno senhor dão-se cavalos em abundância, e três vezes num só dia é recebido.",
   "image": "A luz ergue-se acima da terra: avanço. Assim, a pessoa nobre faz brilhar, por si própria, a sua clara virtude.",
   "essence": {
-    "text": "O sol sobe sobre a terra, e não precisa que o empurrem. É um tempo em que o bom trabalho é visto e as portas se abrem. Aproveite-o sem pressa, e sem esconder o contentamento. Lembre-se só de onde vem o avanço: não vem dos aplausos, vem da luz que está a tornar mais clara em si.",
+    "text": "O sol sobe sobre a terra, e não precisa que o empurrem. É um tempo em que o bom trabalho é visto e as portas se abrem. Aproveite-o sem pressa, e sem esconder o contentamento. Lembre-se só de onde vem o avanço: não dos aplausos, mas da luz que está a tornar mais clara em si.",
     "basis": [
       "zh:35.judgement",
       "zh:35.tuan",
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "Um senhor serviu bem o país. Dão-lhe mais cavalos do que se podem contar, e num só dia o rei recebe-o três vezes. O comentário antigo vê alguém gentil, que sobe porque se prende a uma grande luz. Wilhelm mostra os dois lados de um avanço assim: quem tem influência e não abusa dela, e um superior sem inveja.",
+      "text": "Um senhor serviu bem o país. Dão-lhe mais cavalos do que se podem contar, e num só dia o rei recebe-o três vezes. O comentário antigo vê alguém brando, que sobe porque se prende a uma grande luz. Wilhelm mostra os dois lados de um avanço assim: alguém que tem influência e não abusa dela, e um superior sem inveja.",
       "basis": [
         "zh:35.judgement",
         "zh:35.tuan",
@@ -52,7 +52,7 @@
     {
       "rendering": "Avançar, e ser empurrado para trás. Firmeza e retidão: boa fortuna. A sinceridade ainda não ganhou a confiança dos outros: com largueza de espírito, sem culpa.",
       "essence": {
-        "text": "O começo é irregular: vai-se em frente e é-se mandado para trás, e quem decide ainda não lhe conhece o valor. A imagem pequena diz que se anda a sós pelo que é reto, antes de haver qualquer encargo. Não há nada a provar à força, nem com zanga. Como continuaria, se soubesse que a confiança só vem atrasada?",
+        "text": "O começo é irregular: vai-se em frente e é-se mandado para trás, e as pessoas que decidem ainda não sabem quem é. A imagem pequena diz que se anda a sós pelo que é reto, antes de haver qualquer encargo. Não há nada a provar à força, nem com zanga. Como continuaria, se soubesse que a confiança só vem atrasada?",
         "basis": [
           "zh:35.1",
           "zh:35.1.small",
@@ -114,7 +114,7 @@
       }
     },
     {
-      "rendering": "Avançar com os cornos. Só para castigar a própria cidade. Perigo, boa fortuna, sem culpa. Firmeza e retidão: embaraço.",
+      "rendering": "Avançar com os cornos, e só para atacar a própria cidade. Perigo, boa fortuna, sem culpa. Firmeza e retidão: embaraço.",
       "essence": {
         "text": "Os cornos são a última coisa a usar num avanço. Se tiverem mesmo de ser usados, diz a linha, que seja em casa: nos próprios defeitos, e naquilo por que se responde de verdade. Com cuidado, acaba bem. Como hábito, envergonha. Haverá alguma coisa a endireitar em si, antes de corrigir outra pessoa?",
         "basis": [

@@ -4,6 +4,8 @@ import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/device.dart';
+import 'package:iching/screens/cast_real.dart';
+import 'package:iching/screens/cast_virtual.dart';
 import 'package:iching/screens/hexagrams.dart';
 import 'package:iching/widgets/coin_table.dart';
 import 'package:iching/widgets/hexagram.dart';
@@ -79,10 +81,20 @@ void main() {
     await tester.pumpAndSettle();
 
     // By the figure, and by the words, which a screen reader can reach.
+    expect(find.text('Leitura'), findsOneWidget);
+    final place = tester.getRect(_figure);
+    final name = tester.getRect(find.text('Medida').first);
     for (final way in [_figure, find.text('Ver este hexagrama')]) {
       await tester.tap(way);
       await tester.pumpAndSettle();
       expect(find.byType(HexagramScreen), findsOneWidget);
+      // Another page, which says so, with the hexagram at the same place.
+      expect(find.text('Hexagrama'), findsOneWidget);
+      expect(find.text('Leitura'), findsNothing);
+      // In the middle, away from the arrow.
+      expect(tester.getCenter(find.text('Hexagrama')).dx, closeTo(195, .5));
+      expect(tester.getRect(_figure), place);
+      expect(tester.getRect(find.text('Medida').first), name);
       expect(find.text(question), findsNothing);
       // Here the lines are stable, and there is nothing more to open.
       expect(
@@ -96,6 +108,100 @@ void main() {
       expect(find.text('Prevalece a linha 3'), findsOneWidget);
       expect(find.textContaining('不節若'), findsOneWidget);
     }
+  });
+
+  testWidgets('the coins of the first page begin too', (tester) async {
+    await openApp(tester);
+    await tester.tap(find.byType(CoinTable));
+    await tester.pumpAndSettle();
+    expect(find.byType(VirtualCastScreen), findsOneWidget);
+    await goBack(tester);
+    await press(tester, find.text('As minhas moedas'));
+    await tester.tap(find.byType(CoinTable));
+    await tester.pumpAndSettle();
+    expect(find.byType(RealCastScreen), findsOneWidget);
+  });
+
+  testWidgets('after the sixth throw the coins open the reading', (
+    tester,
+  ) async {
+    final phone = await openApp(tester, coins: _sixtyLine3);
+    await tester.tap(find.text('Começar'));
+    await tester.pumpAndSettle();
+    for (var i = 0; i < 5; i++) {
+      await tester.tap(find.byType(CoinTable));
+      await tester.pumpAndSettle();
+    }
+    await tester.tap(find.byType(CoinTable));
+    await tester.pump(const Duration(milliseconds: 900));
+    // Not before the last line is there to be seen.
+    await tester.tap(find.byType(CoinTable));
+    await tester.pumpAndSettle();
+    expect(find.text('Ler'), findsOneWidget);
+    // Shaking throws, and there is nothing left to throw.
+    phone.shaker.add(null);
+    await tester.pumpAndSettle();
+    expect(find.text('Ler'), findsOneWidget);
+    await tester.tap(find.byType(CoinTable));
+    await tester.pumpAndSettle();
+    expect(find.text('Prevalece a linha 3'), findsOneWidget);
+  });
+
+  group('the changing lines say which one prevails', () {
+    Future<void> open(WidgetTester tester, List<LineValue> lines) async {
+      await openApp(tester, coins: lines);
+      await tester.tap(find.text('Começar'));
+      await tester.pumpAndSettle();
+      await throwAll(tester);
+      await press(tester, find.text('Ler'));
+      await press(tester, find.text('Linhas mutáveis'));
+    }
+
+    const yang = LineValue.youngYang, yin = LineValue.youngYin;
+    const oldYang = LineValue.oldYang, oldYin = LineValue.oldYin;
+    // The first one is always at the start of the reading.
+    final prevails = find.textContaining('Prevalece');
+    final elsewhere = find.textContaining('está no início da leitura');
+
+    testWidgets('with one there is nothing to choose', (tester) async {
+      await open(tester, _sixtyLine3);
+      expect(prevails, findsOneWidget);
+      expect(find.text('Linha 3'), findsOneWidget);
+    });
+
+    testWidgets('with two and three', (tester) async {
+      await open(tester, [yang, yin, oldYang, yin, oldYang, yin]);
+      expect(find.text('Linha 3'), findsOneWidget);
+      expect(find.text('Prevalece a linha 5'), findsNWidgets(2));
+      expect(find.text('Linha 5'), findsNothing);
+      expect(elsewhere, findsNothing);
+      await tester.pumpWidget(const SizedBox());
+      await open(tester, [oldYang, yin, oldYang, yin, oldYang, yin]);
+      expect(find.text('Prevalece a linha 3'), findsNWidgets(2));
+    });
+
+    testWidgets('with four or more it is none of them', (tester) async {
+      await open(tester, [oldYang, yin, oldYang, oldYin, oldYang, yin]);
+      expect(find.text('Prevalece a linha 6'), findsNWidgets(2));
+      expect(
+        find.text(
+          'É uma linha que não muda. '
+          'O texto que prevalece está no início da leitura.',
+        ),
+        findsOneWidget,
+      );
+      for (final line in [1, 3, 4, 5]) {
+        expect(find.text('Linha $line'), findsOneWidget);
+      }
+      await tester.pumpWidget(const SizedBox());
+      await open(tester, List.filled(6, oldYang));
+      expect(find.text('Prevalece o juízo'), findsNWidgets(2));
+      expect(find.text('E o texto das seis linhas'), findsNWidgets(2));
+      expect(
+        find.text('O texto que prevalece está no início da leitura.'),
+        findsOneWidget,
+      );
+    });
   });
 
   testWidgets('each throw is decided at the tap, before it is shown', (
@@ -300,6 +406,39 @@ void main() {
     expect(find.text('Prevalece a linha 3'), findsOneWidget);
     // Not an old reading, so no date is shown.
     expect(find.textContaining('Leitura de'), findsNothing);
+  });
+
+  testWidgets('whichever coin came first, leaving asks', (tester) async {
+    await openApp(
+      tester,
+      device: FakeDevice({'welcomed': true, 'realCoins': true}),
+    );
+    await tester.tap(find.text('Começar'));
+    await tester.pumpAndSettle();
+    await tester.tap(find.bySemanticsLabel('Moeda por indicar').last);
+    await tester.pumpAndSettle();
+    await goBack(tester);
+    expect(find.text('Deixar este lançamento?'), findsOneWidget);
+  });
+
+  testWidgets('an old reading can go back to January 1900', (tester) async {
+    await openApp(
+      tester,
+      device: FakeDevice({'welcomed': true, 'realCoins': true}),
+      size: const Size(390, 1500),
+      now: DateTime(1901, 2, 3),
+    );
+    await tester.tap(find.text('Começar'));
+    await tester.pumpAndSettle();
+    await press(tester, find.text('É uma leitura antiga'));
+    await press(tester, find.text('1900'));
+    expect(find.text('fevereiro 1900'), findsOneWidget);
+    for (var i = 0; i < 2; i++) {
+      await press(tester, find.bySemanticsLabel('Mês anterior'));
+      expect(find.text('janeiro 1900'), findsOneWidget);
+    }
+    await press(tester, find.text('1'));
+    expect(find.text('Data da leitura: 1 de janeiro de 1900'), findsOneWidget);
   });
 
   testWidgets('an old reading starts on today and never goes past it', (

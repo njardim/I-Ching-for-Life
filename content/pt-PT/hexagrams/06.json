@@ -4,9 +4,9 @@
   "status": "draft",
   "name": "Contenda",
   "judgement": "Contenda. Há sinceridade, e está tolhida. Alerta, parar a meio: boa fortuna. Até ao fim: infortúnio. É favorável ver quem é grande; não é favorável atravessar o grande rio.",
-  "image": "Céu e água movem-se em sentidos opostos: contenda. Assim, a pessoa nobre, em tudo o que faz, pensa bem o começo.",
+  "image": "Céu e água seguem em sentidos opostos: contenda. Assim, a pessoa nobre, antes de qualquer empresa, planeia o seu começo.",
   "essence": {
-    "text": "Pode ter razão e, mesmo assim, encontrar o caminho tapado. O livro não diz quem está certo; diz como se conduz um conflito. Mantenha-se alerta, aceite parar a meio, procure alguém justo que saiba ouvir os dois lados. Levá-lo até ao fim, custe o que custar, sai mais caro do que vale a vitória.",
+    "text": "Pode ter razão e, mesmo assim, encontrar o caminho tapado. O livro não diz quem tem razão; diz como se conduz um conflito. Mantenha-se alerta, disponha-se a parar a meio, procure alguém justo que possa ouvir os dois lados. Levar a contenda até às últimas consequências custa mais do que vale a vitória.",
     "basis": [
       "zh:6.judgement",
       "zh:6.tuan",
@@ -15,7 +15,7 @@
   },
   "reading": [
     {
-      "text": "O céu puxa para cima, a água corre para baixo: as duas metades desta figura afastam-se uma da outra. O comentário antigo junta outra leitura, perigo por dentro e dureza por fora, que é o que se vê de perto num feitio conflituoso. Em ambos os casos, a contenda já lá estava antes da primeira palavra.",
+      "text": "O céu puxa para cima, a água corre para baixo: as duas metades desta figura afastam-se uma da outra. O comentário antigo junta outra leitura, perigo por dentro e dureza por fora, que é o aspeto que tem, de perto, um feitio conflituoso. Em ambos os casos, a contenda já lá estava antes de se dizer a primeira palavra.",
       "basis": [
         "zh:6.tuan",
         "zh:6.image",
@@ -23,7 +23,7 @@
       ]
     },
     {
-      "text": "O juízo reconhece que há sinceridade e que ela encontrou um obstáculo. Daí tira um caminho do meio: nem ceder logo, nem ir até esmagar uma das partes. Aconselha a procurar quem seja grande, alguém cuja justiça os dois lados aceitem, e a deixar as empresas arriscadas para outro dia, porque uma força dividida não leva ninguém à outra margem.",
+      "text": "O juízo reconhece que há sinceridade e que ela encontrou um obstáculo. Daí tira um caminho do meio: nem ceder logo, nem continuar até uma das partes ficar esmagada. Aconselha a ver quem é grande, alguém cuja justiça os dois lados aceitem, e a deixar as empresas arriscadas para outro dia, porque uma força dividida não leva ninguém à outra margem.",
       "basis": [
         "zh:6.judgement",
         "zh:6.tuan",
@@ -31,7 +31,7 @@
       ]
     },
     {
-      "text": "A imagem volta ao princípio, onde a maior parte dos conflitos se poderia ter evitado: um acordo deixado vago, um dever que ninguém nomeou. Se a contenda já começou, o conselho ainda serve. Diga com clareza o que quer e o que aceitaria, e largue aquilo que só serve para ter razão.",
+      "text": "A imagem volta ao princípio, onde a maior parte dos conflitos se poderia ter evitado: um acordo deixado vago, um dever que ninguém nomeou. Se a contenda já está em curso, o conselho ainda serve. Diga com clareza o que quer e o que aceitaria, e largue aquilo que só serve para ter razão.",
       "basis": [
         "zh:6.image",
         "wilhelm:6.image",
@@ -46,9 +46,9 @@
   ],
   "lines": [
     {
-      "rendering": "Não prolongar o assunto. Há algum falatório. No fim, boa fortuna.",
+      "rendering": "Não prolongar o assunto. Há algumas palavras duras. No fim, boa fortuna.",
       "essence": {
-        "text": "O conflito mal começou, e é a melhor altura para o deixar cair. Pode haver umas palavras azedas; passam, e o essencial fica esclarecido. A linha não pede que se cale tudo, só que não se alimente o que ainda se pode apagar por si. O que ficaria resolvido hoje com uma frase honesta?",
+        "text": "O conflito mal começou, e é esse o melhor momento para o deixar cair. Pode haver algumas palavras azedas; passam, e o essencial fica esclarecido. A linha não pede que se cale tudo, só que não se alimente o que ainda se pode apagar por si. O que se poderia resolver hoje com uma só frase honesta?",
         "basis": [
           "zh:6.1",
           "zh:6.1.small",
@@ -58,9 +58,9 @@
       }
     },
     {
-      "rendering": "Não se pode vencer a contenda. Voltar a casa e esconder-se; para a gente da terra, trezentas famílias, nenhuma calamidade.",
+      "rendering": "Não se pode vencer a contenda. Voltar a casa e esconder-se; para a gente da povoação, trezentas casas, nenhuma calamidade.",
       "essence": {
-        "text": "O outro lado é mais forte, e insistir por orgulho seria ir buscar a desgraça com as próprias mãos. Retirar-se a tempo não é vergonha. A linha olha para quem está à volta: trezentas famílias ficam livres de uma luta que não era sua. Quem pagaria consigo, se isto continuasse?",
+        "text": "O outro lado é mais forte, e insistir por orgulho seria ir buscar os problemas com as próprias mãos. Retirar-se a tempo não é vergonha. A linha olha para quem está à volta: trezentas casas ficam livres de uma luta que não era sua. Quem pagaria consigo, se isto continuasse?",
         "basis": [
           "zh:6.2",
           "zh:6.2.small",
@@ -72,7 +72,7 @@
     {
       "rendering": "Viver da antiga virtude. Firmeza e retidão: perigo. No fim, boa fortuna. Se acaso serve o rei, não toma a obra para si.",
       "essence": {
-        "text": "O que se ganhou ao longo dos anos, em trabalho e em carácter, alimenta melhor do que uma conquista nova. Podem disputá-lo, e segurá-lo é incómodo, mas ninguém o consegue tirar. A linha aconselha também a fazer bem a obra sem discutir quem a fez. O que já tem que não precisa de ser defendido?",
+        "text": "O que se ganhou ao longo dos anos, em trabalho e em carácter, alimenta melhor uma pessoa do que uma conquista nova. Outros podem disputá-lo, e segurá-lo é incómodo, mas ninguém o pode tirar. A linha aconselha também a fazer bem o trabalho sem lutar por quem o fez. O que é que já tem que não precisa de defesa?",
         "basis": [
           "zh:6.3",
           "zh:6.3.small",
@@ -82,9 +82,9 @@
       }
     },
     {
-      "rendering": "Não se pode vencer a contenda. Regressar ao que está mandado; mudança, calma, firmeza e retidão: boa fortuna.",
+      "rendering": "Não se pode vencer a contenda. Voltar ao que está mandado; uma mudança, calma, firmeza e retidão: boa fortuna.",
       "essence": {
-        "text": "Desta vez o outro lado não é mais forte. O que falta é o direito interior de continuar, e alguém repara nisso. Volta atrás, muda de ideias e encontra um sossego que nenhuma vitória lhe daria. É preciso coragem para o fazer a meio de um conflito. O que já sabe, no fundo, e ainda não disse em voz alta?",
+        "text": "Desta vez o outro lado não é mais forte. O que falta é o direito interior de continuar, e alguém repara nisso. Volta atrás, muda de ideias e encontra uma calma que nenhuma vitória teria dado. É preciso coragem para o fazer a meio de um conflito. O que sabe, no fundo, e ainda não admitiu em voz alta?",
         "basis": [
           "zh:6.4",
           "zh:6.4.small",
@@ -96,7 +96,7 @@
     {
       "rendering": "Contenda. A melhor fortuna.",
       "essence": {
-        "text": "No centro da figura está alguém justo e reto, com poder para decidir. O comentário antigo explica assim a boa fortuna: há equilíbrio e há justiça. Se é parte, leve até aí o assunto; se é quem decide, ouça até ao fim antes de falar. Quem vê isto com olhos limpos e nada tem a ganhar?",
+        "text": "A meio da figura está alguém justo e reto que pode decidir. O comentário antigo explica assim a boa fortuna: há equilíbrio e há justiça. Se é uma das partes, leve lá o assunto; se é quem julga, ouça até ao fim antes de falar. Quem vê isto com olhos claros, e nada tem a ganhar com isso?",
         "basis": [
           "zh:6.5",
           "zh:6.5.small",
@@ -106,9 +106,9 @@
       }
     },
     {
-      "rendering": "Talvez seja concedido um cinto de couro. Antes de acabar a manhã é arrancado três vezes.",
+      "rendering": "Talvez se receba o grande cinto de couro. Numa só manhã, é retirado três vezes.",
       "essence": {
-        "text": "Quem lutou até ao fim ganhou, e traz o prémio à cintura. Mas o que se obtém a contender volta a ser disputado, e o comentário antigo acrescenta, seco, que nem respeito merece. A linha mostra o preço dessa vitória antes de se pagar. Se ganhasse isto amanhã, com que ficaria no dia seguinte?",
+        "text": "Quem lutou até ao fim ganhou, e usa o prémio. Mas o que se ganha a contender volta a ser todo disputado, e o comentário antigo acrescenta, seco, que também não merece respeito. A linha mostra o preço dessa vitória antes de ele ser pago. Se ganhasse isto amanhã, o que teria no dia seguinte?",
         "basis": [
           "zh:6.6",
           "zh:6.6.small",

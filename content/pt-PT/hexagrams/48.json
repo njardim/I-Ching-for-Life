@@ -3,10 +3,10 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "O Poço",
-  "judgement": "O poço. Muda-se a cidade, não se muda o poço. Nada se perde, nada se ganha. Uns vêm e outros vão, e todos tiram água do poço. Quase lá, com a corda ainda dentro do poço, estraga-se a bilha: infortúnio.",
+  "judgement": "O poço. Muda-se a cidade, não se muda o poço. Nada se perde, nada se ganha. Uns vêm e outros vão, e todos tiram água do poço. Quase lá, com a corda ainda dentro do poço, parte-se a bilha: infortúnio.",
   "image": "Por cima da madeira há água: o poço. Assim, a pessoa nobre conforta o povo e anima todos a ajudarem-se.",
   "essence": {
-    "text": "Há uma fonte que não muda com as casas, os cargos ou as modas. Está ali para si e para todos, e não seca por ser usada. O que pode falhar é a maneira de lá chegar: uma corda curta, uma bilha mal segura no último momento. Vá ao fundo da questão, e traga a água até cá acima.",
+    "text": "Há uma fonte que não muda com as casas, os cargos ou as modas. Está ali para si e para todos, e não seca por ser usada. O que pode falhar é a maneira de lá chegar: uma corda curta, uma bilha segura sem cuidado no último momento. Vá ao fundo da questão, e traga a água até cá acima.",
     "basis": [
       "zh:48.judgement",
       "zh:48.tuan",
@@ -34,7 +34,7 @@
       ]
     },
     {
-      "text": "De linha em linha a água sobe. Lama, uma bilha que pinga, água limpa que ninguém bebe, obras, uma nascente fria de que se bebe. E em cima um poço aberto, sem tampa, para quem vier.",
+      "text": "De linha em linha a água sobe. Lama, uma bilha que pinga, água limpa que ninguém bebe, consertos, uma nascente fria de que se bebe. E em cima um poço aberto, sem tampa, para quem vier.",
       "basis": [
         "zh:48.1",
         "zh:48.2",
@@ -76,7 +76,7 @@
       }
     },
     {
-      "rendering": "O poço está limpo, e ninguém bebe. É essa a mágoa do meu coração, pois podia tirar-se a água. Se o rei visse com clareza, todos juntos receberiam a bênção.",
+      "rendering": "O poço está limpo, e ninguém bebe. Dói-me o coração: a água está boa para se tirar. Com um rei que veja com clareza, todos juntos receberiam a bênção.",
       "essence": {
         "text": "O trabalho está feito e a água está limpa, e ninguém vem. A linha não tem vergonha de se entristecer com isso: quem passa sente o mesmo, diz a imagem pequena. Falta um olhar que veja. Pode ser o de outra pessoa, e pode também ser o seu, que passa por uma coisa boa e não para. Que água limpa há perto de si que ninguém usa?",
         "basis": [
@@ -90,7 +90,7 @@
     {
       "rendering": "Forra-se o poço de tijolo. Sem culpa.",
       "essence": {
-        "text": "Enquanto se arranja a parede, ninguém tira água. Pode parecer um tempo perdido, e talvez haja até quem se queixe. Wilhelm diz o contrário: alguém está a pôr-se em ordem, durante um tempo nada dá aos outros, e mais tarde dará mais. À imagem pequena bastam duas palavras: poço arranjado. Que obra sua merece levar o seu tempo?",
+        "text": "Enquanto se arranja a parede, ninguém tira água. Pode parecer uma estação perdida, e talvez haja até quem se queixe. Wilhelm diz o contrário: alguém está a pôr-se em ordem, durante um tempo nada dá aos outros, e mais tarde dará mais. À imagem pequena bastam duas palavras: poço arranjado. Que reparação sua merece levar o seu tempo?",
         "basis": [
           "zh:48.4",
           "zh:48.4.small",
@@ -112,7 +112,7 @@
       }
     },
     {
-      "rendering": "A água está cá em cima. Não tapar o poço. Há sinceridade. A melhor fortuna.",
+      "rendering": "A água foi tirada. Não tapar o poço. Há sinceridade. A melhor fortuna.",
       "essence": {
         "text": "A obra está completa, e o último gesto é não pôr a tampa. Ninguém tem de pedir licença, e quem vem encontra aquilo de que precisa. Wilhelm diz que, quanto mais gente se serve de quem é rico por dentro, maior fica essa riqueza. A imagem pequena fala de uma grande realização. O que poderia deixar aberto, agora que o tem?",
         "basis": [

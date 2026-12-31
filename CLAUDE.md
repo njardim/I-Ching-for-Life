@@ -54,7 +54,8 @@ python3 tools/check_android_release.py app/build/app/outputs/flutter-apk/app-rel
 emulator, with the real database and our Kotlin.
 
 iOS cannot be built on Linux. `.github/workflows/ios.yml` builds it on macOS when the app
-changes; those minutes cost about ten times the Linux ones, so push finished work.
+changes. The checks are free while the repository is public, but a Mac can take hours to come, so
+push finished work.
 
 ## Where things are
 

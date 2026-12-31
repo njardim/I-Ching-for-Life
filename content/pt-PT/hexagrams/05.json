@@ -6,7 +6,7 @@
   "judgement": "Espera. Há sinceridade; com luz, o caminho está aberto. Firmeza e retidão: boa fortuna. É favorável atravessar o grande rio.",
   "image": "As nuvens sobem ao céu: espera. Assim, a pessoa nobre come e bebe, em sossego e com alegria.",
   "essence": {
-    "text": "As nuvens juntaram-se e a chuva ainda não veio. Nada se pode apressar, e no entanto este tempo não é vazio: é esperar com força e com um fim. Olhe para as coisas como são, sem se iludir, e entretanto junte energias. O caminho está aberto, e a grande travessia será possível quando chegar a sua hora.",
+    "text": "As nuvens juntaram-se e a chuva ainda não veio. Nada se pode apressar, e no entanto este tempo não é vazio: é esperar com força e com um fim. Olhe para as coisas como são, sem se enganar, e entretanto junte energias. O caminho está aberto, e a grande travessia será possível quando chegar o seu momento.",
     "basis": [
       "zh:5.judgement",
       "zh:5.tuan",
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "À frente está o perigo; atrás dele, a força inteira do céu. O comentário antigo di-lo com clareza: quem é forte não se lança, e por isso não se afunda. A fraqueza agita-se diante do obstáculo; a força pode dar-se ao luxo de esperar. É isso que distingue a espera da desistência.",
+      "text": "O perigo está à frente e, atrás dele, está a força inteira do céu. O comentário antigo assinala-o: quem é forte não se lança, e por isso não se afunda. A fraqueza agita-se diante do obstáculo, enquanto a força pode dar-se ao luxo de esperar. É isso que separa esperar de desistir.",
       "basis": [
         "zh:5.tuan",
         "wilhelm:5"
@@ -31,7 +31,7 @@
       ]
     },
     {
-      "text": "E até lá, o que fazer? A imagem responde com uma mesa: comer, beber, ter alegria. Não é descuido. O descanso, a companhia e os hábitos de todos os dias conservam a força que a preocupação consome. Se o assunto não depende hoje de si, trate do que depende, e deixe ao resto o tempo de amadurecer.",
+      "text": "E até lá, o que fazer? A imagem responde com uma mesa: comer, beber, ter alegria. Não é descuido. O descanso, a companhia e os hábitos de todos os dias conservam a força que a preocupação vai comendo. Se o assunto não depende hoje de si, trate do que depende, e deixe ao resto o tempo de amadurecer.",
       "basis": [
         "zh:5.image",
         "wilhelm:5.image",
@@ -49,7 +49,7 @@
     {
       "rendering": "Espera nos arredores. É favorável manter o que é constante. Sem culpa.",
       "essence": {
-        "text": "A dificuldade ainda está longe; há só qualquer coisa no ar. A linha não manda correr para ela nem viver como se já tivesse chegado, mas conservar a ordem habitual dos dias. Os hábitos constantes poupam forças que podem vir a fazer falta. Que rotina vale a pena proteger enquanto nada está decidido?",
+        "text": "A dificuldade ainda está longe; há só alguma coisa no ar. A linha não aconselha correr para ela nem viver como se já cá estivesse, mas manter a ordem habitual dos dias. Os hábitos constantes poupam forças que podem vir a fazer falta. Que rotina vale a pena proteger enquanto nada está decidido?",
         "basis": [
           "zh:5.1",
           "zh:5.1.small",
@@ -59,9 +59,9 @@
       }
     },
     {
-      "rendering": "Espera na areia. Há algum falatório. No fim, boa fortuna.",
+      "rendering": "Espera na areia. Há algumas palavras duras. No fim, boa fortuna.",
       "essence": {
-        "text": "A água está mais perto e a paciência mais curta. Fala-se, e alguém atira a responsabilidade para cima de outro. A linha dá pouco peso a isto: as palavras passam, e quem conserva a calma no meio delas sai-se bem. Responder a cada comentário só alimentaria a conversa. O que pode deixar sem resposta, sem prejuízo para ninguém?",
+        "text": "A água está mais perto e a paciência mais curta. Fala-se, e alguém põe a responsabilidade em cima de outra pessoa. A linha dá pouco peso a isto: as palavras passam, e quem mantém a calma no meio delas sai-se bem. Responder a cada comentário só alimentaria o falatório. O que pode deixar sem resposta, sem mal para ninguém?",
         "basis": [
           "zh:5.2",
           "zh:5.2.small",
@@ -71,9 +71,9 @@
       }
     },
     {
-      "rendering": "Espera na lama. Faz vir os salteadores.",
+      "rendering": "Espera na lama. Atrai os salteadores.",
       "essence": {
-        "text": "Um passo a mais, e os pés ficam presos à beira da água. O comentário antigo é franco: fomos nós que chamámos esta dificuldade, por avançar cedo demais. Diz também que o respeito e o cuidado bastam para não se ser vencido por ela. O que mudaria já, se deixasse de procurar quem começou?",
+        "text": "Um passo a mais, e os pés ficam presos à beira da água. O comentário antigo é franco: fomos nós que chamámos esta dificuldade, por nos termos mexido cedo demais. Diz também que o respeito e o cuidado bastam para não se ser vencido por ela. O que mudaria agora, se deixasse de procurar quem começou?",
         "basis": [
           "zh:5.3",
           "zh:5.3.small",
@@ -85,7 +85,7 @@
     {
       "rendering": "Espera no sangue. Sair da gruta.",
       "essence": {
-        "text": "É o lugar mais duro para esperar: conflito à volta, sem passagem para a frente nem para trás. A linha procura a saída, e o comentário antigo encontra-a em escutar e ceder, em vez de lutar. Se a segurança de alguém está em causa, sair vem primeiro, e pedir ajuda também. O que tornaria hoje esta situação menos perigosa?",
+        "text": "É o lugar mais duro para esperar: conflito a toda a volta, sem caminho para a frente nem para trás. A linha procura a saída, e o comentário antigo encontra-a em escutar e ceder, em vez de lutar. Se a segurança de alguém está em causa, sair vem primeiro, e pedir ajuda também. O que tornaria hoje esta situação menos perigosa?",
         "basis": [
           "zh:5.4",
           "zh:5.4.small",
@@ -97,7 +97,7 @@
     {
       "rendering": "Espera com vinho e comida. Firmeza e retidão: boa fortuna.",
       "essence": {
-        "text": "No meio de um esforço longo há uma mesa posta. A linha não vê nisso uma distração: descansar bem, em boa companhia, faz parte da obra, desde que não se esqueça o fim. A alegria tomada assim devolve forças. Quando foi a última vez que parou sem se sentir em falta por isso?",
+        "text": "No meio de um esforço longo há uma mesa posta. A linha não a vê como distração: descansar bem, em boa companhia, faz parte da obra, desde que não se esqueça o fim. A alegria tomada assim devolve forças. Quando foi a última vez que parou sem sentir culpa por isso?",
         "basis": [
           "zh:5.5",
           "zh:5.5.small",
@@ -109,7 +109,7 @@
     {
       "rendering": "Entrar na gruta. Chegam três convidados que ninguém chamou. Tratá-los com respeito: no fim, boa fortuna.",
       "essence": {
-        "text": "A espera acabou e as coisas não saíram como se previa. É então que chega o inesperado, e a princípio custa perceber se traz problemas ou ajuda. A linha aconselha a recebê-lo com respeito antes de o julgar. O que lhe apareceu sem convite e talvez mereça uma cadeira à mesa?",
+        "text": "A espera acabou e as coisas não saíram como se previa. É então que chega algo de imprevisto, e a princípio custa perceber se traz problemas ou ajuda. A linha aconselha a recebê-lo com respeito antes de o julgar. O que lhe apareceu na vida sem convite e talvez mereça uma cadeira à mesa?",
         "basis": [
           "zh:5.6",
           "zh:5.6.small",

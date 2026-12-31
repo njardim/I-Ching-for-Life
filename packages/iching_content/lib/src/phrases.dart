@@ -8,10 +8,11 @@ import 'models.dart';
 enum Phrase {
   // Shared
   back,
-  close,
   next,
   skip,
   hexagram,
+  hexagramPage,
+  readingPage,
   line,
   allLines,
   dateFormat,
@@ -66,6 +67,8 @@ enum Phrase {
   prevailsJudgement,
   prevailsTransformed,
   prevailsAllLines,
+  prevailsStill,
+  prevailsAtStart,
   stable,
   castHexagram,
   changingLines,
@@ -81,7 +84,6 @@ enum Phrase {
   lowerTrigram,
   upperTrigram,
   notWritten,
-  readOn,
   dateOfReading,
   finish,
   leaveTitle,
@@ -152,7 +154,6 @@ enum Phrase {
   shareNever,
   shareFailed,
   // Contents and settings
-  newQuestion,
   allHexagrams,
   learn,
   settings,

@@ -32,7 +32,7 @@
       ]
     },
     {
-      "text": "As linhas seguem esse amadurecer. Primeiro, dentro da pele antiga, não se mexe. Depois chega o dia; depois ouve-se três vezes antes de agir. A quarta muda o próprio mandato, a quinta é tão clara como as riscas de um tigre. A sexta acaba os pormenores, e sabe quando parar.",
+      "text": "As linhas seguem esse amadurecer. Primeiro, preso na pele antiga, ninguém se mexe. Depois chega o dia; depois ouve-se três vezes antes de agir. A quarta muda o próprio mandato, a quinta é tão clara como as riscas de um tigre. A sexta acaba os pormenores, e sabe quando parar.",
       "basis": [
         "zh:49.1",
         "zh:49.2",
@@ -50,7 +50,7 @@
   ],
   "lines": [
     {
-      "rendering": "Atar com couro de boi amarelo.",
+      "rendering": "Atado com couro de boi amarelo.",
       "essence": {
         "text": "No princípio a pele antiga ainda segura, e é forte. A imagem pequena di-lo sem rodeios: não é altura de fazer nada. O amarelo é a cor do meio, e o boi é paciente. Pode custar esperar em sossego quando já se vê o que tem de mudar, e no entanto um golpe dado cedo demais só endurece a resistência. O que poderia preparar enquanto espera?",
         "basis": [
@@ -64,7 +64,7 @@
     {
       "rendering": "Só quando chega o seu dia, fazer a mudança. Avançar: boa fortuna. Sem culpa.",
       "essence": {
-        "text": "Tudo o resto já se tentou, e agora chegou o dia. A linha di-lo sem drama: avance. Ajuda ter ido antes ao encontro do que é novo, diz Wilhelm, pelo menos por dentro, para que não nos apanhe de surpresa. A imagem pequena fala de alguma coisa bela no fim da caminhada. Como saberia que o dia é este?",
+        "text": "Tudo o resto já se tentou, e agora chegou o dia. A linha di-lo sem drama: avance. Ajuda ter ido antes ao encontro do que é novo, diz Wilhelm, pelo menos por dentro, para que não nos encontre estranhos a ele. A imagem pequena fala de alguma coisa bela no fim da caminhada. Como saberia que o dia é este?",
         "basis": [
           "zh:49.2",
           "zh:49.2.small",
@@ -75,7 +75,7 @@
       }
     },
     {
-      "rendering": "Avançar: infortúnio. Firmeza e retidão: perigo. Quando a palavra da mudança já deu três voltas, há sinceridade.",
+      "rendering": "Avançar: infortúnio. Firmeza e retidão: perigo. Assente três vezes a palavra da mudança, há sinceridade.",
       "essence": {
         "text": "Há duas maneiras de errar aqui, diz Wilhelm: carregar em frente sem ouvir, e agarrar-se ao que existe. Entre as duas há um caminho mais lento. Deixe que se fale do assunto uma, duas, três vezes. Se ainda se mantiver de pé, pode acreditar-se nele, e já não há outro sítio para onde ir. Quantas vezes ouviu este mesmo pedido, e de quantas pessoas?",
         "basis": [
@@ -100,7 +100,7 @@
       }
     },
     {
-      "rendering": "Quem é grande muda como um tigre. Ainda antes de consultar o oráculo, há sinceridade.",
+      "rendering": "Quem é grande transforma-se como o tigre. Ainda sem consultar o oráculo, há sinceridade.",
       "essence": {
         "text": "As riscas de um tigre veem-se ao longe, preto sobre amarelo, sem confusão. Assim é quando alguém muda por inteiro e à luz do dia: os outros veem o que mudou e porquê, e não precisam de perguntar ao oráculo. É curioso que seja um oráculo a dizê-lo. Talvez já saiba a resposta. O que ficaria claro para todos, se o mudasse às claras?",
         "basis": [
@@ -112,7 +112,7 @@
       }
     },
     {
-      "rendering": "A pessoa nobre muda como um leopardo; quem é pequeno muda de cara. Avançar: infortúnio. Ficar onde se está, com firmeza e retidão: boa fortuna.",
+      "rendering": "A pessoa nobre transforma-se como o leopardo; quem é pequeno muda de cara. Avançar: infortúnio. Ficar onde se está, com firmeza e retidão: boa fortuna.",
       "essence": {
         "text": "As grandes questões estão resolvidas, e agora vêm os pormenores, mais finos do que riscas, como as manchas de um leopardo. Há quem mude a fundo e quem mude só de expressão, e Wilhelm aconselha a contentar-se com isso. Querer ainda mais abalaria o que mal acabou de assentar. O que já mudou o bastante, e pede agora que o deixem em paz?",
         "basis": [

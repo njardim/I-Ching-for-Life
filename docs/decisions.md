@@ -243,22 +243,21 @@ seeing how many people each choice reaches.
 
 - **The phone does the cipher**, as the specification asks: `javax.crypto` on Android, CryptoKit and
   CommonCrypto on iOS. A file made with other libraries is the judge on both systems.
-- **A passphrase has at least 12 characters**, and the page advises four or five random words. The
-  specification gives no number. The file may end up in a cloud and be attacked without limit of
-  tries, and 8 characters that a person chose do not last there.
+- **A passphrase has at least 8 characters**, and the page advises four or five random words. The
+  specification gives no number. It was 12 until the owner chose 8 on 2026-12-31: see below.
 - **A wrong passphrase and a damaged file give the same message**, because the cipher cannot tell
   them apart. A file that is not ours, or from a newer app, is refused before asking for anything.
 - **A restore only adds.** A reading that is already on the phone stays as it is, even when the file
   has other notes for it. It happens whole or not at all.
 - **The counts of the days, the settings and the language stay out of the file.** A count matters for
   two days on one phone.
-- **The date in Settings is that of the last file that the phone said was written.** Whether a cloud
+- **The date beside "Backup" is that of the last file that the phone said was written.** Whether a cloud
   has sent it is something the app cannot know, having no network.
 - **The notice after the fifth reading** stands once on the page of the reading just saved, with a way
   to the backup, and never comes back. It does not show for who already has a backup.
-- **"Delete everything"** deletes the journal, the counts, the settings, the lock and the shared
-  pictures, and shows the first page again. It also deletes a journal that the app cannot open, which
-  nothing else in the app does. Backups elsewhere are out of its reach, and it says so.
+- **"Delete everything"** deletes the journal, the counts and the shared pictures. Since 2026-12-31
+  it leaves the settings and the lock: see below. It also deletes a journal that the app cannot open,
+  which nothing else in the app does. Backups elsewhere are out of its reach, and it says so.
 - **The page where the user chooses a file closes the app lock**, like any other way out of the app.
 
 ## 2026-12-30: how the texts of the 64 hexagrams are written (Phase 4)
@@ -307,12 +306,80 @@ seeing how many people each choice reaches.
 - **Two voices in the book speak to someone as "tu"** in Portuguese: 27 line 1 (爾) and 61 line 2
   (吾與爾). Legge puts the first between quotation marks. The app still speaks to the reader in the
   third person.
-- **Two English omen terms changed after Gate A**, for the same reason: 利有攸往 is "it is favourable
-  to go towards a goal" (it was "to have somewhere to go") and 无不利 is "there is nothing
-  unfavourable" (it was "nothing that is not favourable"). The meaning and the Portuguese stay.
-  **For the owner to confirm at Gate B.**
+- **Two English omen terms changed after Gate A**, for the same reason: 利有攸往 (now as in the entry
+  of 2026-12-31 below) and 无不利, "there is nothing unfavourable" (it was "nothing that is not
+  favourable"). The meaning and the Portuguese stay. **For the owner to confirm at Gate B.**
 - **勿用 is an omen only when it stands alone.** In 3 judgement, 33 line 1 and 62 line 4 it opens a
-  sentence ("not the time to set out"), and the exceptions in `content/omens.json` say so.
+  sentence ("do not set out"), and the exceptions in `content/omens.json` say so.
+
+## 2026-12-31: after the owner tried 0.4.0
+
+The fingerprint opened the lock, and a backup took less than a second and came back whole, on the
+owner's own phone. What changed is the owner's choice, except where it says otherwise.
+
+- **A passphrase of 8 characters is enough.** The owner does not want to bother who does not care,
+  and who cares can write a longer one. The cost was said and accepted: the file may end up in a
+  cloud and be attacked without limit of tries, and 8 characters that a person chose do not last
+  there. The advice of four or five random words stays on the page.
+- **Backup and "Delete everything" are at the end of the journal**, no longer in Settings. "Delete
+  everything" deletes the whole journal, with its questions, topics and notes, and leaves every
+  setting as it is, the lock and the date of the last backup too. This departs from sections 4 and 9
+  of the specification, which were changed with it.
+- **They are not there while a search is on** (our choice). Below what a search found, "Delete
+  everything" could be taken to mean only that.
+- **The page of a reading says "Reading" and that of a hexagram says "Hexagram"**, in the top line,
+  which stays while the rest scrolls. The hexagram is the first thing on both, at the same place, so
+  nothing jumps from one to the other: a test compares them. For that, the question, the date and
+  the topics moved below the hexagram, just before the answer.
+- **The part of a hexagram that was called "Reading" is now "Interpretation"** (our choice), or the
+  page of a hexagram would hold the name of the other page.
+- **The coins of the first page begin too.** A screen reader still has only the words for it.
+- **The publisher is shown as "Cristallumnis, Lda., Torres Vedras, Portugal".**
+
+## 2026-12-31: after the owner tried 0.5.1
+
+- **The repository is public**, and the owner chose to leave it so. They were told first that anyone
+  can read and copy the code, the texts and the books in `sources/`, and that the page of the
+  Bochum scans of Wilhelm says "Copyright © OAW 2024" and gives no terms. Section 6.1 of the
+  specification asked for a private one, and was changed. There is no licence file, so nobody
+  receives a right to use what is ours. No key, password or address was found in the history.
+  Making it private again, or deleting a file, does not call back what was already copied.
+- **"Reading" and "Hexagram" are in the middle of the top line, and 2 points larger.** Beside the
+  arrow they seemed to say where the arrow goes.
+- **After the sixth throw the coins open the reading too.** A screen reader still has only the words
+  for it, so that it does not find the same thing twice.
+- **Among several changing lines, the one that prevails says so.** With four or more, none of them
+  prevails (section 3.3): there the section says which text does, and that it is at the start of
+  the reading (our choice, or its absence would look like a fault).
+- **The name of a hexagram is never broken.** The owner saw "Contentamen/to" and asked for a hyphen.
+  A hyphen would need the rules of each language, so the letters get a little smaller instead.
+  This was already meant to happen: the measure forgot that Android enlarges small letters more
+  than large ones, and that the user may have asked for bold text.
+- **Turning the vibration off turns off all of it**, also that of the switches and the topics.
+
+## 2026-12-31: Portuguese and English say the same, sentence by sentence
+
+- **Asked for by the owner**, after correcting a sentence of hexagram 1: the Portuguese read as an
+  interpretation of the English, when people must be able to trust it as a translation. He wants it as
+  close as possible to the original.
+- **"The original" is read as the Chinese.** It decides over both languages, and the Portuguese
+  and the English then say the same. The rule until now, each written from the sources and not one
+  from the other, is what let them part. Section 8 of the specification has the new rule.
+- **All 64 were gone through again**, with the Chinese, the English and the Portuguese side by side.
+  Hexagrams 1 to 14 and 60, the first written, had moved furthest apart. Where the English was the
+  one further from the Chinese, the English changed.
+- **Two English omen terms follow the Chinese more closely**: 利有攸往 is "it is favourable to have a
+  destination" (it was "to go towards a goal", which adds a movement and a purpose), and 勿用 is "do
+  not act" (it was "not the time to act", which adds a time). The Portuguese already said "ter para
+  onde ir" and "não agir". The second was read by the owner at Gate A. **Both for the owner to confirm at
+  Gate B.**
+- **What this costs**: some Portuguese sentences are plainer than they were. A test cannot see
+  whether two sentences say the same, so this rule is kept by reading.
+- **One checker, who had not seen the work**, then read the 514 renderings of each language against
+  the Chinese and against each other, and the 317 interpretations that had changed: 2 errors and 24
+  doubts. One doubt stands, 35 line 6, with its reason in `docs/divergences.md`; the rest were mended.
+  The owner asked for one agent at most. This does not replace the back-translation of section 8,
+  step 2, which is to run once more on the texts that he approves.
 
 ## 2026-12-31: how vulnerabilities are looked for and reported
 

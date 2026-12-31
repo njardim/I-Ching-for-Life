@@ -10,13 +10,11 @@ import '../app.dart';
 import '../device.dart';
 import '../language.dart';
 import '../theme.dart';
-import '../widgets/ask_once.dart';
 import '../widgets/coin_table.dart';
 import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
 import '../widgets/room.dart';
-import '../widgets/sheet.dart';
-import 'reading.dart';
+import 'cast.dart';
 
 /// Six throws of three virtual coins.
 class VirtualCastScreen extends StatefulWidget {
@@ -31,8 +29,9 @@ class VirtualCastScreen extends StatefulWidget {
 }
 
 class _VirtualCastScreenState extends State<VirtualCastScreen>
-    with TickerProviderStateMixin {
-  late final VirtualCasting _casting = AppScope.of(
+    with TickerProviderStateMixin, CastPage<VirtualCastScreen> {
+  @override
+  late final VirtualCasting casting = AppScope.of(
     context,
     listen: false,
   ).newCasting();
@@ -56,6 +55,15 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
     CoinPose(CoinFace.yin, .50, .64, .42),
     CoinPose(CoinFace.yang, .83, .30, .95),
   ];
+
+  @override
+  String get question => widget.question;
+
+  @override
+  bool get begun => casting.throws.isNotEmpty;
+
+  @override
+  Consultation consult(AppScope scope) => consultNow(scope, Coins.virtual);
 
   bool get _busy => _flight.isAnimating || _brush.isAnimating;
 
@@ -91,14 +99,14 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
 
   Future<void> _throw() async {
     final route = ModalRoute.of(context);
-    if (_busy || _casting.isComplete || !(route?.isCurrent ?? true)) return;
+    if (_busy || casting.isComplete || !(route?.isCurrent ?? true)) return;
     final AppScope(:settings, :lock) = AppScope.of(context, listen: false);
     // Shaking the phone must not throw what nobody can see.
     if (lock.covered) return;
     final still = MediaQuery.disableAnimationsOf(context);
 
     // The throw is decided here and now. What follows only shows it.
-    final result = _casting.throwCoins();
+    final result = casting.throwCoins();
 
     setState(() {
       _from = _to;
@@ -115,7 +123,7 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
     if (!mounted) return;
     // Only now: until here the brush still holds the line before this one.
     _brush.value = 0;
-    setState(() => _linesShown = _casting.throws.length);
+    setState(() => _linesShown = casting.throws.length);
     _play(Sound.brush);
     await _run(_brush, time(720, 280));
     if (mounted) setState(() {});
@@ -149,138 +157,97 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
     if (scope.settings.sound) scope.device.play(sound);
   }
 
-  Future<void> _leave() async {
-    final phrases = Texts.of(context).phrases;
-    if (_casting.throws.isNotEmpty &&
-        !await askOnce(
-          context,
-          title: phrases(Phrase.leaveCastTitle),
-          text: phrases(Phrase.leaveCastText),
-          yes: phrases(Phrase.leaveCastYes),
-          no: phrases(Phrase.leaveCastNo),
-        )) {
-      return;
-    }
-    if (mounted) Navigator.pop(context, false);
-  }
-
-  void _read() {
-    // A second tap while the page changes must not count twice.
-    if (_casting.isRead) return;
-    final scope = AppScope.of(context, listen: false);
-    final moment = Moment(scope.now());
-    final consultation = Consultation(
-      reading: _casting.read(),
-      coins: Coins.virtual,
-      moment: moment,
-      number: scope.journal.count(moment),
-    );
-    Navigator.pushReplacement(
-      context,
-      SheetRoute<bool>(
-        (_) => ReadingScreen(
-          consultation: consultation,
-          question: widget.question,
-        ),
-      ),
-      result: true,
-    );
-  }
-
   @override
   Widget build(BuildContext context) {
     final ink = Ink.of(context);
     final phrases = Texts.of(context).phrases;
-    final throws = _casting.throws.take(_linesShown).toList();
+    final throws = casting.throws.take(_linesShown).toList();
     final height = MediaQuery.sizeOf(context).height;
-    final ready = _casting.isComplete && !_busy;
+    final ready = casting.isComplete && !_busy;
     Widget quiet(Phrase phrase) =>
         Text(phrases(phrase), style: ink.text(17, color: ink.soft));
     Widget prompt(int number) =>
         quiet(Phrase.values.byName('tapThrow${number.clamp(1, lineCount)}'));
     final shake = quiet(Phrase.shakeToo);
-    final read = Align(
+    final open = Align(
       alignment: AlignmentDirectional.centerEnd,
-      child: MainAction(phrases(Phrase.read), onPressed: _read),
+      child: MainAction(phrases(Phrase.read), onPressed: read),
     );
-    return PopScope(
-      canPop: false,
-      onPopInvokedWithResult: (didPop, _) {
-        if (!didPop) unawaited(_leave());
-      },
-      child: Sheet(
-        fill: true,
-        children: [
-          if (widget.question.isNotEmpty)
-            Text(
-              widget.question,
-              maxLines: 2,
-              overflow: TextOverflow.ellipsis,
-              style: ink.text(17, color: ink.soft, italic: true, height: 1.3),
-            ),
-          const Spacer(),
-          SizedBox(
-            height: (height * .40).clamp(180, 420),
-            child: Padding(
-              padding: const EdgeInsetsDirectional.only(start: 14),
-              child: HexagramFigure(
-                lines: [for (final thrown in throws) thrown.line],
-                reveal: _brush,
-              ),
-            ),
+    return page([
+      if (widget.question.isNotEmpty)
+        Text(
+          widget.question,
+          maxLines: 2,
+          overflow: TextOverflow.ellipsis,
+          style: ink.text(17, color: ink.soft, italic: true, height: 1.3),
+        ),
+      const Spacer(),
+      SizedBox(
+        height: (height * .40).clamp(180, 420),
+        child: Padding(
+          padding: const EdgeInsetsDirectional.only(start: 14),
+          child: HexagramFigure(
+            lines: [for (final thrown in throws) thrown.line],
+            reveal: _brush,
           ),
-          const SizedBox(height: 14),
-          Press(
-            label: ready ? null : phrases(Phrase.throwCoins),
-            onPressed: _casting.isComplete ? null : _throw,
-            child: SizedBox(
-              height: (height * .235).clamp(150, 230),
-              child: CoinTable(from: _from, to: _to, flight: _flight),
-            ),
+        ),
+      ),
+      const SizedBox(height: 14),
+      // After the last throw the coins open the reading. A screen reader has
+      // the words for that, below.
+      ExcludeSemantics(
+        excluding: ready,
+        child: Press(
+          label: phrases(Phrase.throwCoins),
+          onPressed: ready
+              ? read
+              : casting.isComplete
+              ? null
+              : _throw,
+          child: SizedBox(
+            height: (height * .235).clamp(150, 230),
+            child: CoinTable(from: _from, to: _to, flight: _flight),
           ),
-          const SizedBox(height: 10),
-          // The coins and the hexagram above must not move when these words
-          // take a line more or a line less.
-          RoomFor(
-            others: [
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [prompt(1), shake],
-              ),
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  const RoomForSummary(),
-                  RoomFor(
-                    others: [for (var n = 2; n <= lineCount; n++) prompt(n)],
-                    child: read,
-                  ),
-                ],
+        ),
+      ),
+      const SizedBox(height: 10),
+      // The coins and the hexagram above must not move when these words
+      // take a line more or a line less.
+      RoomFor(
+        others: [
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [prompt(1), shake],
+          ),
+          Column(
+            crossAxisAlignment: CrossAxisAlignment.stretch,
+            children: [
+              const RoomForSummary(),
+              RoomFor(
+                others: [for (var n = 2; n <= lineCount; n++) prompt(n)],
+                child: open,
               ),
             ],
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                if (throws.isNotEmpty)
-                  Semantics(
-                    liveRegion: true,
-                    child: LineSummary(
-                      number: throws.length,
-                      thrown: throws.last,
-                    ),
-                  ),
-                if (ready)
-                  read
-                else if (!_busy) ...[
-                  prompt(_linesShown + 1),
-                  if (throws.isEmpty && _shakes != null) shake,
-                ],
-              ],
-            ),
           ),
         ],
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            if (throws.isNotEmpty)
+              Semantics(
+                liveRegion: true,
+                child: LineSummary(number: throws.length, thrown: throws.last),
+              ),
+            if (ready)
+              open
+            else if (!_busy) ...[
+              prompt(_linesShown + 1),
+              if (throws.isEmpty && _shakes != null) shake,
+            ],
+          ],
+        ),
       ),
-    );
+    ]);
   }
 }
 

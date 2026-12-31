@@ -76,9 +76,6 @@ final class ClassicHexagram {
 /// A paragraph of interpretation and the sources it rests on.
 @immutable
 final class Explained {
-  /// A paragraph with its [basis].
-  const Explained(this.text, this.basis);
-
   /// Reads `{"text": …, "basis": […]}`.
   Explained.fromJson(Json json)
     : text = json['text']! as String,

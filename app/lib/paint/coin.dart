@@ -5,6 +5,7 @@ import 'package:flutter/widgets.dart';
 import 'package:iching_core/iching_core.dart';
 
 import '../theme.dart';
+import 'baked.dart';
 import 'grain.dart';
 
 /// How large the square hole is, as a part of the radius.
@@ -161,6 +162,41 @@ class CoinPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(CoinPainter old) => old.face != face;
+}
+
+/// The two sides of the coin, each painted once for all the coins that show it.
+class CoinPictures {
+  final Map<CoinFace, Oven> _sides = {
+    for (final face in CoinFace.values) face: Oven(),
+  };
+
+  /// Draws [face] at [centre], with radius [r].
+  void draw(
+    Canvas canvas,
+    CoinFace face,
+    Offset centre,
+    double r,
+    double pixelRatio,
+  ) {
+    final image = _sides[face]!.bake(
+      CoinPainter(face),
+      Size.square(r * 2),
+      pixelRatio,
+    );
+    canvas.drawImageRect(
+      image,
+      Offset.zero & Size(image.width + 0.0, image.height + 0.0),
+      Rect.fromCircle(center: centre, radius: image.width / pixelRatio / 2),
+      Paint()..filterQuality = FilterQuality.medium,
+    );
+  }
+
+  /// Lets the pictures go.
+  void dispose() {
+    for (final oven in _sides.values) {
+      oven.dispose();
+    }
+  }
 }
 
 /// The shadow on [ink]'s paper of a coin of radius [r] lying at [at], or [lift]

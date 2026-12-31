@@ -20,10 +20,6 @@ enum PaperChoice {
 /// What the user chose.
 class Settings extends ChangeNotifier {
   Settings._(this._device, Map<String, Object?> saved) {
-    _use(saved);
-  }
-
-  void _use(Map<String, Object?> saved) {
     T read<T>(String key, T otherwise) => switch (saved[key]) {
       final T value => value,
       _ => otherwise,
@@ -114,13 +110,6 @@ class Settings extends ChangeNotifier {
   bool get backupExplained => _backupExplained;
   set backupExplained(bool value) =>
       _save('backupExplained', _backupExplained = value);
-
-  /// Forgets everything, as if the app had just been installed.
-  Future<void> forget() async {
-    await _device.forgetEverything();
-    _use(const {});
-    notifyListeners();
-  }
 
   void _save(String key, Object? value) {
     unawaited(_device.saveSetting(key, value));

@@ -6,7 +6,7 @@
   "judgement": "Romper a terra. O caminho está todo aberto; é favorável manter firmeza e retidão. Não partir, mesmo tendo para onde ir. É favorável instituir senhores feudais.",
   "image": "Nuvens e trovão: romper a terra. Assim, a pessoa nobre separa os fios e entretece-os.",
   "essence": {
-    "text": "Um rebento empurra a terra dura: tudo quer começar e nada corre ainda com facilidade. A dificuldade é própria do nascimento, não é sinal de erro. O caminho está todo aberto para quem mantém o rumo sem se precipitar. Antes de partir, ponha alguma ordem no que tem à volta e procure quem possa ajudar.",
+    "text": "Um rebento empurra a terra dura: tudo quer começar e nada corre ainda com facilidade. A dificuldade é própria do nascimento, não é sinal de erro. O caminho está todo aberto para quem segura o rumo sem se precipitar. Antes de partir, ponha alguma ordem no que tem à sua volta e procure quem possa ajudar.",
     "basis": [
       "zh:3.judgement",
       "zh:3.tuan",
@@ -16,7 +16,7 @@
   },
   "reading": [
     {
-      "text": "O comentário antigo explica a figura pelas suas metades: em baixo agita-se o trovão, em cima estão a água e o perigo. O movimento começa no meio do risco, e por isso nascer custa. O nome foi, na origem, o desenho de uma planta que luta para sair da terra, como lembram Legge e Wilhelm.",
+      "text": "O comentário antigo explica a figura pelas suas metades: em baixo agita-se o trovão, em cima estão a água e o perigo. O movimento começa no meio do perigo, e por isso o nascimento é difícil. O nome foi, na origem, o desenho de uma planta que luta para sair da terra, como lembram Legge e Wilhelm.",
       "basis": [
         "zh:3.tuan",
         "legge:3",
@@ -24,7 +24,7 @@
       ]
     },
     {
-      "text": "O juízo junta duas coisas que parecem opor-se: o caminho está todo aberto e não é altura de partir. A força existe, mas o terreno continua escuro e emaranhado. Em vez da partida, aconselha a instituir senhores feudais. Na linguagem da época, é encontrar pessoas que tomem conta, cada uma, da sua parte.",
+      "text": "O juízo junta duas coisas que parecem opor-se: o caminho está todo aberto e não é altura de partir. A força é real, mas o terreno continua escuro e emaranhado. Em vez da partida, aconselha a instituir senhores feudais. Na linguagem da época, isso é encontrar pessoas que tomem conta, cada uma, da sua parte.",
       "basis": [
         "zh:3.judgement",
         "zh:3.tuan",
@@ -32,7 +32,7 @@
       ]
     },
     {
-      "text": "Nuvens e trovão enchem o ar antes da chuva, e a imagem responde com o trabalho de quem tece: separar os fios e voltar a juntá-los. Se está no princípio de alguma coisa, faça o mesmo. Veja o que anda misturado e o que pertence a quê, peça ajuda cedo e contente-se com avanços pequenos. Um começo que demora a ganhar forma pode ser, ainda assim, um bom começo.",
+      "text": "Nuvens e trovão enchem o ar antes da chuva, e a imagem responde com o trabalho de quem tece: separar os fios e depois juntá-los. Se está no começo de alguma coisa, faça o mesmo. Veja o que anda misturado e o que pertence a quê, peça ajuda cedo e contente-se com avanços pequenos. Um começo que demora a ganhar forma pode ser, ainda assim, um bom começo.",
       "basis": [
         "zh:3.image",
         "wilhelm:3.image",
@@ -41,15 +41,15 @@
     }
   ],
   "questions": [
-    "O que está emaranhado, e por que fio poderia começar?",
-    "Quem poderia tomar conta de uma parte, para não ter de levar tudo às costas?",
+    "O que está aqui emaranhado, e que fio poderia puxar primeiro?",
+    "Quem poderia tomar conta de uma parte, para não ter de carregar tudo?",
     "O que está a forçar e só precisa de tempo?"
   ],
   "lines": [
     {
       "rendering": "Travar, andar às voltas. É favorável ficar onde se está, com firmeza e retidão; é favorável instituir senhores feudais.",
       "essence": {
-        "text": "Logo ao primeiro passo, alguma coisa trava. Andar às voltas não é tempo perdido se o fim continuar claro. A linha confia em quem guarda o seu lugar e junta quem ajude, e o comentário antigo diz como: pondo-se abaixo dos outros, e não acima. De quem ganharia o apoio, se começasse por ouvir?",
+        "text": "Logo ao primeiro passo, alguma coisa lhe prende o passo. Contornar o obstáculo não é tempo perdido se o fim continuar claro. A linha confia em quem guarda o seu lugar e junta quem ajude, e o comentário antigo diz como: pondo-se abaixo dos outros, e não acima. O apoio de quem poderia ganhar, se começasse por escutar?",
         "basis": [
           "zh:3.1",
           "zh:3.1.small",
@@ -58,7 +58,7 @@
       }
     },
     {
-      "rendering": "Entraves, voltas; a cavalo, a girar no mesmo sítio. Não é um salteador: é um pretendente. A jovem, com firmeza e retidão, não dá a mão. Dez anos, e então dá-a.",
+      "rendering": "Entraves, voltas; a cavalo, a girar no mesmo sítio. Não é um salteador: é um pretendente. A jovem, com firmeza e retidão, não dá a mão. Ao fim de dez anos, dá-a.",
       "essence": {
         "text": "No meio da confusão chega alguém, e o que parecia ameaça é uma proposta. Ainda assim, a jovem não aceita: a ajuda vem do lado errado e deixá-la-ia presa. Espera que as coisas regressem ao seu curso natural. Que oferta resolveria o problema de hoje e criaria outro mais demorado?",
         "basis": [
@@ -72,7 +72,7 @@
     {
       "rendering": "Atrás do veado sem guarda-florestal, só se entra mais na floresta. A pessoa nobre vê os sinais: mais vale desistir. Ir adiante: embaraço.",
       "essence": {
-        "text": "Sem alguém que conheça a mata, o veado só leva quem o persegue cada vez mais para dentro dela. Desistir, aqui, não é fraqueza. É reparar a tempo que o desejo tomou o lugar do conhecimento, e a linha prefere perder a presa a acabar em embaraço. O que anda a perseguir sem ninguém que conheça o terreno?",
+        "text": "Sem alguém que conheça a floresta, o veado só leva quem o persegue cada vez mais para o meio das árvores. Desistir, aqui, não é fraqueza. É reparar a tempo que o desejo tomou o lugar do conhecimento, e a linha prefere perder a presa a acabar em embaraço. O que anda a perseguir sem ninguém que conheça o terreno?",
         "basis": [
           "zh:3.3",
           "zh:3.3.small",
@@ -85,7 +85,7 @@
     {
       "rendering": "A cavalo, a girar no mesmo sítio. Procurar casamento, ir adiante: boa fortuna; nada que não seja favorável.",
       "essence": {
-        "text": "Os cavalos continuam às voltas, mas desta vez há a quem recorrer. O comentário antigo chama clareza a este gesto: procurar, e depois ir. O primeiro passo custa algum orgulho, e a linha diz que vale o preço. A quem poderia dizer, com simplicidade, que não consegue tratar disto sem ajuda?",
+        "text": "Os cavalos continuam às voltas, mas desta vez há a quem recorrer. O comentário antigo chama clarividência a procurar e depois ir. O primeiro passo custa um pouco de orgulho, e a linha diz que vale o preço. A quem poderia dizer, com simplicidade, que não consegue tratar disto sem ajuda?",
         "basis": [
           "zh:3.4",
           "zh:3.4.small",
@@ -96,7 +96,7 @@
     {
       "rendering": "A sua abundância fica retida. Nas coisas pequenas, firmeza e retidão: boa fortuna; nas grandes, firmeza e retidão: infortúnio.",
       "essence": {
-        "text": "Há muito para dar, e não chega a passar. As boas intenções são mal lidas, ou ficam dentro de um círculo demasiado pequeno. Numa posição assim, acredita-se em passos pequenos e certos, e não num grande gesto. Que coisa modesta, bem feita e sem ruído, mostraria melhor do que um discurso o que pretende?",
+        "text": "Há muito para dar, e não passa. As boas intenções são mal lidas, ou ficam dentro de um círculo demasiado pequeno. Numa posição assim, acredita-se nos passos pequenos e firmes, e não num grande gesto. Que coisa modesta, bem feita e sem ruído, mostraria melhor do que qualquer discurso o que pretende?",
         "basis": [
           "zh:3.5",
           "zh:3.5.small",
@@ -109,7 +109,7 @@
     {
       "rendering": "A cavalo, a girar no mesmo sítio. Chora-se sangue, em torrentes.",
       "essence": {
-        "text": "O começo foi duro demais, e alguém parou, em lágrimas. A linha não esconde nada dessa tristeza. Mas o comentário antigo junta-lhe uma pergunta que deixa entrar ar: como poderia isto durar? Chorar pode ser o que o momento pede, sem ser o caminho todo. Que descanso, ou que ajuda, lhe permitiria dar a volta aos cavalos?",
+        "text": "O começo foi duro demais, e alguém parou, em lágrimas. A linha não esconde nada dessa tristeza. Mas o comentário antigo junta-lhe uma pergunta que deixa entrar ar: como poderia isto durar? As lágrimas podem ser o que o momento pede, sem ser o caminho todo. Que descanso, ou que ajuda, lhe permitiria dar a volta aos cavalos?",
         "basis": [
           "zh:3.6",
           "zh:3.6.small",

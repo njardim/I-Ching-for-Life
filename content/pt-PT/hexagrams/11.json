@@ -4,9 +4,9 @@
   "status": "draft",
   "name": "Livre Curso",
   "judgement": "Livre curso. O pequeno parte, o grande chega. Boa fortuna; o caminho está aberto.",
-  "image": "Céu e terra comunicam: livre curso. Assim, o soberano dá medida e acabamento ao curso do céu e da terra, ajuda o que neles convém e ampara o povo.",
+  "image": "Céu e terra comunicam: livre curso. Assim, o soberano apara e aperfeiçoa o caminho do céu e da terra, ajuda o que neles é próprio e ampara o povo.",
   "essence": {
-    "text": "O que estava separado comunica. O céu, em baixo, sobe; a terra, em cima, desce; encontram-se, e entre os dois tudo circula. O pequeno afasta-se e o grande chega. É um bom momento para unir pessoas e pôr planos em prática. Aproveite-o com cuidado, porque também a abertura precisa de quem a trate.",
+    "text": "O que estava separado voltou a comunicar. O céu, em baixo, sobe; a terra, em cima, desce; encontram-se, e tudo entre os dois se move. O pequeno afasta-se e o grande chega. É um bom momento para unir pessoas e pôr planos em prática. Aproveite-o com cuidado, porque também a abertura precisa de quem cuide dela.",
     "basis": [
       "zh:11.judgement",
       "zh:11.tuan",
@@ -16,14 +16,14 @@
   },
   "reading": [
     {
-      "text": "A figura parece trocada: a terra em cima, o céu em baixo. É essa troca que a torna feliz. O que tende a subir sobe, o que tende a descer desce, e os dois encontram-se. O comentário antigo diz que assim todas as coisas comunicam, e que quem está acima e quem está abaixo partilham a mesma vontade.",
+      "text": "A figura parece virada ao contrário, com a terra em cima e o céu em baixo. É isso mesmo que a torna feliz. O que tende a subir sobe, o que tende a descer desce, e os dois encontram-se. Assim, diz o comentário antigo, todas as coisas comunicam, e quem está acima e quem está abaixo partilham um só propósito.",
       "basis": [
         "zh:11.tuan",
         "wilhelm:11"
       ]
     },
     {
-      "text": "O juízo resume-o num movimento: o pequeno parte, o grande chega. Dentro está a firmeza, fora a brandura; quem tem força não a exibe, e quem tem menos poder é ouvido. É um tempo em que os projetos encontram ajuda e as pessoas se entendem.",
+      "text": "O juízo di-lo como um movimento: o pequeno parte, o grande chega. Dentro está a firmeza, fora a brandura; quem tem poder não o exibe, e quem tem menos é ouvido. Num tempo assim, os projetos encontram ajuda e as pessoas entendem-se.",
       "basis": [
         "zh:11.judgement",
         "zh:11.tuan",
@@ -31,7 +31,7 @@
       ]
     },
     {
-      "text": "Um bom tempo trabalha-se. A imagem fala de um soberano que dá medida ao que cresce, para que a abundância ampare todos. Se as coisas lhe correm bem, reparta, organize, conclua o que depende da boa vontade dos outros. E lembre-se da terceira linha, que avisa sem dramatizar: não há planície sem declive. Saber isso não estraga a alegria; ajuda a vivê-la com atenção.",
+      "text": "Os bons tempos são para se trabalhar com eles. A imagem fala de um soberano que dá medida ao que cresce, para que a abundância ampare todos. Se as coisas lhe correm bem, reparta, organize, conclua o que depende da boa vontade dos outros. E lembre-se da terceira linha, que avisa sem dramatizar: não há planície sem declive. Saber isso não estraga a alegria. Ajuda a vivê-la com atenção.",
       "basis": [
         "zh:11.image",
         "zh:11.3",
@@ -41,14 +41,14 @@
   ],
   "questions": [
     "Com quem vale a pena falar, agora que há abertura?",
-    "Que plano espera apenas por um momento como este?",
-    "Como pode repartir o que lhe está a correr bem?"
+    "Que plano tem estado à espera de um momento como este?",
+    "Como poderia repartir o que lhe está a correr bem?"
   ],
   "lines": [
     {
       "rendering": "Ao arrancar a erva, vêm as raízes enlaçadas, com as da mesma espécie. Avançar: boa fortuna.",
       "essence": {
-        "text": "Ao puxar uma erva, vêm outras atrás, presas pelas raízes. Assim acontece com quem avança em boa hora: não vai só, leva consigo os que partilham o mesmo fim. É um bom momento para sair com um projeto para o mundo e chamar os seus. Quem viria consigo, se lho pedisse com clareza?",
+        "text": "Puxa-se um caule e vêm outros atrás, presos pela raiz. Assim acontece com quem avança em boa hora: não vai só, leva consigo os que partilham o mesmo fim. É um belo momento para levar um projeto para o mundo e chamar os seus. Quem viria consigo, se lho pedisse com clareza?",
         "basis": [
           "zh:11.1",
           "zh:11.1.small",
@@ -58,9 +58,9 @@
       }
     },
     {
-      "rendering": "Acolher o que é inculto, passar o rio a pé, não esquecer o que está longe, não ter partido de amigos: assim se ganha apreço, a caminhar pelo meio.",
+      "rendering": "Acolher o que é inculto, passar o rio a pé, não deixar nada de fora por estar longe, não ter partido de amigos: assim se ganha apreço no caminho do meio.",
       "essence": {
-        "text": "Quatro gestos para um tempo bom: paciência com o que é rude, coragem para a travessia necessária, memória do que está longe e independência perante os amigos. Juntos fazem o caminho do meio, largo sem ser frouxo. Qual dos quatro lhe tem faltado, agora que tudo parece mais fácil?",
+        "text": "Quatro coisas a fazer nos bons tempos: ter paciência com o que é rude, ter coragem quando é preciso atravessar, lembrar o que está longe e manter independência perante o próprio círculo. Juntas fazem o caminho do meio, largo sem ser frouxo. Qual das quatro lhe tem faltado, agora que tudo parece mais fácil?",
         "basis": [
           "zh:11.2",
           "zh:11.2.small",
@@ -72,7 +72,7 @@
     {
       "rendering": "Não há planície sem declive, nem ida sem regresso. Na dificuldade, firmeza e retidão: sem culpa. Não se aflija com o que é certo; no alimento há bênção.",
       "essence": {
-        "text": "Nenhuma planície segue sem declive. A linha lembra que os bons tempos mudam, e di-lo para dar serenidade, não medo. Quem se mantém no que é justo quando surge a dificuldade não erra, e pode saborear o que tem à mesa. O que gostaria de agradecer hoje, sem lhe exigir que dure para sempre?",
+        "text": "Nenhuma planície segue sem declive. A linha lembra que os bons tempos mudam, e di-lo para dar serenidade, não medo. Quem se mantém no que é justo quando chega a dificuldade não erra, e pode ainda saborear o que está na mesa. O que gostaria de agradecer hoje, sem lhe exigir que dure para sempre?",
         "basis": [
           "zh:11.3",
           "zh:11.3.small",
@@ -82,9 +82,9 @@
       }
     },
     {
-      "rendering": "A esvoaçar, sem riqueza, com os vizinhos; sem aviso, com sinceridade.",
+      "rendering": "A esvoaçar, sem riqueza, e ainda assim com os vizinhos; sem aviso, com sinceridade.",
       "essence": {
-        "text": "Alguém deixa o seu lugar sem ostentação e vai ter com os vizinhos. Não foi preciso convocar ninguém: a confiança faz o trabalho. A linha fala da proximidade que nasce quando se põe de lado a importância própria e se segue o que o coração já queria. De quem poderia aproximar-se com simplicidade, sem esperar pelo convite?",
+        "text": "Alguém deixa o seu lugar sem alarde e vai juntar-se aos vizinhos. Não foi preciso convocar ninguém: a confiança faz o trabalho. A linha fala da proximidade que nasce quando se põe de lado a importância própria e se segue o que no fundo já se queria. Com quem poderia ir ter, com simplicidade, sem esperar pelo convite?",
         "basis": [
           "zh:11.4",
           "zh:11.4.small",
@@ -93,9 +93,9 @@
       }
     },
     {
-      "rendering": "O soberano Yi dá em casamento a irmã mais nova. Com isso, bênção e a melhor fortuna.",
+      "rendering": "O soberano Yi dá em casamento a irmã mais nova. Daí vêm bênção e a melhor fortuna.",
       "essence": {
-        "text": "Um soberano dá a irmã em casamento a alguém de condição mais modesta, e da aliança nasce a bênção. A imagem louva quem, tendo posição, se inclina de verdade para unir em vez de dominar. É um gesto de quem não perde nada por descer. Que aliança seria possível se ninguém precisasse de mostrar que está por cima?",
+        "text": "Um soberano dá a irmã em casamento a um homem de condição mais baixa, e a aliança traz uma bênção. A imagem honra quem, em posição alta, se inclina de verdade para unir em vez de mandar. Nada se perde por descer. Que aliança seria possível se ninguém precisasse de mostrar que está por cima?",
         "basis": [
           "zh:11.5",
           "zh:11.5.small",
@@ -106,9 +106,9 @@
       }
     },
     {
-      "rendering": "A muralha volta a cair no fosso. Não usar o exército. Na própria cidade, dar a conhecer as ordens. Firmeza e retidão: embaraço.",
+      "rendering": "A muralha volta a cair no fosso. Não usar o exército. Proclamar as ordens na própria cidade. Firmeza e retidão: embaraço.",
       "essence": {
-        "text": "A muralha regressa ao fosso de onde a sua terra saiu. Um ciclo completa-se, e a força não o segura: a linha desaconselha o combate e pede que se cuide do que está perto. Teimar em manter tudo como estava só traz embaraço. O que continua ao seu alcance, no círculo mais próximo, e merece agora a sua atenção?",
+        "text": "A muralha regressa ao fosso de onde a sua terra saiu. Um ciclo está completo, e a força não o segura: a linha desaconselha o combate e volta-se para o que está perto. Teimar em que tudo fique como estava só traz embaraço. O que continua ao seu alcance, no círculo mais próximo, e precisa agora da sua atenção?",
         "basis": [
           "zh:11.6",
           "zh:11.6.small",

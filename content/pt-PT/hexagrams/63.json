@@ -3,8 +3,8 @@
   "language": "pt-PT",
   "status": "draft",
   "name": "Travessia Feita",
-  "judgement": "Travessia feita. Nas coisas pequenas, o caminho está aberto. É favorável manter firmeza e retidão. No princípio, boa fortuna; no fim, desordem.",
-  "image": "Água por cima do fogo: travessia feita. Assim, a pessoa nobre pensa no mal que pode vir, e previne-se contra ele.",
+  "judgement": "Travessia feita. Nas coisas pequenas, o caminho está aberto. É favorável manter firmeza e retidão. Começa em boa fortuna e acaba em desordem.",
+  "image": "Água por cima do fogo: travessia feita. Assim, a pessoa nobre pensa no mal que pode vir, e previne-se contra ele de antemão.",
   "essence": {
     "text": "O rio ficou para trás. O difícil está feito, e cada coisa está no seu lugar. É momento de alegria, e é também quando a atenção começa a afrouxar. O que falta são coisas pequenas: acabar, cuidar, reparar a tempo. A ordem não se mantém por si. Quem sabe que tudo muda trata bem do que tem, sem medo e sem adormecer.",
     "basis": [
@@ -25,7 +25,7 @@
       ]
     },
     {
-      "text": "Água sobre fogo é a panela ao lume. Enquanto ambos guardam a medida, há calor, vapor e comida. Se a água transborda, o fogo apaga-se; se o fogo é forte demais, a água desaparece. É por isso que a pessoa nobre pensa no mal enquanto ele não existe. Wilhelm acrescenta que o declínio de que fala o texto é uma tendência, e não uma lei.",
+      "text": "Água sobre fogo é a panela ao lume. Enquanto ambos guardam a medida, há calor, vapor e comida. Se a água transborda, o fogo apaga-se; se o fogo é forte demais, a água desaparece. É por isso que a pessoa nobre pensa no mal enquanto ele não existe. Wilhelm acrescenta que o declínio de que fala o juízo é uma tendência, e não uma lei.",
       "basis": [
         "zh:63.image",
         "wilhelm:63.image"
@@ -50,7 +50,7 @@
   ],
   "lines": [
     {
-      "rendering": "Travar as rodas, molhar a cauda. Sem culpa.",
+      "rendering": "Puxar as rodas para trás, molhar a cauda. Sem culpa.",
       "essence": {
         "text": "Acabou de passar, e todos querem continuar a correr. Trave. Talvez se molhe um pouco, como a raposa que chega à margem ainda com a cauda na água, mas nada de grave acontece. Legge diz que esta é altura de descansar e de estar em sossego. Nem toda a pausa é tempo perdido. O que poderia esperar um pouco, agora que o principal está feito?",
         "basis": [
@@ -63,7 +63,7 @@
       }
     },
     {
-      "rendering": "A mulher perde a cortina da carruagem. Não a procure: em sete dias está de volta.",
+      "rendering": "A mulher perde a cortina da carruagem. Não corra atrás dela: em sete dias está de volta.",
       "essence": {
         "text": "Sem a cortina, a viagem para: falta o que protegia, ou o que mostrava quem somos. Pode ser a confiança de alguém, um cargo, o bom nome. A linha aconselha a não correr atrás nem mendigar. O que é mesmo nosso, diz Wilhelm, não se perde por muito tempo. Passam seis linhas, e com o sétimo dia começa outro tempo. O que faria com estes dias de espera?",
         "basis": [
@@ -102,7 +102,7 @@
       }
     },
     {
-      "rendering": "O vizinho do leste mata um boi. Não vale tanto como a oferenda pequena do vizinho do oeste, que recebe de verdade a bênção.",
+      "rendering": "O vizinho do leste mata um boi. Não vale tanto como a oferenda simples do vizinho do oeste, que recebe de verdade a bênção.",
       "essence": {
         "text": "Quando há fartura é fácil dar muito e ter o pensamento noutro lado. A oferenda pequena, feita na altura certa e de todo o coração, vale mais. A imagem pequena diz isso mesmo: o que conta é o momento. Serve para uma festa, para um presente, para uma conversa. O que poderia dar que fosse pequeno, e inteiramente seu?",
         "basis": [

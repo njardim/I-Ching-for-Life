@@ -4,7 +4,7 @@
   "status": "draft",
   "name": "Em Aperto",
   "judgement": "Em aperto. O caminho está aberto. Firmeza e retidão: para quem é grande, boa fortuna. Sem culpa. Dizem-se palavras, e ninguém acredita nelas.",
-  "image": "O lago não tem água: em aperto. Assim, a pessoa nobre empenha a própria vida em seguir o seu propósito.",
+  "image": "O lago não tem água: em aperto. Assim, a pessoa nobre daria a própria vida para cumprir o seu propósito.",
   "essence": {
     "text": "O lago secou, e está-se fechado: faltam meios, forças ou tempo. Explicar de pouco serve, porque ninguém está a ouvir. Resta aquilo que nenhuma falta consegue tirar: saber o que se quer e quem se é. O texto antigo diz que mesmo aqui há passagem. Fale pouco, poupe as forças e aceite a ajuda de quem a oferecer.",
     "basis": [
@@ -79,7 +79,7 @@
     {
       "rendering": "Em aperto contra a rocha, com apoio em cardos. Entra-se em casa e não se vê a mulher. Infortúnio.",
       "essence": {
-        "text": "Empurra-se o que não se move, procura-se apoio no que pica, e depois volta-se a casa e não se encontra ninguém. A linha é dura, e descreve uma pressa que piora tudo. Wilhelm nota que a rocha só aperta quem se atira contra ela. Parar já é um começo. Em que se está a apoiar que lhe faz doer, e que poderia largar?",
+        "text": "Empurra-se uma coisa que não se move, procura-se apoio numa coisa que pica, e depois volta-se a casa e não se encontra ninguém. A linha é dura, e descreve uma pressa que piora tudo. Wilhelm nota que a rocha só aperta quem se atira contra ela. Parar já é um começo. Em que se está a apoiar que lhe faz doer, e que poderia largar?",
         "basis": [
           "zh:47.3",
           "zh:47.3.small",
@@ -91,7 +91,7 @@
     {
       "rendering": "Vir devagar, devagar, em aperto por causa de uma carruagem de metal. Embaraço, mas acaba bem.",
       "essence": {
-        "text": "Alguém quer ajudar quem está em baixo, e demora a chegar. A carruagem rica mete-se no caminho: as companhias, o conforto, aquilo a que não se pode dizer que não. Não fica bem, e a linha não o esconde. Mas a vontade era boa, e a imagem pequena diz que por fim os dois se juntam. Que bela carruagem lhe está a causar o atraso?",
+        "text": "Alguém quer ajudar quem está em baixo, e demora a chegar. A carruagem rica mete-se no caminho: as companhias, o conforto, aquilo a que não se pode dizer que não. É embaraçoso, e a linha não o esconde. Mas a vontade era boa, e a imagem pequena diz que por fim os dois se juntam. Que bela carruagem lhe está a causar o atraso?",
         "basis": [
           "zh:47.4",
           "zh:47.4.small",
