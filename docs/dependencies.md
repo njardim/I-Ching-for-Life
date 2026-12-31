@@ -68,6 +68,27 @@ GitHub and refuses a file whose SHA-256 is not the one written in the package, w
 `tools/` uses the Python standard library only, except `tools/fonts/build_fonts.py`, which needs
 `fonttools` (MIT). It runs by hand, never in CI.
 
+## Keeping them up to date
+
+Dependabot (`.github/dependabot.yml`) opens one pull request a month for the Dart packages and one
+for the actions, and one at once when a version we use has a known flaw. It changes `pubspec.lock`
+and the `pubspec.yaml` files. The rest is for whoever takes the pull request:
+
+- A package that is new here stops CI until its row is written above, with its licence and its
+  network behaviour. One that is gone stops it until its row is deleted.
+- For `sqlite3`, read what changed and correct the version of SQLite in the first table. The journal
+  cannot be made again, so the checks of `device.yml` must have passed too.
+
+Dependabot cannot do these, so somebody has to look:
+
+- **Flutter**, which brings the engine and most of what ships. Its version is in
+  `tools/flutter_version.env`, with the checksums, and in `pubspec.yaml`. Look at the
+  [release notes](https://docs.flutter.dev/release/release-notes) before each version of the app.
+- **Gradle, the Android plugin and the Kotlin plugin**, in `app/android`. They are the versions that
+  Flutter 3.50.4 writes in a new app. It knows of no later Gradle or Kotlin, and does not fully
+  support a later Android plugin (`gradle_utils.dart`, in its tools). So they change when Flutter
+  does and not before.
+
 ## Left out on purpose
 
 - **`material_ui` and `cupertino_ui`.** The app has its own look (section 7), and they bring
@@ -77,5 +98,5 @@ GitHub and refuses a file whose SHA-256 is not the one written in the package, w
   menus, in the exact standard of each language.
 - **`shared_preferences`, an audio player and a shake detector.** About 250 lines of our own in
   Kotlin and Swift replace the three plugins and everything they depend on.
-- **Third-party GitHub Actions.** CI uses only GitHub's own `actions/checkout` and
-  `actions/upload-artifact`, each pinned to a commit.
+- **Third-party GitHub Actions.** The workflows use only GitHub's own `actions/checkout`,
+  `actions/upload-artifact` and `github/codeql-action`, each pinned to a commit.
