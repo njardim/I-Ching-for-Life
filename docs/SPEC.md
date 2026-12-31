@@ -348,7 +348,7 @@ Chinese has two scripts, not two variants. The classic is always shown in tradit
  
 If the owner waives step 3 for a language, record it in `docs/languages.md` and have About state that the translation was made with AI and automatically checked.
  
-**Method.** Translate each rendering from the Chinese, with the pt-PT and English masters alongside. Never chain one translation from another. Keep a glossary per language. pt-PT and English are both masters: write each from the sources, not one from the other.
+**Method.** Translate each rendering from the Chinese, with the pt-PT and English masters alongside. Never chain one translation from another. Keep a glossary per language. pt-PT and English are both masters, and the Chinese is the authority over both: each rendering is written from the Chinese, as close to it as the language allows, and the two say the same, sentence by sentence, in the interpretation too. Where they part, go back to the Chinese and correct whichever stands further from it.
  
 **Technical.** Right-to-left layout for Arabic and Urdu, with hexagrams never mirrored. Correct plurals, ordinals and dates. Some of these languages (check Irish, Maltese, Luxembourgish, Romansh and Montenegrin) may lack Flutter's built-in localisations: supply your own delegates so that nothing crashes or falls back silently.
  

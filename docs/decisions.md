@@ -307,9 +307,27 @@ seeing how many people each choice reaches.
 - **Two voices in the book speak to someone as "tu"** in Portuguese: 27 line 1 (爾) and 61 line 2
   (吾與爾). Legge puts the first between quotation marks. The app still speaks to the reader in the
   third person.
-- **Two English omen terms changed after Gate A**, for the same reason: 利有攸往 is "it is favourable
-  to go towards a goal" (it was "to have somewhere to go") and 无不利 is "there is nothing
-  unfavourable" (it was "nothing that is not favourable"). The meaning and the Portuguese stay.
-  **For the owner to confirm at Gate B.**
+- **Two English omen terms changed after Gate A**, for the same reason: 利有攸往 (now as in the entry
+  of 2026-12-31 below) and 无不利, "there is nothing unfavourable" (it was "nothing that is not
+  favourable"). The meaning and the Portuguese stay. **For the owner to confirm at Gate B.**
 - **勿用 is an omen only when it stands alone.** In 3 judgement, 33 line 1 and 62 line 4 it opens a
-  sentence ("not the time to set out"), and the exceptions in `content/omens.json` say so.
+  sentence ("do not set out"), and the exceptions in `content/omens.json` say so.
+
+## 2026-12-31: Portuguese and English say the same, sentence by sentence
+
+- **Asked for by the owner**, after correcting a sentence of hexagram 1: the Portuguese read as an
+  interpretation of the English, when people must be able to trust it as a translation. He wants it as
+  close as possible to the original.
+- **"The original" is read as the Chinese.** It decides over both languages, and the Portuguese
+  and the English then say the same. The rule until now, each written from the sources and not one
+  from the other, is what let them part. Section 8 of the specification has the new rule.
+- **All 64 were gone through again**, with the Chinese, the English and the Portuguese side by side.
+  Hexagrams 1 to 14 and 60, the first written, had moved furthest apart. Where the English was the
+  one further from the Chinese, the English changed.
+- **Two English omen terms follow the Chinese more closely**: 利有攸往 is "it is favourable to have a
+  destination" (it was "to go towards a goal", which adds a movement and a purpose), and 勿用 is "do
+  not act" (it was "not the time to act", which adds a time). The Portuguese already said "ter para
+  onde ir" and "não agir". The second was read by the owner at Gate A. **Both for the owner to confirm at
+  Gate B.**
+- **What this costs**: some Portuguese sentences are plainer than they were. A test cannot see
+  whether two sentences say the same, so this rule is kept by reading.

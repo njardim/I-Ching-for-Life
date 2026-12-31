@@ -40,8 +40,8 @@ explained in `docs/divergences.md`.
 | 災, 眚 | disaster, calamity | desastre, calamidade |
 | 恤 | to worry | afligir-se |
 | 惕 | watchful; dread, when it departs | alerta; temor, quando sai |
-| 小有言 | there are a few hard words | há algum falatório |
-| 中行 | the middle course | caminhar pelo meio |
+| 小有言 | there are a few hard words | há algumas palavras duras |
+| 中行 | on the middle course | no caminho do meio |
 | 敦 | with generosity | com generosidade |
 | 永 | always, lasting | sempre, duradouro |
 | 何咎 | what fault … ? | que culpa … ? |
