@@ -445,7 +445,7 @@ where it says otherwise.
 - **The public privacy policy is the text in the app**, read from the same file, and a test compares
   them. The page adds only who answers and what is done with a message. The owner chose GitHub Pages
   over the site of the company; `pages.yml` sends them with each version for the stores.
-- **Age 13 and over** on both stores (proposed, for the owner to confirm): the old texts name wine,
+- **Age 13 and over** on both stores (confirmed by the owner): the old texts name wine,
   weapons and punishments, and Apple's own definitions put a mention of alcohol at 13+.
 - **Encryption**: only what is in iOS, for which Apple asks for no document (page read on
   2026-12-31). `ITSAppUsesNonExemptEncryption` is not in Info.plist: it is a declaration by the
