@@ -1,12 +1,22 @@
+import 'dart:async';
+
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 
+import '../app.dart';
 import '../paint/baked.dart';
 import '../paint/brush.dart';
 import '../theme.dart';
 
 /// The least side of anything that can be touched.
 const double touchTarget = 48;
+
+/// A light touch of the phone, unless the user turned the vibration off.
+void tick(BuildContext context) {
+  if (AppScope.of(context, listen: false).settings.touch) {
+    unawaited(HapticFeedback.selectionClick());
+  }
+}
 
 /// Anything that can be pressed: by finger, keyboard or screen reader.
 class Press extends StatefulWidget {
@@ -304,8 +314,9 @@ class SwitchLine extends StatelessWidget {
     return Press(
       toggled: value,
       onPressed: () {
-        HapticFeedback.selectionClick();
         onChanged(!value);
+        // After it, for the switch of the vibration itself.
+        tick(context);
       },
       child: Padding(
         padding: const EdgeInsets.symmetric(vertical: 9),
@@ -376,6 +387,24 @@ class _SwitchPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(_SwitchPainter old) => old.on != on || old.ink != ink;
+}
+
+/// What has just happened, which a screen reader says at once.
+class News extends StatelessWidget {
+  /// Says [text].
+  const News(this.text, {super.key});
+
+  /// What happened.
+  final String text;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    liveRegion: true,
+    child: Padding(
+      padding: const EdgeInsets.symmetric(vertical: 8),
+      child: Text(text, style: Ink.of(context).text(19, height: 1.35)),
+    ),
+  );
 }
 
 /// A thin brushed line between two parts of a page.

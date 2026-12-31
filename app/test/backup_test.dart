@@ -52,7 +52,7 @@ void main() {
 
   Future<void> openBackup(WidgetTester tester) async {
     await press(tester, find.text('Índice'));
-    await press(tester, find.text('Definições'));
+    await press(tester, find.text('Diário'));
     await press(tester, find.text('Cópia de segurança'));
   }
 
@@ -133,8 +133,9 @@ void main() {
     await openApp(tester, device: phone);
     await openBackup(tester);
     await press(tester, find.text('Fazer uma cópia'));
-    await choose(tester, 'onze letras ');
-    expect(find.text('Escreva pelo menos 12 caracteres.'), findsOneWidget);
+    // The space at the end does not count.
+    await choose(tester, 'sete le ');
+    expect(find.text('Escreva pelo menos 8 caracteres.'), findsOneWidget);
     await choose(tester, _passphrase, 'rio lento vento sul');
     expect(find.text('As duas frases-passe não são iguais.'), findsOneWidget);
     expect(phone.files, isEmpty);
@@ -153,6 +154,9 @@ void main() {
     expect(dots(), isTrue);
     await press(tester, find.text('Mostrar o que escrevo'));
     expect(dots(), isFalse);
+
+    await choose(tester, 'oito let');
+    expect(phone.files, hasLength(1));
   });
 
   testWidgets('giving up or failing leaves no date and says so', (
@@ -249,6 +253,29 @@ void main() {
     expect(readingsOf(phone), hasLength(1));
   });
 
+  testWidgets('two taps open the page of the system once', (tester) async {
+    final phone = FakeDevice();
+    fill(phone, 1);
+    await openApp(tester, device: phone);
+    await openBackup(tester);
+    var opened = 0;
+    var answer = Completer<Uint8List?>();
+    phone.picks = () {
+      opened++;
+      return answer.future;
+    };
+    final restore = find.text('Restaurar uma cópia');
+    await tester.ensureVisible(restore);
+    await tester.tap(restore);
+    await tester.tap(restore);
+    expect(opened, 1);
+    answer.complete(null);
+    await tester.pumpAndSettle();
+    answer = Completer()..complete(null);
+    await press(tester, restore);
+    expect(opened, 2);
+  });
+
   testWidgets('there is nothing to back up in an empty journal', (
     tester,
   ) async {
@@ -303,14 +330,20 @@ void main() {
   group('deleting everything', () {
     Future<void> erase(WidgetTester tester, String answer) async {
       await press(tester, find.text('Índice'));
-      await press(tester, find.text('Definições'));
+      await press(tester, find.text('Diário'));
       await press(tester, find.text('Apagar tudo'));
-      expect(find.text('Apagar tudo deste telemóvel?'), findsOneWidget);
+      expect(find.text('Apagar todo o diário?'), findsOneWidget);
       await press(tester, find.text(answer).last);
     }
 
-    testWidgets('leaves the app as new', (tester) async {
-      final phone = FakeDevice({'welcomed': true, 'paper': 'night'});
+    testWidgets('empties the journal and leaves the settings', (tester) async {
+      final settings = {
+        'welcomed': true,
+        'paper': 'night',
+        'lock': true,
+        'lastBackup': '2026-12-01',
+      };
+      final phone = FakeDevice({...settings});
       fill(phone, 5);
       await openApp(tester, device: phone);
       await erase(tester, 'Manter');
@@ -318,26 +351,43 @@ void main() {
 
       await press(tester, find.text('Apagar tudo'));
       await press(tester, find.text('Apagar tudo').last);
-      expect(phone.saved, isEmpty);
-      expect(phone.folder.listSync(), isEmpty);
-      // The first page of all.
-      await press(tester, find.text('Saltar'));
-      await press(tester, find.text('Índice'));
-      await press(tester, find.text('Diário'));
+      expect(phone.saved, settings);
+      // A new journal, with nothing of the old one in its files.
+      expect(readingsOf(phone), isEmpty);
+      for (final file in phone.folder.listSync().whereType<File>()) {
+        expect(latin1.decode(file.readAsBytesSync()), isNot(contains('segr')));
+      }
+      expect(phone.forgotten, 1);
       expect(
         find.textContaining('Ainda não guardou nenhuma leitura'),
         findsOneWidget,
       );
+      // Nothing is left to delete, but a backup can still come back.
+      expect(find.text('Apagar tudo'), findsNothing);
+      expect(find.text('Última cópia: 1 de dezembro de 2026'), findsOneWidget);
+    });
+
+    testWidgets('is not offered below what a search found', (tester) async {
+      final phone = FakeDevice();
+      fill(phone, 5);
+      await openApp(tester, device: phone);
+      await press(tester, find.text('Índice'));
+      await press(tester, find.text('Diário'));
+      await tester.enterText(find.byType(InkField), 'Pergunta 3');
+      await tester.pumpAndSettle();
+      expect(find.text('Pergunta 3'), findsWidgets);
+      expect(find.text('Apagar tudo'), findsNothing);
+      expect(find.text('Cópia de segurança'), findsNothing);
     });
 
     testWidgets('works on a journal that does not open', (tester) async {
       final phone = FakeDevice();
-      final file = File('${phone.folder.path}/journal.db')
-        ..writeAsStringSync('not a journal ' * 100);
+      File('${phone.folder.path}/journal.db')
+          .writeAsStringSync('not a journal ' * 100);
       await openApp(tester, device: phone);
       await erase(tester, 'Apagar tudo');
-      expect(file.existsSync(), isFalse);
-      expect(phone.saved, isEmpty);
+      expect(readingsOf(phone), isEmpty);
+      expect(phone.saved, {'welcomed': true});
     });
   });
 

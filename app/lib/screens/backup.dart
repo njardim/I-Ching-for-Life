@@ -27,27 +27,30 @@ class _BackupScreenState extends State<BackupScreen> {
   /// What the last thing done here came to.
   String Function(Phrases)? _news;
 
+  /// Whether the page of the system that chooses a file is opening or open.
+  bool _choosing = false;
+
   void _say(String Function(Phrases)? news) {
     if (mounted) setState(() => _news = news);
   }
 
   Future<void> _make() async {
     _say(null);
-    final made = await Navigator.push(
-      context,
-      SheetRoute<bool>((_) => const MakeBackupScreen()),
-    );
+    final made = await openPage<bool>(context, const MakeBackupScreen());
     if (made ?? false) _say((phrases) => phrases(Phrase.backupMade));
   }
 
   Future<void> _restore(Backups backups) async {
+    // A second tap would open the page of the system twice.
+    if (_choosing) return;
+    _choosing = true;
     _say(null);
     try {
       final file = await backups.pick();
       if (file == null || !mounted) return;
-      final result = await Navigator.push(
+      final result = await openPage<({int added, int known})>(
         context,
-        SheetRoute<({int added, int known})>((_) => RestoreScreen(file)),
+        RestoreScreen(file),
       );
       if (result == null) return;
       _say(
@@ -59,6 +62,8 @@ class _BackupScreenState extends State<BackupScreen> {
       );
     } on Exception catch (problem) {
       _say((phrases) => phrases(problemOfRestoring(problem)));
+    } finally {
+      _choosing = false;
     }
   }
 
@@ -103,11 +108,9 @@ class _BackupScreenState extends State<BackupScreen> {
         TextAction(
           phrases(Phrase.backupRestore),
           size: 22,
-          onPressed: () => unawaited(
-            _restore(Backups(scope.device, scope.journal, scope.settings)),
-          ),
+          onPressed: () => unawaited(_restore(scope.backups)),
         ),
-        if (_news case final news?) _News(news(phrases)),
+        if (_news case final news?) News(news(phrases)),
       ],
     );
   }
@@ -165,11 +168,7 @@ class _MakeBackupScreenState extends State<MakeBackupScreen> {
     var made = false;
     Phrase? failure;
     try {
-      made = await Backups(
-        scope.device,
-        scope.journal,
-        scope.settings,
-      ).make(passphrase, today: Day.of(scope.now()));
+      made = await scope.backups.make(passphrase, today: Day.of(scope.now()));
     } on Exception {
       failure = Phrase.backupFailed;
     }
@@ -222,9 +221,9 @@ class _MakeBackupScreenState extends State<MakeBackupScreen> {
             onChanged: (shown) => setState(() => _hidden = !shown),
           ),
           if (_problem case final problem?)
-            _News(phrases(problem, {'n': Backups.shortestPassphrase}))
+            News(phrases(problem, {'n': Backups.shortestPassphrase}))
           else if (_busy)
-            _News(phrases(Phrase.backupWorking)),
+            News(phrases(Phrase.backupWorking)),
           const SizedBox(height: 12),
           Align(
             alignment: AlignmentDirectional.centerEnd,
@@ -272,11 +271,7 @@ class _RestoreScreenState extends State<RestoreScreen> {
     final scope = AppScope.of(context, listen: false);
     Phrase problem;
     try {
-      final result = await Backups(
-        scope.device,
-        scope.journal,
-        scope.settings,
-      ).restore(widget.file, _passphrase.text);
+      final result = await scope.backups.restore(widget.file, _passphrase.text);
       if (!mounted) return;
       if (result != null) return Navigator.pop(context, result);
       problem = Phrase.restoreWrong;
@@ -315,9 +310,9 @@ class _RestoreScreenState extends State<RestoreScreen> {
             onChanged: (shown) => setState(() => _hidden = !shown),
           ),
           if (_problem case final problem?)
-            _News(phrases(problem))
+            News(phrases(problem))
           else if (_busy)
-            _News(phrases(Phrase.restoreWorking)),
+            News(phrases(Phrase.restoreWorking)),
           const SizedBox(height: 12),
           Align(
             alignment: AlignmentDirectional.centerEnd,
@@ -335,20 +330,4 @@ class _RestoreScreenState extends State<RestoreScreen> {
       ),
     );
   }
-}
-
-/// What happened, which a screen reader says at once.
-class _News extends StatelessWidget {
-  const _News(this.text);
-
-  final String text;
-
-  @override
-  Widget build(BuildContext context) => Semantics(
-    liveRegion: true,
-    child: Padding(
-      padding: const EdgeInsets.symmetric(vertical: 8),
-      child: Text(text, style: Ink.of(context).text(19, height: 1.35)),
-    ),
-  );
 }

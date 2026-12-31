@@ -33,7 +33,7 @@ final class OmenTable {
       ],
       _stems = {
         for (final MapEntry(:key, :value) in (json['stems']! as Json).entries)
-          key: _words((value! as List).cast<String>().join('|')),
+          key: wholeWords((value! as List).cast<String>().join('|')),
       },
       _ignored = {
         for (final entry in (json['exceptions']! as List).cast<Json>())
@@ -120,8 +120,6 @@ final class OmenTable {
     return (found, rest.toString());
   }
 }
-
-RegExp _words(String pattern) => wholeWords(pattern);
 
 /// A pattern over whole words that knows accented letters, which `\b` and `\w`
 /// do not.

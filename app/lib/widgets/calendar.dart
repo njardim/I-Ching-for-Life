@@ -1,5 +1,6 @@
 import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
+import 'package:iching_journal/iching_journal.dart';
 
 import '../language.dart';
 import '../theme.dart';
@@ -16,13 +17,13 @@ class Calendar extends StatefulWidget {
   });
 
   /// The day chosen.
-  final DateTime selected;
+  final Day selected;
 
   /// The last day that can be chosen.
-  final DateTime today;
+  final Day today;
 
   /// Called with the day pressed.
-  final ValueChanged<DateTime> onSelected;
+  final ValueChanged<Day> onSelected;
 
   @override
   State<Calendar> createState() => _CalendarState();
@@ -30,7 +31,7 @@ class Calendar extends StatefulWidget {
 
 class _CalendarState extends State<Calendar> {
   /// Older than any reading a living person made.
-  static const int _firstYear = 1900;
+  static final DateTime _first = DateTime(1900);
 
   late DateTime _month = DateTime(widget.selected.year, widget.selected.month);
 
@@ -57,7 +58,7 @@ class _CalendarState extends State<Calendar> {
         ),
       for (var i = 0; i < offset; i++) const SizedBox.shrink(),
       for (var day = 1; day <= last; day++)
-        _day(DateTime(_month.year, _month.month, day), ink, phrases),
+        _day(Day.of(DateTime(_month.year, _month.month, day)), ink, phrases),
     ];
     Widget step(int months, Phrase phrase, {required bool enabled}) => Press(
       label: phrases(phrase),
@@ -69,7 +70,7 @@ class _CalendarState extends State<Calendar> {
       children: [
         Row(
           children: [
-            step(-1, Phrase.monthBefore, enabled: _month.year > _firstYear),
+            step(-1, Phrase.monthBefore, enabled: _month.isAfter(_first)),
             Expanded(
               child: Semantics(
                 liveRegion: true,
@@ -89,10 +90,10 @@ class _CalendarState extends State<Calendar> {
           spacing: 14,
           children: [
             for (final years in const [-10, -1, 1, 10])
-              if (_month.year + years >= _firstYear &&
-                  !DateTime(_month.year + years, _month.month).isAfter(now))
+              if (DateTime(_month.year + years, _month.month) case final month
+                  when !month.isBefore(_first) && !month.isAfter(now))
                 TextAction(
-                  '${_month.year + years}',
+                  '${month.year}',
                   size: 17,
                   onPressed: () => _move(12 * years),
                 ),
@@ -121,11 +122,11 @@ class _CalendarState extends State<Calendar> {
     );
   }
 
-  Widget _day(DateTime day, Ink ink, Phrases phrases) {
-    final enabled = !day.isAfter(widget.today);
-    final selected = DateUtils.sameDay(day, widget.selected);
+  Widget _day(Day day, Ink ink, Phrases phrases) {
+    final enabled = day.compareTo(widget.today) <= 0;
+    final selected = day == widget.selected;
     return Press(
-      label: phrases.date(day),
+      label: phrases.date(day.asDateTime),
       selected: selected,
       onPressed: enabled ? () => widget.onSelected(day) : null,
       child: Container(
@@ -150,14 +151,4 @@ class _CalendarState extends State<Calendar> {
       ),
     );
   }
-}
-
-/// Dates without a time.
-abstract final class DateUtils {
-  /// Whether [a] and [b] are the same day.
-  static bool sameDay(DateTime a, DateTime b) => dayOf(a) == dayOf(b);
-
-  /// The day of [time] alone.
-  static DateTime dayOf(DateTime time) =>
-      DateTime(time.year, time.month, time.day);
 }

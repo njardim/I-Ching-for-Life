@@ -20,8 +20,16 @@ const _question = 'O que devo ver no meu trabalho?';
 
 /// A phone whose share page does not open.
 class _NoShare extends FakeDevice {
+  _NoShare(this.failure);
+
+  final Exception failure;
+  int tries = 0;
+
   @override
-  Future<void> shareText(String text) => throw PlatformException(code: 'share');
+  Future<void> shareText(String text) {
+    tries++;
+    throw failure;
+  }
 }
 
 void main() {
@@ -135,17 +143,27 @@ void main() {
     expect(phone.shared.last, phone.shared.first);
   });
 
-  testWidgets('a phone that cannot share says so', (tester) async {
-    await openReading(tester, device: _NoShare());
-    await press(tester, find.text('Partilhar'));
-    await press(tester, find.text('Texto'));
-    await send(tester);
-    expect(
-      find.textContaining('Não foi possível abrir a partilha'),
-      findsOneWidget,
-    );
-    expect(find.byType(ShareScreen), findsOneWidget);
-  });
+  for (final failure in [
+    PlatformException(code: 'share'),
+    // Such as a picture that the phone cannot make.
+    Exception('Another one'),
+  ]) {
+    testWidgets('a phone that cannot share says so: $failure', (tester) async {
+      final phone = _NoShare(failure);
+      await openReading(tester, device: phone);
+      await press(tester, find.text('Partilhar'));
+      await press(tester, find.text('Texto'));
+      for (var tries = 1; tries <= 2; tries++) {
+        await send(tester);
+        expect(
+          find.textContaining('Não foi possível abrir a partilha'),
+          findsOneWidget,
+        );
+        expect(phone.tries, tries, reason: 'it can be tried again');
+      }
+      expect(find.byType(ShareScreen), findsOneWidget);
+    });
+  }
 
   group('every kind of answer', () {
     for (final (name, numbers, parts) in const [

@@ -3,7 +3,6 @@ import 'dart:math' as math;
 import 'package:flutter/widgets.dart';
 import 'package:iching_core/iching_core.dart';
 
-import '../paint/baked.dart';
 import '../paint/coin.dart';
 import '../paint/grain.dart';
 import '../theme.dart';
@@ -69,15 +68,11 @@ class CoinTable extends StatefulWidget {
 }
 
 class _CoinTableState extends State<CoinTable> {
-  final Map<CoinFace, Oven> _faces = {
-    for (final face in CoinFace.values) face: Oven(),
-  };
+  final CoinPictures _pictures = CoinPictures();
 
   @override
   void dispose() {
-    for (final oven in _faces.values) {
-      oven.dispose();
-    }
+    _pictures.dispose();
     super.dispose();
   }
 
@@ -85,7 +80,7 @@ class _CoinTableState extends State<CoinTable> {
   Widget build(BuildContext context) => CustomPaint(
     size: Size.infinite,
     painter: _TablePainter(
-      _faces,
+      _pictures,
       widget.from,
       widget.to,
       widget.flight,
@@ -97,7 +92,7 @@ class _CoinTableState extends State<CoinTable> {
 
 class _TablePainter extends CustomPainter {
   _TablePainter(
-    this.faces,
+    this.pictures,
     this.from,
     this.to,
     this.flight,
@@ -105,7 +100,7 @@ class _TablePainter extends CustomPainter {
     this.ink,
   ) : super(repaint: flight);
 
-  final Map<CoinFace, Oven> faces;
+  final CoinPictures pictures;
   final List<CoinPose> from, to;
   final Animation<double> flight;
   final double pixelRatio;
@@ -150,22 +145,8 @@ class _TablePainter extends CustomPainter {
       canvas
         ..scale(1, math.max(turn.abs(), .02))
         ..rotate(coin.angle - coin.axis);
-      final image = faces[coin.face]!.bake(
-        CoinPainter(coin.face),
-        Size.square(r * 2),
-        pixelRatio,
-      );
-      canvas
-        ..drawImageRect(
-          image,
-          Offset.zero & Size(image.width + 0.0, image.height + 0.0),
-          Rect.fromCircle(
-            center: Offset.zero,
-            radius: image.width / pixelRatio / 2,
-          ),
-          Paint()..filterQuality = FilterQuality.medium,
-        )
-        ..restore();
+      pictures.draw(canvas, coin.face, Offset.zero, r, pixelRatio);
+      canvas.restore();
     }
   }
 

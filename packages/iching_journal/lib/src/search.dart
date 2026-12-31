@@ -84,6 +84,11 @@ final class Search {
 String plain(String text) {
   final result = StringBuffer();
   for (final rune in text.toLowerCase().runes) {
+    // Most letters, and none of them has an accent.
+    if (rune < 0x80) {
+      result.writeCharCode(rune);
+      continue;
+    }
     // Accents that some keyboards write after the letter.
     if (rune >= 0x300 && rune <= 0x36F) continue;
     final letter = String.fromCharCode(rune);

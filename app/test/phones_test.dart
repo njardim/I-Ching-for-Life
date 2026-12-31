@@ -106,7 +106,7 @@ void main() {
       '"file"',
       '"pickFile"',
       '"large"',
-      '"forgetEverything"',
+      '"forgetShared"',
       '"play"',
       '"key"',
       '"value"',

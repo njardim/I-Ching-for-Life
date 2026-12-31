@@ -56,8 +56,8 @@ final class Phone: NSObject, FlutterStreamHandler {
           guard let most = call.arguments as? Int, let page = Phone.page
           else { return result(FlutterError(code: "files", message: nil, details: nil)) }
           self?.files.pick(most, on: page, result)
-        case "forgetEverything":
-          UserDefaults.standard.removeObject(forKey: Phone.settingsKey)
+        case "forgetShared":
+          // A picture goes from memory, and no file stays.
           result(nil)
         case "uncover":
           self?.cover?.removeFromSuperview()

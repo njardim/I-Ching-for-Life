@@ -7,6 +7,8 @@ import '../language.dart';
 import '../theme.dart';
 import 'controls.dart';
 import 'hexagram.dart';
+import 'sheet.dart';
+import 'whole_words.dart';
 
 /// "11, Free Flow", or the pinyin while the hexagram has no text.
 String nameOf(Hexagram hexagram, Library texts) =>
@@ -25,6 +27,7 @@ class PassageText extends StatefulWidget {
     required this.rendering,
     this.essence = const [],
     this.large = false,
+    this.marked = false,
     super.key,
   });
 
@@ -44,8 +47,11 @@ class PassageText extends StatefulWidget {
   /// The interpretation.
   final List<String> essence;
 
-  /// Whether it is the text that prevails.
+  /// Whether it is the text that prevails, where the answer is given.
   final bool large;
+
+  /// Whether its title stands out among others.
+  final bool marked;
 
   @override
   State<PassageText> createState() => _PassageTextState();
@@ -66,16 +72,9 @@ class _PassageTextState extends State<PassageText> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Semantics(
-          header: true,
-          child: Text(
-            widget.title,
-            style: ink.text(
-              18,
-              color: widget.large ? ink.ink : ink.soft,
-              strong: true,
-            ),
-          ),
+        PartTitle(
+          widget.title,
+          color: widget.large || widget.marked ? ink.ink : null,
         ),
         const SizedBox(height: 4),
         if (widget.rendering case final rendering?)
@@ -162,7 +161,7 @@ class HexagramHeading extends StatelessWidget {
   /// Whether it stands inside another page.
   final bool small;
 
-  /// Opens the page of the hexagram, by the figure or by words below its name.
+  /// Opens the page of the hexagram, by the figure or by words below it.
   final VoidCallback? onOpen;
 
   @override
@@ -172,115 +171,83 @@ class HexagramHeading extends StatelessWidget {
     final text = texts.hexagrams[hexagram.number];
     final changing = lines.any((line) => line.isChanging);
     final scale = small ? .72 : 1.0;
-    return MediaQuery.withClampedTextScaling(
-      maxScaleFactor: 1.4,
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.center,
-        children: [
-          Expanded(
-            flex: small ? 9 : 11,
-            // For a screen reader the figure is something to read, line by line.
-            // The words below the name are what opens the page.
-            child: GestureDetector(
-              behavior: HitTestBehavior.opaque,
-              excludeFromSemantics: true,
-              onTap: onOpen,
-              child: AspectRatio(
-                aspectRatio: .92,
-                child: HexagramFigure(
-                  lines: lines,
-                  label: changing
-                      ? null
-                      : texts.phrases(Phrase.hexagram, {'n': hexagram.number}),
-                ),
+    final heading = Row(
+      crossAxisAlignment: CrossAxisAlignment.center,
+      children: [
+        Expanded(
+          flex: small ? 9 : 11,
+          // For a screen reader the figure is something to read, line by line.
+          // The words below it are what opens the page.
+          child: GestureDetector(
+            behavior: HitTestBehavior.opaque,
+            excludeFromSemantics: true,
+            onTap: onOpen,
+            child: AspectRatio(
+              aspectRatio: .92,
+              child: HexagramFigure(
+                lines: lines,
+                label: changing
+                    ? null
+                    : texts.phrases(Phrase.hexagram, {'n': hexagram.number}),
               ),
             ),
           ),
-          const SizedBox(width: 22),
-          Expanded(
-            flex: 13,
+        ),
+        const SizedBox(width: 22),
+        Expanded(
+          flex: 13,
+          child: Semantics(
+            header: true,
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Semantics(
-                  header: true,
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      ExcludeSemantics(
-                        child: MediaQuery.withNoTextScaling(
-                          child: Text(
-                            hexagram.chinese,
-                            maxLines: 1,
-                            softWrap: false,
-                            style: ink.chinese(
-                              (hexagram.chinese.length > 1 ? 66 : 88) * scale,
-                              height: 1.1,
-                            ),
-                          ),
-                        ),
+                ExcludeSemantics(
+                  child: MediaQuery.withNoTextScaling(
+                    child: Text(
+                      hexagram.chinese,
+                      maxLines: 1,
+                      softWrap: false,
+                      style: ink.chinese(
+                        (hexagram.chinese.length > 1 ? 66 : 88) * scale,
+                        height: 1.1,
                       ),
-                      SizedBox(height: 8 * scale),
-                      if (text != null)
-                        WholeWords(
-                          text.name,
-                          ink.text(37 * scale, height: 1.1),
-                        ),
-                      Text(
-                        '${hexagram.number}, ${hexagram.pinyin}',
-                        style: ink.text(18, color: ink.soft),
-                      ),
-                    ],
+                    ),
                   ),
                 ),
-                if (onOpen != null)
-                  TextAction(
-                    texts.phrases(Phrase.openHexagram),
-                    size: 16.5,
-                    onPressed: onOpen,
-                  ),
+                SizedBox(height: 8 * scale),
+                if (text != null)
+                  WholeWords(text.name, ink.text(37 * scale, height: 1.1)),
+                Text(
+                  '${hexagram.number}, ${hexagram.pinyin}',
+                  style: ink.text(18, color: ink.soft),
+                ),
               ],
             ),
           ),
+        ),
+      ],
+    );
+    return MediaQuery.withClampedTextScaling(
+      maxScaleFactor: 1.4,
+      // The words stand below, so that the figure is at the same place here and
+      // on the page that they open.
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          heading,
+          if (onOpen != null)
+            TextAction(
+              texts.phrases(Phrase.openHexagram),
+              size: 16.5,
+              onPressed: onOpen,
+            ),
         ],
       ),
     );
   }
 }
 
-/// A name that gets smaller rather than breaking a word in two.
-class WholeWords extends StatelessWidget {
-  /// [name], at the size of [style] or as large as its longest word allows.
-  const WholeWords(this.name, this.style, {super.key});
-
-  /// What to write.
-  final String name;
-
-  /// How to write it.
-  final TextStyle style;
-
-  @override
-  Widget build(BuildContext context) => LayoutBuilder(
-    builder: (context, constraints) {
-      final painter = TextPainter(
-        text: TextSpan(text: name, style: style),
-        textDirection: Directionality.of(context),
-        textScaler: MediaQuery.textScalerOf(context),
-      )..layout();
-      final longest = painter.minIntrinsicWidth;
-      painter.dispose();
-      final part = constraints.maxWidth / longest;
-      return Text(
-        name,
-        style: part >= 1
-            ? style
-            : style.copyWith(fontSize: style.fontSize! * part * .98),
-      );
-    },
-  );
-}
-
-/// Judgement, image and reading of a hexagram.
+/// Judgement, image and interpretation of a hexagram.
 class HexagramBody extends StatelessWidget {
   /// The texts of [hexagram].
   const HexagramBody(this.hexagram, {super.key});
@@ -322,13 +289,7 @@ class HexagramBody extends StatelessWidget {
         ),
         if (text != null) ...[
           const SizedBox(height: 10),
-          Semantics(
-            header: true,
-            child: Text(
-              phrases(Phrase.meaning),
-              style: ink.text(18, color: ink.soft, strong: true),
-            ),
-          ),
+          PartTitle(phrases(Phrase.meaning)),
           for (final part in text.reading) Paragraph(part.text),
         ],
       ],
@@ -339,13 +300,21 @@ class HexagramBody extends StatelessWidget {
 /// One line of a hexagram, or the text of all six of hexagrams 1 and 2.
 class LinePassage extends StatelessWidget {
   /// [line] of [hexagram], or its special statement when null.
-  const LinePassage(this.hexagram, this.line, {super.key});
+  const LinePassage(
+    this.hexagram,
+    this.line, {
+    this.prevails = false,
+    super.key,
+  });
 
   /// Which hexagram.
   final Hexagram hexagram;
 
   /// 1 to 6, or null.
   final int? line;
+
+  /// Whether to say that it is the one that prevails among several.
+  final bool prevails;
 
   @override
   Widget build(BuildContext context) {
@@ -359,7 +328,10 @@ class LinePassage extends StatelessWidget {
       child: PassageText(
         title: line == null
             ? texts.phrases(Phrase.allLines)
-            : texts.phrases(Phrase.line, {'n': line}),
+            : texts.phrases(prevails ? Phrase.prevailsLine : Phrase.line, {
+                'n': line,
+              }),
+        marked: prevails,
         place: '${hexagram.number}.${line ?? 'all'}',
         chinese: line == null ? classic.allLines! : classic.lines[line - 1],
         rendering: written?.rendering,
@@ -461,12 +433,9 @@ class ReflectionQuestions extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Semantics(
-          header: true,
-          child: Text(
-            Texts.of(context).phrases(Phrase.threeQuestions),
-            style: ink.text(18, color: ink.green, strong: true),
-          ),
+        PartTitle(
+          Texts.of(context).phrases(Phrase.threeQuestions),
+          color: ink.green,
         ),
         for (final question in questions)
           Padding(

@@ -136,6 +136,8 @@ class InkTheme extends InheritedWidget {
 
 /// Keeps short words joined by a hyphen, such as "lamentar-se", on one line.
 String unbroken(String text) => text.replaceAllMapped(
-  RegExp(r'(\p{L})-(\p{L}{1,4})(?!\p{L})', unicode: true),
+  _shortTail,
   (match) => '${match[1]}\u2011${match[2]}',
 );
+
+final _shortTail = RegExp(r'(\p{L})-(\p{L}{1,4})(?!\p{L})', unicode: true);

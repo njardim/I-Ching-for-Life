@@ -1,4 +1,5 @@
-# Separate from CI because a macOS minute costs about ten times a Linux one.
+# Separate from CI because a Mac can take long to come, and because a macOS minute costs about
+# ten times a Linux one if the repository is ever private again.
 # It runs only when something that reaches the iOS build changes.
 name: iOS
 
