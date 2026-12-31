@@ -355,6 +355,22 @@ void main() {
           meetsGuideline(labeledTapTargetGuideline),
           reason: page,
         );
+        // It is said when a page opens, or a blind person does not know that it
+        // did.
+        final names = find.semantics
+            .byFlag(SemanticsFlag.namesRoute)
+            .evaluate()
+            .map((node) => node.label);
+        final scrolled = tester
+            .stateList<ScrollableState>(find.byType(Scrollable))
+            .any((list) => list.position.pixels > 0);
+        if (!scrolled) expect(names, isNotEmpty, reason: page);
+        expect(names, everyElement(isNotEmpty), reason: page);
+        expect(
+          find.semantics.byFlag(SemanticsFlag.scopesRoute),
+          findsAtLeast(1),
+          reason: page,
+        );
         // A field is one stop with a name, not two of which one has none.
         for (final field
             in find.semantics.byFlag(SemanticsFlag.isTextField).evaluate()) {
@@ -404,6 +420,47 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.bySemanticsLabel('Linha 1, yin velho, muda'), findsOneWidget);
     expect(find.text('2 + 2 + 2 = 6, yin velho, muda'), findsOneWidget);
+    await throwAll(tester);
+    final heard = [
+      for (final node in tester.semantics.simulatedAccessibilityTraversal())
+        if (node.label.startsWith('Linha ')) node.label.substring(0, 7),
+    ];
+    expect(heard.take(6), [for (var n = 1; n <= 6; n++) 'Linha $n']);
+    semantics.dispose();
+  });
+
+  testWidgets('a screen reader hears each coin that is turned', (tester) async {
+    final semantics = tester.ensureSemantics();
+    await openApp(
+      tester,
+      device: FakeDevice({'welcomed': true, 'realCoins': true}),
+    );
+    await press(tester, find.text('Começar'));
+    final coin = find.semantics.byLabel('Moeda por indicar').first;
+    expect(coin, isNot(isSemantics(isLiveRegion: true)));
+    await tester.tap(find.bySemanticsLabel('Moeda por indicar').first);
+    await tester.pumpAndSettle();
+    expect(
+      find.semantics.byLabel('Face com caracteres, yin, 2'),
+      isSemantics(isLiveRegion: true),
+    );
+    semantics.dispose();
+  });
+
+  testWidgets('a screen reader says the Chinese in Chinese', (tester) async {
+    final semantics = tester.ensureSemantics();
+    await openApp(tester);
+    for (final words in const [
+      'Índice',
+      'Os 64 hexagramas',
+      '1, Vigor',
+      'Ver o original chinês',
+    ]) {
+      await press(tester, find.textContaining(words).first);
+    }
+    final chinese = tester.getSemantics(find.text('乾：元，亨，利，貞。'));
+    final [voice] = chinese.attributedLabel.attributes;
+    expect((voice as LocaleStringAttribute).locale.toLanguageTag(), 'zh-Hant');
     semantics.dispose();
   });
 }

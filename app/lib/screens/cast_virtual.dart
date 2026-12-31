@@ -14,6 +14,7 @@ import '../widgets/coin_table.dart';
 import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
 import '../widgets/room.dart';
+import '../widgets/sheet.dart';
 import 'cast.dart';
 
 /// Six throws of three virtual coins.
@@ -103,7 +104,7 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
     final AppScope(:settings, :lock) = AppScope.of(context, listen: false);
     // Shaking the phone must not throw what nobody can see.
     if (lock.covered) return;
-    final still = MediaQuery.disableAnimationsOf(context);
+    final still = wantsStillness(context);
 
     // The throw is decided here and now. What follows only shows it.
     final result = casting.throwCoins();
@@ -173,7 +174,7 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
       alignment: AlignmentDirectional.centerEnd,
       child: MainAction(phrases(Phrase.read), onPressed: read),
     );
-    return page([
+    return page(Phrase.virtualCoins, [
       if (widget.question.isNotEmpty)
         Text(
           widget.question,

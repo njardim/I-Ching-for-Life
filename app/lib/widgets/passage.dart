@@ -92,7 +92,10 @@ class _PassageTextState extends State<PassageText> {
         if (_open || !written)
           Padding(
             padding: const EdgeInsets.only(top: 8),
-            child: Text(widget.chinese, style: ink.chinese(23)),
+            child: Text.rich(
+              spokenChinese(widget.chinese),
+              style: ink.chinese(23),
+            ),
           ),
         if (written)
           TextAction(
@@ -398,8 +401,13 @@ class TrigramEntry extends StatelessWidget {
                         : texts.phrases(place, {'name': text.name}),
                     style: ink.text(21, height: 1.25),
                   ),
-                  Text(
-                    '${trigram.chinese} ${trigram.pinyin}',
+                  Text.rich(
+                    TextSpan(
+                      children: [
+                        spokenChinese(trigram.chinese),
+                        TextSpan(text: ' ${trigram.pinyin}'),
+                      ],
+                    ),
                     style: ink.text(18, color: ink.soft),
                   ),
                 ],

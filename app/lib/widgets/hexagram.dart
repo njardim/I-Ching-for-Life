@@ -1,3 +1,4 @@
+import 'package:flutter/semantics.dart';
 import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
 import 'package:iching_core/iching_core.dart';
@@ -56,6 +57,8 @@ class HexagramFigure extends StatelessWidget {
                       label:
                           '${phrases(Phrase.line, {'n': n})}, '
                           '${phrases(phraseOf(lines[n - 1]))}',
+                      // Heard as it is read, from the bottom up.
+                      sortKey: OrdinalSortKey(n.toDouble()),
                       child: SizedBox.expand(
                         child: LineFigure(
                           lines[n - 1],

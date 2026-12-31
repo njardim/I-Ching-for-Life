@@ -111,16 +111,20 @@ final class Ink {
       TextStyle(
         fontFamily: Fonts.kai,
         fontFamilyFallback: const [Fonts.song],
-        locale: const Locale.fromSubtags(
-          languageCode: 'zh',
-          scriptCode: 'Hant',
-        ),
+        locale: _traditional,
         fontSize: size,
         height: height,
         color: color ?? ink,
         decoration: TextDecoration.none,
       );
 }
+
+const _traditional = Locale.fromSubtags(languageCode: 'zh', scriptCode: 'Hant');
+
+/// Chinese that a screen reader is to say in Chinese, if the phone has a voice
+/// for it, and not in the language of the app.
+TextSpan spokenChinese(String text) =>
+    TextSpan(text: text, locale: _traditional);
 
 /// Gives its [ink] to everything below.
 class InkTheme extends InheritedWidget {
