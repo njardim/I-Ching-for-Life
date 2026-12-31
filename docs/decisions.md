@@ -444,7 +444,8 @@ where it says otherwise.
 - **The first picture is a reading and not the coins**, because section 11 wants the book to be
   evident there: hexagram 61, line 2, the crane that calls from the shade.
 - **The public privacy policy is the text in the app**, read from the same file, and a test compares
-  them. The page adds only who answers and what is done with a message.
+  them. The page adds only who answers and what is done with a message. The owner chose GitHub Pages
+  over the site of the company; `pages.yml` sends them with each version for the stores.
 - **Age 13 and over** on both stores (proposed, for the owner to confirm): the old texts name wine,
   weapons and punishments, and Apple's own definitions put a mention of alcohol at 13+.
 - **Encryption**: only what is in iOS, for which Apple asks for no document (page read on

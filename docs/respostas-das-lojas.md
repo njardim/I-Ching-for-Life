@@ -77,10 +77,11 @@ cd app && flutter test tool/draw_store_test.dart tool/draw_icons_test.dart   # e
 ## Páginas públicas
 
 As lojas pedem o endereço de uma política de privacidade e, a Apple, o de uma página de ajuda.
-`python3 tools/store/build_pages.py` faz as duas, em cada língua, com o texto que está na aplicação.
-O e-mail que lá aparece escreve-se em `store/publisher.json`.
+Ficam no GitHub Pages, com o texto que está na aplicação, e publicam-se sozinhas com cada versão para
+as lojas. Para as publicar à parte: *Actions* › *Public pages* › *Run workflow*. O e-mail que lá
+aparece está em `store/publisher.json`.
 
-| Campo | Página |
-|---|---|
-| Política de privacidade | `pt-PT/privacy.html` e `en-GB/privacy.html` |
-| URL de assistência (Apple) | `pt-PT/index.html` e `en-GB/index.html` |
+| Campo | Português | Inglês |
+|---|---|---|
+| Política de privacidade | <https://njardim.github.io/I-Ching-for-Life/pt-PT/privacy.html> | <https://njardim.github.io/I-Ching-for-Life/en-GB/privacy.html> |
+| URL de assistência (Apple) | <https://njardim.github.io/I-Ching-for-Life/pt-PT/index.html> | <https://njardim.github.io/I-Ching-for-Life/en-GB/index.html> |

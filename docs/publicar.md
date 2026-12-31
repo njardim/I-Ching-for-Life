@@ -44,6 +44,12 @@ têm de ser iguais aos dos registos da empresa.
 - Nas duas, é preciso declarar se a empresa é *comerciante* para a lei europeia dos serviços
   digitais. Sem isso a aplicação não aparece na União Europeia.
 
+## Uma só vez: a página de privacidade
+
+No GitHub: *Settings* › *Pages* › *Source*, escolha *GitHub Actions*. A partir daí, a página publica-se
+sozinha no passo 3. Os endereços a dar às lojas estão em
+[respostas-das-lojas.md](respostas-das-lojas.md).
+
 ## Uma só vez: as chaves
 
 As chaves **nunca** entram no repositório, que é público. Ficam nos segredos do GitHub: *Settings* ›
