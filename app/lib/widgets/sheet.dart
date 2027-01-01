@@ -315,6 +315,44 @@ class BackArrow extends StatelessWidget {
   );
 }
 
+/// Tells a screen reader that [child] is a page. Without this it does not notice
+/// that another one opened.
+class SpokenPage extends StatelessWidget {
+  /// The page that [child] shows. It is called by its title, or by [name] when
+  /// it shows none.
+  const SpokenPage({required this.child, this.name, super.key});
+
+  /// What is on it.
+  final Widget child;
+
+  /// What it is called, if it shows no title.
+  final String? name;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    scopesRoute: true,
+    explicitChildNodes: true,
+    namesRoute: name == null ? null : true,
+    label: name,
+    child: child,
+  );
+}
+
+/// The title that TalkBack says when the page opens. VoiceOver goes to the first
+/// thing on the page instead, as in the system's own apps.
+class _NameOfPage extends StatelessWidget {
+  const _NameOfPage({required this.child});
+
+  final Widget child;
+
+  @override
+  Widget build(BuildContext context) => Semantics(
+    header: true,
+    namesRoute: defaultTargetPlatform == TargetPlatform.iOS ? null : true,
+    child: child,
+  );
+}
+
 /// The title of a page in its top line. Like the arrow, it is there to find the
 /// way, so it grows less than what is there to be read.
 class _TopTitle extends StatelessWidget {
@@ -323,8 +361,7 @@ class _TopTitle extends StatelessWidget {
   final String text;
 
   @override
-  Widget build(BuildContext context) => Semantics(
-    header: true,
+  Widget build(BuildContext context) => _NameOfPage(
     child: MediaQuery.withClampedTextScaling(
       maxScaleFactor: 1.35,
       child: Padding(
@@ -349,8 +386,7 @@ class PageTitle extends StatelessWidget {
   final double size;
 
   @override
-  Widget build(BuildContext context) => Semantics(
-    header: true,
+  Widget build(BuildContext context) => _NameOfPage(
     child: MediaQuery.withClampedTextScaling(
       maxScaleFactor: 1.35,
       child: Text(
@@ -387,6 +423,12 @@ class PartTitle extends StatelessWidget {
   }
 }
 
+/// Whether the user asked the phone for less movement: "Remove animations" on
+/// Android, "Reduce Motion" on iOS, which Flutter keeps apart.
+bool wantsStillness(BuildContext context) =>
+    MediaQuery.disableAnimationsOf(context) ||
+    MediaQuery.reduceMotionOf(context);
+
 /// Opens [page] on top of the others, and gives what it closes with.
 Future<T?> openPage<T>(BuildContext context, Widget page) =>
     Navigator.push(context, SheetRoute<T>((_) => page));
@@ -396,11 +438,11 @@ class SheetRoute<T> extends PageRouteBuilder<T> {
   /// A route to the page that [builder] makes.
   SheetRoute(WidgetBuilder builder, {super.settings})
     : super(
-        pageBuilder: (context, _, _) => builder(context),
+        pageBuilder: (context, _, _) => SpokenPage(child: builder(context)),
         transitionDuration: const Duration(milliseconds: 260),
         reverseTransitionDuration: const Duration(milliseconds: 180),
         transitionsBuilder: (context, animation, _, child) =>
-            MediaQuery.disableAnimationsOf(context)
+            wantsStillness(context)
             ? child
             : FadeTransition(
                 opacity: animation.drive(CurveTween(curve: Curves.easeOut)),

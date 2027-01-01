@@ -1,0 +1,26 @@
+{
+  "language": "en-GB",
+  "privacy": "Privacy policy",
+  "privacyNote": "This is the text inside the app, in About and privacy.",
+  "support": "Help",
+  "contact": "Write to us",
+  "contactText": "Write to {email}. We use your address and your message only to answer you.",
+  "help": [
+    {
+      "title": "How do I move my journal to another phone?",
+      "text": "On the old phone, open the Journal, tap Backup and make a backup. Save the file where the new phone can find it. On the new one, go to the same place and choose Restore a backup. It also works between Android and iPhone."
+    },
+    {
+      "title": "I forgot the passphrase of my backup",
+      "text": "Without it nobody can open the backup, not even us. If the journal is still on your phone, make a new backup with another passphrase."
+    },
+    {
+      "title": "I deleted the app. Can I get my readings back?",
+      "text": "Only from a backup. Your readings were on your phone and nowhere else, and we never received them."
+    },
+    {
+      "title": "Can I use my own coins?",
+      "text": "Yes. At the start, choose My own coins, throw them six times and show on the screen how they fell, starting with the bottom line."
+    }
+  ]
+}

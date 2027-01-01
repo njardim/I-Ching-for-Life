@@ -19,6 +19,16 @@
 				<string>C617.1</string>
 			</array>
 		</dict>
+		<!-- SQLite asks on what kind of disk that file is, before it writes. SQLCipher, which is
+		     SQLite too, declares the same reason. -->
+		<dict>
+			<key>NSPrivacyAccessedAPIType</key>
+			<string>NSPrivacyAccessedAPICategoryDiskSpace</string>
+			<key>NSPrivacyAccessedAPITypeReasons</key>
+			<array>
+				<string>E174.1</string>
+			</array>
+		</dict>
 		<dict>
 			<key>NSPrivacyAccessedAPIType</key>
 			<string>NSPrivacyAccessedAPICategoryUserDefaults</string>

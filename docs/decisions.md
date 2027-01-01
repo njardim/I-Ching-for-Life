@@ -382,6 +382,39 @@ owner's own phone. What changed is the owner's choice, except where it says othe
   The owner asked for one agent at most. This does not replace the back-translation of section 8,
   step 2, which is to run once more on the texts that he approves.
 
+## 2026-12-31: accessibility and speed for version 1 (Phase 5, first part)
+
+- **Every page tells a screen reader that it opened, and its name.** Flutter does this only for the
+  pages of Material, which we do not use, so a blind person was not told that the page had changed.
+  TalkBack says the title. VoiceOver goes to the first thing on the page, as in the apps of Apple.
+- **The "Reduce Motion" of an iPhone counts as the "Remove animations" of Android.** Flutter keeps
+  the two apart, and only the second one stopped our animations.
+- **The lines of a hexagram are heard from the bottom up**, as they are read; a coin that the user
+  turns by hand is said again; and the Chinese is said by a Chinese voice, if the phone has one.
+- **A test version measures itself**: About says how long the app took to open and how many frames
+  of the last cast were late. The specification asks for figures from a phone of the middle range,
+  and the emulators of CI have no real graphics. The figures never leave the phone.
+- **CI measures the opening** on its two emulators and fails at 2 seconds or more.
+- **The integration test runs on an iPhone simulator too**, with our Swift and the SQLite of the app.
+- **What Apple is told about the disk calls of SQLite**: reason `E174.1`. None of Apple's reasons
+  says exactly what SQLite does, which is to ask on what kind of disk the file is before it writes.
+  SQLCipher, which is SQLite with a cipher and ships in many apps,
+  [declares the same](https://github.com/sqlcipher/sqlcipher/blob/master/sqlcipher-resources/PrivacyInfo.xcprivacy).
+  The answer of an Apple engineer (<https://developer.apple.com/forums/thread/861564>) stays unread:
+  the forum does not open for programs. If Apple objects at the first upload, build SQLite for iOS
+  without those calls (`SQLITE_ENABLE_LOCKING_STYLE=0`).
+
+## 2026-12-31: how a version reaches the stores (Phase 5, first part)
+
+- **The owner starts it by hand**, on the main branch: `.github/workflows/release.yml`, and
+  `docs/publicar.md` says how. It refuses to work while no language is released.
+- **The Android file is downloaded and sent to Google by the owner.** Sending it from CI would need
+  one more key with power over the account, to save one step.
+- **The iOS file goes from CI to App Store Connect**, because it can only be sent from a Mac. Apple
+  keeps the certificate (cloud signing), so the only key is that of App Store Connect.
+- **The keys are secrets of the environment `stores`**, which only the main branch can read. The
+  repository is public, and a pull request never sees them.
+
 ## 2026-12-31: how vulnerabilities are looked for and reported
 
 Asked for by the owner, on the model of another repository of theirs. The choices are ours, except
@@ -397,6 +430,41 @@ where it says otherwise.
 - **The version of Flutter is pinned in the `pubspec.yaml` of the root**, no longer in that of the
   app. Dependabot reads only the first to choose its Flutter. Without the pin there it would take the
   newest, which the app refuses, and would stop at the next version of Flutter.
+
+## 2026-12-31: the material for the stores (Phase 5, second part)
+
+- **One file per field in `store/`, one folder per language**, so that the owner copies and pastes.
+  `store_test.dart` holds the limits of the stores, the words that section 11 forbids and the
+  lexicon of each language. It also wants the first line, the subtitle and the first caption to say
+  that this is a book of wisdom.
+- **The app draws its own pictures**, so they can be made again in a minute when a text changes, and
+  they never show a page that the app does not have. The frame is a line of ink and no maker's phone.
+  The app is drawn 680 points wide on a tablet, narrower than a real one, to be read in a small
+  picture. They are not in the repository: 50 MB that a command makes.
+- **The first picture is a reading and not the coins**, because section 11 wants the book to be
+  evident there: hexagram 61, line 2, the crane that calls from the shade.
+- **The public privacy policy is the text in the app**, read from the same file, and a test compares
+  them. The page adds only who answers and what is done with a message. The owner chose GitHub Pages
+  over the site of the company; `pages.yml` sends them with each version for the stores.
+- **Age 13 and over** on both stores (confirmed by the owner): the old texts name wine,
+  weapons and punishments, and Apple's own definitions put a mention of alcohol at 13+.
+- **Encryption**: only what is in iOS, for which Apple asks for no document (page read on
+  2026-12-31). `ITSAppUsesNonExemptEncryption` is not in Info.plist: it is a declaration by the
+  company, and the owner answers it in App Store Connect the first time.
+- **The notes for Apple say nothing that we cannot show**, and `docs/app-review-notes.md` lists what
+  must not be claimed: that a sinologist checked the texts, or that people alone wrote them.
+- **Nothing of a test version reaches a store** (asked for by the owner): the measures, the notice
+  that the texts are drafts and the languages under review. All of it is in `app/lib/preview.dart`
+  or asks `isPreview`, and the compiler leaves it out of the other builds.
+  `tools/check_store_version.py` looks for the notice in what was compiled, and `release.yml` stops
+  before it sends anything. CI looks in a test version too, where the notice must be found, so that
+  the check cannot pass by looking in the wrong place. What stays is one answer of `MainActivity.kt`,
+  the time when the app started, for which nothing asks. The words are only in Portuguese, so that
+  no language has to translate what its readers never see.
+- **The cast is smooth on the phone of the owner**, a Samsung Galaxy S25 Ultra with version 0.6.0:
+  of 1476 frames, 3 took more than 17 ms, and the slowest 25 ms. It is a fast phone, and the
+  specification asks for one of the middle range, which is still to be measured. At 120 frames a
+  second a frame has 8 ms, and this count does not see those that miss it.
 
 ## 2026-12-31: who answers for which language
 

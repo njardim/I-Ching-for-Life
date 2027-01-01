@@ -1,6 +1,7 @@
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:iching/preview.dart';
 import 'package:iching/theme.dart';
 
 import 'support.dart';
@@ -72,6 +73,26 @@ void main() {
     expect(touches, 1);
     await press(tester, find.text('Vibração'));
     expect(touches, 2, reason: 'it shows what was turned on');
+  });
+
+  test('a test version says how fast it was, once it knows', () {
+    final measures = Measures();
+    expect(measures.words, isEmpty);
+    final before = DateTime.now().microsecondsSinceEpoch - 1;
+    measures
+      ..castBegins()
+      // Told late: it was drawn before the cast.
+      ..drawn(at: before, took: 90000);
+    final now = DateTime.now().microsecondsSinceEpoch;
+    measures
+      ..drawn(at: now, took: 9000)
+      ..drawn(at: now, took: 20600)
+      ..castEnds()
+      ..drawn(at: now + 60000000, took: 90000);
+    expect(measures.words, [
+      'O último lançamento teve 2 imagens. Passaram de 17 ms: 1. '
+          'A mais lenta: 21 ms.',
+    ]);
   });
 
   testWidgets('damaged settings fall back to the first values', (tester) async {

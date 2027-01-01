@@ -9,11 +9,13 @@ import 'package:iching_journal/iching_journal.dart';
 import '../app.dart';
 import '../device.dart';
 import '../language.dart';
+import '../preview.dart';
 import '../theme.dart';
 import '../widgets/coin_table.dart';
 import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
 import '../widgets/room.dart';
+import '../widgets/sheet.dart';
 import 'cast.dart';
 
 /// Six throws of three virtual coins.
@@ -71,6 +73,7 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
   void initState() {
     super.initState();
     _flight.addListener(_onFlight);
+    if (isPreview) measures.castBegins();
   }
 
   @override
@@ -91,6 +94,7 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
 
   @override
   void dispose() {
+    if (isPreview) measures.castEnds();
     unawaited(_shakes?.cancel());
     _flight.dispose();
     _brush.dispose();
@@ -103,7 +107,7 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
     final AppScope(:settings, :lock) = AppScope.of(context, listen: false);
     // Shaking the phone must not throw what nobody can see.
     if (lock.covered) return;
-    final still = MediaQuery.disableAnimationsOf(context);
+    final still = wantsStillness(context);
 
     // The throw is decided here and now. What follows only shows it.
     final result = casting.throwCoins();
@@ -173,7 +177,7 @@ class _VirtualCastScreenState extends State<VirtualCastScreen>
       alignment: AlignmentDirectional.centerEnd,
       child: MainAction(phrases(Phrase.read), onPressed: read),
     );
-    return page([
+    return page(Phrase.virtualCoins, [
       if (widget.question.isNotEmpty)
         Text(
           widget.question,

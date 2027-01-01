@@ -200,7 +200,6 @@
     "eraseText": "Every reading saved on this phone is gone for good, with its question, topics and notes. Backups you kept elsewhere are not deleted.",
     "eraseFailed": "Not everything could be deleted. Close the app, open it and try again.",
     "sourceNote": "Note on the sources",
-    "testVersion": "Test version. The texts are drafts and have not been reviewed.",
     "version": "Version {n}",
     "copy": "Copy",
     "cut": "Cut",

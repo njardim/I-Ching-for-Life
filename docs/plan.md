@@ -23,18 +23,6 @@ below, chose to keep the ivory for now, and wants to return to this later.
 - The proposal was bronze: it ties the lines to the coins that made them and adds no new colour.
 - The pictures are in the project files, folder `fase-2/cores-das-linhas/`.
 
-## What to tell Apple about SQLite
-
-Found on 2026-12-27, to settle before the first upload to App Store Connect (Phase 5). The iOS
-library of `package:sqlite3` names `stat`, `fstat`, `lstat`, `statfs` and `fstatfs`, which Apple
-counts among the APIs that need a reason.
-
-- For the first three the privacy manifest declares `C617.1`, about files inside the app.
-- For the last two, which Apple files under disk space, no reason on Apple's list seems to fit:
-  SQLite asks what kind of disk the file is on, not how much space is left. An Apple engineer
-  answered this in <https://developer.apple.com/forums/thread/861564>, but we could read only the
-  question. Read the answer there and declare what it says.
-
 ## Which versions of Android
 
 Decided by the owner on 2026-12-30: Android 11 and later, as long as no function of the app is lost

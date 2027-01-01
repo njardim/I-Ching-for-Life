@@ -1,3 +1,4 @@
+import 'package:flutter/semantics.dart';
 import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
 import 'package:iching_core/iching_core.dart';
@@ -56,6 +57,8 @@ class HexagramFigure extends StatelessWidget {
                       label:
                           '${phrases(Phrase.line, {'n': n})}, '
                           '${phrases(phraseOf(lines[n - 1]))}',
+                      // Heard as it is read, from the bottom up.
+                      sortKey: OrdinalSortKey(n.toDouble()),
                       child: SizedBox.expand(
                         child: LineFigure(
                           lines[n - 1],
@@ -89,11 +92,15 @@ class LineFigure extends StatelessWidget {
   final Animation<double>? reveal;
 
   @override
-  Widget build(BuildContext context) => Baked(
-    margin: 8,
-    reveal: reveal,
-    painter: _LinePainter(value, number, Ink.of(context)),
-  );
+  Widget build(BuildContext context) {
+    final line = Baked(
+      margin: 8,
+      reveal: reveal,
+      painter: _LinePainter(value, number, Ink.of(context)),
+    );
+    // Alone while it is brushed, as the coins are.
+    return reveal == null ? line : RepaintBoundary(child: line);
+  }
 }
 
 class _LinePainter extends CustomPainter {

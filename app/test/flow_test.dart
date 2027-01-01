@@ -345,20 +345,24 @@ void main() {
     expect(touches, isEmpty);
   });
 
-  testWidgets('with reduced motion the result is there at once', (
-    tester,
-  ) async {
-    await openApp(tester, coins: _sixtyLine3);
-    tester.platformDispatcher.accessibilityFeaturesTestValue =
-        const FakeAccessibilityFeatures(disableAnimations: true);
-    await tester.tap(find.text('Começar'));
-    await tester.pumpAndSettle();
-    await tester.tap(find.byType(CoinTable));
-    await tester.pump();
-    await tester.pump();
-    expect(tester.widget<HexagramFigure>(_figure).lines, hasLength(1));
-    expect(tester.hasRunningAnimations, isFalse);
-  });
+  for (final (system, asked) in const [
+    ('Android', FakeAccessibilityFeatures(disableAnimations: true)),
+    ('iOS', FakeAccessibilityFeatures(reduceMotion: true)),
+  ]) {
+    testWidgets('with less motion on $system the result is there at once', (
+      tester,
+    ) async {
+      await openApp(tester, coins: _sixtyLine3);
+      tester.platformDispatcher.accessibilityFeaturesTestValue = asked;
+      await tester.tap(find.text('Começar'));
+      await tester.pumpAndSettle();
+      await tester.tap(find.byType(CoinTable));
+      await tester.pump();
+      await tester.pump();
+      expect(tester.widget<HexagramFigure>(_figure).lines, hasLength(1));
+      expect(tester.hasRunningAnimations, isFalse);
+    });
+  }
 
   testWidgets('a finger from the edge goes back on an iPhone', (tester) async {
     await openApp(tester);

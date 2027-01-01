@@ -144,7 +144,7 @@ class LockedDoor extends StatelessWidget {
             excluding: lock.locked,
             child: ExcludeSemantics(excluding: lock.covered, child: child),
           ),
-          if (lock.covered) _Door(lock),
+          if (lock.covered) SpokenPage(child: _Door(lock)),
         ],
       ),
       child: child,

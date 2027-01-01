@@ -1,0 +1,124 @@
+# Makes the version for the stores. Only the owner starts it, by hand, from the main branch:
+# docs/publicar.md says how. The Android file waits here to be sent to Google Play; the iOS one
+# goes to App Store Connect, where the owner decides what to do with it.
+name: Version for the stores
+
+on:
+  workflow_dispatch:
+    inputs:
+      android:
+        description: Android
+        type: boolean
+        default: true
+      ios:
+        description: iPhone and iPad
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+concurrency:
+  group: release
+
+jobs:
+  pages:
+    name: Public pages
+    if: github.ref == 'refs/heads/main'
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/pages.yml
+
+  android:
+    name: Android
+    if: inputs.android && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    environment: stores
+    timeout-minutes: 30
+    steps:
+      - &checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: |
+            app
+            content
+            docs
+            packages
+            tools
+      # Without one, the app would stop when it opens.
+      - &released
+        name: At least one language is approved
+        run: grep -q '"released"' content/languages.json
+      - &flutter
+        name: Install Flutter
+        run: tools/install_flutter.sh "$RUNNER_TEMP/flutter-sdk"
+      - run: flutter pub get --enforce-lockfile
+      - name: Use the runner's Java 17
+        run: echo "JAVA_HOME=$JAVA_HOME_17_X64" >> "$GITHUB_ENV"
+      - name: Build it with the key of the store
+        env:
+          UPLOAD_KEYSTORE: ${{ runner.temp }}/upload.jks
+          UPLOAD_KEYSTORE_BASE64: ${{ secrets.UPLOAD_KEYSTORE_BASE64 }}
+          UPLOAD_KEYSTORE_PASSWORD: ${{ secrets.UPLOAD_KEYSTORE_PASSWORD }}
+        run: |
+          test -n "$UPLOAD_KEYSTORE_BASE64" || { echo 'The secret UPLOAD_KEYSTORE_BASE64 is missing.'; exit 1; }
+          trap 'rm -f "$UPLOAD_KEYSTORE"' EXIT
+          echo "$UPLOAD_KEYSTORE_BASE64" | base64 --decode > "$UPLOAD_KEYSTORE"
+          flutter build apk --release
+          flutter build appbundle --release
+        working-directory: app
+      - name: No network permission, and the database in it
+        run: python3 tools/check_android_release.py app/build/app/outputs/flutter-apk/app-release.apk
+      - name: Only documented packages in it
+        run: python3 tools/check_no_network.py --built
+      - run: cp app/build/app/outputs/bundle/release/app-release.aab i-ching-for-life.aab
+      - name: Nothing of a test version in it
+        run: python3 tools/check_store_version.py i-ching-for-life.aab
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          path: i-ching-for-life.aab
+          archive: false
+          if-no-files-found: error
+          retention-days: 7
+
+  ios:
+    name: iPhone and iPad
+    if: inputs.ios && github.ref == 'refs/heads/main'
+    runs-on: macos-26
+    environment: stores
+    timeout-minutes: 45
+    steps:
+      - *checkout
+      - *released
+      - *flutter
+      - run: flutter pub get --enforce-lockfile
+      - run: flutter build ios --release --config-only
+        working-directory: app
+      # Apple keeps the certificate and makes the profile. The key of App Store Connect is enough.
+      - name: Build, sign and send to App Store Connect
+        env:
+          TEAM: ${{ secrets.APPLE_TEAM_ID }}
+          KEY_ID: ${{ secrets.APP_STORE_KEY_ID }}
+          ISSUER: ${{ secrets.APP_STORE_ISSUER_ID }}
+          KEY: ${{ secrets.APP_STORE_KEY }}
+        run: |
+          test -n "$KEY" || { echo 'The secret APP_STORE_KEY is missing.'; exit 1; }
+          key="$RUNNER_TEMP/key.p8"
+          trap 'rm -f "$key"' EXIT
+          echo "$KEY" > "$key"
+          signing=(-allowProvisioningUpdates -authenticationKeyPath "$key"
+            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER")
+          xcodebuild archive -workspace Runner.xcworkspace -scheme Runner -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath "$RUNNER_TEMP/app.xcarchive" \
+            DEVELOPMENT_TEAM="$TEAM" CODE_SIGN_STYLE=Automatic "${signing[@]}"
+          python3 ../../tools/check_store_version.py \
+            "$RUNNER_TEMP/app.xcarchive/Products/Applications/Runner.app/Frameworks/App.framework/App"
+          plutil -create xml1 "$RUNNER_TEMP/export.plist"
+          plutil -insert method -string app-store-connect "$RUNNER_TEMP/export.plist"
+          plutil -insert destination -string upload "$RUNNER_TEMP/export.plist"
+          plutil -insert teamID -string "$TEAM" "$RUNNER_TEMP/export.plist"
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/app.xcarchive" \
+            -exportPath "$RUNNER_TEMP/out" -exportOptionsPlist "$RUNNER_TEMP/export.plist" "${signing[@]}"
+        working-directory: app/ios

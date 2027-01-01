@@ -5,6 +5,7 @@ import unittest
 
 import tools.check_android_release as android
 import tools.check_no_network as network
+import tools.check_store_version as store
 
 GOOD_PERMISSIONS = """package: com.cristallumnis.iching
 permission: com.cristallumnis.iching.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
@@ -51,6 +52,17 @@ class AndroidRelease(unittest.TestCase):
             android.missing_libraries(files), ["libsqlite3.so is missing for x86_64"]
         )
         self.assertTrue(android.missing_libraries(["classes.dex"]))
+
+
+class StoreVersion(unittest.TestCase):
+    def test_tells_a_test_version_from_one_for_the_stores(self):
+        words = store.mark(store.PREVIEW.read_text(encoding="utf-8"))
+        test, good = {"libapp.so": b"\0" + words + b"\0"}, {"libapp.so": b"\0other words\0"}
+        self.assertEqual(store.problems(good, words, False), [])
+        self.assertEqual(store.problems(test, words, True), [])
+        self.assertTrue(store.problems(test, words, False))
+        self.assertTrue(store.problems(good, words, True))
+        self.assertTrue(store.problems({}, words, False))
 
 
 class NetworkCode(unittest.TestCase):

@@ -28,11 +28,21 @@ android {
         versionName = flutter.versionName
     }
 
+    // The key of the store never enters the repository: the owner keeps it as a GitHub secret,
+    // and only .github/workflows/release.yml uses it. Without it a release has the debug key.
+    val storeKey = System.getenv("UPLOAD_KEYSTORE")
+    if (storeKey != null) {
+        signingConfigs.create("store") {
+            storeFile = file(storeKey)
+            storePassword = System.getenv("UPLOAD_KEYSTORE_PASSWORD")
+            keyAlias = "upload"
+            keyPassword = storePassword
+        }
+    }
+
     buildTypes {
         release {
-            // Debug keys until Phase 5, so that CI can build a release. The real key never
-            // enters the repository: the owner keeps it as a GitHub secret.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = signingConfigs.getByName(if (storeKey == null) "debug" else "store")
         }
     }
 }

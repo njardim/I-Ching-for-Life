@@ -66,12 +66,16 @@ mixin CastPage<T extends StatefulWidget> on State<T> {
     if (mounted) Navigator.pop(context, false);
   }
 
-  /// The page, with [children] from top to bottom.
-  Widget page(List<Widget> children) => PopScope(
+  /// The page, with [children] from top to bottom. It shows no title: [name] is
+  /// what a screen reader says when it opens.
+  Widget page(Phrase name, List<Widget> children) => PopScope(
     canPop: false,
     onPopInvokedWithResult: (didPop, _) {
       if (!didPop) unawaited(_leave());
     },
-    child: Sheet(fill: true, children: children),
+    child: SpokenPage(
+      name: Texts.of(context).phrases(name),
+      child: Sheet(fill: true, children: children),
+    ),
   );
 }

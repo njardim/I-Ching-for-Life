@@ -9,6 +9,7 @@ on:
     paths:
       - app/android/**
       - app/integration_test/**
+      - app/lib/app.dart
       - app/lib/device.dart
       - app/lib/journal.dart
       - packages/iching_journal/**
@@ -94,6 +95,24 @@ jobs:
         run: flutter test integration_test -d emulator-5554 --no-enable-impeller
         working-directory: app
         timeout-minutes: 15
+      # The specification asks for less than 2 seconds. The first time is left out: Android
+      # prepares an app when it is new.
+      - name: How long it takes to open
+        run: |
+          flutter build apk --release --dart-define=PREVIEW=true --target-platform android-x64
+          adb="$ANDROID_HOME/platform-tools/adb"
+          "$adb" uninstall com.cristallumnis.iching || true
+          "$adb" install build/app/outputs/flutter-apk/app-release.apk
+          open() {
+            "$adb" shell am force-stop com.cristallumnis.iching
+            sleep 2
+            "$adb" shell am start -W com.cristallumnis.iching/.MainActivity | tr -d '\r' |
+              sed -n 's/^TotalTime: //p'
+          }
+          open > /dev/null
+          for i in 1 2 3 4 5; do open; done | sort -n | tee "$RUNNER_TEMP/opening"
+          test "$(sed -n 3p "$RUNNER_TEMP/opening")" -lt 2000
+        working-directory: app
       - name: What the emulator said
         if: failure()
         run: |

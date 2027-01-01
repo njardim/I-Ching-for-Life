@@ -1,9 +1,12 @@
+import 'dart:async';
+
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 
 import 'app.dart';
 import 'device.dart';
+import 'preview.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
@@ -12,5 +15,7 @@ Future<void> main() async {
       'EB Garamond, LXGW WenKai TC, Noto',
     ], await rootBundle.loadString('fonts/OFL.txt'));
   });
-  runApp(IChingApp(await Start.load(PhoneDevice())));
+  final phone = PhoneDevice();
+  if (isPreview) unawaited(measures.watch(phone));
+  runApp(IChingApp(await Start.load(phone)));
 }
