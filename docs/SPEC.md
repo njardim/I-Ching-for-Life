@@ -148,7 +148,7 @@ Also test:
 2. **Method.** Virtual coins or real coins. Remember the last choice.
 3. **Cast.** Six throws by tap or shake. After each one, a line is brushed onto the paper, bottom to top. Include a "faster" setting, and respect the system's reduce-motion option.
 4. **Reveal.** First the hexagram, its name and the **essence** of the prevailing text (40-70 words). This is the light layer: a user can stop here with a complete answer. Who reads another edition (section 6.5) has its text here, without the essence.
-5. **Go deeper.** Four sections: **Cast hexagram · Changing lines · Transformed hexagram · Trigrams**. Each opens with the faithful rendering, then the interpretation, with the Chinese original one tap away. Three reflection questions close the reading.
+5. **Go deeper.** Four sections: **Cast hexagram · Changing lines · Transformed hexagram · Trigrams**. Each opens with the faithful rendering, then the interpretation, with the Chinese original one tap away. Among the changing lines, the one that prevails is open and titled like the others; a line that does not prevail shows only its title, with a plus, as it can turn the reading around and is for the reader to open. Three reflection questions close the reading, after a brushed rule that runs the other way from the one above the sections.
 6. **Save, share or let go.** An unsaved reading stays in memory only and is never written to disk. If the user leaves without saving, ask once.
  
 Other screens: **Journal** (with backup and restore, and delete everything, at its end), **The 64 hexagrams** (browse and read), **Learn** (how it works, short history, sources), **Settings** (language, source of the hexagram texts, theme, sound, haptics, speed, app lock), **About and privacy**.

@@ -497,3 +497,18 @@ later version. The rest is ours, for the owner to see in the pull request.
 - **An edition has a status**, as a language has, and users see it only when it is `released`. Learn
   speaks of it, so a test wants it released together with the first language.
 - **Legge's notes stay out**: see `docs/plan.md`.
+
+## 2027-01-01: The changing lines and the close of the reading (specification 4)
+
+The owner asked for three changes after trying the test version with Legge.
+
+- **A line that does not prevail is folded** behind its title and a plus, in whatever text the user
+  reads: it can turn the reading around, and the answer is the line that prevails. With four or five
+  changes every changing line is folded, as the one that prevails does not change; with six alike the
+  text of all six lines is open and the six are folded.
+- **The line that prevails is titled like the others**, soft, in both papers. Its title still says that
+  it prevails. Only the answer at the top keeps the strong ink.
+- **A second rule, brushed from right to left**, stands between the trigrams and the three questions:
+  the same stroke as the rule above the sections, mirrored. Only the reading has it, saved or not; the
+  page of a hexagram is as it was.
+

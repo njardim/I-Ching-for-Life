@@ -168,6 +168,27 @@ void main() {
         await expectPicture('locked-$paper');
       });
 
+      testWidgets('$paper, the lines that change', (tester) async {
+        await openApp(
+          tester,
+          device: FakeDevice({'welcomed': true, 'paper': paper}),
+          size: const Size(390, 2600),
+          coins: const [
+            LineValue.youngYang,
+            LineValue.youngYin,
+            LineValue.oldYang,
+            LineValue.youngYin,
+            LineValue.oldYang,
+            LineValue.youngYin,
+          ],
+        );
+        await press(tester, find.text('Começar'));
+        await throwAll(tester);
+        await press(tester, find.text('Ler'));
+        await press(tester, find.text('Linhas mutáveis'));
+        await expectPicture('changing-$paper');
+      });
+
       testWidgets('$paper, in the words of Legge', (tester) async {
         await openApp(
           tester,

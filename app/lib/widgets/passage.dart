@@ -28,12 +28,11 @@ class PassageText extends StatefulWidget {
     required this.rendering,
     this.essence = const [],
     this.large = false,
-    this.marked = false,
     super.key,
   });
 
-  /// What it is.
-  final String title;
+  /// What it is, or null where a title above already says it.
+  final String? title;
 
   /// Its place, by which a note on the sources is found.
   final String place;
@@ -50,9 +49,6 @@ class PassageText extends StatefulWidget {
 
   /// Whether it is the text that prevails, where the answer is given.
   final bool large;
-
-  /// Whether its title stands out among others.
-  final bool marked;
 
   @override
   State<PassageText> createState() => _PassageTextState();
@@ -73,11 +69,10 @@ class _PassageTextState extends State<PassageText> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        PartTitle(
-          widget.title,
-          color: widget.large || widget.marked ? ink.ink : null,
-        ),
-        const SizedBox(height: 4),
+        if (widget.title case final title?) ...[
+          PartTitle(title, color: widget.large ? ink.ink : null),
+          const SizedBox(height: 4),
+        ],
         if (widget.rendering case final rendering?)
           RenderingText(
             rendering,
@@ -319,6 +314,7 @@ class LinePassage extends StatelessWidget {
     this.hexagram,
     this.line, {
     this.prevails = false,
+    this.folded = false,
     super.key,
   });
 
@@ -331,6 +327,10 @@ class LinePassage extends StatelessWidget {
   /// Whether to say that it is the one that prevails among several.
   final bool prevails;
 
+  /// Whether only its title shows until it is pressed, for a line that may
+  /// change the reading but does not prevail.
+  final bool folded;
+
   @override
   Widget build(BuildContext context) {
     final texts = Texts.of(context);
@@ -338,27 +338,26 @@ class LinePassage extends StatelessWidget {
     final text = texts.interpretationOf(hexagram.number);
     final classic = texts.classic[hexagram.number]!;
     final line = this.line;
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
-      child: PassageText(
-        title: line == null
-            ? texts.phrases(Phrase.allLines)
-            : texts.phrases(prevails ? Phrase.prevailsLine : Phrase.line, {
-                'n': line,
-              }),
-        marked: prevails,
-        place: '${hexagram.number}.${line ?? 'all'}',
-        chinese: line == null ? classic.allLines! : classic.lines[line - 1],
-        rendering: line == null
-            ? rendering?.allLines
-            : rendering?.lines[line - 1],
-        essence: [
-          ?(line == null ? text?.allLines : text?.lines[line - 1])
-              ?.essence
-              .text,
-        ],
-      ),
+    final title = line == null
+        ? texts.phrases(Phrase.allLines)
+        : texts.phrases(prevails ? Phrase.prevailsLine : Phrase.line, {
+            'n': line,
+          });
+    final passage = PassageText(
+      title: folded ? null : title,
+      place: '${hexagram.number}.${line ?? 'all'}',
+      chinese: line == null ? classic.allLines! : classic.lines[line - 1],
+      rendering: line == null
+          ? rendering?.allLines
+          : rendering?.lines[line - 1],
+      essence: [
+        ?(line == null ? text?.allLines : text?.lines[line - 1])?.essence.text,
+      ],
     );
+    if (folded) {
+      return FoldingSection(title: title, small: true, children: [passage]);
+    }
+    return Padding(padding: const EdgeInsets.only(bottom: 16), child: passage);
   }
 }
 
@@ -479,12 +478,16 @@ class FoldingSection extends StatefulWidget {
   const FoldingSection({
     required this.title,
     this.summary = '',
+    this.small = false,
     required this.children,
     super.key,
   });
 
   /// Its title.
   final String title;
+
+  /// Whether it is a part inside another, titled as the texts in it are.
+  final bool small;
 
   /// A few words after it, which may be empty.
   final String summary;
@@ -517,7 +520,9 @@ class _FoldingSectionState extends State<FoldingSection> {
                   children: [
                     Text(
                       widget.title,
-                      style: ink.text(21, strong: _open, height: 1.3),
+                      style: widget.small
+                          ? ink.text(18, color: ink.soft, strong: true)
+                          : ink.text(21, strong: _open, height: 1.3),
                     ),
                     if (widget.summary.isNotEmpty)
                       Text(
@@ -539,7 +544,10 @@ class _FoldingSectionState extends State<FoldingSection> {
         ),
         if (_open)
           Padding(
-            padding: const EdgeInsets.only(top: 6, bottom: 22),
+            padding: EdgeInsets.only(
+              top: widget.small ? 0 : 6,
+              bottom: widget.small ? 16 : 22,
+            ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: widget.children,

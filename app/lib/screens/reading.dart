@@ -223,13 +223,10 @@ class ReadingBody extends StatelessWidget {
             else ...[
               if (changing.length > 3) _PrevailsElsewhere(reading),
               for (final line in changing)
-                LinePassage(
-                  cast,
-                  line,
-                  prevails:
-                      changing.length > 1 &&
-                      reading.prevailing.contains(LineStatement(cast, line)),
-                ),
+                if (reading.prevailing.contains(LineStatement(cast, line)))
+                  LinePassage(cast, line, prevails: changing.length > 1)
+                else
+                  LinePassage(cast, line, folded: true),
             ],
             if (reading.prevailing.any((p) => p is AllLinesStatement))
               LinePassage(cast, null),
@@ -257,8 +254,12 @@ class ReadingBody extends StatelessWidget {
           title: phrases(Phrase.trigrams),
           children: [TrigramPair(cast)],
         ),
-        const SizedBox(height: 10),
-        if (questions != null) ReflectionQuestions(questions),
+        if (questions != null) ...[
+          const SizedBox(height: 10),
+          const Rule(mirrored: true),
+          const SizedBox(height: 10),
+          ReflectionQuestions(questions),
+        ],
       ],
     );
   }
