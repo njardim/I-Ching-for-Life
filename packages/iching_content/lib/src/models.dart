@@ -47,6 +47,114 @@ final class Language {
   String get region => code.split('-').last;
 }
 
+/// A translation by somebody else, which the user may read in place of ours.
+@immutable
+final class Edition {
+  /// An edition, how far it has come and the [languages] it is in.
+  const Edition(this.id, this.status, this.languages);
+
+  /// Reads one entry of `editions.json`.
+  factory Edition.fromJson(Json json) => Edition(
+    json['id']! as String,
+    ContentStatus.values.byName(json['status']! as String),
+    List.unmodifiable((json['languages']! as List).cast<String>()),
+  );
+
+  /// Its name for the settings, for the journal and for its folder: `legge`.
+  final String id;
+
+  /// Whether users may see it.
+  final ContentStatus status;
+
+  /// The full codes of the languages it is in. The first is the one it was
+  /// written in, for the readers whose language is not among them.
+  final List<String> languages;
+
+  /// The language in which who reads [language] gets it.
+  String languageFor(Language language) =>
+      languages.contains(language.code) ? language.code : languages.first;
+}
+
+/// What the app says of an [Edition], in one of its own languages.
+@immutable
+final class EditionWords {
+  /// Reads one entry of `editions.json` in the folder of a language.
+  EditionWords.fromJson(this.id, Json json)
+    : name = json['name']! as String,
+      author = json['author']! as String,
+      about = json['about']! as String,
+      note = json['note']! as String;
+
+  /// Which edition.
+  final String id;
+
+  /// Who wrote it and when.
+  final String name;
+
+  /// Who wrote it, in one word.
+  final String author;
+
+  /// What it is, for who is choosing.
+  final String about;
+
+  /// What the reader must know beside its texts.
+  final String note;
+}
+
+/// What the Chinese of one hexagram says, in the words of one translator.
+///
+/// In those of an [Edition], what stands between two `_` is in the other kind of
+/// letter than the rest, as its author had it printed: `_Kh_ien`.
+@immutable
+final class Rendering {
+  /// The words for each text of a hexagram.
+  const Rendering({
+    required this.judgement,
+    required this.image,
+    required this.lines,
+    required this.allLines,
+  });
+
+  /// The judgement.
+  final String judgement;
+
+  /// The image.
+  final String image;
+
+  /// The six lines, from the bottom to the top.
+  final List<String> lines;
+
+  /// The special statement of hexagrams 1 and 2.
+  final String? allLines;
+}
+
+/// One hexagram of an [Edition], word for word.
+@immutable
+final class EditionHexagram {
+  /// Reads one entry of the file of an edition, which has its `"language"`.
+  EditionHexagram.fromJson(this.json)
+    : language = json['language']! as String,
+      name = json['name']! as String,
+      rendering = Rendering(
+        judgement: json['judgement']! as String,
+        image: json['image']! as String,
+        lines: List.unmodifiable((json['lines']! as List).cast<String>()),
+        allLines: json['allLines'] as String?,
+      );
+
+  /// What it was read from.
+  final Json json;
+
+  /// The full code of its language.
+  final String language;
+
+  /// How the author writes the Chinese name.
+  final String name;
+
+  /// What the Chinese says, for the author.
+  final Rendering rendering;
+}
+
 /// The Chinese of one hexagram, from `classic.json`.
 @immutable
 final class ClassicHexagram {
@@ -166,6 +274,14 @@ final class HexagramText {
 
   /// The special statement of hexagrams 1 and 2.
   final LineText? allLines;
+
+  /// What the Chinese says, for us.
+  Rendering get rendering => Rendering(
+    judgement: judgement,
+    image: image,
+    lines: [for (final line in lines) line.rendering],
+    allLines: allLines?.rendering,
+  );
 }
 
 /// One trigram in one language.

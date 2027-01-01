@@ -11,6 +11,7 @@ import '../theme.dart';
 import 'controls.dart';
 import 'hexagram.dart';
 import 'passage.dart';
+import 'rendering_text.dart';
 
 /// A reading on a sheet of its own, to share as an image.
 ///
@@ -80,15 +81,20 @@ class ReadingCard extends StatelessWidget {
                     Text(title, style: ink.text(17, strong: true)),
                     const SizedBox(height: 4),
                     if (rendering != null)
-                      Text(
-                        unbroken(rendering),
-                        style: ink.text(26, italic: true, height: 1.24),
-                      )
+                      RenderingText(rendering, size: 26, height: 1.24)
                     else
                       Text(chinese, style: ink.chinese(23)),
                   ],
                   const SizedBox(height: 16),
                 ],
+                if (texts.edition case final edition?)
+                  Padding(
+                    padding: const EdgeInsets.only(bottom: 16),
+                    child: Text(
+                      edition.name,
+                      style: ink.text(15, color: ink.soft, height: 1.3),
+                    ),
+                  ),
                 const Rule(),
                 const SizedBox(height: 14),
                 if (!reading.isStable) ...[

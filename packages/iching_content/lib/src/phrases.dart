@@ -161,6 +161,8 @@ enum Phrase {
   licences,
   language,
   followSystem,
+  hexagramText,
+  ourText,
   theme,
   themeDay,
   themeNight,

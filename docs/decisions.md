@@ -464,3 +464,51 @@ where it says otherwise.
   of 1476 frames, 3 took more than 17 ms, and the slowest 25 ms. It is a fast phone, and the
   specification asks for one of the middle range, which is still to be measured. At 120 frames a
   second a frame has 8 ms, and this count does not see those that miss it.
+
+## 2027-01-01: the user chooses whose text to read (specification 6.5)
+
+Asked for by the owner, who chose on a decision card to begin with Legge and to leave Wilhelm for a
+later version. The rest is ours, for the owner to see in the pull request.
+
+- **Ours is the default.** The choice is in Settings, *Text of the hexagrams*, and holds for every
+  page with a hexagram. In the code it is an `Edition`; a null one is ours.
+- **Legge's text stands alone, without our interpretation.** It explains our rendering, and the two
+  part in the places of `docs/divergences.md`. So who chooses Legge has no essence, and the harsh lines
+  come without the care of specification 6.4. The questions and the trigrams stay, and a note says
+  that they are ours.
+- **The names of the hexagrams stay ours**, with Legge's beside them: one name for each hexagram in
+  the lists, in the journal and in what is shared, whatever the user reads.
+- **Word for word as printed in 1882**, with his brackets, his accents and the italics of his spelling,
+  which change the sound: *K*un is not Kun. In the file an italic is between two `_`. The letter that
+  looks like a 3 is Ʒ. Our renderings are in italics, and his too, so there his italics stand upright.
+- **How the text was read.** Two automatic readings of the scan were compared line by line: the one that
+  came with the PDF and a new one, by Tesseract. Where they disagreed, and in every heading and every
+  Chinese name, the page itself was looked at. Then six pages drawn by lot were read whole against the
+  image, with no mistake found. The others were not read whole, so a mistake that both readings make in
+  the same way could have escaped.
+- **Three tests hold it** (`tools/legge`). Every word that differs from the epub is listed in
+  `differences.json`. Each of the 384 lines says its own place and whether it is divided, as in the table
+  of specification 3.4. Each image names its two trigrams.
+- **The slips of the printer stay**: a bracket that never closes in 4 line 2, one that never opens in the
+  image of 13 and in 62 line 6, and the name of 20 without its accent in the image. For 38 the heading
+  has the *Kh* in italics and the text has not: the app follows the text.
+- **A saved reading keeps the edition** under a name of its own, `legge/60`, beside the texts that it
+  always had. The format of the backup does not change.
+- **An edition has a status**, as a language has, and users see it only when it is `released`. Learn
+  speaks of it, so a test wants it released together with the first language.
+- **Legge's notes stay out**: see `docs/plan.md`.
+
+## 2027-01-01: The changing lines and the close of the reading (specification 4)
+
+The owner asked for three changes after trying the test version with Legge.
+
+- **A line that does not prevail is folded** behind its title and a plus, in whatever text the user
+  reads: it can turn the reading around, and the answer is the line that prevails. With four or five
+  changes every changing line is folded, as the one that prevails does not change; with six alike the
+  text of all six lines is open and the six are folded.
+- **The line that prevails is titled like the others**, soft, in both papers. Its title still says that
+  it prevails. Only the answer at the top keeps the strong ink.
+- **A second rule, brushed from right to left**, stands between the trigrams and the three questions:
+  the same stroke as the rule above the sections, mirrored. Only the reading has it, saved or not; the
+  page of a hexagram is as it was.
+

@@ -18,6 +18,8 @@ flutter:
   assets:
     - classic.json
     - languages.json
+    - editions.json
+    - legge/
     - en-GB/
     - en-GB/hexagrams/
     - pt-PT/

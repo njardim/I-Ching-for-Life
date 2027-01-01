@@ -13,6 +13,17 @@ List<Language> visibleLanguages(
     if (preview || language.status == ContentStatus.released) language,
 ];
 
+/// The editions that users may see, besides our own texts.
+List<Edition> visibleEditions(List<Edition> all, {bool preview = isPreview}) =>
+    [
+      for (final edition in all)
+        if (preview || edition.status == ContentStatus.released) edition,
+    ];
+
+/// The edition to use: the one [chosen] in the settings, or null for ours.
+Edition? chooseEdition(List<Edition> visible, String? chosen) =>
+    visible.where((edition) => edition.id == chosen).firstOrNull;
+
 /// The language to use: the one [chosen] in the settings, or the first of the
 /// system's list that we have, or English.
 ///
@@ -39,6 +50,12 @@ Language chooseLanguage(
 
 /// The locale of a [language], always with its region.
 Locale localeOf(Language language) => Locale(language.base, language.region);
+
+/// The locale of a full [code], such as `en-GB`.
+Locale localeOfCode(String code) {
+  final [language, region] = code.split('-');
+  return Locale(language, region);
+}
 
 /// The texts of the language in use, for everything below.
 class Texts extends InheritedWidget {
