@@ -7,6 +7,7 @@ import '../theme.dart';
 import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
 import '../widgets/passage.dart';
+import '../widgets/rendering_text.dart';
 import '../widgets/sheet.dart';
 import '../widgets/whole_words.dart';
 
@@ -101,7 +102,9 @@ class HexagramScreen extends StatelessWidget {
       children: [
         HexagramHeading(hexagram: hexagram, lines: stableLines(hexagram)),
         const SizedBox(height: 22),
-        if (text != null) Paragraph(text.essence.text),
+        const EditionNote(),
+        if (texts.interpretationOf(hexagram.number) case final text?)
+          Paragraph(text.essence.text),
         const SizedBox(height: 14),
         HexagramBody(hexagram),
         const SizedBox(height: 16),

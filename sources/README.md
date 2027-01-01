@@ -5,7 +5,9 @@ These six files are the evidence for every text in the app (section 6 of
 checksums are in `SHA256SUMS` and a test compares them.
 
 The repository is public since 31 December 2026, by the owner's choice, and these
-files with it. The terms of each one are below. They never ship in the app.
+files with it. The terms of each one are below. They never ship in the app. What the
+app takes from them word for word is the Chinese text (`content/classic.json`) and, for
+those who choose it, the text of Legge (`content/legge/`).
 
 All six were supplied by the owner on 27 December 2026 and copied without change.
 The addresses are the ones in the specification. The *Checked* column says what
@@ -58,6 +60,9 @@ environment blocks these sites.
 
 - The Chinese text needs the corrections in `docs/source-comparison.md` before use.
 - Legge and Wilhelm come from character recognition and have many errors. Read any
-  doubtful passage on the page image.
+  doubtful passage on the page image. In the text of Legge of the 64 hexagrams this is
+  done: take it from `content/legge/en-GB.json`. His notes still need it.
+- In the epub of Legge the page printed 70 is broken, and its words are inside a tag.
+  The PDF has it whole.
 - To add or replace a file, record it here and run
   `sha256sum legge* wilhelm* zhouyi* > SHA256SUMS` inside this directory.

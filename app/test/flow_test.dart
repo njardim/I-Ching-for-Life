@@ -8,7 +8,9 @@ import 'package:iching/screens/cast_real.dart';
 import 'package:iching/screens/cast_virtual.dart';
 import 'package:iching/screens/hexagrams.dart';
 import 'package:iching/widgets/coin_table.dart';
+import 'package:iching/widgets/controls.dart';
 import 'package:iching/widgets/hexagram.dart';
+import 'package:iching/widgets/passage.dart';
 import 'package:iching_core/iching_core.dart';
 
 import 'support.dart';
@@ -162,6 +164,9 @@ void main() {
     // The first one is always at the start of the reading.
     final prevails = find.textContaining('Prevalece');
     final elsewhere = find.textContaining('está no início da leitura');
+    Finder passage(String place) => find.byWidgetPredicate(
+      (widget) => widget is PassageText && widget.place == place,
+    );
 
     testWidgets('with one there is nothing to choose', (tester) async {
       await open(tester, _sixtyLine3);
@@ -175,6 +180,20 @@ void main() {
       expect(find.text('Prevalece a linha 5'), findsNWidgets(2));
       expect(find.text('Linha 5'), findsNothing);
       expect(elsewhere, findsNothing);
+
+      // The line that prevails is open, titled like the others; the one that
+      // does not prevail waits for the reader behind its title.
+      Color? colour(Finder text) => tester.widget<Text>(text).style?.color;
+      expect(
+        colour(find.text('Prevalece a linha 5').last),
+        colour(find.text('Linha 3')),
+      );
+      expect(passage('63.5'), findsNWidgets(2));
+      expect(passage('63.3'), findsNothing);
+      await press(tester, find.text('Linha 3'));
+      expect(passage('63.3'), findsOneWidget);
+      await press(tester, find.text('Linha 3'));
+      expect(passage('63.3'), findsNothing);
       await tester.pumpWidget(const SizedBox());
       await open(tester, [oldYang, yin, oldYang, yin, oldYang, yin]);
       expect(find.text('Prevalece a linha 3'), findsNWidgets(2));
@@ -192,16 +211,43 @@ void main() {
       );
       for (final line in [1, 3, 4, 5]) {
         expect(find.text('Linha $line'), findsOneWidget);
+        expect(passage('63.$line'), findsNothing);
       }
       await tester.pumpWidget(const SizedBox());
       await open(tester, List.filled(6, oldYang));
       expect(find.text('Prevalece o juízo'), findsNWidgets(2));
       expect(find.text('E o texto das seis linhas'), findsNWidgets(2));
+      expect(passage('1.all'), findsNWidgets(2));
+      for (var line = 1; line <= 6; line++) {
+        expect(passage('1.$line'), findsNothing);
+      }
       expect(
         find.text('O texto que prevalece está no início da leitura.'),
         findsOneWidget,
       );
     });
+  });
+
+  testWidgets('a rule brushed the other way comes before the questions', (
+    tester,
+  ) async {
+    await openApp(tester, coins: _sixtyLine3);
+    await tester.tap(find.text('Começar'));
+    await tester.pumpAndSettle();
+    await throwAll(tester);
+    await press(tester, find.text('Ler'));
+    final rules = tester.widgetList<Rule>(find.byType(Rule)).toList();
+    expect([for (final rule in rules) rule.mirrored], [false, true]);
+    final mirrored = find.byWidgetPredicate((w) => w is Rule && w.mirrored);
+    final questions = find.byType(ReflectionQuestions);
+    expect(
+      tester.getBottomLeft(mirrored).dy,
+      lessThanOrEqualTo(tester.getTopLeft(questions).dy),
+    );
+    expect(
+      tester.getTopLeft(mirrored).dy,
+      greaterThan(tester.getBottomLeft(find.text('Trigramas')).dy),
+    );
   });
 
   testWidgets('each throw is decided at the tap, before it is shown', (
