@@ -43,6 +43,7 @@ dart format app packages && flutter analyze
 (cd packages/iching_journal && dart test)             # the journal: records, day count, search
 python3 -m unittest discover -s tools/content         # content/classic.json is up to date
 python3 -m unittest discover -s tools/legge           # content/legge against the scan
+python3 -m unittest discover -s tools/wilhelm         # content/wilhelm, needs pdftotext
 python3 -m unittest discover -s tools/source_compare  # checksums, table 3.4, report
 python3 -m unittest discover -s tools/store           # the public pages
 python3 -m unittest tools/test_checks.py
@@ -60,9 +61,10 @@ take hours to come, so push finished work.
 - `app/` the app. Application ID `com.cristallumnis.iching`; its name only in
   `app/lib/app_name.dart`.
 - `packages/iching_core` the reading engine, pure Dart: a casting gives a `Reading`. No texts in it.
-- `content/` the texts, one folder per language or edition (`legge/`), and for the checks `omens.json`
-  and `lexicon/`. `classic.json` is generated. Users see only what `languages.json` and
-  `editions.json` call `released`, and all of it with `PREVIEW=true`, which never goes to a store.
+- `content/` the texts, one folder per language or edition (`legge/`, `wilhelm/`), and for the
+  checks `omens.json` and `lexicon/`. `classic.json` is generated. Users see only what
+  `languages.json` and `editions.json` call `released`, and all of it with `PREVIEW=true`, which
+  never goes to a store.
 - `packages/iching_content` reads the texts; `lib/validation.dart` checks them.
 - `packages/iching_journal` the saved readings, in SQLite. A published schema never changes: add
   a step to `lib/src/schema.dart` and a test file with `tool/write_test_file.dart`.

@@ -1,3 +1,4 @@
 [
-  { "id": "legge", "status": "draft", "languages": ["en-GB"] }
+  { "id": "legge", "status": "draft", "languages": ["en-GB"] },
+  { "id": "wilhelm", "status": "draft", "languages": ["de-DE"] }
 ]

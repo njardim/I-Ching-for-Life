@@ -1,0 +1,904 @@
+{
+  "edition": "wilhelm",
+  "language": "de-DE",
+  "hexagrams": {
+    "1": {
+      "name": "Das Schöpferische",
+      "page": 1,
+      "judgement": "Das Schöpferische wirkt erhabenes Gelingen,\nfördernd durch Beharrlichkeit.",
+      "image": "Des Himmels Bewegung ist kraftvoll.\nSo macht der Edle sich stark und unermüdlich.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nVerdeckter Drache. Handle nicht.",
+        "Neun auf zweitem Platz bedeutet:\nErscheinender Drache auf dem Feld.\nFördernd ist es, den großen Mann zu sehen.",
+        "Neun auf drittem Platz bedeutet:\nDer Edle ist den ganzen Tag schöpferisch tätig.\nDes Abends noch ist er voll innerer Sorge.\nGefahr. Kein Makel.",
+        "Neun auf viertem Platz bedeutet:\nSchwankender Aufschwung über die Tiefe. Kein Makel.",
+        "Neun auf fünftem Platz bedeutet:\nFliegender Drache am Himmel.\nFördernd ist es, den großen Mann zu sehen.",
+        "Oben eine Neun bedeutet:\nHochmütiger Drache wird zu bereuen haben."
+      ],
+      "allLines": "Wenn lauter Neunen erscheinen, bedeutet das:\nEs erscheint eine Schar von Drachen ohne Haupt. Heil!"
+    },
+    "2": {
+      "name": "Das Empfangende",
+      "page": 6,
+      "judgement": "Das Empfangende wirkt erhabenes Gelingen,\nFördernd durch die Beharrlichkeit einer Stute.\nHat der Edle etwas zu unternehmen und will voraus,\nSo geht er irre; doch folgt er nach, so findet er Leitung.\nFördernd ist es, im Westen und Süden Freunde zu finden,\nIm Osten und Norden der Freunde zu entraten.\nRuhige Beharrlichkeit bringt Heil!",
+      "image": "Der Zustand der Erde ist die empfangende Hingebung.\nSo trägt der Edle weiträumigen Wesens die Außenwelt.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nTritt man auf Reif, so naht das feste Eis.",
+        "Sechs auf zweitem Platz bedeutet:\nGerade, rechtwinklig, groß.\nOhne Absicht bleibt doch nichts ungefördert.",
+        "Sechs auf drittem Platz bedeutet:\nVerborgene Linien; man vermag beharrlich zu bleiben.\nFolgst du etwa eines Königs Diensten,\nSo suche nicht Werke, aber vollende!",
+        "Sechs auf viertem Platz bedeutet:\nZugebundener Sack. Kein Makel; kein Lob.",
+        "Sechs auf fünftem Platz bedeutet:\nGelbes Untergewand bringt erhabenes Heil!",
+        "Oben eine Sechs bedeutet:\nDrachen kämpfen auf dem Anger.\nIhr Blut ist schwarz und gelb."
+      ],
+      "allLines": "Wenn lauter Sechsen erscheinen, bedeutet das:\nFördernd ist dauernde Beharrlichkeit."
+    },
+    "3": {
+      "name": "Die Anfangsschwierigkeit",
+      "page": 10,
+      "judgement": "Die Anfangsschwierigkeit wirkt erhabenes Gelingen.\nFördernd durch Beharrlichkeit.\nMan soll nichts unternehmen.\nFördernd ist es, Gehilfen einzusetzen.",
+      "image": "Wolken und Donner: das Bild der Anfangsschwierigkeit.\nSo wirkt der Edle entwirrend und ordnend.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nZögern und Hemmung.\nFördernd ist es, beharrlich zu bleiben.\nFördernd ist es, Gehilfen einzusetzen.",
+        "Sechs auf zweitem Platz bedeutet:\nSchwierigkeiten türmen sich.\nPferd und Wagen trennen sich.\nNicht Räuber er ist,\nWill freien zur Frist.\nDas Mädchen ist keusch, verspricht sich nicht.\nZehn Jahre, dann verspricht sie sich.",
+        "Sechs auf drittem Platz bedeutet:\nWer den Hirsch jagt ohne Förster,\nDer verirrt sich nur im Wald.\nDer Edle versteht die Zeichen der Zeit\nUnd steht lieber ab.\nWeitermachen bringt Beschämung.",
+        "Sechs auf viertem Platz bedeutet:\nPferd und Wagen trennen sich.\nSuche nach Vereinigung.\nHingehen bringt Heil.\nAlles wirkt fördernd.",
+        "Neun auf fünftem Platz bedeutet:\nSchwierigkeiten im Segnen.\nKleine Beharrlichkeit bringt Heil,\nGroße Beharrlichkeit bringt Unheil.",
+        "Oben eine Sechs bedeutet:\nPferd und Wagen trennen sich.\nBlutige Tränen ergießen sich."
+      ]
+    },
+    "4": {
+      "name": "Die Jugendtorheit",
+      "page": 14,
+      "judgement": "Jugendtorheit hat Gelingen.\nNicht ich suche den jungen Toren,\nder junge Tor sucht mich.\nBeim ersten Orakel gebe ich Auskunft.\nFragt er zwei-, dreimal, so ist das Belästigung.\nWenn er belästigt, so gebe ich keine Auskunft.\nFördernd ist Beharrlichkeit.",
+      "image": "Unten am Berg kommt ein Quell hervor, das Bild der Jugend.\nSo nährt der Edle durch gründliches Handeln seinen Charakter.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nUm den Toren zu entwickeln,\nIst es fördernd, den Menschen in Zucht zu nehmen.\nMan soll die Fesseln abnehmen.\nSo weitermachen bringt Beschämung.",
+        "Neun auf zweitem Platz bedeutet:\nDie Toren ertragen in Milde, bringt Heil!\nDie Frauen zu nehmen wissen, bringt Heil!\nDer Sohn ist dem Hauswesen gewachsen.",
+        "Sechs auf drittem Platz bedeutet:\nNicht sollst du ein Mädchen nehmen,\nDas einen ehernen Mann sieht\nUnd sich nicht im Besitz behält.\nNichts ist fördernd.",
+        "Sechs auf viertem Platz bedeutet:\nBeschränkte Torheit bringt Beschämung.",
+        "Sechs auf fünftem Platz bedeutet:\nKindliche Torheit bringt Heil.",
+        "Oben eine Neun bedeutet:\nBeim Bestrafen der Torheit ist es nicht fördernd,\nÜbergriffe zu begehen.\nFördernd ist nur, Übergriffe abzuwehren."
+      ]
+    },
+    "5": {
+      "name": "Das Warten",
+      "page": 17,
+      "judgement": "Das Warten.\nWenn du wahrhaftig bist, so hast du Licht und Gelingen.\nBeharrlichkeit bringt Heil.\nFördernd ist es, das große Wasser zu durchqueren.",
+      "image": "Wolken steigen am Himmel auf: das Bild des Wartens.\nSo ißt und trinkt der Edle und ist heiter und guter Dinge.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nWarten auf dem Anger.\nFördernd ist es, im Dauernden zu bleiben.\nKein Makel.",
+        "Neun auf zweitem Platz bedeutet:\nWarten auf dem Sand.\nEs gibt ein wenig Gerede.\nDas Ende bringt Heil.",
+        "Neun auf drittem Platz bedeutet:\nWarten im Schlamm\nBewirkt das Kommen des Feindes.",
+        "Sechs auf viertem Platz bedeutet:\nWarten im Blut.\nHeraus aus dem Loch.",
+        "Neun auf fünftem Platz bedeutet:\nWarten bei Wein und Speise.\nBeharrlichkeit bringt Heil.",
+        "Oben eine Sechs bedeutet:\nMan gerät in das Loch.\nDa kommen ungebetener Gäste drei;\nEhre sie, so kommt am Ende Heil."
+      ]
+    },
+    "6": {
+      "name": "Der Streit",
+      "page": 20,
+      "judgement": "Der Streit: Du bist wahrhaftig und wirst gehemmt.\nSorgliches Innehalten auf halbem Weg bringt Heil.\nZu Ende führen bringt Unheil.\nFördernd ist es, den großen Mann zu sehen.\nNicht fördernd ist es, das große Wasser zu durchqueren.",
+      "image": "Himmel und Wasser gehen einander entgegengesetzt:\nDas Bild des Streites.\nSo überlegt der Edle bei allen Geschäften, die er tut,\nDen Anfang.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nWenn man die Sache nicht verewigt,\nSo gibt es ein kleines Gerede.\nAm Ende kommt Heil.",
+        "Neun auf zweitem Platz bedeutet:\nMan kann nicht streiten, kehrt heim und weicht aus.\nDie Menschen seiner Stadt, dreihundert Häuser,\nBleiben frei von Schuld.",
+        "Sechs auf drittem Platz bedeutet:\nVon alter Tugend sich nähren gibt Beharrlichkeit.\nGefahr, am Ende kommt Heil.\nFolgst du etwa eines Königs Diensten,\nSo suche nicht Werke.",
+        "Neun auf viertem Platz bedeutet:\nMan kann nicht streiten,\nKehrt um und fügt sich dem Geschick,\nÄndert sich und findet Frieden in Beharrlichkeit.\nHeil!",
+        "Neun auf fünftem Platz bedeutet:\nStreiten vor ihm bringt erhabenes Heil!",
+        "Oben eine Neun bedeutet:\nWenn einem etwa auch ein Ledergürtel verliehen wird,\nAm Ende eines Morgens wird er ihm dreimal entrissen."
+      ]
+    },
+    "7": {
+      "name": "Das Heer",
+      "page": 23,
+      "judgement": "Das Heer braucht Beharrlichkeit und einen starken Mann.\nHeil ohne Makel.",
+      "image": "Inmitten der Erde ist Wasser, das Bild des Heeres.\nSo mehrt der Edle durch Weitherzigkeit gegen\nDas Volk seine Massen.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nEin Heer muß ausziehen nach der Ordnung.\nIst die nicht gut, droht Unheil.",
+        "Neun auf zweitem Platz bedeutet:\nInmitten des Heeres!\nHeil! Kein Makel!\nDer König verleiht dreifache Auszeichnung.",
+        "Sechs auf drittem Platz bedeutet:\nDas Heer führt etwa im Wagen Leichen. Unheil!",
+        "Sechs auf viertem Platz bedeutet:\nDas Heer zieht sich zurück. Kein Makel.",
+        "Sechs auf fünftem Platz bedeutet:\nIm Feld ist ein Wild. Es ist fördernd, es zu fangen.\nOhne Makel.\nDer Älteste führe das Heer.\nDer Jüngere fährt Leichen,\nDa bringt Beharrlichkeit Unheil.",
+        "Oben eine Sechs bedeutet:\nDer große Fürst erläßt Befehle,\nGründet Staaten, belehnt Familien.\nGemeine Menschen soll man nicht benützen."
+      ]
+    },
+    "8": {
+      "name": "Das Zusammenhalten",
+      "page": 26,
+      "judgement": "Das Zusammenhalten bringt Heil.\nErgründe das Orakel nochmals,\nOb du Erhabenheit, Dauer und Beharrlichkeit hast;\nDann ist kein Makel da.\nDie Unsicheren kommen allmählich herbei.\nWer zu spät kommt, hat Unheil.",
+      "image": "Auf der Erde ist Wasser: Das Bild des Zusammenhaltens.\nSo haben die Könige der Vorzeit die einzelnen Staaten als\nLehen vergeben und mit den Lehensfürsten freundlichen\nVerkehr gepflegt.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nHalte wahr und treu zu ihm: das ist kein Makel.\nWahrheit wie eine volle Tonschüssel:\nSo kommt schließlich von außen her das Heil!",
+        "Sechs auf zweitem Platz bedeutet:\nHalte zu ihm im Innern. Beharrlichkeit bringt Heil!",
+        "Sechs auf drittem Platz bedeutet:\nDu hältst zusammen mit Menschen, die nicht die rechten sind.",
+        "Sechs auf viertem Platz bedeutet:\nAuch äußerlich halte zu ihm. Beharrlichkeit bringt Heil!",
+        "Neun auf fünftem Platz bedeutet:\nOffenbarung des Zusammenhaltens.\nDer König läßt bei der Jagd nur von drei Seiten treiben\nUnd verzichtet auf das Wild, das vorne abbiegt.\nDie Bürger bedürfen nicht der Warnung. Heil!",
+        "Oben eine Sechs bedeutet:\nEr findet zum Zusammenhalten kein Haupt. Unheil."
+      ]
+    },
+    "9": {
+      "name": "Des Kleinen Zähmungskraft",
+      "page": 29,
+      "judgement": "Des Kleinen Zähmungskraft hat Gelingen.\nDichte Wolken, kein Regen von unserm westlichen Gebiet.",
+      "image": "Der Wind fährt über den Himmel hin:\nDas Bild der Zähmungskraft des Kleinen.\nSo verfeinert der Edle die äußere Form seines Wesens.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nWiederkehr auf den Weg. Wie wäre das ein Makel! Heil!",
+        "Neun auf zweitem Platz bedeutet:\nLäßt sich mitziehen zur Wiederkehr. Heil!",
+        "Neun auf drittem Platz bedeutet:\nDem Wagen springen die Speichen ab.\nMann und Frau verdrehen die Augen.",
+        "Sechs auf viertem Platz bedeutet:\nBist du wahrhaftig, so schwindet Blut und weicht Angst.\nKein Makel.",
+        "Neun auf fünftem Platz bedeutet:\nBist du wahrhaftig und treu verbunden,\nSo bist du reich in deinem Nächsten.",
+        "Oben eine Neun bedeutet:\nEs kommt zum Regen, es kommt zur Ruhe.\nDas ist der dauernden Wirkung des Charakters zu verdanken.\nDie Frau kommt durch Beharrlichkeit in Gefahr.\nDer Mond ist fast voll. Macht der Edle fort, so kommt Unheil."
+      ]
+    },
+    "10": {
+      "name": "Das Auftreten",
+      "page": 32,
+      "judgement": "Auftreten auf des Tigers Schwanz.\nEr beißt den Menschen nicht. Gelingen.",
+      "image": "Oben der Himmel, unten der See: das Bild des Auftretens.\nSo unterscheidet der Edle hoch und niedrig\nUnd festigt dadurch den Sinn des Volkes.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nEinfaches Auftreten. Fortschreiten ohne Makel.",
+        "Neun auf zweitem Platz bedeutet:\nAuftreten auf schlichter, ebener Bahn.\nEines dunkeln Mannes Beharrlichkeit bringt Heil.",
+        "Sechs auf drittem Platz bedeutet:\nEin Einäugiger kann sehen, ein Lahmer kann auftreten.\nEr tritt auf des Tigers Schwanz. Der beißt den Menschen.\nUnheil!\nEin Krieger handelt so für seinen großen Fürsten.",
+        "Neun auf viertem Platz bedeutet:\nEr tritt auf des Tigers Schwanz.\nVorsicht und Behutsamkeit führt endlich zum Heil.",
+        "Neun auf fünftem Platz bedeutet:\nEntschlossenes Auftreten.\nBeharrlichkeit bei Bewußtsein der Gefahr.",
+        "Oben eine Neun bedeutet:\nBlicke auf dein Auftreten und prüfe die günstigen Zeichen.\nIst alles vollkommen, so kommt erhabenes Heil."
+      ]
+    },
+    "11": {
+      "name": "Der Friede",
+      "page": 34,
+      "judgement": "Der Friede. Das Kleine geht hin, das Große kommt her.\nHeil! Gelingen!",
+      "image": "Himmel und Erde vereinigen sich: das Bild des Friedens.\nSo teilt und vollendet der Herrscher\nDen Lauf von Himmel und Erde,\nFördert und ordnet die Gaben von Himmel und Erde\nUnd steht so dem Volke bei.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nZieht man Bandgras aus, so geht der Rasen mit.\nJeder nach seiner Art. Unternehmungen bringen Heil.",
+        "Neun auf zweitem Platz bedeutet:\nDie Ungebildeten in Milde tragen,\nEntschlossen den Fluß durchschreiten,\nDas Ferne nicht vernachlässigen,\nDie Genossen nicht berücksichtigen:\nSo mag man es fertigbringen, in der Mitte zu wandeln.",
+        "Neun auf drittem Platz bedeutet:\nKeine Ebene, auf die nicht ein Abhang folgt,\nKein Hingang, auf den nicht die Wiederkehr folgt.\nOhne Makel ist, wer beharrlich bleibt in Gefahr.\nBeklage dich nicht über diese Wahrheit,\nGenieße das Glück, das du noch hast.",
+        "Sechs auf viertem Platz bedeutet:\nEr flattert hernieder, nicht pochend auf Reichtum,\nZusammen mit seinem Nächsten, arglos und wahrhaftig.",
+        "Sechs auf fünftem Platz bedeutet:\nDer Herrscher I gibt seine Tochter in die Ehe.\nDas bringt Segen und erhabenes Heil!",
+        "Oben eine Sechs bedeutet:\nDer Wall fällt wieder in den Graben.\nJetzt brauche keine Heere.\nIn der eigenen Stadt verkünde deine Befehle.\nBeharrlichkeit bringt Beschämung."
+      ]
+    },
+    "12": {
+      "name": "Die Stockung",
+      "page": 38,
+      "judgement": "Die Stockung.\nSchlechte Menschen sind nicht fördernd\nFür die Beharrlichkeit des Edlen.\nDas Große geht hin, das Kleine kommt herbei.",
+      "image": "Himmel und Erde vereinigen sich nicht: das Bild der Stockung.\nSo zieht sich der Edle auf seinen innern Wert zurück,\nUm den Schwierigkeiten zu entgehen.\nEr läßt sich nicht durch Einkünfte ehren.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nZieht man Bandgras aus, so geht der Rasen mit.\nJeder nach seiner Art. Beharrlichkeit bringt Heil und Gelingen.",
+        "Sechs auf zweitem Platz bedeutet:\nSie tragen und dulden, das bedeutet für die Gemeinen Heil.\nDem großen Mann dient die Stockung zum Gelingen.",
+        "Sechs auf drittem Platz bedeutet:\nSie tragen Scham.",
+        "Neun auf viertem Platz bedeutet:\nWer auf Befehl des Höchsten wirkt, bleibt ohne Makel.\nDie Gleichgesinnten genießen des Segens.",
+        "Neun auf fünftem Platz bedeutet:\nDie Stockung läßt nach. Dem großen Manne Heil!\n„Wenn es mißlänge, wenn es mißlänge!“\nDadurch bindet er es an ein Bündel von Maulbeerstauden.",
+        "Oben eine Neun bedeutet:\nDie Stockung hört auf.\nErst Stockung, dann Heil!"
+      ]
+    },
+    "13": {
+      "name": "Gemeinschaft mit Menschen",
+      "page": 40,
+      "judgement": "Gemeinschaft mit Menschen im Freien: Gelingen.\nFördernd ist es, das große Wasser zu durchqueren.\nFördernd ist des Edlen Beharrlichkeit.",
+      "image": "Himmel zusammen mit Feuer:\nDas Bild der Gemeinschaft mit Menschen.\nSo gliedert der Edle die Stämme und unterscheidet die Dinge.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nGemeinschaft mit Menschen im Tore. Kein Makel.",
+        "Sechs auf zweitem Platz bedeutet:\nGemeinschaft mit Menschen im Klan: Beschämung.",
+        "Neun auf drittem Platz bedeutet:\nVersteckt Waffen im Dickicht,\nSteigt auf den hohen Hügel davor.\nDrei Jahre lang erhebt er sich nicht.",
+        "Neun auf viertem Platz bedeutet:\nEr steigt auf seine Mauer, er kann nicht angreifen. Heil!",
+        "Neun auf fünftem Platz bedeutet:\nDie gemeinsamen Menschen weinen erst und klagen,\nAber nachher lachen sie.\nNach großen Kämpfen gelingt es ihnen, sich zu treffen.",
+        "Oben eine Neun bedeutet:\nGemeinschaft mit Menschen auf dem Anger: Keine Reue."
+      ]
+    },
+    "14": {
+      "name": "Der Besitz von Großem",
+      "page": 43,
+      "judgement": "Der Besitz von Großem: Erhabenes Gelingen!",
+      "image": "Das Feuer am Himmel oben:\nDas Bild des Besitzes von Großem.\nSo hemmt der Edle das Böse und fördert das Gute\nUnd gehorcht so des Himmels gutem Willen.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nKeine Beziehung zu Schädlichem, das ist nicht ein Makel.\nBleibt man der Schwierigkeit bewußt,\nSo bleibt man ohne Makel.",
+        "Neun auf zweitem Platz bedeutet:\nEin großer Wagen zum Beladen.\nMan mag etwas unternehmen. Kein Makel.",
+        "Neun auf drittem Platz bedeutet:\nEin Fürst bringt ihn dem Sohn des Himmels dar.\nEin kleiner Mensch kann das nicht.",
+        "Neun auf viertem Platz bedeutet:\nEr macht einen Unterschied\nZwischen sich und seinem Nächsten.\nKein Makel.",
+        "Sechs auf fünftem Platz bedeutet:\nWessen Wahrheit umgänglich ist und doch würdig,\nDer hat Heil.",
+        "Oben eine Neun bedeutet:\nVom Himmel her wird er gesegnet, Heil!\nNichts, das nicht fördernd ist."
+      ]
+    },
+    "15": {
+      "name": "Die Bescheidenheit",
+      "page": 46,
+      "judgement": "Bescheidenheit schafft Gelingen.\nDer Edle bringt zu Ende.",
+      "image": "Inmitten der Erde ist ein Berg: das Bild der Bescheidenheit.\nSo verringert der Edle, was zu viel ist,\nUnd vermehrt, was zu wenig ist.\nEr wägt die Dinge und macht sie gleich.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nEin bescheiden-bescheidener Edler\nMag das große Wasser durchqueren. Heil!",
+        "Sechs auf zweitem Platz bedeutet:\nSich äußernde Bescheidenheit. Beharrlichkeit bringt Heil.",
+        "Neun auf drittem Platz bedeutet:\nEin verdienstvoll-bescheidener Edler bringt zu Ende. Heil!",
+        "Sechs auf viertem Platz bedeutet:\nNichts, das nicht fördernd wäre\nFür Bescheidenheit in der Bewegung.",
+        "Sechs auf fünftem Platz bedeutet:\nNicht pochen auf Reichtum seinem Nächsten gegenüber.\nFördernd ist es, mit Gewalt anzugreifen.\nNichts, das nicht fördernd wäre.",
+        "Oben eine Sechs bedeutet:\nSich äußernde Bescheidenheit.\nFördernd ist es, Heere marschieren zu lassen,\nUm die eigne Stadt und das eigene Land zu züchtigen."
+      ]
+    },
+    "16": {
+      "name": "Die Begeisterung",
+      "page": 49,
+      "judgement": "Die Begeisterung. Fördernd ist es,\nGehilfen einzusetzen und Heere marschieren zu lassen.",
+      "image": "Der Donner kommt aus der Erde hervorgetönt:\nDas Bild der Begeisterung.\nSo machten die alten Könige Musik,\nUm die Verdienste zu ehren,\nUnd brachten sie herrlich dem höchsten Gotte dar,\nIndem sie ihre Ahnen dazu einluden.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nBegeisterung, die sich äußert, bringt Unheil.",
+        "Sechs auf zweitem Platz bedeutet:\nFest wie ein Stein. Kein ganzer Tag.\nBeharrlichkeit bringt Heil.",
+        "Sechs auf drittem Platz bedeutet:\nNach oben blickende Begeisterung schafft Reue.\nZögern bringt Reue.",
+        "Neun auf viertem Platz bedeutet:\nDer Ursprung der Begeisterung. Er erreicht Großes.",
+        "Sechs auf fünftem Platz bedeutet:\nBeharrlich krank und stirbt doch immer nicht.",
+        "Oben eine Sechs bedeutet:\nVerblendete Begeisterung.\nAber wenn man nach der Vollendung zur Änderung kommt,\nSo ist das kein Makel."
+      ]
+    },
+    "17": {
+      "name": "Die Nachfolge",
+      "page": 52,
+      "judgement": "Die Nachfolge hat erhabenes Gelingen.\nFördernd ist Beharrlichkeit. Kein Makel.",
+      "image": "Inmitten des Sees ist der Donner: das Bild der Nachfolge.\nSo kehrt der Edle zur Zeit des Abenddunkels\nZu Erholung und Ruhe ein.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nDas Maßgebende ändert sich. Beharrlichkeit bringt Heil.\nZur Tür hinausgehen im Verkehr schafft Werke.",
+        "Sechs auf zweitem Platz bedeutet:\nHängt man sich an den kleinen Knaben,\nSo verliert man den starken Mann.",
+        "Sechs auf drittem Platz bedeutet:\nHängt man dem starken Mann an,\nSo verliert man den kleinen Knaben.\nDurch Nachfolge findet man, was man sucht.\nFördernd ist es, beharrlich zu bleiben.",
+        "Neun auf viertem Platz bedeutet:\nDie Nachfolge schafft Erfolg. Beharrlichkeit bringt Unheil.\nMit Wahrhaftigkeit auf dem Weg zu wandeln, bringt Klarheit.\nWie könnte das ein Makel sein?",
+        "Neun auf fünftem Platz bedeutet:\nWahrhaft im Guten. Heil!",
+        "Oben eine Sechs bedeutet:\nEr findet feste Anhänglichkeit und wird noch dazu gebunden.\nDer König stellt ihn dem Westberg vor."
+      ]
+    },
+    "18": {
+      "name": "Die Arbeit am Verdorbenen",
+      "page": 55,
+      "judgement": "Die Arbeit am Verdorbenen hat erhabenes Gelingen.\nFördernd ist es, das große Wasser zu durchqueren.\nVor dem Anfangspunkt drei Tage,\nNach dem Anfangspunkt drei Tage.",
+      "image": "Unten am Berg weht der Wind: das Bild des Verderbens.\nSo rüttelt der Edle die Leute auf und stärkt ihren Geist.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nZurechtbringen des vom Vater Verdorbenen.\nWenn ein Sohn da ist,\nBleibt auf dem heimgegangenen Vater kein Makel.\nGefahr. Schließlich Heil!",
+        "Neun auf zweitem Platz bedeutet:\nZurechtbringen des von der Mutter Verdorbenen.\nMan darf nicht zu beharrlich sein.",
+        "Neun auf drittem Platz bedeutet:\nZurechtbringen des vom Vater Verdorbenen.\nEin wenig wird es Reue geben. Kein großer Makel.",
+        "Sechs auf viertem Platz bedeutet:\nDulden des vom Vater Verdorbenen.\nBeim Fortmachen sieht man Beschämung.",
+        "Sechs auf fünftem Platz bedeutet:\nZurechtbringen des vom Vater Verdorbenen.\nMan findet Lob.",
+        "Oben eine Neun bedeutet:\nDient nicht Königen und Fürsten.\nSteckt sich höhere Ziele."
+      ]
+    },
+    "19": {
+      "name": "Die Annäherung",
+      "page": 58,
+      "judgement": "Die Annäherung hat erhabenes Gelingen.\nFördernd ist Beharrlichkeit.\nKommt der achte Monat, so gibt's Unheil.",
+      "image": "Oberhalb des Sees ist die Erde: das Bild der Annäherung.\nSo ist der Edle in seiner Absicht zu lehren unerschöpflich\nUnd im Ertragen und Schützen des Volkes ohne Grenzen.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nGemeinsame Annäherung. Beharrlichkeit bringt Heil.",
+        "Neun auf zweitem Platz bedeutet:\nGemeinsame Annäherung. Heil! Alles ist fördernd.",
+        "Sechs auf drittem Platz bedeutet:\nBehagliche Annäherung. Nichts, das fördernd wäre.\nErreicht man Trauer darüber, so wird man ohne Makel.",
+        "Sechs auf viertem Platz bedeutet:\nVollkommene Annäherung. Kein Makel.",
+        "Sechs auf fünftem Platz bedeutet:\nWeise Annäherung. Das ist recht für einen großen Fürsten.\nHeil!",
+        "Oben eine Sechs bedeutet:\nGroßherzige Annäherung. Heil. Kein Makel."
+      ]
+    },
+    "20": {
+      "name": "Die Betrachtung (der Anblick)",
+      "page": 60,
+      "judgement": "Die Betrachtung.\nDie Waschung ist geschehen, aber noch nicht die Darbringung.\nVertrauensvoll blicken sie zu ihm auf.",
+      "image": "Der Wind geht über die Erde hin: das Bild der Betrachtung.\nSo besuchten die alten Könige die Weltgegenden,\nBetrachteten das Volk und spendeten Belehrung.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nKnabenhaftes Betrachten.\nFür einen geringen Menschen kein Makel.\nFür einen Edlen beschämend.",
+        "Sechs auf zweitem Platz bedeutet:\nBetrachtung durch die Türspalte.\nFördernd für die Beharrlichkeit einer Frau.",
+        "Sechs auf drittem Platz bedeutet:\nBetrachtung meines Lebens\nEntscheidet über Fortschritt oder Rückzug.",
+        "Sechs auf viertem Platz bedeutet:\nBetrachtung des Lichtes des Reichs.\nFördernd ist es, als Gast eines Königs zu wirken.",
+        "Neun auf fünftem Platz bedeutet:\nBetrachtung meines Lebens.\nDer Edle ist ohne Makel.",
+        "Oben eine Neun bedeutet:\nBetrachtung seines Lebens.\nDer Edle ist ohne Makel."
+      ]
+    },
+    "21": {
+      "name": "Das Durchbeißen",
+      "page": 63,
+      "judgement": "Das Durchbeißen hat Gelingen.\nFördernd ist es, Gericht walten zu lassen.",
+      "image": "Donner und Blitz: das Bild des Durchbeißens.\nSo festigten die früheren Könige\nDie Gesetze durch klarbestimmte Strafen.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nSteckt mit den Füßen im Block, daß die Zehen verschwinden.\nKein Makel.",
+        "Sechs auf zweitem Platz bedeutet:\nBeißt durch weiches Fleisch, daß die Nase verschwindet.\nKein Makel.",
+        "Sechs auf drittem Platz bedeutet:\nBeißt auf altes Dörrfleisch und trifft auf Giftiges.\nKleine Beschämung. Kein Makel.",
+        "Neun auf viertem Platz bedeutet:\nBeißt auf getrocknetes Knorpelfleisch.\nErhält Metallpfeile.\nFördernd ist es,\nDer Schwierigkeiten eingedenk und beharrlich zu sein. Heil!",
+        "Sechs auf fünftem Platz bedeutet:\nBeißt auf getrocknetes Muskelfleisch.\nErhält gelbes Gold.\nBeharrlich der Gefahr bewußt sein. Kein Makel!",
+        "Oben eine Neun bedeutet:\nSteckt mit dem Hals im hölzernen Kragen,\nDaß die Ohren verschwinden.\nUnheil!"
+      ]
+    },
+    "22": {
+      "name": "Die Anmut",
+      "page": 66,
+      "judgement": "Anmut hat Gelingen.\nIm Kleinen ist es fördernd, etwas zu unternehmen.",
+      "image": "Unten am Berg ist das Feuer: Das Bild der Anmut.\nSo verfährt der Edle bei der Klarstellung\nDer laufenden Angelegenheiten,\nAber er wagt es nicht, danach Streitfragen zu entscheiden.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nMacht seine Zehen anmutig, verläßt den Wagen und geht.",
+        "Sechs auf zweitem Platz bedeutet:\nMacht seinen Kinnbart anmutig.",
+        "Neun auf drittem Platz bedeutet:\nAnmutig und feucht. Dauernde Beharrlichkeit bringt Heil.",
+        "Sechs auf viertem Platz bedeutet:\nAnmut oder Einfachheit?\nEin weißes Pferd kommt wie geflogen:\nNicht Räuber er ist,\nWill freien zur Frist.",
+        "Sechs auf fünftem Platz bedeutet:\nAnmut in Hügeln und Gärten.\nDas Seidenbündel ist ärmlich und klein.\nBeschämung, doch schließlich Heil!",
+        "Oben eine Neun bedeutet:\nSchlichte Anmut.\nKein Makel."
+      ]
+    },
+    "23": {
+      "name": "Die Zersplitterung",
+      "page": 69,
+      "judgement": "Die Zersplitterung. Nicht fördernd ist es, wohin zu gehen.",
+      "image": "Der Berg ruht auf der Erde: das Bild der Zersplitterung.\nSo können die Oberen nur durch reiches Spenden an die\nUnteren ihre Stellung sichern.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nDas Bett wird zersplittert am Bein.\nDie Beharrlichen werden vernichtet. Unheil.",
+        "Sechs auf zweitem Platz bedeutet:\nDas Bett wird zersplittert am Rand.\nDie Beharrlichen werden vernichtet. Unheil.",
+        "Sechs auf drittem Platz bedeutet:\nEr zersplittert sich mit ihnen. Kein Makel.",
+        "Sechs auf viertem Platz bedeutet:\nDas Bett wird zersplittert bis zur Haut. Unheil.",
+        "Sechs auf fünftem Platz bedeutet:\nEin Zug Fische. Durch die Palastdamen kommt Gunst.\nAlles ist förderlich.",
+        "Oben eine Neun bedeutet:\nEine große Frucht ist noch ungegessen da.\nDer Edle erhält einen Wagen.\nDem Gemeinen zersplittert sein Haus."
+      ]
+    },
+    "24": {
+      "name": "Die Wiederkehr (die Wendezeit)",
+      "page": 71,
+      "judgement": "Die Wiederkehr. Gelingen.\nAusgang und Eingang ohne Fehl.\nFreunde kommen ohne Makel.\nHin und her geht der Weg.\nAm siebten Tage kommt die Wiederkehr.\nFördernd ist es, zu haben, wohin man geht.",
+      "image": "Der Donner inmitten der Erde: Das Bild der Wendezeit.\nSo schlossen die alten Könige zur Sonnwendzeit die Pässe.\nHändler und Fremdlinge wanderten nicht,\nUnd der Herrscher bereiste nicht die Gegenden.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nWiederkehr aus geringer Entfernung.\nEs bedarf keiner Reue.\nGroßes Heil!",
+        "Sechs auf zweitem Platz bedeutet:\nRuhige Wiederkehr. Heil!",
+        "Sechs auf drittem Platz bedeutet:\nMehrfache Wiederkehr. Gefahr. Kein Makel.",
+        "Sechs auf viertem Platz bedeutet:\nIn der Mitte der andern wandelnd,\nKehrt man allein wieder.",
+        "Sechs auf fünftem Platz bedeutet:\nGroßzügige Wiederkehr. Keine Reue.",
+        "Oben eine Sechs bedeutet:\nVerfehlung der Wiederkehr. Unheil.\nUnglück von außen und innen.\nWenn man so Heere marschieren läßt,\nWird man schließlich eine große Niederlage erleiden,\nSo daß es für den Landesherren unheilvoll ist.\nZehn Jahre lang ist man nicht mehr imstande anzugreifen."
+      ]
+    },
+    "25": {
+      "name": "Die Unschuld (das Unerwartete)",
+      "page": 74,
+      "judgement": "Die Unschuld. Erhabenes Gelingen.\nFördernd ist Beharrlichkeit.\nWenn jemand nicht recht ist, so hat er Unglück,\nUnd nicht fördernd ist es, irgend etwas zu unternehmen.",
+      "image": "Unter dem Himmel geht der Donner:\nAlle Dinge erlangen den Naturzustand der Unschuld.\nSo pflegten und nährten die alten Könige,\nReich an Tugend und entsprechend der Zeit, alle Wesen.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nUnschuldiger Wandel bringt Heil!",
+        "Sechs auf zweitem Platz bedeutet:\nWenn man beim Pflügen nicht ans Ernten denkt\nUnd beim Roden nicht an das Benützen des Feldes:\nDann ist es fördernd, etwas zu unternehmen.",
+        "Sechs auf drittem Platz bedeutet:\nUnverschuldetes Unglück:\nDie Kuh, die von jemand angebunden war,\nIst des Wanderers Gewinn, des Bürgers Verlust.",
+        "Neun auf viertem Platz bedeutet:\nWer vermag beharrlich zu sein, bleibt ohne Makel.",
+        "Neun auf fünftem Platz bedeutet:\nBei unverschuldeter Krankheit gebrauche keine Arznei.\nEs wird schon von selber gut werden.",
+        "Oben eine Neun bedeutet:\nUnschuldiges Handeln bringt Unglück. Nichts ist fördernd."
+      ]
+    },
+    "26": {
+      "name": "Des Großen Zähmungskraft",
+      "page": 76,
+      "judgement": "Des Großen Zähmungskraft. Fördernd ist Beharrlichkeit.\nNicht zu Hause essen bringt Heil.\nFördernd ist es, das große Wasser zu durchqueren.",
+      "image": "Der Himmel inmitten des Berges:\nDas Bild von des Großen Zähmungskraft.\nSo lernt der Edle viele Worte der Vorzeit\nUnd Taten der Vergangenheit kennen,\nUm dadurch seinen Charakter zu festigen.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nEs ist Gefahr da. Fördernd ist es, abzustehen.",
+        "Neun auf zweitem Platz bedeutet:\nDem Wagen werden die Achsenlager abgenommen.",
+        "Neun auf drittem Platz bedeutet:\nEin gutes Pferd, das andern folgt.\nFördernd ist Bewußtsein der Gefahr und Beharrlichkeit.\nTäglich übe dich im Wagenfahren und Waffenschutz.\nFördernd ist es, zu haben, wohin man geht.",
+        "Sechs auf viertem Platz bedeutet:\nDas Schutzbrett eines jungen Stieres.\nGroßes Heil!",
+        "Sechs auf fünftem Platz bedeutet:\nEines verschnittenen Ebers Zahn. Heil!",
+        "Oben eine Neun bedeutet:\nMan erlangt den Himmelsweg. Gelingen."
+      ]
+    },
+    "27": {
+      "name": "Die Mundwinkel (die Ernährung)",
+      "page": 79,
+      "judgement": "Die Mundwinkel. Beharrlichkeit bringt Heil.\nSieh auf die Ernährung und womit einer selbst sucht,\nSeinen Mund zu füllen.",
+      "image": "Unten am Berg ist der Donner: das Bild der Ernährung.\nSo hat der Edle acht auf seine Worte\nUnd ist mäßig im Essen und Trinken.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nDu läßt Deine Zauberschildkröte fahren\nUnd blickst nach mir mit herabhängenden Mundwinkeln.\nUnheil!",
+        "Sechs auf zweitem Platz bedeutet:\nNach dem Gipfel sich wenden um Ernährung,\nVom Wege abweichen, um von dem Hügel Ernährung zu suchen:\nWenn man so fortmacht, bringt es Unheil.",
+        "Sechs auf drittem Platz bedeutet:\nAbweichen von der Ernährung. Beharrlichkeit bringt Unheil.\nZehn Jahre handle nicht danach. Nichts ist fördernd.",
+        "Sechs auf viertem Platz bedeutet:\nNach dem Gipfel sich wenden um Ernährung bringt Heil.\nMit scharfen Augen wie ein Tiger umherspähen\nIn unersättlichem Begehren. Kein Makel.",
+        "Sechs auf fünftem Platz bedeutet:\nAbweichen vom Weg. Bleiben in Beharrlichkeit bringt Heil.\nMan soll nicht das große Wasser durchqueren.",
+        "Oben eine Neun bedeutet:\nDie Quelle der Ernährung.\nBewußtsein der Gefahr bringt Heil.\nFördernd ist es, das große Wasser zu durchqueren."
+      ]
+    },
+    "28": {
+      "name": "Des Großen Übergewicht",
+      "page": 82,
+      "judgement": "Des Großen Übergewicht. Der Firstbalken biegt sich durch.\nFördernd ist es, zu haben, wohin man gehe.\nGelingen.",
+      "image": "Der See geht über die Bäume weg:\nDas Bild des Übergewichts im Großen.\nSo ist der Edle, wenn er allein steht, unbesorgt,\nUnd wenn er auf die Welt verzichten mußt, unverzagt.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nUnterlegen mit weißem Schilfgras. Kein Makel.",
+        "Neun auf zweitem Platz bedeutet:\nEin trockener Pappelbaum treibt einen Wurzelsproß.\nEin älterer Mann bekommt eine junge Frau.\nAlles ist fördernd.",
+        "Neun auf drittem Platz bedeutet:\nDer Firstbalken biegt durch. Unheil.",
+        "Neun auf viertem Platz bedeutet:\nDer Firstbalken wird gestützt. Heil.\nSind Hintergedanken da, ist es beschämend.",
+        "Neun auf fünftem Platz bedeutet:\nEine dürre Pappel treibt Blüten.\nEin älteres Weib bekommt einen Mann.\nKein Makel. Kein Lob.",
+        "Oben eine Sechs bedeutet:\nMan muß durchs Wasser. Es geht über den Scheitel.\nUnheil. Kein Makel."
+      ]
+    },
+    "29": {
+      "name": "Das Abgründige",
+      "page": 84,
+      "judgement": "Das wiederholte Abgründige.\nWenn du wahrhaftig bist, so hast du im Herzen Gelingen,\nUnd was du tust, hat Erfolg.",
+      "image": "Das Wasser fließt ununterbrochen und kommt ans Ziel:\nDas Bild des wiederholten Abgründigen.\nSo wandelt der Edle in dauernder Tugend\nUnd übt das Geschäft des Lehrens.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nWiederholung des Abgründigen.\nMan gerät im Abgrund in ein Loch. Unheil.",
+        "Neun auf zweitem Platz bedeutet:\nDer Abgrund hat Gefahr.\nMan soll nur Kleines zu erreichen streben.",
+        "Sechs auf drittem Platz bedeutet:\nVorwärts und rückwärts, Abgrund über Abgrund.\nIn solcher Gefahr halte zunächst inne,\nSonst kommst du im Abgrund in ein Loch.\nHandle nicht so.",
+        "Sechs auf viertem Platz bedeutet:\nEin Krug Wein, eine Reisschale als Zugabe, Tongeschirr,\nEinfach zum Fenster hineingereicht.\nDas ist durchaus kein Makel.",
+        "Neun auf fünftem Platz bedeutet:\nDer Abgrund wird nicht überfüllt,\nEr wird nur bis zum Rand gefüllt.\nKein Makel.",
+        "Oben eine Sechs bedeutet:\nMit Stricken und Tauen gebunden,\nEingeschlossen zwischen dornumhegten Kerkermauern;\nDrei Jahre findet man sich nicht zurecht.\nUnheil!"
+      ]
+    },
+    "30": {
+      "name": "Das Haftende, das Feuer",
+      "page": 87,
+      "judgement": "Das Haftende. Fördernd ist Beharrlichkeit.\nSie bringt Gelingen. Pflege der Kuh bringt Heil.",
+      "image": "Die Helle erhebt sich zweimal: das Bild des Feuers.\nSo erleuchtet der große Mann durch Fortsetzung dieser\nHelle die vier Weltgegenden.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nDie Fußspuren laufen kreuz und quer.\nWenn man ernst dabei ist: kein Makel.",
+        "Sechs auf zweitem Platz bedeutet:\nGelber Schein. Erhabenes Heil.",
+        "Neun auf drittem Platz bedeutet:\nBeim Schein der untergehenden Sonne\nSchlagen die Menschen entweder auf den Topf und singen,\nOder sie seufzen laut über das nahende Greisenalter. Unheil.",
+        "Neun auf viertem Platz bedeutet:\nPlötzlich ist sein Kommen;\nEs brennt auf, erstirbt, wird weggeworfen.",
+        "Sechs auf fünftem Platz bedeutet:\nWeinend in Strömen, seufzend und klagend. Heil!",
+        "Oben eine Neun bedeutet:\nDer König gebraucht ihn, auszuziehen und zu züchtigen.\nAm besten ist es dann, die Häupter zu töten\nUnd die Nachläufer gefangen zu nehmen. Kein Makel."
+      ]
+    },
+    "31": {
+      "name": "Die Einwirkung (die Werbung)",
+      "page": 91,
+      "judgement": "Die Einwirkung. Gelingen.\nFördernd ist Beharrlichkeit.\nEin Mädchen nehmen bringt Heil.",
+      "image": "Auf dem Berge ist ein See. Das Bild der Einwirkung.\nSo läßt der Edle durch Aufnahmebereitschaft die\nMenschen an sich herankommen.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nDie Einwirkung äußert sich in der großen Zehe.",
+        "Sechs auf zweitem Platz bedeutet:\nDie Einwirkung äußert sich in den Waden.\nUnheil!\nVerweilen bringt Heil!",
+        "Neun auf drittem Platz bedeutet:\nDie Einwirkung äußert sich in den Schenkeln.\nHält sich an das, was ihm folgt.\nWeitermachen ist beschämend.",
+        "Neun auf viertem Platz bedeutet:\nBeharrlichkeit bringt Heil! Die Reue schwindet.\nWenn man aufgeregt hin und her denkt,\nSo folgen nur die Freunde,\nAuf die man bewußte Gedanken richtet.",
+        "Neun auf fünftem Platz bedeutet:\nDie Einwirkung äußert sich im Nacken.\nKeine Reue.",
+        "Oben eine Sechs bedeutet:\nDie Einwirkung äußert sich in Kinnladen, Wangen und Zunge."
+      ]
+    },
+    "32": {
+      "name": "Die Dauer",
+      "page": 94,
+      "judgement": "Gelingen. Kein Makel.\nFördernd ist Beharrlichkeit.\nFördernd ist, zu haben, wohin man gehe.",
+      "image": "Donner und Wind: Das Bild der Dauer.\nSo steht der Edle fest und wandelt seine Richtung nicht.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nZu rasch Dauer wollen, bringt beharrlich Unheil!\nNichts, was fördernd wäre.",
+        "Neun auf zweitem Platz bedeutet:\nReue schwindet.",
+        "Neun auf drittem Platz bedeutet:\nWer seinem Charakter nicht Dauer gibt,\nDem bietet man Schande.\nBeharrliche Beschämung.",
+        "Neun auf viertem Platz bedeutet:\nIm Feld ist kein Wild.",
+        "Sechs auf fünftem Platz bedeutet:\nSeinem Charakter Dauer geben durch Beharrlichkeit,\nDas ist für eine Frau von Heil, für einen Mann von Unheil.",
+        "Oben eine Sechs bedeutet:\nRastlosigkeit als dauernder Zustand bringt Unheil."
+      ]
+    },
+    "33": {
+      "name": "Der Rückzug",
+      "page": 96,
+      "judgement": "Der Rückzug. Gelingen.\nIm Kleinen ist fördernd Beharrlichkeit.",
+      "image": "Unter dem Himmel ist der Berg:\nDas Bild des Rückzugs.\nSo hält der Edle den Gemeinen fern,\nNicht zornig, sondern gemessen.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nBeim Rückzug am Schwanz: das ist gefährlich.\nMan darf nicht etwas unternehmen wollen.",
+        "Sechs auf zweitem Platz bedeutet:\nEr hält ihn fest mit gelbem Ochsenleder.\nNiemand vermag ihn loszureißen.",
+        "Neun auf drittem Platz bedeutet:\nAufgehaltener Rückzug ist peinlich und gefahrvoll.\nDie Menschen als Knechte und Mägde zu halten, bringt Heil.",
+        "Neun auf viertem Platz bedeutet:\nFreiwilliger Rückzug bringt dem Edlen Heil,\nDem Gemeinen Niedergang.",
+        "Neun auf fünftem Platz bedeutet:\nFreundlicher Rückzug. Beharrlichkeit bringt Heil.",
+        "Oben eine Neun bedeutet:\nHeiterer Rückzug. Alles ist fördernd."
+      ]
+    },
+    "34": {
+      "name": "Des Großen Macht",
+      "page": 99,
+      "judgement": "Des Großen Macht. Fördernd ist Beharrlichkeit.",
+      "image": "Der Donner ist am Himmel droben:\nDas Bild der Macht des Großen.\nSo tritt der Edle nicht auf Wege,\nDie nicht der Ordnung entsprechen.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nMacht in den Zehen.\nFortmachen bringt Unheil.\nDas ist gewißlich wahr.",
+        "Neun auf zweitem Platz bedeutet:\nBeharrlichkeit bringt Heil!",
+        "Neun auf drittem Platz bedeutet:\nDer Gemeine wirkt durch Macht, der Edle wirkt nicht so.\nFortmachen ist gefährlich.\nEin Ziegenbock stößt gegen eine Hecke\nUnd verwickelt seine Hörner.",
+        "Neun auf viertem Platz bedeutet:\nBeharrlichkeit bringt Heil!\nDie Reue schwindet.\nDie Hecke öffnet sich, es gibt keine Verwicklung.\nDie Macht beruht auf der Achse eines großen Wagens.",
+        "Sechs auf fünftem Platz bedeutet:\nVerliert den Bock in Leichtigkeit.\nKeine Reue!",
+        "Oben eine Sechs bedeutet:\nEin Bock stößt gegen eine Hecke.\nEr kann nicht zurück, er kann nicht voran.\nNichts ist fördernd.\nMerkt man die Schwierigkeit, so bringt das Heil."
+      ]
+    },
+    "35": {
+      "name": "Der Fortschritt",
+      "page": 101,
+      "judgement": "Der Fortschritt:\nDer starke Fürst wird geehrt durch Pferde in großer Menge.\nAn einem Tage wird er dreimal empfangen.",
+      "image": "Die Sonne steigt über die Erde empor:\nDas Bild des Fortschritts.\nSo macht der Edle selbst seine klaren Anlagen hell.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nFortschreitend, aber zurückgewiesen.\nBeharrlichkeit bringt Heil!\nWenn man kein Vertrauen findet, so bleibe man gelassen.\nKein Fehler.",
+        "Sechs auf zweitem Platz bedeutet:\nFortschreitend, aber in Trauer.",
+        "Sechs auf drittem Platz bedeutet:\nAlle sind einverstanden. Die Reue schwindet.",
+        "Neun auf viertem Platz bedeutet:\nFortschritt wie ein Hamster.\nBeharrlichkeit bringt Gefahr.",
+        "Sechs auf fünftem Platz bedeutet:\nDie Reue schwindet.\nGewinn und Verlust nimm nicht zu Herzen.\nUnternehmungen bringen Heil.\nAlles ist fördernd.",
+        "Oben eine Neun bedeutet:\nFortschreiten mit den Hörnern darf man nur,\nUm sein eignes Gebiet zu strafen.\nBewußtsein der Gefahr bringt Heil.\nKein Makel.\nBeharrlichkeit bringt Beschämung."
+      ]
+    },
+    "36": {
+      "name": "Die Verfinsterung des Lichts",
+      "page": 104,
+      "judgement": "Die Verfinsterung des Lichts.\nFördernd ist es, in der Not beharrlich zu sein.",
+      "image": "Das Licht ist in die Erde hineingesunken:\nDas Bild der Verfinsterung des Lichts.\nSo lebt der Edle mit der großen Menge:\nEr verhüllt seinen Schein und bleibt doch hell.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nVerfinsterung des Lichts im Fluge.\nEr senkt seine Flügel.\nDer Edle auf seiner Wanderschaft ißt drei Tage nichts.\nAber er hat, wohin er geht.\nDer Wirt hat über ihn zu reden.",
+        "Sechs auf zweitem Platz bedeutet:\nDie Verfinsterung des Lichts verletzt ihn am linken Schenkel.\nEr wirkt Hilfe mit der Macht eines Pferdes. Heil.",
+        "Neun auf drittem Platz bedeutet:\nDie Verfinsterung des Lichts auf der Jagd im Süden.\nMan bekommt ihr großes Haupt.\nMan darf nicht zu eilig Beharrlichkeit erwarten.",
+        "Sechs auf viertem Platz bedeutet:\nEr dringt in die linke Bauchhöhle ein.\nMan erhält das Herz der Verfinsterung des Lichts\nUnd verläßt Tor und Hof.",
+        "Sechs auf fünftem Platz bedeutet:\nVerfinsterung des Lichts wie beim Prinzen Gi.\nFördernd ist Beharrlichkeit.",
+        "Oben eine Sechs bedeutet:\nNicht Licht, sondern Dunkel.\nErst stieg er zum Himmel empor,\nDann stürzte er in die Tiefen der Erde hinunter."
+      ]
+    },
+    "37": {
+      "name": "Die Sippe",
+      "page": 106,
+      "judgement": "Die Sippe. Fördernd ist die Beharrlichkeit der Frau.",
+      "image": "Der Wind kommt aus dem Feuer hervor:\nDas Bild der Sippe.\nSo hat der Edle in seinen Worten die Sache\nUnd in seinem Wandel die Dauer.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nFester Abschluß innerhalb der Sippe. Reue schwindet.",
+        "Sechs auf zweitem Platz bedeutet:\nSie soll nicht ihrer Laune folgen.\nSie soll im Innern für Speise sorgen.\nBeharrlichkeit bringt Heil.",
+        "Neun auf drittem Platz bedeutet:\nWenn es in der Sippe hitzig zugeht,\nSo entsteht Reue über zu große Strenge.\nDoch Heil!\nWenn Weib und Kind tändeln und lachen,\nSo führt das schließlich zur Beschämung.",
+        "Sechs auf viertem Platz bedeutet:\nSie ist der Reichtum des Hauses.\nGroßes Heil!",
+        "Neun auf fünftem Platz bedeutet:\nEin König naht er seiner Sippe, fürchtet euch nicht.\nHeil!",
+        "Oben eine Neun bedeutet:\nSeine Arbeit ist ehrfurchtgebietend.\nSchließlich kommt Heil."
+      ]
+    },
+    "38": {
+      "name": "Der Gegensatz",
+      "page": 110,
+      "judgement": "Der Gegensatz. In kleinen Sachen Heil!",
+      "image": "Oben das Feuer, unten der See:\nDas Bild des Gegensatzes.\nSo behält der Edle bei aller Gemeinschaft seine Besonderheit.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nDie Reue schwindet.\nWenn du dein Pferd verlierst, so lauf ihm nicht nach;\nEs kommt von selber wieder.\nWenn du böse Menschen siehst, so hüte dich vor Fehlern.",
+        "Neun auf zweitem Platz bedeutet:\nMan begegnet seinem Herrn in enger Gasse.\nKein Makel.",
+        "Sechs auf drittem Platz bedeutet:\nMan sieht den Wagen nach hinten gezerrt,\nDie Rinder festgehalten,\nDem Menschen Haare und Nase abgeschnitten.\nKein guter Anfang, aber ein gutes Ende.",
+        "Neun auf viertem Platz bedeutet:\nDurch Gegensatz vereinsamt,\nTrifft man auf einen Gleichgesinnten,\nMit dem man in Treuen verkehren kann.\nTrotz der Gefahr kein Makel.",
+        "Sechs auf fünftem Platz bedeutet:\nDie Reue schwindet.\nDer Gefährte beißt sich durch die Hülle.\nWenn man hingeht zu ihm, wie wäre das ein Fehler?",
+        "Oben eine Neun bedeutet:\nDurch Gegensatz vereinsamt, sieht man seinen Gefährten\nWie ein schmutzbeladenes Schwein,\nWie einen Wagen voll Teufel.\nErst spannt man den Bogen nach ihm,\nDann legt man den Bogen weg.\nNicht Räuber er ist, will freien zur Frist.\nBeim Hingehen fällt Regen, dann kommt Heil!"
+      ]
+    },
+    "39": {
+      "name": "Das Hemmnis",
+      "page": 112,
+      "judgement": "Das Hemmnis: Fördernd ist der Südwesten.\nNicht fördernd ist der Nordosten.\nFördernd ist es, den großen Mann zu sehen.\nBeharrlichkeit ist von Heil!",
+      "image": "Auf dem Berg ist das Wasser: Das Bild des Hemmnisses.\nSo wendet sich der Edle seiner eigenen Person zu\nUnd bildet seinen Charakter.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nGehen führt in Hemmnis, Kommen findet Lob.",
+        "Sechs auf zweitem Platz bedeutet:\nDes Königs Diener ist in Hemmnis über Hemmnis.\nAber es ist nicht seine eigene Schuld.",
+        "Neun auf drittem Platz bedeutet:\nGehen führt in Hemmnisse; da kommt er zurück.",
+        "Sechs auf viertem Platz bedeutet:\nGehen führt in Hemmnisse,\nKommen führt zur Vereinigung.",
+        "Neun auf fünftem Platz bedeutet:\nInmitten der größten Hemmnisse kommen Freunde.",
+        "Oben eine Sechs bedeutet:\nGehen führt in Hemmnisse, Kommen führt zu großem Heil.\nFördernd ist es, den großen Mann zu sehen."
+      ]
+    },
+    "40": {
+      "name": "Die Befreiung",
+      "page": 115,
+      "judgement": "Die Befreiung. Fördernd ist der Südwesten.\nWenn nichts mehr da ist, wohin man zu gehen hätte,\nIst das Wiederkommen von Heil.\nWenn es noch etwas gibt, wohin man gehen muß,\nDann ist Raschheit von Heil.",
+      "image": "Donner und Regen erheben sich:\nDas Bild der Befreiung.\nSo verzeiht der Edle Fehler und vergibt die Schuld.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nOhne Makel.",
+        "Neun auf zweitem Platz bedeutet:\nAuf dem Feld erlegt man drei Füchse\nUnd bekommt einen gelben Pfeil.\nBeharrlichkeit ist von Heil.",
+        "Sechs auf drittem Platz bedeutet:\nWenn einer eine Last auf dem Rücken trägt\nUnd trotzdem auf dem Wagen fährt,\nVeranlaßt er dadurch die Räuber, herbeizukommen.\nBeharrlichkeit führt zu Beschämung.",
+        "Neun auf viertem Platz bedeutet:\nBefreie dich von deiner großen Zehe.\nDann kommt der Gefährte herbei,\nUnd dem kannst du trauen.",
+        "Sechs auf fünftem Platz bedeutet:\nWenn der Edle sich nur befreien kann, das bringt Heil.\nEr zeigt so den Gemeinen, daß es ihm ernst ist.",
+        "Oben eine Sechs bedeutet:\nDer Fürst schießt nach einem Habicht auf hoher Mauer.\nEr erlegt ihn. Alles ist fördernd."
+      ]
+    },
+    "41": {
+      "name": "Die Minderung",
+      "page": 118,
+      "judgement": "Minderung verbunden mit Wahrhaftigkeit\nWirkt erhabenes Heil ohne Makel.\nMan kann darin beharrlich sein.\nFördernd ist es, etwas zu unternehmen.\nWie übt man das aus?\nZwei kleine Schüsselchen mag man benützen zum Opfer.",
+      "image": "Unten am Berg ist der See: Das Bild der Minderung.\nSo bändigt der Edle seinen Zorn und hemmt seine Triebe.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nWenn die Geschäfte fertig sind, rasch hingehen,\nIst kein Makel.\nDoch muß man überlegen,\nWie weit man andere mindern darf.",
+        "Neun auf zweitem Platz bedeutet:\nFördernd ist Beharrlichkeit.\nEtwas zu unternehmen, ist von Unheil.\nOhne sich selbst zu mindern,\nVermag man die andern zu mehren.",
+        "Sechs auf drittem Platz bedeutet:\nWenn drei Menschen miteinander wandern,\nSo vermindern sie sich um einen Menschen.\nWenn ein Mensch wandert,\nSo findet er seinen Gefährten.",
+        "Sechs auf viertem Platz bedeutet:\nWenn man seine Mängel mindert,\nMacht man, daß der andre eilig kommt und Freude hat.\nKein Makel.",
+        "Sechs auf fünftem Platz bedeutet:\nEs mehrt ihn wohl jemand.\nZehn Paar Schildkröten können dem nicht widerstreben.\nErhabenes Heil!",
+        "Oben eine Neun bedeutet:\nWenn man ohne Minderung der anderen gemehrt wird,\nSo ist das kein Makel. Beharrlichkeit bringt Heil.\nFördernd ist es, etwas zu unternehmen.\nMan bekommt Diener,\nAber hat kein besonderes Heim mehr."
+      ]
+    },
+    "42": {
+      "name": "Die Mehrung",
+      "page": 121,
+      "judgement": "Die Mehrung. Fördernd ist es, etwas zu unternehmen.\nFördernd ist es, das große Wasser zu durchqueren.",
+      "image": "Wind und Donner: Das Bild der Mehrung.\nSo der Edle: sieht er Gutes, so ahmt er es nach,\nHat er Fehler, so legt er sie ab.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nFördernd ist es, große Taten zu vollbringen.\nErhabenes Heil! Kein Makel.",
+        "Sechs auf zweitem Platz bedeutet:\nEs mehrt ihn wohl jemand.\nZehn Paar Schildkröten können dem nicht widerstreben.\nDauernde Beharrlichkeit bringt Heil.\nDer König stellt ihn dar vor Gott. Heil.",
+        "Sechs auf drittem Platz bedeutet:\nMan wird gemehrt durch unheilvolle Ereignisse.\nKein Makel, wenn du wahrhaftig bist\nUnd in der Mitte wandelst\nUnd dem Fürsten berichtest mit einem Siegel.",
+        "Sechs auf viertem Platz bedeutet:\nWenn du in der Mitte wandelst\nUnd dem Fürsten berichtest,\nSo wird er folgen.\nFördernd ist es, benützt zu werden\nBei der Verlegung der Hauptstadt.",
+        "Neun auf fünftem Platz bedeutet:\nWenn du wahrhaftig ein gutes Herz hast,\nSo frage nicht. Erhabenes Heil!\nWahrhaftig wird Güte als deine Tugend anerkannt werden.",
+        "Oben eine Neun bedeutet:\nEr gereicht niemand zur Mehrung.\nEs schlägt ihn wohl gar jemand.\nEr hält sein Herz nicht dauernd fest. Unheil!"
+      ]
+    },
+    "43": {
+      "name": "Der Durchbruch (die Entschlossenheit)",
+      "page": 124,
+      "judgement": "Der Durchbruch.\nEntschlossen muß man am Hof des Königs\nDie Sache bekanntmachen.\nDer Wahrheit gemäß muß sie verkündet werden. Gefahr!\nMan muß seine eigene Stadt benachrichtigen.\nNicht fördernd ist es, zu den Waffen zu greifen.\nFördernd ist es, etwas zu unternehmen.",
+      "image": "Der See ist an den Himmel emporgestiegen:\nDas Bild des Durchbruchs.\nSo spendet der Edle Reichtum nach unten hin\nUnd scheut es, bei seiner Tugend zu verweilen.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nMächtig in den vorwärtsschreitenden Zehen.\nGeht man hin und ist der Sache nicht gewachsen,\nSo macht man einen Fehler.",
+        "Neun auf zweitem Platz bedeutet:\nAlarmruf. Abends und nachts Waffen.\nFürchte nichts.",
+        "Neun auf drittem Platz bedeutet:\nMächtig in den Backenknochen zu sein bringt Unheil.\nDer Edle ist fest entschlossen.\nEr wandelt einsam und kommt in den Regen.\nEr wird bespritzt, und man murrt wider ihn.\nKein Makel.",
+        "Neun auf viertem Platz bedeutet:\nAn den Oberschenkeln ist keine Haut,\nUnd das Gehen fällt schwer.\nLieße man sich führen wie ein Schaf,\nSo würde die Reue schwinden.\nWenn man aber diese Worte hört,\nSo wird man sie nicht glauben.",
+        "Neun auf fünftem Platz bedeutet:\nDem Unkraut gegenüber braucht es feste Entschlossenheit.\nIn der Mitte wandeln bleibt frei von Makel.",
+        "Oben eine Sechs bedeutet:\nKein Ruf! Schließlich kommt Unheil."
+      ]
+    },
+    "44": {
+      "name": "Das Entgegenkommen",
+      "page": 127,
+      "judgement": "Das Entgegenkommen. Das Mädchen ist mächtig.\nMan soll ein solches Mädchen nicht heiraten.",
+      "image": "Unter dem Himmel ist der Wind:\nDas Bild des Entgegenkommens.\nSo macht es der Fürst beim Verbreiten seiner Befehle\nUnd ihrer Verkündigung an die vier Himmelsgegenden.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nMan muß es hemmen mit ehernem Radschuh.\nBeharrlichkeit ist von Heil!\nWenn man es hingehen läßt, so erfährt man Unheil!\nAuch ein mageres Schwein hat die Anlage dazu, umherzutoben.",
+        "Neun auf zweitem Platz bedeutet:\nIm Behälter ist ein Fisch. Kein Makel!\nNicht fördernd für Gäste.",
+        "Neun auf drittem Platz bedeutet:\nAn den Oberschenkeln ist keine Haut,\nUnd das Gehen fällt schwer.\nWenn man der Gefahr eingedenk ist,\nMacht man keinen großen Fehler.",
+        "Neun auf viertem Platz bedeutet:\nIm Behälter ist kein Fisch.\nDaraus erhebt sich Unheil.",
+        "Neun auf fünftem Platz bedeutet:\nMit Weidenblättern bedeckte Melone:\nVerborgene Linien.\nDa fällt es einem vom Himmel herunter zu.",
+        "Oben eine Neun bedeutet:\nEr kommt mit seinen Hörnern entgegen.\nBeschämung. Kein Makel."
+      ]
+    },
+    "45": {
+      "name": "Die Sammlung",
+      "page": 130,
+      "judgement": "Die Sammlung. Gelingen.\nDer König naht sich seinem Tempel.\nFördernd ist es, den großen Mann zu sehen.\nDas bringt Gelingen. Fördernd ist Beharrlichkeit.\nGroße Opfer zu bringen schafft Heil.\nFördernd ist es, etwas zu unternehmen.",
+      "image": "Der See ist oberhalb der Erde:\nDas Bild der Sammlung.\nSo erneuert der Edle seine Waffen,\nUm Unvorhergesehenem zu begegnen.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nWenn du wahrhaftig bist, doch nicht bis zum Ende,\nSo gibt es bald Verwirrung, bald Sammlung.\nWenn du rufst, so kannst du nach einem Griff wieder lachen.\nBedaure nichts.\nHingehen ist ohne Makel.",
+        "Sechs auf zweitem Platz bedeutet:\nSich ziehen lassen bringt Heil und bleibt ohne Makel.\nWenn man wahrhaftig ist,\nIst es auch fördernd, ein kleines Opfer zu bringen.",
+        "Sechs auf drittem Platz bedeutet:\nSammlung unter Seufzen. Nichts, das fördernd wäre.\nHingehen ist ohne Makel. Kleine Beschämung.",
+        "Neun auf viertem Platz bedeutet:\nGroßes Heil! Kein Makel.",
+        "Neun auf fünftem Platz bedeutet:\nWenn man beim Sammeln die Stellung hat,\nSo gibt das keinen Makel.\nWenn manche noch nicht wahrhaft dabei sind,\nSo bedarf es erhabener, dauernder Beharrlichkeit,\nDann schwindet die Reue.",
+        "Oben eine Sechs bedeutet:\nKlagen und Seufzen, Tränen in Strömen!\nKein Makel."
+      ]
+    },
+    "46": {
+      "name": "Das Empordringen",
+      "page": 133,
+      "judgement": "Das Empordringen hat erhabenes Gelingen!\nMan muß den großen Mann sehen.\nFürchte dich nicht!\nAufbruch nach Süden bringt Heil.",
+      "image": "Inmitten der Erde wächst das Holz:\nDas Bild des Empordringens.\nSo häuft der Edle hingebenden Wesens Kleines,\nUm es zu Hohem und Großem zu bringen.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nEmpordringen, das Zutrauen findet, bringt großes Heil.",
+        "Neun auf zweitem Platz bedeutet:\nWenn man wahrhaftig ist,\nSo ist es auch fördernd, ein kleines Opfer zu bringen.\nKein Makel.",
+        "Neun auf drittem Platz bedeutet:\nMan dringt empor in eine leere Stadt.",
+        "Sechs auf viertem Platz bedeutet:\nDer König bringt ihn dem Berg Ki dar. Heil. Kein Makel.",
+        "Sechs auf fünftem Platz bedeutet:\nBeharrlichkeit bringt Heil. Man dringt empor auf Stufen.",
+        "Oben eine Sechs bedeutet:\nEmpordringen im Dunkeln.\nFördernd ist es, unablässig beharrlich zu sein."
+      ]
+    },
+    "47": {
+      "name": "Die Bedrängnis (die Erschöpfung)",
+      "page": 135,
+      "judgement": "Die Bedrängnis. Gelingen. Beharrlichkeit.\nDer große Mann wirkt Heil. Kein Makel.\nWenn man etwas zu sagen hat, wird es nicht geglaubt.",
+      "image": "Im See ist kein Wasser: das Bild der Erschöpfung.\nSo setzt der Edle sein Leben daran,\nUm seinem Willen zu folgen.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nMan sitzt bedrängt unter einem kahlen Baum\nUnd gerät in ein finsteres Tal.\nDrei Jahre lang sieht man nichts.",
+        "Neun auf zweitem Platz bedeutet:\nMan ist bedrängt bei Wein und Speisen.\nDer Mann mit den scharlachroten Kniebinden kommt eben.\nFördernd ist es, Opfer darzubringen.\nAufbrechen ist von Unheil.\nKein Makel.",
+        "Sechs auf drittem Platz bedeutet:\nMan läßt sich bedrängen durch Stein\nUnd stützt sich auf Dornen und Disteln.\nMan geht in sein Haus und sieht nicht seine Frau. Unheil!",
+        "Neun auf viertem Platz bedeutet:\nEr kommt ganz sachte, bedrängt in einem goldnen Wagen.\nBeschämung, aber man kommt zu Ende.",
+        "Neun auf fünftem Platz bedeutet:\nEs werden ihm Nase und Füße abgeschnitten.\nMan ist bedrängt von dem in purpurnen Kniebinden.\nSachte kommt die Freude.\nFördernd ist es, Opfer und Spenden zu bringen.",
+        "Oben eine Sechs bedeutet:\nEr ist bedrängt von Ranken.\nEr bewegt sich unsicher und spricht: „Bewegung schafft Reue“.\nWenn man darüber Reue empfindet und sich aufmacht,\nSo hat man Heil!"
+      ]
+    },
+    "48": {
+      "name": "Der Brunnen",
+      "page": 138,
+      "judgement": "Der Brunnen.\nMan mag die Stadt wechseln,\nAber kann nicht den Brunnen wechseln.\nEr nimmt nicht ab und nimmt nicht zu.\nSie kommen und gehen und schöpfen aus dem Brunnen.\nWenn man beinahe das Brunnenwasser erreicht hat,\nAber noch nicht mit dem Seil drunten ist\nOder seinen Krug zerbricht, so bringt das Unheil.",
+      "image": "Über dem Holz ist Wasser: das Bild des Brunnens.\nSo ermuntert der Edle das Volk\nUnd ermahnt es, einander zu helfen.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nDer Schlamm des Brunnens wird nicht getrunken.\nZu einem alten Brunnen kommen keine Tiere.",
+        "Neun auf zweitem Platz bedeutet:\nAm Brunnenloch schießt man Fische.\nDer Krug ist zerbrochen und rinnt.",
+        "Neun auf drittem Platz bedeutet:\nDer Brunnen ist gereinigt, aber man trinkt nicht daraus.\nDas ist meines Herzens Leid;\nDenn man könnte daraus schöpfen.\nWäre der König klar,\nSo genösse man gemeinsam das Glück.",
+        "Sechs auf viertem Platz bedeutet:\nDer Brunnen wird ausgemauert, kein Makel.",
+        "Neun auf fünftem Platz bedeutet:\nIm Brunnen ist ein klarer, kühler Quell,\nDen man trinken kann.",
+        "Oben eine Sechs bedeutet:\nMan schöpft aus dem Brunnen ohne Hinderung.\nEr ist zuverlässig. Erhabenes Heil!"
+      ]
+    },
+    "49": {
+      "name": "Die Umwälzung (die Mauserung)",
+      "page": 141,
+      "judgement": "Die Umwälzung.\nAm eigenen Tag, da findest du Glauben.\nErhabenes Gelingen, fördernd durch Beharrlichkeit.\nDie Reue schwindet.",
+      "image": "Im See ist Feuer: das Bild der Umwälzung.\nSo ordnet der Edle die Zeitrechnung\nUnd macht die Zeiten klar.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nMan wird eingewickelt in das Fell einer gelben Kuh.",
+        "Sechs auf zweitem Platz bedeutet:\nAm eigenen Tage, da mag man umwälzen.\nAufbruch bringt Heil. Kein Makel.",
+        "Neun auf drittem Platz bedeutet:\nAufbruch bringt Unheil. Beharrlichkeit bringt Gefahr.\nWenn die Rede von der Umwälzung dreimal ergangen ist,\nDann soll man sich ihr zuwenden und wird Glauben finden.",
+        "Neun auf viertem Platz bedeutet:\nDie Reue schwindet. Man findet Glauben.\nDie Staatsordnung zu wechseln bringt Heil.",
+        "Neun auf fünftem Platz bedeutet:\nDer große Mann ändert wie ein Tiger.\nNoch ehe er das Orakel fragt, findet er Glauben.",
+        "Oben eine Sechs bedeutet:\nDer Edle ändert wie ein Panther,\nDer Geringe mausert sich im Gesicht.\nAufbruch bringt Unheil.\nIn Beharrlichkeit weilen bringt Heil!"
+      ]
+    },
+    "50": {
+      "name": "Der Tiegel",
+      "page": 144,
+      "judgement": "Der Tiegel. Erhabenes Heil. Gelingen.",
+      "image": "Über dem Holz ist Feuer: das Bild des Tiegels.\nSo festigt der Edle\nDurch Richtigmachung der Stellung das Schicksal.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nEin Tiegel mit umgekippten Beinen.\nFördernd zur Entfernung des Stockenden.\nMan nimmt eine Nebenfrau um ihres Sohns willen.\nKein Makel.",
+        "Neun auf zweitem Platz bedeutet:\nIm Tiegel ist Nahrung.\nMeine Genossen haben Neid,\nAber sie können mir nichts anhaben.\nHeil.",
+        "Neun auf drittem Platz bedeutet:\nDer Henkel des Tiegels ist verändert.\nMan ist behindert in seinem Wandel.\nDas Fett des Fasans wird nicht gegessen.\nWenn erst der Regen fällt, dann erschöpft sich die Reue.\nEndlich kommt Heil.",
+        "Neun auf viertem Platz bedeutet:\nDer Tiegel bricht die Beine.\nDas Mahl des Fürsten wird verschüttet,\nUnd die Gestalt wird befleckt.\nUnheil!",
+        "Sechs auf fünftem Platz bedeutet:\nDer Tiegel hat gelbe Henkel, goldne Tragringe.\nFördernd ist Beharrlichkeit.",
+        "Oben eine Neun bedeutet:\nDer Tiegel hat Nephritringe. Großes Heil!\nNichts, das nicht fördernd wäre."
+      ]
+    },
+    "51": {
+      "name": "Das Erregende (das Erschüttern, der Donner)",
+      "page": 148,
+      "judgement": "Das Erschüttern bringt Gelingen.\nDas Erschüttern kommt: Hu, Hu!\nLachende Worte: Ha, Ha!\nDas Erschüttern erschreckt hundert Meilen,\nUnd er läßt nicht Opferlöffel und Kelch fallen.",
+      "image": "Fortgesetzter Donner: das Bild des Erschütterns.\nSo macht der Edle unter Furcht und Zittern sein Leben recht\nUnd erforscht sich selbst.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nDas Erschüttern kommt: Hu, Hu!\nDarauf folgen lachende Worte: Ha, Ha!\nHeil!",
+        "Sechs auf zweitem Platz bedeutet:\nDas Erschüttern kommt mit Gefahr.\nHunderttausendfach verlierst du deine Schätze\nUnd mußt auf die neun Hügel steigen.\nJage ihnen nicht nach.\nNach sieben Tagen bekommst du sie wieder.",
+        "Sechs auf drittem Platz bedeutet:\nDas Erschüttern kommt und macht fassungslos.\nWenn man infolge des Erschütterns handelt,\nSo bleibt man frei von Unglück.",
+        "Neun auf viertem Platz bedeutet:\nDas Erschüttern gerät in Schlamm.",
+        "Sechs auf fünftem Platz bedeutet:\nDas Erschüttern geht hin und her: Gefahr.\nAber man verliert durchaus nichts,\nNur gibt es Geschäfte.",
+        "Oben eine Sechs bedeutet:\nDas Erschüttern bringt Verfall und ängstliches Umherblicken.\nVorangehen bringt Unheil.\nWenn es noch nicht den eignen Leib erreicht,\nSondern erst den Nachbar erreicht hat,\nSo ist kein Makel.\nDie Genossen haben zu reden."
+      ]
+    },
+    "52": {
+      "name": "Das Stillehalten, der Berg",
+      "page": 151,
+      "judgement": "Stillehalten seines Rückens,\nSo daß er seinen Leib nicht mehr empfindet.\nEr geht in seinen Hof und sieht nicht seine Menschen.\nKein Makel.",
+      "image": "Zusammenstehende Berge: Das Bild des Stillehaltens.\nSo geht der Edle mit seinen Gedanken nicht über seine Lage hinaus.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nStillehalten seiner Zehen.\nKein Makel.\nFördernd ist dauernde Beharrlichkeit.",
+        "Sechs auf zweitem Platz bedeutet:\nStillehalten seiner Waden.\nEr kann den nicht retten, dem er folgt.\nSein Herz ist nicht froh.",
+        "Neun auf drittem Platz bedeutet:\nStillehalten seiner Hüften.\nSteifmachen seines Kreuzbeins.\nGefährlich. Das Herz erstickt.",
+        "Sechs auf viertem Platz bedeutet:\nStillehalten seines Rumpfes.\nKein Makel.",
+        "Sechs auf fünftem Platz bedeutet:\nStillehalten seiner Kinnladen.\nDie Worte haben Ordnung.\nDie Reue schwindet.",
+        "Oben eine Neun bedeutet:\nGroßzügiges Stillehalten.\nHeil!"
+      ]
+    },
+    "53": {
+      "name": "Die Entwicklung (allmählicher Fortschritt)",
+      "page": 154,
+      "judgement": "Die Entwicklung. Das Mädchen wird verheiratet. Heil!\nFördernd ist Beharrlichkeit.",
+      "image": "Auf dem Berge ist ein Baum: das Bild der Entwicklung.\nSo weilt der Edle in würdiger Tugend,\nUm die Sitten zu bessern.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nDie Wildgans zieht allmählich dem Ufer zu.\nDer junge Sohn ist in Gefahr.\nEs gibt Gerede. Kein Makel.",
+        "Sechs auf zweitem Platz bedeutet:\nDie Wildgans zieht allmählich dem Felsen zu.\nEssen und Trinken in Frieden und Eintracht. Heil!",
+        "Neun auf drittem Platz bedeutet:\nDie Wildgans zieht allmählich der Hochebene zu.\nDer Mann zieht aus und kehrt nicht wieder.\nDie Frau trägt ein Kind, aber bringt es nicht zur Welt.\nUnheil!\nFördernd ist es, Räuber abzuwehren.",
+        "Sechs auf viertem Platz bedeutet:\nDie Wildgans zieht allmählich dem Baume zu.\nVielleicht bekommt sie einen flachen Ast. Kein Makel.",
+        "Neun auf fünftem Platz bedeutet:\nDie Wildgans zieht allmählich dem Gipfel zu.\nDie Frau bekommt drei Jahre lang kein Kind.\nEndlich kann sie nichts verhindern. Heil!",
+        "Oben eine Neun bedeutet:\nDie Wildgans zieht allmählich den Wolkenhöhen zu.\nIhre Federn können zum heiligen Tanz verwendet werden.\nHeil!"
+      ]
+    },
+    "54": {
+      "name": "Das heiratende Mädchen",
+      "page": 157,
+      "judgement": "Das heiratende Mädchen. Unternehmungen bringen Unheil.\nNichts, das fördernd wäre.",
+      "image": "Oberhalb des Sees ist der Donner:\nDas Bild des heiratenden Mädchens.\nSo erkennt der Edle durch die Ewigkeit des Endes das Vergängliche.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nDas heiratende Mädchen als Nebenfrau.\nEin Lahmer, der auftreten kann.\nUnternehmungen bringen Heil.",
+        "Neun auf zweitem Platz bedeutet:\nEin Einäugiger, der sehen kann.\nFördernd ist die Beharrlichkeit eines einsamen Menschen.",
+        "Sechs auf drittem Platz bedeutet:\nDas heiratende Mädchen als Sklavin.\nSie heiratet als Nebenfrau.",
+        "Neun auf viertem Platz bedeutet:\nDas heiratende Mädchen verzögert die Frist.\nEine späte Heirat kommt zu ihrer Zeit.",
+        "Sechs auf fünftem Platz bedeutet:\nDer Herrscher I verheiratete seine Tochter.\nDa waren die gestickten Kleider der Fürstin nicht so prächtig\nWie die der Dienerin.\nDer Mond, der fast voll ist, bringt Heil.",
+        "Oben eine Sechs bedeutet:\nDie Frau hält den Korb, aber es sind keine Früchte darin.\nDer Mann sticht das Schaf, aber es fließt kein Blut.\nNichts, das fördernd ist."
+      ]
+    },
+    "55": {
+      "name": "Die Fülle",
+      "page": 160,
+      "judgement": "Die Fülle hat Gelingen.\nDer König erreicht sie.\nSei nicht traurig; du mußt sein wie die Sonne am Mittag.",
+      "image": "Donner und Blitz kommen beide: das Bild der Fülle.\nSo entscheidet der Edle die Prozesse und führt die Strafen aus.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nWenn man seinem bestimmten Herrn begegnet,\nSo mag man zehn Tage beisammen sein, und es ist kein Fehler.\nHingehen findet Anerkennung.",
+        "Sechs auf zweitem Platz bedeutet:\nDer Vorhang ist von solcher Fülle,\nDaß man am Mittag die Polsterne sieht.\nDurch Hingehen erreicht man Mißtrauen und Haß.\nWenn man durch Wahrheit ihn erweckt, kommt Heil.",
+        "Neun auf drittem Platz bedeutet:\nDas Gestrüpp ist von solcher Fülle,\nDaß man am Mittag die kleinen Sterne sieht.\nEr bricht seinen rechten Arm. Kein Makel.",
+        "Neun auf viertem Platz bedeutet:\nDer Vorhang ist von solcher Fülle,\nDaß man am Mittag die Polsterne sieht.\nEr begegnet seinem gleichen Herrn. Heil!",
+        "Sechs auf fünftem Platz bedeutet:\nEs kommen Linien, es naht Segen und Ruhm. Heil!",
+        "Oben eine Sechs bedeutet:\nSein Haus ist in Fülle.\nEr verdeckt seine Sippe.\nEr späht durch das Tor\nUnd merkt niemand mehr.\nDrei Jahre lang sieht er nichts. Unheil!"
+      ]
+    },
+    "56": {
+      "name": "Der Wanderer",
+      "page": 163,
+      "judgement": "Der Wanderer. Durch Kleinheit Gelingen.\nDem Wanderer ist Beharrlichkeit von Heil.",
+      "image": "Auf dem Berg ist Feuer: das Bild des Wanderers.\nSo ist der Edle klar und vorsichtig in der Anwendung von\nStrafen und verschleppt keine Streitigkeiten.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nWenn der Wanderer sich mit kleinlichen Dingen abgibt,\nSo zieht er sich dadurch Unglück zu.",
+        "Sechs auf zweitem Platz bedeutet:\nDer Wanderer kommt zur Herberge.\nEr hat seinen Besitz bei sich.\nEr erlangt eines jungen Dieners Beharrlichkeit.",
+        "Neun auf drittem Platz bedeutet:\nDem Wanderer verbrennt seine Herberge.\nEr verliert die Beharrlichkeit seines jungen Dieners.\nGefahr.",
+        "Neun auf viertem Platz bedeutet:\nDer Wanderer ruht an einem Unterkunftsort.\nEr erlangt seinen Besitz und eine Axt.\nMein Herz ist nicht froh.",
+        "Sechs auf fünftem Platz bedeutet:\nEr schießt einen Fasan; auf den ersten Pfeil fällt er.\nSchließlich kommt dadurch Lob und Amt.",
+        "Oben eine Neun bedeutet:\nDem Vogel verbrennt sein Nest.\nDer Wanderer lacht erst,\nDann muß er klagen und weinen.\nEr verliert die Kuh im Leichtsinn. Unheil!"
+      ]
+    },
+    "57": {
+      "name": "Das Sanfte, das Eindringliche, der Wind",
+      "page": 165,
+      "judgement": "Das Sanfte. Durch Kleines Gelingen.\nFördernd ist es, zu haben, wohin man geht.\nFördernd ist es, den großen Mann zu sehen.",
+      "image": "Einander folgende Winde: das Bild des Sanft-Eindringenden.\nSo verbreitet der Edle seine Gebote\nUnd wirkt seine Geschäfte.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nBeim Vorgehen und Rückweichen\nIst fördernd die Beharrlichkeit eines Kriegers.",
+        "Neun auf zweitem Platz bedeutet:\nEindringen unter das Bett.\nMan benützt Priester und Magier in großer Zahl.\nHeil! Kein Makel.",
+        "Neun auf drittem Platz bedeutet:\nWiederholtes Eindringen. Beschämung.",
+        "Sechs auf viertem Platz bedeutet:\nReue schwindet.\nAuf der Jagd fängt man drei Arten von Wild.",
+        "Neun auf fünftem Platz bedeutet:\nBeharrlichkeit bringt Heil. Reue schwindet.\nNichts, das nicht fördernd ist.\nKein Anfang, aber ein Ende.\nVor der Änderung drei Tage, nach der Änderung drei Tage.\nHeil!",
+        "Oben eine Neun bedeutet:\nEindringen unter das Bett.\nEr verliert seinen Besitz und seine Axt.\nBeharrlichkeit bringt Unheil."
+      ]
+    },
+    "58": {
+      "name": "Das Heitere, der See",
+      "page": 168,
+      "judgement": "Das Heitere. Gelingen. Günstig ist Beharrlichkeit.",
+      "image": "Aufeinander beruhende Seen: das Bild des Heiteren.\nSo tut sich der Edle mit seinen Freunden zusammen zur\nBesprechung und Einübung.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nZufriedene Heiterkeit. Heil!",
+        "Neun auf zweitem Platz bedeutet:\nWahrhaftige Heiterkeit. Heil! Die Reue schwindet.",
+        "Sechs auf drittem Platz bedeutet:\nKommende Heiterkeit. Unheil!",
+        "Neun auf viertem Platz bedeutet:\nÜberlegte Heiterkeit ist nicht beruhigt.\nNach Abtun der Fehler hat man Freude.",
+        "Neun auf fünftem Platz bedeutet:\nWahrhaftigkeit gegen das Zersetzende ist gefährlich.",
+        "Oben eine Sechs bedeutet:\nVerführende Heiterkeit."
+      ]
+    },
+    "59": {
+      "name": "Die Auflösung",
+      "page": 170,
+      "judgement": "Die Auflösung: Gelingen. Der König naht seinem Tempel.\nFördernd ist es, das große Wasser zu durchqueren.\nFördernd ist Beharrlichkeit.",
+      "image": "Der Wind fährt über das Wasser: das Bild der Auflösung.\nSo opferten die alten Könige dem Herrn und bauten Tempel.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nEr bringt Hilfe mit der Macht eines Pferdes.",
+        "Neun auf zweitem Platz bedeutet:\nBei der Auflösung läuft er seiner Stütze zu.\nDie Reue schwindet.",
+        "Sechs auf drittem Platz bedeutet:\nEr löst sein Ich auf. Keine Reue.",
+        "Sechs auf viertem Platz bedeutet:\nEr löst sich von seiner Schar. Erhabenes Heil!\nDurch Auflösung folgt Anhäufung.\nDas ist etwas, an das Gewöhnliche nicht denken.",
+        "Neun auf fünftem Platz bedeutet:\nAuflösend wie Schweiß sind seine lauten Rufe.\nAuflösung! Ein König weilt ohne Makel.",
+        "Oben eine Neun bedeutet:\nEr löst sein Blut auf.\nWeggehen, Sichfernhalten, Hinausgehen ist ohne Makel."
+      ]
+    },
+    "60": {
+      "name": "Die Beschränkung",
+      "page": 173,
+      "judgement": "Beschränkung: Gelingen.\nBittere Beschränkung darf man nicht beharrlich üben.",
+      "image": "Oberhalb des Sees ist Wasser:\nDas Bild der Beschränkung.\nSo schafft der Edle Zahl und Maß und untersucht,\nWas Tugend und rechter Wandel ist.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nNicht zu Tür und Hof hinausgehen ist kein Makel.",
+        "Neun auf zweitem Platz bedeutet:\nNicht zu Tor und Hof hinausgehen bringt Unheil.",
+        "Sechs auf drittem Platz bedeutet:\nWer keine Beschränkung kennt, wird zu klagen haben.\nKein Makel.",
+        "Sechs auf viertem Platz bedeutet:\nZufriedene Beschränkung. Gelingen.",
+        "Neun auf fünftem Platz bedeutet:\nSüße Beschränkung bringt Heil.\nHingehen bringt Achtung.",
+        "Oben eine Sechs bedeutet:\nBittere Beschränkung: Beharrlichkeit bringt Unheil.\nReue schwindet."
+      ]
+    },
+    "61": {
+      "name": "Innere Wahrheit",
+      "page": 176,
+      "judgement": "Innere Wahrheit: Schweine und Fische. Heil!\nFördernd ist es, das große Wasser zu durchqueren.\nFördernd ist Beharrlichkeit.",
+      "image": "Über dem See ist der Wind:\nDas Bild der inneren Wahrheit.\nSo bespricht der Edle die Strafsachen,\nUm Hinrichtungen aufzuhalten.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nBereitsein bringt Heil.\nSind Hintergedanken da, so ist das beunruhigend.",
+        "Neun auf zweitem Platz bedeutet:\nEin rufender Kranich im Schatten. Sein Junges antwortet ihm.\nIch habe einen guten Becher. Ich will ihn mit dir teilen.",
+        "Sechs auf drittem Platz bedeutet:\nEr findet einen Genossen, bald trommelt er, bald hört er auf,\nBald schluchzt er, bald singt er.",
+        "Sechs auf viertem Platz bedeutet:\nDer Mond, der beinahe voll ist.\nDas Gespannpferd geht verloren.\nKein Makel.",
+        "Neun auf fünftem Platz bedeutet:\nEr besitzt Wahrheit, die verkettet.\nKein Makel.",
+        "Oben eine Neun bedeutet:\nHahnenruf, der zum Himmel dringt.\nBeharrlichkeit bringt Unheil!"
+      ]
+    },
+    "62": {
+      "name": "Des Kleinen Übergewicht",
+      "page": 180,
+      "judgement": "Des Kleinen Übergewicht. Gelingen.\nFördernd ist Beharrlichkeit.\nMan mag kleine Dinge tun, man soll nicht große Dinge tun.\nDer fliegende Vogel bringt die Botschaft:\nEs ist nicht gut, nach oben zu streben,\nEs ist gut, unten zu bleiben. Großes Heil.",
+      "image": "Auf dem Berg ist der Donner:\nDas Bild von des Kleinen Übergewicht.\nSo legt der Edle im Wandel\nDas Übergewicht auf die Ehrerbietung.\nBei Trauerfällen legt er das Übergewicht auf die Trauer.\nBei seinen Ausgaben legt er\nDas Übergewicht auf die Sparsamkeit.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nDer Vogel kommt durch Fliegen ins Unheil.",
+        "Sechs auf zweitem Platz bedeutet:\nSie geht an ihrem Ahnherrn vorbei und trifft die Ahnfrau.\nEr erreicht nicht seinen Fürsten und trifft den Beamten.\nKein Makel.",
+        "Neun auf drittem Platz bedeutet:\nWenn man sich nicht außerordentlich vorsieht,\nSo kommt etwa einer von hinten und schlägt einen.\nUnheil!",
+        "Neun auf viertem Platz bedeutet:\nKein Makel. Ohne vorbeizugehen, trifft er ihn.\nHingehen bringt Gefahr. Man muß sich hüten.\nHandle nicht. Sei dauernd beharrlich.",
+        "Sechs auf fünftem Platz bedeutet:\nDichte Wolken, kein Regen von unserm westlichen Gebiet.\nDer Fürst schießt und trifft jenen in der Höhle.",
+        "Oben eine Sechs bedeutet:\nOhne ihn zu treffen, geht er an ihm vorbei.\nDer fliegende Vogel verläßt ihn. Unheil!\nDas bedeutet Unglück und Schaden."
+      ]
+    },
+    "63": {
+      "name": "Nach der Vollendung",
+      "page": 183,
+      "judgement": "Gelingen im Kleinen. Fördernd ist Beharrlichkeit.\nIm Anfang Heil, am Ende Wirren.",
+      "image": "Das Wasser ist oberhalb des Feuers:\nDas Bild des Zustands nach der Vollendung.\nSo bedenkt der Edle das Unglück\nUnd rüstet sich im voraus dagegen.",
+      "lines": [
+        "Anfangs eine Neun bedeutet:\nEr hemmt seine Räder.\nEr kommt mit dem Schwanz ins Wasser.\nKein Makel.",
+        "Sechs auf zweitem Platz bedeutet:\nDie Frau verliert ihren Wagenvorhang.\nLauf ihm nicht nach, am siebten Tage bekommst du es.",
+        "Neun auf drittem Platz bedeutet:\nDer hohe Ahn züchtigt das Teufelsland.\nNach drei Jahren überwindet er es.\nGemeine darf man nicht verwenden.",
+        "Sechs auf viertem Platz bedeutet:\nDie schönsten Kleider geben Lumpen.\nDen ganzen Tag sei vorsichtig.",
+        "Neun auf fünftem Platz bedeutet:\nDer Nachbar im Osten, der einen Ochsen schlachtet,\nBekommt nicht so viel wirkliches Glück\nWie der Nachbar im Westen mit seinem kleinen Opfer.",
+        "Oben eine Sechs bedeutet:\nEr kommt mit dem Haupt ins Wasser. Gefahr."
+      ]
+    },
+    "64": {
+      "name": "Vor der Vollendung",
+      "page": 187,
+      "judgement": "Vor der Vollendung: Gelingen.\nWenn aber der kleine Fuchs,\nWenn er beinahe den Übergang vollendet hat,\nMit dem Schwanz ins Wasser kommt,\nDann ist nichts, das fördernd wäre.",
+      "image": "Das Feuer ist oberhalb des Wassers:\nDas Bild des Zustands vor dem Übergang.\nSo ist der Edle vorsichtig in der Unterscheidung der Dinge,\nDamit jedes auf seinen Platz kommt.",
+      "lines": [
+        "Anfangs eine Sechs bedeutet:\nEr kommt mit dem Schwanz ins Wasser.\nBeschämend.",
+        "Neun auf zweitem Platz bedeutet:\nEr hemmt seine Räder.\nBeharrlichkeit bringt Heil.",
+        "Sechs auf drittem Platz bedeutet:\nVor der Vollendung bringt Angriff Unheil.\nFördernd ist es, das große Wasser zu durchqueren.",
+        "Neun auf viertem Platz bedeutet:\nBeharrlichkeit bringt Heil. Reue schwindet.\nErschütterung, um das Teufelsland zu züchtigen.\nDrei Jahre lang gibt es Belohnungen mit großen Reichen.",
+        "Sechs auf fünftem Platz bedeutet:\nBeharrlichkeit bringt Heil. Keine Reue.\nDas Licht des Edlen ist wahrhaftig.\nHeil.",
+        "Oben eine Neun bedeutet:\nIn wahrem Vertrauen trinkt man Wein.\nKein Makel. Wenn man aber sein Haupt naß macht,\nSo verliert man das in Wahrheit."
+      ]
+    }
+  }
+}

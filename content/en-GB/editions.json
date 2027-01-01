@@ -6,6 +6,12 @@
       "author": "Legge",
       "about": "James Legge’s translation is a classic of the nineteenth century. You read it as he wrote it, without our interpretation.",
       "note": "James Legge’s translation, published in 1882. Words in brackets are his additions. The questions and the trigrams are ours."
+    },
+    "wilhelm": {
+      "name": "Richard Wilhelm, 1924",
+      "author": "Wilhelm",
+      "about": "Richard Wilhelm’s German translation is a classic of the twentieth century. You read it in German, as he wrote it, without our interpretation.",
+      "note": "Richard Wilhelm’s translation, published in 1924, in the German he wrote it in. The questions and the trigrams are ours."
     }
   }
 }

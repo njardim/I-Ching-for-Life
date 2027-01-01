@@ -20,6 +20,7 @@ flutter:
     - languages.json
     - editions.json
     - legge/
+    - wilhelm/
     - en-GB/
     - en-GB/hexagrams/
     - pt-PT/
