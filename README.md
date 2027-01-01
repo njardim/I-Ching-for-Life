@@ -7,7 +7,7 @@
 
 <p align="center">
   <b>A book of wisdom, three thousand years old, to consult without hurry. Offline.</b><br>
-  For Android and iOS, in English, German and in European Portuguese
+  For Android and iOS, in English, German and European Portuguese
 </p>
 
 > **In preparation.** The app is not in the App Store or on Google Play yet. The texts of the 64
@@ -71,6 +71,9 @@ For anything else, write to <info@cristallumnis.com>.
 
 ## Rights
 
-This repository is public, and it has no licence: the code and the texts belong to Cristallumnis.
+© 2026 Cristallumnis, Lda. All rights reserved.
 
-© 2026 Cristallumnis, Lda.
+This repository is public so that anyone can see how the app works, but it is not open source. You
+may read it, and build the app on your own devices to check what it does. To copy, change, publish
+or sell any part of it, you need our permission in writing. The [licence](LICENSE) says it in full,
+and names what is not ours: the old books, the fonts and the software of others.

@@ -341,8 +341,8 @@ owner's own phone. What changed is the owner's choice, except where it says othe
 - **The repository is public**, and the owner chose to leave it so. They were told first that anyone
   can read and copy the code, the texts and the books in `sources/`, and that the page of the
   Bochum scans of Wilhelm says "Copyright © OAW 2024" and gives no terms. Section 6.1 of the
-  specification asked for a private one, and was changed. There is no licence file, so nobody
-  receives a right to use what is ours. No key, password or address was found in the history.
+  specification asked for a private one, and was changed. Since 2027-01-01 `LICENSE` says what
+  others may do. No key, password or address was found in the history.
   Making it private again, or deleting a file, does not call back what was already copied.
 - **"Reading" and "Hexagram" are in the middle of the top line, and 2 points larger.** Beside the
   arrow they seemed to say where the arrow goes.
@@ -475,3 +475,19 @@ Asked for by the owner: the page of the stores, in English, as `README.md`.
   the six of the iPhone at half the size, and the top of the page for the light and the dark theme
   of GitHub. Each drawing adds 3.5 MB to the history, so draw them again only when what they show
   has changed: `cd app && flutter test tool/draw_store_test.dart --name GitHub`.
+
+## 2027-01-01: the licence
+
+The owner asked for a licence that protects the work, and may sell the app for about one euro.
+
+- **All rights reserved, with the code in sight** (`LICENSE`). Others may read, build the app to check
+  what it does, and quote. An open licence, or one of the Creative Commons, would let others publish
+  the texts or a copy of the app, and it cannot be taken back from those who already have it. This
+  one can be opened later.
+- **Building it to check it stays allowed**, because `SECURITY.md` asks people to look for
+  vulnerabilities, and nobody can trust a promise of privacy that they may not test.
+- **It claims nothing in what is not ours**: the Chinese text, Legge, Wilhelm, the scans in
+  `sources/`, the fonts and the packages.
+- **The price is decided before the first version on Google Play.** An app that was free there cannot
+  become a paid one ([Google](https://support.google.com/googleplay/android-developer/answer/6334373),
+  read on 2027-01-01). A paid download needs no code and no network, so invariant 1 holds.

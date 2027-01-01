@@ -1,0 +1,61 @@
+I Ching for Life
+Copyright (c) 2026 Cristallumnis, Lda., Torres Vedras, Portugal
+All rights reserved.
+
+This repository is public so that anyone can see how the app works. It is not
+open source: nobody receives any right to it except what is written here.
+
+1. What this covers
+
+"The Work" is everything in this repository that section 4 does not name: the
+code, the translations, the interpretations and the other texts, the design, the
+pictures, the sounds and the documents. Cristallumnis, Lda. reserves every right
+that the law gives it in the Work and in the name "I Ching for Life".
+
+2. What you may do
+
+You may
+
+  a) read the Work, and use it on GitHub in the ways that the Terms of Service
+     of GitHub allow for a public repository;
+  b) build the app and run it on your own devices, only to check what it does
+     or to look for a vulnerability (see SECURITY.md);
+  c) quote short passages, if you name I Ching for Life as their source.
+
+Nothing here takes away what the law lets you do without permission.
+
+3. What needs our permission, in writing
+
+Everything else. In particular, without it you may not
+
+  a) copy, change, translate or publish the Work or a part of it;
+  b) give away or sell the Work, or an app, a book or a service made from it,
+     in a store or anywhere else;
+  c) use the name or the pictures of the app for something that is not ours.
+
+Cristallumnis, Lda. also reserves the Work from text and data mining, under
+Article 4(3) of Directive (EU) 2019/790, which includes the training of
+artificial intelligence models.
+
+4. What is not ours
+
+  a) The Chinese text of the I Ching, and the translations of James Legge (1882)
+     and Richard Wilhelm (1924), are in the public domain. We claim no right in
+     them.
+  b) The books in sources/ have their own terms, which are in sources/README.md.
+  c) The fonts are under the SIL Open Font License, in app/fonts/OFL.txt.
+  d) The software of others that the app uses keeps its own licences:
+     docs/dependencies.md says which.
+
+5. The app from a store
+
+A copy of the app that you get from a store is yours to use under the terms of
+that store.
+
+6. No warranty
+
+The Work is offered as it is, without warranty of any kind, as far as the law
+allows. Cristallumnis, Lda. does not answer for damage that comes from its use,
+except where the law does not allow this to be excluded.
+
+For permission, write to info@cristallumnis.com.
