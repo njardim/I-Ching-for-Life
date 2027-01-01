@@ -9,6 +9,36 @@ import 'package:iching_core/iching_core.dart';
 
 import 'support.dart';
 
+/// Where Android explains the size of what is touched, as Flutter gives it.
+const _tapTargetLink =
+    'https://support.google.com/accessibility/android/answer/7101858?hl=en';
+
+/// Flutter's rule for the size of what is touched, which also leaves out what
+/// the edge of a scrolled page cuts: Flutter means to, but compares the two in
+/// different coordinates, and so fails a button half scrolled out of sight.
+class _TapTargets extends MinimumTapTargetGuideline {
+  _TapTargets(this.edges)
+    : super(size: const Size(48, 48), link: _tapTargetLink);
+
+  /// The top and bottom of every scrolling part of the page, on the screen.
+  final List<double> edges;
+
+  @override
+  bool shouldSkipNode(SemanticsNode node) {
+    if (super.shouldSkipNode(node)) return true;
+    var rect = node.rect;
+    for (SemanticsNode? up = node; up != null; up = up.parent) {
+      if (up.transform case final transform?) {
+        rect = MatrixUtils.transformRect(transform, rect);
+      }
+    }
+    return edges.any(
+      (edge) =>
+          (rect.top - edge).abs() < .01 || (rect.bottom - edge).abs() < .01,
+    );
+  }
+}
+
 /// Hexagram 1 with six old lines: the longest answer there is.
 final _longest = List.filled(6, LineValue.oldYang);
 
@@ -345,9 +375,15 @@ void main() {
         coins: _longest,
       );
       await visit(tester, device, words, (page) async {
+        final edges = [
+          for (final element in find.byType(Scrollable).evaluate())
+            if (element.renderObject case final RenderBox box)
+              for (final y in [0.0, box.size.height])
+                box.localToGlobal(Offset(0, y)).dy,
+        ];
         await expectLater(
           tester,
-          meetsGuideline(androidTapTargetGuideline),
+          meetsGuideline(_TapTargets(edges)),
           reason: page,
         );
         await expectLater(
