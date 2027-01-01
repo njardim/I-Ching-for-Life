@@ -50,6 +50,13 @@ A cópia de segurança é cifrada só com o que já vem no iOS. Para esse caso, 
 Quando perguntar que algoritmos a aplicação usa, escolha a resposta que diz que não usa nenhum além
 dos do sistema da Apple. A declaração é da empresa: se tiver dúvidas, fale com um advogado antes.
 
+## Preço
+
+Decida-o antes da primeira versão. Na Google, uma aplicação que já foi gratuita
+[não pode passar a paga](https://support.google.com/googleplay/android-developer/answer/6334373): seria
+preciso publicar outra, com outro identificador. O contrário é possível. O preço é só o da loja: a
+aplicação continua sem compras lá dentro.
+
 ## Direitos
 
 - **Conteúdo de terceiros:** não. As traduções são nossas e o texto chinês é do domínio público. As
