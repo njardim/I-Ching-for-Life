@@ -588,3 +588,27 @@ for later. The English of Cary F. Baynes is not used: it is protected, and the o
   not the Jena printing of 1924. No later material was found in it, and the owner can compare a few
   pages with the Jena copy to close the doubt.
 - **Status `draft`**, like Legge: users see it only with the first released language.
+
+## 2027-01-01: one page compares the translations (specification 6.5)
+
+The owner wants users to know what they choose. *Compare the translations* opens the page from
+Settings, under the choice, and from the end of Learn.
+
+- **Line 2 of hexagram 2 stands for all.** It is short, and it shows what each translator does:
+  不習 is "without repeated efforts" in Legge, with what he adds in brackets; Wilhelm writes "Ohne
+  Absicht", without intention, which the character does not say. A test keeps the words of the page
+  equal to those of the two editions.
+- **The second example goes the other way**, so that the page is fair. Of 元亨利貞 Legge makes four
+  qualities, and says himself that the other reading, of an oracle, is possible (PDF page 93).
+  Wilhelm and ours have the oracle.
+- **What is said of each comes from his own preface or notes.** Legge: brackets and no literal
+  version (PDF pages 19 and 20), sixty-four short essays (38), divination is vain (71). Wilhelm: his
+  Chinese teacher (volume 1, PDF pages 9 and 10), a text as brief as possible (20), a book for those
+  who are not scholars (21), verse (23).
+- **It says of ours what is weak**: it is new, and no specialist in classical Chinese has reviewed
+  it. This is true today. If the owner has it reviewed, the sentence changes.
+- **Left out:** that both translators were taught by scholars of the school of Zhu Xi. It is said in
+  a review that we read, but not in `sources/`.
+- **Baynes is named, not quoted.** What the page says comes from the notes of that edition, which
+  the owner sent, and not from its text of the hexagrams.
+- **Where no edition is released the two links are hidden**, and the page with them.

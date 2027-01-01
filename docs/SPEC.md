@@ -151,7 +151,7 @@ Also test:
 5. **Go deeper.** Four sections: **Cast hexagram · Changing lines · Transformed hexagram · Trigrams**. Each opens with the faithful rendering, then the interpretation, with the Chinese original one tap away. Among the changing lines, the one that prevails is open and titled like the others; a line that does not prevail shows only its title, with a plus, as it can turn the reading around and is for the reader to open. Three reflection questions close the reading, after a brushed rule that runs the other way from the one above the sections.
 6. **Save, share or let go.** An unsaved reading stays in memory only and is never written to disk. If the user leaves without saving, ask once.
  
-Other screens: **Journal** (with backup and restore, and delete everything, at its end), **The 64 hexagrams** (browse and read), **Learn** (how it works, short history, sources), **Settings** (language, source of the hexagram texts, theme, sound, haptics, speed, app lock), **About and privacy**.
+Other screens: **Journal** (with backup and restore, and delete everything, at its end), **The 64 hexagrams** (browse and read), **Learn** (how it works, short history, sources), **The translations** (opened from Learn and from Settings, section 6.5), **Settings** (language, source of the hexagram texts, theme, sound, haptics, speed, app lock), **About and privacy**.
  
 The app opens straight into the question. No account, no sign-up, and an onboarding of at most three skippable screens.
  
@@ -297,6 +297,8 @@ Decided by the owner on 2027-01-01. In Settings the user chooses whose text of t
 - **An edition is in its own language** in every language of the app until somebody translates it, and the app says so there. A translation of it is literal, and passes the release gate of section 8.
 - **Our essences and readings never stand beside it.** They explain our rendering, and the two sometimes part (`docs/divergences.md`). The names of the hexagrams, the questions and the trigrams stay ours, and the app says so.
 - **The author is always named**, on the page, in what is shared, and in a saved reading, which keeps the text that was read.
+- **One page helps the user to choose** (owner, 2027-01-01). It says of each text who made it, from which language and when, its strong points and its weak ones, ours included, and shows one line in Chinese and in every text, side by side. It takes no side between the translators and claims nothing that `sources/` does not show.
+- **That page names Baynes, and never quotes.** The app may say that Cary F. Baynes translated Wilhelm's German into English, that Hellmut Wilhelm compared it with the Chinese, that it came out in 1950, and that its rights are reserved. Its text comes in only with a licence, which the owner asked for on 2027-01-01.
 - The table of omens (6.2) is for our texts. An edition has another check: every word is compared with the scan in `sources/`.
 
 ---

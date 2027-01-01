@@ -230,6 +230,9 @@ enum ContentPage {
   /// How it works, history and sources.
   learn,
 
+  /// Whose texts of the hexagrams there are to read, and how they differ.
+  translations,
+
   /// What the app is, privacy and safety.
   about,
 }

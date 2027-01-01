@@ -167,6 +167,42 @@ void main() {
     expect(text('Wilhelm: Innere Wahrheit'), findsOneWidget);
   });
 
+  testWidgets('one page compares the translations, each in its language', (
+    tester,
+  ) async {
+    await openApp(
+      tester,
+      device: FakeDevice({'welcomed': true, 'edition': 'legge'}),
+      size: const Size(390, 3600),
+    );
+    await press(tester, find.text('Índice'));
+    await press(tester, find.text('Definições'));
+    await press(tester, find.text('Comparar as traduções'));
+    expect(find.text('As traduções'), findsOneWidget);
+    // Ours too, though the texts in use are those of Legge.
+    for (final (words, locale) in const [
+      ('Reto, quadrado e grande. Sem treino', null),
+      ('being straight, square, and great', Locale('en', 'GB')),
+      ('Ohne Absicht bleibt doch', Locale('de', 'DE')),
+    ]) {
+      final line = find.textContaining(words, findRichText: true);
+      expect(line, findsOneWidget);
+      final locales = <Locale?>{};
+      tester.widget<RichText>(line).text.visitChildren((span) {
+        if (span is TextSpan && span.text != null) locales.add(span.locale);
+        return true;
+      });
+      expect(locales, {locale});
+    }
+    expect(find.textContaining('習无不利', findRichText: true), findsOneWidget);
+
+    await goBack(tester);
+    await goBack(tester);
+    await press(tester, find.text('Aprender'));
+    await press(tester, find.text('Comparar as traduções'));
+    expect(find.text('Qual escolher'), findsOneWidget);
+  });
+
   testWidgets('what is shared says whose words they are', (tester) async {
     final phone = await openApp(
       tester,

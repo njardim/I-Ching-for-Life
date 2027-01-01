@@ -322,7 +322,8 @@ final class TrigramText {
 @immutable
 final class PageSection {
   /// Reads `{"title": …, "text": […]}`, with a `"figure"` if it has one, a
-  /// `"part"` if one begins with it and a `"basis"` if it teaches something.
+  /// `"part"` if one begins with it, a `"basis"` if it teaches something and
+  /// `"compared"` if it sets the translations of a line side by side.
   PageSection.fromJson(Json json)
     : part = json['part'] as String?,
       title = json['title']! as String,
@@ -330,6 +331,10 @@ final class PageSection {
       figure = switch (json['figure']) {
         null => null,
         final name => PageFigure.values.byName(name as String),
+      },
+      compared = switch (json['compared']) {
+        final Json compared => ComparedLine.fromJson(compared),
+        _ => null,
       },
       basis = List.unmodifiable(
         (json['basis'] as List? ?? const []).cast<String>(),
@@ -347,8 +352,37 @@ final class PageSection {
   /// What the app draws after them.
   final PageFigure? figure;
 
-  /// Where it comes from. Only the sections of Learn have it.
+  /// A line that the app shows after them in every translation.
+  final ComparedLine? compared;
+
+  /// Where it comes from. Only the pages that teach something have it.
   final List<String> basis;
+}
+
+/// One line of a hexagram in the words of each [Edition]. The Chinese and ours
+/// are in every [Library], and those of an edition only while the user reads it.
+@immutable
+final class ComparedLine {
+  /// Reads `{"line": "2.2", "words": {"legge": …}}`.
+  factory ComparedLine.fromJson(Json json) {
+    final [hexagram, line] = (json['line']! as String).split('.');
+    return ComparedLine._(
+      int.parse(hexagram),
+      int.parse(line),
+      (json['words']! as Json).cast<String, String>(),
+    );
+  }
+
+  const ComparedLine._(this.hexagram, this.line, this.words);
+
+  /// The number of the hexagram.
+  final int hexagram;
+
+  /// 1 to 6.
+  final int line;
+
+  /// The words of each edition, by its `id`.
+  final Map<String, String> words;
 }
 
 /// A drawing that explains a [PageSection].

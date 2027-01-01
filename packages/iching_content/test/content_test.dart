@@ -8,6 +8,9 @@ import 'package:test/test.dart';
 
 const _root = '../../content';
 
+/// What stands between quotation marks, English or Portuguese.
+final _quotation = RegExp('[“«](.+?)[”»]');
+
 Future<String> read(String path) => File('$_root/$path').readAsString();
 
 Json json(String path) =>
@@ -285,6 +288,50 @@ Future<void> main() async {
           expect(section.paragraphs, hasLength(first[index].paragraphs.length));
         }
       });
+
+      test(
+        'the page on the translations has sources and quotes them',
+        () async {
+          final page = library.pages[ContentPage.translations]!;
+          final first = libraries.values.first.pages[ContentPage.translations]!;
+          for (final (index, section) in page.indexed) {
+            expect(checkPageBasis(section.basis, section.title), isEmpty);
+            expect(section.basis, first[index].basis, reason: section.title);
+            expect(
+              section.paragraphs,
+              hasLength(first[index].paragraphs.length),
+            );
+          }
+          final compared = page.map((section) => section.compared).nonNulls;
+          final ComparedLine(:hexagram, :line, :words) = compared.single;
+          // What the page says of the line quotes it as it stands, ours too.
+          final ours = library.hexagrams[hexagram]!.lines[line - 1].rendering;
+          final quoted = [
+            for (final section in page)
+              if (section.basis.contains('zh:$hexagram.$line'))
+                for (final paragraph in section.paragraphs)
+                  for (final quote in _quotation.allMatches(paragraph))
+                    quote[1]!,
+          ];
+          expect(quoted, hasLength(3));
+          for (final quote in quoted) {
+            expect([...words.values, ours], contains(contains(quote)));
+          }
+          final editions = await Library.editions(read);
+          expect(words.keys, editions.map((edition) => edition.id));
+          for (final edition in editions) {
+            final text = await Library.load(read, language, edition: edition);
+            expect(
+              words[edition.id],
+              text.edited[hexagram]!.rendering.lines[line - 1],
+            );
+            expect(
+              page.map((section) => section.title),
+              contains(text.edition!.name),
+            );
+          }
+        },
+      );
 
       test('no forbidden word and no careless typing', () {
         final files = Directory('$_root/${language.code}')
