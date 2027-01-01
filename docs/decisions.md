@@ -341,8 +341,8 @@ owner's own phone. What changed is the owner's choice, except where it says othe
 - **The repository is public**, and the owner chose to leave it so. They were told first that anyone
   can read and copy the code, the texts and the books in `sources/`, and that the page of the
   Bochum scans of Wilhelm says "Copyright © OAW 2024" and gives no terms. Section 6.1 of the
-  specification asked for a private one, and was changed. There is no licence file, so nobody
-  receives a right to use what is ours. No key, password or address was found in the history.
+  specification asked for a private one, and was changed. Since 2027-01-01 `LICENSE` says what
+  others may do. No key, password or address was found in the history.
   Making it private again, or deleting a file, does not call back what was already copied.
 - **"Reading" and "Hexagram" are in the middle of the top line, and 2 points larger.** Beside the
   arrow they seemed to say where the arrow goes.
@@ -512,3 +512,43 @@ The owner asked for three changes after trying the test version with Legge.
   the same stroke as the rule above the sections, mirrored. Only the reading has it, saved or not; the
   page of a hexagram is as it was.
 
+## 2027-01-01: the front page on GitHub
+
+Asked for by the owner: the page of the stores, in English, as `README.md`.
+
+- **It repeats the description of `store/en-GB/` word for word**, and `store_test.dart` compares them,
+  so a change in one cannot leave the other behind. It adds that the app is not in the stores yet.
+- **Its pictures are in the repository**, in `docs/front-page/`, because GitHub shows them from there:
+  the six of the iPhone at half the size, and the top of the page for the light and the dark theme
+  of GitHub. Each drawing adds 3.5 MB to the history, so draw them again only when what they show
+  has changed: `cd app && flutter test tool/draw_store_test.dart --name GitHub`.
+
+## 2027-01-01: the licence
+
+The owner asked for a licence that protects the work, and may sell the app for about one euro.
+
+- **All rights reserved, with the code in sight** (`LICENSE`). Others may read, build the app to check
+  what it does, and quote. An open licence, or one of the Creative Commons, would let others publish
+  the texts or a copy of the app, and it cannot be taken back from those who already have it. This
+  one can be opened later.
+- **Building it to check it stays allowed**, because `SECURITY.md` asks people to look for
+  vulnerabilities, and nobody can trust a promise of privacy that they may not test.
+- **It claims nothing in what is not ours**: the Chinese text, Legge, Wilhelm, the scans in
+  `sources/`, the fonts and the packages.
+- **The price is decided before the first version on Google Play.** An app that was free there cannot
+  become a paid one ([Google](https://support.google.com/googleplay/android-developer/answer/6334373),
+  read on 2027-01-01). A paid download needs no code and no network, so invariant 1 holds.
+
+## 2027-01-01: the icon is hexagram 61
+
+The owner asked for the figure at the top of `README.md` as the icon, in place of the trigram Fire,
+if its changing line says something good.
+
+- **It does.** Line 2 of hexagram 61, 中孚, is the crane that calls from the shade and is answered by
+  its young. The line has no omen word of its own; the judgement says 吉, good fortune. The Great
+  Treatise reads it as good words that are answered from a thousand miles away
+  (`sources/zhouyi.txt`, 繫辭上). When the line changes, the hexagram becomes 42, 益, Increase.
+- **The seal 易, "change", stays inside the app.** It is easier to see when small, but any edition of
+  the book could use it.
+- `app/tool/figure.dart` paints the figure for the icons, the top of the page in the stores and that
+  of `README.md`.

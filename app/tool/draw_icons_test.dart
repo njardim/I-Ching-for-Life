@@ -3,7 +3,6 @@
 //
 //     cd app && flutter test tool/draw_icons_test.dart
 //
-// It is the trigram Fire, light and clarity, with its open line in cinnabar.
 // It is written as a test only because that is how Flutter draws without a phone.
 import 'dart:convert';
 import 'dart:io';
@@ -11,29 +10,24 @@ import 'dart:ui' as ui;
 
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:iching/paint/brush.dart';
 import 'package:iching/paint/paper.dart';
 import 'package:iching/theme.dart';
 
+import 'figure.dart';
 import 'png.dart';
 
-/// Draws the three lines around the middle of a square of [side], as wide as
-/// [part] of it.
-void _trigram(Canvas canvas, double side, double part, {Color? only}) {
-  final width = side * part;
-  final height = width * .185;
-  final left = (side - width) / 2;
-  Rect line(int index, double from, double to) => Rect.fromLTWH(
-    left + width * from,
-    side / 2 - height / 2 + (index - 1) * height * 1.75,
-    width * (to - from),
-    height,
+/// Draws the figure in the middle of a square of [side], as wide as [part] of
+/// it.
+void _figure(Canvas canvas, double side, double part, {Color? only}) {
+  final line = Size(side * part, side * part * .125);
+  final step = line.height * 1.5;
+  paintFigure(
+    canvas,
+    Offset((side - line.width) / 2, (side - line.height + 5 * step) / 2),
+    line: line,
+    step: step,
+    only: only,
   );
-  final ink = only ?? Ink.day.ink;
-  paintStroke(canvas, line(0, 0, 1), ink, 3, dry: .55);
-  paintStroke(canvas, line(1, 0, .43), only ?? Ink.day.red, 8, dry: .4);
-  paintStroke(canvas, line(1, .57, 1), only ?? Ink.day.red, 14, dry: .5);
-  paintStroke(canvas, line(2, 0, 1), ink, 21, dry: .6);
 }
 
 /// Everything is drawn once at this side and made smaller from there.
@@ -90,7 +84,7 @@ void main() {
         Ink.day.fibre,
       ).paint(canvas, const Size.square(_master / 2.6));
       canvas.restore();
-      _trigram(canvas, _master, .64);
+      _figure(canvas, _master, .62);
     }
 
     await tester.runAsync(() async {
@@ -119,13 +113,13 @@ void main() {
         await save(
           '$android-$name/ic_launcher_foreground.png',
           layer,
-          (canvas) => _trigram(canvas, _master, .46),
+          (canvas) => _figure(canvas, _master, .42),
         );
         await save(
           '$android-$name/ic_launcher_monochrome.png',
           layer,
           (canvas) =>
-              _trigram(canvas, _master, .46, only: const Color(0xFF000000)),
+              _figure(canvas, _master, .42, only: const Color(0xFF000000)),
         );
       }
 

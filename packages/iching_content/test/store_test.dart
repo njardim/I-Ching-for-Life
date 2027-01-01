@@ -104,6 +104,29 @@ void main() {
     expect(utf8.encode(notes).length, lessThanOrEqualTo(4000));
   });
 
+  test('the front page on GitHub says what the stores say', () {
+    final page = File('../../README.md').readAsStringSync();
+    for (final name in ['subtitle', 'short-description', 'description']) {
+      for (final line in read('en-GB', name).split('\n')) {
+        expect(page, contains(line.replaceFirst('• ', '- ')), reason: name);
+      }
+    }
+    for (final (index, caption) in read(
+      'en-GB',
+      'captions',
+    ).split('\n').indexed) {
+      expect(
+        page,
+        contains('front-page/${index + 1}.png" width="32%" alt="$caption"'),
+      );
+    }
+    final pictures = RegExp(r'docs/front-page/\w+\.png').allMatches(page);
+    expect(pictures, hasLength(8));
+    for (final picture in pictures) {
+      expect(File('../../${picture[0]}').existsSync(), isTrue);
+    }
+  });
+
   test('there are as many captions in every language', () {
     expect({
       for (final language in languages)
