@@ -52,7 +52,7 @@ Future<void> main() async {
   });
 
   test('keeps the edition that was read, and ours without it', () async {
-    final [edition] = await Library.editions(read);
+    final [edition, ...] = await Library.editions(read);
     final [language, _] = await Library.languages(read);
     final legge = await Library.load(read, language, edition: edition);
     final snapshot = legge.snapshot(hexagrams: {1}, trigrams: {'heaven'});
@@ -77,6 +77,18 @@ Future<void> main() async {
     expect(then.edition, isNull);
     expect(then.renderingOf(1)!.judgement, portuguese.hexagrams[1]!.judgement);
     expect(then.renderingLanguage, 'pt-PT');
+  });
+
+  test('keeps each edition under its own name', () async {
+    final [_, wilhelm] = await Library.editions(read);
+    final [language, _] = await Library.languages(read);
+    final german = await Library.load(read, language, edition: wilhelm);
+    final snapshot = german.snapshot(hexagrams: {2}, trigrams: {'earth'});
+    expect(snapshot.keys, contains('wilhelm/2'));
+    final then = portuguese.withSnapshot(snapshot);
+    expect(then.edition!.name, 'Richard Wilhelm, 1924');
+    expect(then.renderingLanguage, 'de-DE');
+    expect(then.renderingOf(2)!.allLines, startsWith('Wenn lauter Sechsen'));
   });
 
   test('speaks the language it was taken in', () {

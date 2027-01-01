@@ -25,14 +25,13 @@ below, chose to keep the ivory for now, and wants to return to this later.
 
 ## More editions of the hexagrams
 
-The owner decided on 2027-01-01 that version 1 has our texts and Legge's (`docs/decisions.md`). What
-comes later, in the order of the specification, section 6.5:
+The owner decided on 2027-01-01 that version 1 has our texts, Legge's in English and Wilhelm's in
+German (`docs/decisions.md`). What comes later, in the order of the specification, section 6.5:
 
-- **Wilhelm**, translated by us from the German of 1924. He died in 1930, so his German is free where
-  protection lasts 70 years after death. Baynes's English is not, and must not be opened. The owner was
-  advised to have a copyright lawyer look at it first. It needs `content/wilhelm/en-GB.json`, an entry in
-  `content/editions.json`, the words of `editions.json` in each language, and a folder in
-  `content/pubspec.yaml`. No code.
+- **Wilhelm in other languages**, translated by us from the German of 1924. He died in 1930, so his
+  German is free where protection lasts 70 years after death. Baynes's English is not, and must not be
+  opened: the owner may ask its publisher for a licence. A translation needs `content/wilhelm/en-GB.json`
+  (or another code) and that code in `content/editions.json`. No code.
 - **Legge in Portuguese and in other languages**, literal. The same file with the code of the language,
   and that code in `content/editions.json`.
 - **The notes of Legge** on each hexagram, some 35,000 words. They explain his text, which today has

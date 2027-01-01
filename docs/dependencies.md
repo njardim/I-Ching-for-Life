@@ -66,7 +66,9 @@ GitHub and refuses a file whose SHA-256 is not the one written in the package, w
 | `test` | Tests of the packages, which must run without Flutter. It brings about 35 packages of its own, some with network code (`shelf`, `web_socket`), and none of them ships |
 
 `tools/` uses the Python standard library only, except `tools/fonts/build_fonts.py`, which needs
-`fonttools` (MIT). It runs by hand, never in CI.
+`fonttools` (MIT). It runs by hand, never in CI. `tools/wilhelm` reads the hidden text of the
+scan with `pdftotext`, of poppler-utils (GPL-2.0 or later), which CI installs from Ubuntu. It is a
+program that the check runs, not a library: nothing of it ships.
 
 ## Keeping them up to date
 

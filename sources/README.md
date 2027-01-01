@@ -7,7 +7,7 @@ checksums are in `SHA256SUMS` and a test compares them.
 The repository is public since 31 December 2026, by the owner's choice, and these
 files with it. The terms of each one are below. They never ship in the app. What the
 app takes from them word for word is the Chinese text (`content/classic.json`) and, for
-those who choose it, the text of Legge (`content/legge/`).
+those who choose them, the texts of Legge (`content/legge/`) and Wilhelm (`content/wilhelm/`).
 
 All six were supplied by the owner on 27 December 2026 and copied without change.
 The addresses are the ones in the specification. The *Checked* column says what
@@ -60,8 +60,11 @@ environment blocks these sites.
 
 - The Chinese text needs the corrections in `docs/source-comparison.md` before use.
 - Legge and Wilhelm come from character recognition and have many errors. Read any
-  doubtful passage on the page image. In the text of Legge of the 64 hexagrams this is
-  done: take it from `content/legge/en-GB.json`. His notes still need it.
+  doubtful passage on the page image. In their texts of the 64 hexagrams this is done:
+  take them from `content/legge/en-GB.json` and `content/wilhelm/de-DE.json`. Legge's
+  notes and Wilhelm's commentary still need it.
+- In the Wilhelm PDFs the hidden text writes "ch" as "dJ", "dl" or "d1" and "A" as "R" or
+  ".H". Book 1, the text, is on PDF pages 23 to 212 of volume 1: PDF page = printed page + 22.
 - In the epub of Legge the page printed 70 is broken, and its words are inside a tag.
   The PDF has it whole.
 - To add or replace a file, record it here and run

@@ -67,11 +67,14 @@ class SettingsScreen extends StatelessWidget {
             (id) => settings.edition = id,
           ),
           for (final edition in editions)
-            Text(
-              edition.about,
-              style: ink.text(16.5, color: ink.soft, height: 1.35),
+            Padding(
+              padding: const EdgeInsets.only(bottom: 6),
+              child: Text(
+                edition.about,
+                style: ink.text(16.5, color: ink.soft, height: 1.35),
+              ),
             ),
-          const SizedBox(height: 18),
+          const SizedBox(height: 12),
         ],
         choices(
           Phrase.theme,

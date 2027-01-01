@@ -552,3 +552,39 @@ if its changing line says something good.
   the book could use it.
 - `app/tool/figure.dart` paints the figure for the icons, the top of the page in the stores and that
   of `README.md`.
+
+## 2027-01-01: Wilhelm's German is a third choice (specification 6.5)
+
+The owner wants Chinese, German and English in version 1, with our own text. So *Text of the
+hexagrams* has a third option, *Richard Wilhelm, 1924*, in his German in every language of the app.
+It replaces "Wilhelm later" for the German; a translation of Wilhelm into other languages is still
+for later. The English of Cary F. Baynes is not used: it is protected, and the owner was told so.
+
+- **The same rules as Legge**: no interpretation of ours beside it, the names, questions and
+  trigrams ours, and a note that says so. A screen reader says the text in German.
+- **Only Book 1, the text**: judgement, image and the six lines of each hexagram, with the seventh
+  for 1 and 2, without Wilhelm's commentary. The names are those of his headings, in the letters of
+  his table of contents: *Des Großen Übergewicht*, not *DES GROSSEN ÜBERGEWICHT*.
+- **Each verse keeps its line**, as Wilhelm set it. Two verses that the printer broke at the end of
+  the page width are joined again (52 and 54, in the image). A word cut there with a hyphen is whole.
+- **Each line begins with his label**, "Anfangs eine Neun bedeutet:", which says the place and the
+  kind of the line as Legge's words do. The small circle or square before some labels is left out:
+  they mark the rulers of the hexagram (volume 1, PDF page 301), and the app does not explain them.
+- **The slips of the printer stay**: "mußt" for "muß" in the image of 28, and the letters set out of
+  line in the image of 16 ("hervorgetönt", "Gotte"), which read as printed. Specks of dirt are not
+  marks: a dot or a tick beside a word was looked at on the page.
+- **How the text was read.** As for Legge, two readings were compared word by word: Tesseract and
+  the one that came with the PDF. Where only one of the two was a word of a German dictionary of the
+  old spelling, that one was taken. Every other disagreement, in 155 lines, was looked at on the page,
+  and so were the 64 headings and every label that a reading gave another ending. Then the whole text
+  of eight hexagrams drawn by lot (2, 12, 17, 24, 26, 38, 39, 45) was read against the image, with no
+  mistake found. The others were not read whole, so a mistake that both readings make in the same way
+  could have escaped.
+- **Three tests hold it** (`tools/wilhelm`). Every word that differs from the hidden text of the PDF
+  is listed in `differences.json`, and `places.json` says where each printed line stands. Each of
+  the 384 labels names the place and the kind of its line, as in the table of specification 3.4.
+  Each image names its two trigrams. The check reads the PDF with `pdftotext`, which CI installs.
+- **A later printing.** The scan is the post-war reprint of Düsseldorf and Köln (`sources/README.md`),
+  not the Jena printing of 1924. No later material was found in it, and the owner can compare a few
+  pages with the Jena copy to close the doubt.
+- **Status `draft`**, like Legge: users see it only with the first released language.

@@ -203,6 +203,21 @@ void main() {
         await press(tester, find.textContaining(RegExp('^3, ')));
         await expectPicture('edition-$paper');
       });
+
+      testWidgets('$paper, in the words of Wilhelm', (tester) async {
+        await openApp(
+          tester,
+          device: FakeDevice({
+            'welcomed': true,
+            'paper': paper,
+            'edition': 'wilhelm',
+          }),
+        );
+        await press(tester, find.text('Índice'));
+        await press(tester, find.text('Os 64 hexagramas'));
+        await press(tester, find.textContaining(RegExp('^3, ')));
+        await expectPicture('wilhelm-$paper');
+      });
     }
   });
 }

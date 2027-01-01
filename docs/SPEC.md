@@ -192,7 +192,7 @@ If the user changes language, show the reading in the new language, computed fro
 |---|---|
 | Received Chinese text of the 周易 with the Ten Wings | **The authority.** Decides every disagreement |
 | James Legge, *The Yî King*, 1882 (Sacred Books of the East, vol. 16) | Public-domain reference, and an edition that the user may choose to read (section 6.5) |
-| Richard Wilhelm, *I Ging: Das Buch der Wandlungen*, **original German edition of 1924** | Public-domain reference. Use no later edition with added material. An edition to choose in a later version (section 6.5) |
+| Richard Wilhelm, *I Ging: Das Buch der Wandlungen*, **original German edition of 1924** | Public-domain reference, and an edition that the user may choose to read, in his German (section 6.5). Use no later edition with added material |
  
 **Forbidden:** the Baynes English translation, the Norton/Miller "Empower Tool" interpretations, any text from the reference site, and any other modern translation, including as inspiration for phrasing.
  
@@ -292,8 +292,8 @@ One JSON file per hexagram and language, validated by a schema, with a `status`:
 
 Decided by the owner on 2027-01-01. In Settings the user chooses whose text of the hexagrams to read: **ours, the default, or that of an old translator**.
 
-- **Version 1 has ours and Legge's of 1882.** Wilhelm's comes later, translated by us from the German, never from Baynes. Adding it is a matter of files, not of code.
-- **An edition is quoted, not edited.** Every word and every mark is as printed, with the author's additions in brackets and his spelling of the names. Only the text comes in: judgement, image and lines, without his notes.
+- **Version 1 has ours, Legge's of 1882 and Wilhelm's of 1924**, each in the language its author wrote: English and German (owner, 2027-01-01). Translations of them come later, Wilhelm's made by us from the German, never from Baynes. Adding one is a matter of files, not of code.
+- **An edition is quoted, not edited.** Every word and every mark is as printed, with the author's additions in brackets and his spelling of the names. Only the text comes in: judgement, image and lines, without his notes or commentary. Where the author set the text as verse, as Wilhelm did, each verse keeps its line.
 - **An edition is in its own language** in every language of the app until somebody translates it, and the app says so there. A translation of it is literal, and passes the release gate of section 8.
 - **Our essences and readings never stand beside it.** They explain our rendering, and the two sometimes part (`docs/divergences.md`). The names of the hexagrams, the questions and the trigrams stay ours, and the app says so.
 - **The author is always named**, on the page, in what is shared, and in a saved reading, which keeps the text that was read.

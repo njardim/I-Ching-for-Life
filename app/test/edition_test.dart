@@ -131,6 +131,42 @@ void main() {
     expect(text(essence['text']), findsNothing);
   });
 
+  testWidgets('Wilhelm in his German, verse by verse, said in German', (
+    tester,
+  ) async {
+    final wilhelm =
+        (_hexagram('wilhelm/de-DE.json')['hexagrams']! as Map)['9']
+            as Map<String, Object?>;
+    final line3 = (wilhelm['lines']! as List)[2] as String;
+    final phone = await openApp(
+      tester,
+      size: const Size(390, 3000),
+      coins: _nineLine3,
+    );
+    await press(tester, find.text('Índice'));
+    await press(tester, find.text('Definições'));
+    await press(tester, find.text('Richard Wilhelm, 1924'));
+    await read(tester);
+    expect(phone.saved['edition'], 'wilhelm');
+    await goBack(tester);
+    await goBack(tester);
+
+    await consult(tester);
+    expect(line3, startsWith('Neun auf drittem Platz bedeutet:\n'));
+    expect(text(line3), findsOneWidget);
+    expect(text('Tradução de Richard Wilhelm, publicada em 1924'), findsOne);
+    expect(text('Wilhelm: Des Kleinen Zähmungskraft'), findsOneWidget);
+    final locales = <Locale?>{};
+    tester.widget<RichText>(text(line3)).text.visitChildren((span) {
+      if (span is TextSpan && span.text != null) locales.add(span.locale);
+      return true;
+    });
+    expect(locales, {const Locale('de', 'DE')});
+    expect(ourReading, findsNothing);
+    await press(tester, find.text('Hexagrama transformado'));
+    expect(text('Wilhelm: Innere Wahrheit'), findsOneWidget);
+  });
+
   testWidgets('what is shared says whose words they are', (tester) async {
     final phone = await openApp(
       tester,

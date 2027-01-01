@@ -25,6 +25,10 @@ jobs:
         run: python3 -m unittest discover -s tools/content
       - name: The text of Legge is the one of his book
         run: python3 -m unittest discover -s tools/legge
+      - name: The text of Wilhelm is the one of his book
+        run: |
+          sudo apt-get install -y --no-install-recommends poppler-utils
+          python3 -m unittest discover -s tools/wilhelm
 
   dart:
     name: Format, analyse, test
