@@ -588,3 +588,19 @@ for later. The English of Cary F. Baynes is not used: it is protected, and the o
   not the Jena printing of 1924. No later material was found in it, and the owner can compare a few
   pages with the Jena copy to close the doubt.
 - **Status `draft`**, like Legge: users see it only with the first released language.
+
+## 2027-01-01: the stores and the front page name the three texts
+
+- **Ours comes first, then the choice.** The descriptions say that the first text is ours, and that
+  Legge's English and Wilhelm's German can be read in its place. They say the language of each, so
+  that nobody installs the app to read Wilhelm in English or in Portuguese.
+- **German is not a language of the app**, so the top of `README.md` no longer lists it as one.
+- **"wilhelm" is not among the keywords for Apple.** In English and in Portuguese, who searches for it
+  most likely wants a translation that we do not have: that of Baynes, or one into Portuguese.
+  "legge" is among the English ones, in place of "china", which "chinese" already covers.
+- **Apple is told that there is content of others.** Before, the answer was no. The two translations
+  are in the public domain, and the rule asks only to be allowed to use them
+  ([App information](https://developer.apple.com/help/app-store-connect/reference/app-information/app-information),
+  read on 2027-01-01).
+- **The pictures stay.** They were drawn again with the German in, and only the fall of the coins in
+  picture 2 was different.
