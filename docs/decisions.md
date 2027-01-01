@@ -491,3 +491,17 @@ The owner asked for a licence that protects the work, and may sell the app for a
 - **The price is decided before the first version on Google Play.** An app that was free there cannot
   become a paid one ([Google](https://support.google.com/googleplay/android-developer/answer/6334373),
   read on 2027-01-01). A paid download needs no code and no network, so invariant 1 holds.
+
+## 2027-01-01: the icon is hexagram 61
+
+The owner asked for the figure at the top of `README.md` as the icon, in place of the trigram Fire,
+if its changing line says something good.
+
+- **It does.** Line 2 of hexagram 61, 中孚, is the crane that calls from the shade and is answered by
+  its young. The line has no omen word of its own; the judgement says 吉, good fortune. The Great
+  Treatise reads it as good words that are answered from a thousand miles away
+  (`sources/zhouyi.txt`, 繫辭上). When the line changes, the hexagram becomes 42, 益, Increase.
+- **The seal 易, "change", stays inside the app.** It is easier to see when small, but any edition of
+  the book could use it.
+- `app/tool/figure.dart` paints the figure for the icons, the top of the page in the stores and that
+  of `README.md`.

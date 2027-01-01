@@ -4,7 +4,7 @@ Origin and licence of every image, sound and font that ships in the app.
 
 | Asset | Origin | Licence |
 |---|---|---|
-| App icons (`app/android/**/ic_launcher*.png`, `app/ios/**/AppIcon.appiconset`) | Ours: `app/tool/draw_icons_test.dart` draws them with the brush of the app. The trigram Fire, 離, with its open line in cinnabar | Ours |
+| App icons (`app/android/**/ic_launcher*.png`, `app/ios/**/AppIcon.appiconset`) | Ours: `app/tool/draw_icons_test.dart` draws them with the brush of the app. Hexagram 61, 中孚, with line 2 in cinnabar | Ours |
 | Paper, brush strokes, coins and seal | Ours: drawn by `app/lib/paint/` while the app runs. The coins follow the pattern of a cash coin of the Qianlong reign (1736 to 1795): 乾隆通寶 on one side, the mint of Beijing in Manchu on the other | Ours; the pattern is out of copyright |
 | `app/sounds/coins.wav`, `app/sounds/brush.wav` | Ours: `tools/sounds/build_sounds.py` computes them. No recording is used | Ours |
 | `app/fonts/EBGaramond-*.ttf` | Google Fonts, version 33, cut to the Latin letters by `tools/fonts/build_fonts.py` | SIL OFL 1.1 |

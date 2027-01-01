@@ -16,7 +16,6 @@ import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/app_name.dart';
 import 'package:iching/journal.dart';
-import 'package:iching/paint/brush.dart';
 import 'package:iching/paint/paper.dart';
 import 'package:iching/theme.dart';
 import 'package:iching/widgets/coin_table.dart';
@@ -26,6 +25,7 @@ import 'package:iching_core/iching_core.dart';
 import 'package:iching_journal/iching_journal.dart';
 
 import '../test/support.dart';
+import 'figure.dart';
 import 'png.dart';
 
 /// A picture for one kind of device: its [size] in pixels, how many points
@@ -394,26 +394,17 @@ TextPainter _words(String text, TextStyle style, double width) {
 }
 
 /// The picture that Google puts at the top: the name and what it is, beside
-/// the figure of hexagram 61.
+/// the figure of the app.
 void _feature(Canvas canvas, String subtitle, Ink ink) {
   const size = Size(1024, 500);
   _paper(canvas, size, ink);
-  const lines = '110011';
-  const width = 240.0;
-  const height = 26.0;
-  const left = 90.0;
-  for (var i = 0; i < 6; i++) {
-    final top = size.height - 118 - i * 48.0;
-    Rect part(double from, double to) =>
-        Rect.fromLTWH(left + width * from, top, width * (to - from), height);
-    final color = i == 1 ? ink.red : ink.ink;
-    if (lines[i] == '1') {
-      paintStroke(canvas, part(0, 1), color, 3 + i * 5, dry: .5);
-    } else {
-      paintStroke(canvas, part(0, .43), color, 3 + i * 5, dry: .5);
-      paintStroke(canvas, part(.57, 1), color, 4 + i * 5, dry: .5);
-    }
-  }
+  paintFigure(
+    canvas,
+    const Offset(90, 382),
+    line: const Size(240, 26),
+    step: 48,
+    ink: ink,
+  );
   final name = _words(appName, ink.text(74, height: 1.1), 600);
   final what = _words(subtitle, ink.text(35, color: ink.soft), 600);
   final top = (size.height - name.height - what.height - 14) / 2;
