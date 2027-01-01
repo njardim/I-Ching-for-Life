@@ -19,9 +19,13 @@ class SettingsScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final ink = Ink.of(context);
-    final phrases = Texts.of(context).phrases;
+    final texts = Texts.of(context);
+    final phrases = texts.phrases;
     final scope = AppScope.of(context);
     final settings = scope.settings;
+    final editions = [
+      for (final edition in scope.editions) texts.editionWords[edition.id]!,
+    ];
 
     Widget choices<T>(
       Phrase title,
@@ -52,6 +56,23 @@ class SettingsScreen extends StatelessWidget {
           (code) => settings.language = code,
         ),
         const SizedBox(height: 10),
+        if (editions.isNotEmpty) ...[
+          choices(
+            Phrase.hexagramText,
+            {
+              null: phrases(Phrase.ourText),
+              for (final edition in editions) edition.id: edition.name,
+            },
+            chooseEdition(scope.editions, settings.edition)?.id,
+            (id) => settings.edition = id,
+          ),
+          for (final edition in editions)
+            Text(
+              edition.about,
+              style: ink.text(16.5, color: ink.soft, height: 1.35),
+            ),
+          const SizedBox(height: 18),
+        ],
         choices(
           Phrase.theme,
           {

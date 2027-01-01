@@ -25,6 +25,7 @@ class Settings extends ChangeNotifier {
       _ => otherwise,
     };
     _language = read<String?>('language', null);
+    _edition = read<String?>('edition', null);
     _paper =
         PaperChoice.values.asNameMap()[saved['paper']] ?? PaperChoice.system;
     _sound = read('sound', true);
@@ -54,7 +55,7 @@ class Settings extends ChangeNotifier {
 
   final Device _device;
 
-  late String? _language;
+  late String? _language, _edition;
   late PaperChoice _paper;
   late bool _sound, _touch, _faster, _shake, _sourceNotes;
   late bool _realCoins, _welcomed, _lock, _backupExplained;
@@ -63,6 +64,10 @@ class Settings extends ChangeNotifier {
   /// The code of the language chosen, or null to follow the system.
   String? get language => _language;
   set language(String? value) => _save('language', _language = value);
+
+  /// The `id` of the edition of the hexagrams chosen, or null for ours.
+  String? get edition => _edition;
+  set edition(String? value) => _save('edition', _edition = value);
 
   /// Which paper to use.
   PaperChoice get paper => _paper;

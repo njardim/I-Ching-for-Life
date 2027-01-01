@@ -17,6 +17,7 @@ final _places = RegExp(r'\{(\w+)\}');
 
 Future<void> main() async {
   final languages = await Library.languages(read);
+  final editions = await Library.editions(read);
   final omens = OmenTable.fromJson(json('omens.json'));
   final libraries = {
     for (final language in languages)
@@ -45,6 +46,8 @@ Future<void> main() async {
     expect(bundled, {
       'classic.json',
       'languages.json',
+      'editions.json',
+      for (final edition in editions) '${edition.id}/',
       for (final language in languages) ...[
         '${language.code}/',
         '${language.code}/hexagrams/',
@@ -112,6 +115,57 @@ Future<void> main() async {
     );
   });
 
+  for (final edition in editions) {
+    group(edition.id, () {
+      test('is complete in each of its languages', () async {
+        final folder = Directory('$_root/${edition.id}');
+        expect(
+          folder.listSync().map((file) => file.uri.pathSegments.last).toSet(),
+          {for (final code in edition.languages) '$code.json'},
+        );
+        for (final code in edition.languages) {
+          final file = json('${edition.id}/$code.json');
+          expect(file['edition'], edition.id);
+          expect(file['language'], code);
+        }
+        for (final language in languages) {
+          final library = await Library.load(read, language, edition: edition);
+          expect(library.edition!.id, edition.id);
+          expect(library.renderingLanguage, edition.languageFor(language));
+          expect(library.edited.keys, library.classic.keys);
+          for (final number in library.classic.keys) {
+            final rendering = library.renderingOf(number)!;
+            expect(rendering.lines, hasLength(6), reason: '$number');
+            expect(rendering.allLines != null, number <= 2, reason: '$number');
+            expect(library.interpretationOf(number), isNull);
+            expect(library.hexagrams[number]!.questions, hasLength(3));
+          }
+        }
+      });
+
+      test('the app says what it is, in every language', () {
+        for (final library in libraries.values) {
+          final words = library.editionWords[edition.id]!;
+          for (final text in [words.author, words.about, words.note]) {
+            expect(text, isNotEmpty);
+          }
+          expect(words.name, contains(words.author));
+          expect(words.note, contains(words.author));
+        }
+      });
+    });
+  }
+
+  test('what Learn says can be chosen can be chosen', () {
+    // "Our sources" names the editions, so they are released with the first
+    // language.
+    if (languages.any((l) => l.status == ContentStatus.released)) {
+      for (final edition in editions) {
+        expect(edition.status, ContentStatus.released, reason: edition.id);
+      }
+    }
+  });
+
   for (final language in languages) {
     group(language.code, () {
       final library = libraries[language.code]!;
@@ -152,6 +206,20 @@ Future<void> main() async {
           expect(problems, isEmpty, reason: problems.join('\n'));
         });
       }
+
+      test('our own texts, when no edition is chosen', () {
+        expect(library.edition, isNull);
+        expect(library.renderingLanguage, language.code);
+        for (final MapEntry(key: number, value: text)
+            in library.hexagrams.entries) {
+          expect(library.interpretationOf(number), text);
+          final rendering = library.renderingOf(number)!;
+          expect(rendering.judgement, text.judgement);
+          expect(rendering.image, text.image);
+          expect(rendering.lines, text.lines.map((line) => line.rendering));
+          expect(rendering.allLines, text.allLines?.rendering);
+        }
+      });
 
       test('the eight trigrams', () {
         expect(

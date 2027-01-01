@@ -51,6 +51,34 @@ Future<void> main() async {
     });
   });
 
+  test('keeps the edition that was read, and ours without it', () async {
+    final [edition] = await Library.editions(read);
+    final [language, _] = await Library.languages(read);
+    final legge = await Library.load(read, language, edition: edition);
+    final snapshot = legge.snapshot(hexagrams: {1}, trigrams: {'heaven'});
+    expect(snapshot.keys, [
+      ...['classic/1', 'hexagram/1', 'legge/1', 'trigram/heaven'],
+    ]);
+    // Whoever opens it later may be reading ours, or the same edition.
+    for (final library in [portuguese, legge]) {
+      final then = library.withSnapshot(snapshot);
+      expect(then.edition!.name, 'James Legge, 1882');
+      expect(then.renderingLanguage, 'en-GB');
+      expect(
+        then.renderingOf(1)!.allLines,
+        contains('the use of the number nine'),
+      );
+      expect(then.interpretationOf(1), isNull);
+      expect(then.snapshot(hexagrams: {1}, trigrams: {'heaven'}), snapshot);
+    }
+    final ours = portuguese.snapshot(hexagrams: {1}, trigrams: {'heaven'});
+    expect(ours.keys, isNot(contains('legge/1')));
+    final then = legge.withSnapshot(ours);
+    expect(then.edition, isNull);
+    expect(then.renderingOf(1)!.judgement, portuguese.hexagrams[1]!.judgement);
+    expect(then.renderingLanguage, 'pt-PT');
+  });
+
   test('speaks the language it was taken in', () {
     final snapshot = english.snapshot(hexagrams: {60}, trigrams: {});
     expect(

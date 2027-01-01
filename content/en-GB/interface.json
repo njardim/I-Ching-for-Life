@@ -150,6 +150,8 @@
     "licences": "Licences",
     "language": "Language",
     "followSystem": "Same as system",
+    "hexagramText": "Text of the hexagrams",
+    "ourText": "Ours",
     "theme": "Paper",
     "themeDay": "Day",
     "themeNight": "Night",

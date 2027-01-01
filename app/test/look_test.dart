@@ -167,6 +167,21 @@ void main() {
         await returnToApp(tester);
         await expectPicture('locked-$paper');
       });
+
+      testWidgets('$paper, in the words of Legge', (tester) async {
+        await openApp(
+          tester,
+          device: FakeDevice({
+            'welcomed': true,
+            'paper': paper,
+            'edition': 'legge',
+          }),
+        );
+        await press(tester, find.text('Índice'));
+        await press(tester, find.text('Os 64 hexagramas'));
+        await press(tester, find.textContaining(RegExp('^3, ')));
+        await expectPicture('edition-$paper');
+      });
     }
   });
 }

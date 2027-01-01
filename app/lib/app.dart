@@ -28,6 +28,7 @@ class AppScope extends InheritedNotifier<Settings> {
     required this.journal,
     required this.lock,
     required this.languages,
+    required this.editions,
     required this.loadTexts,
     required this.now,
     required this.newCasting,
@@ -47,7 +48,10 @@ class AppScope extends InheritedNotifier<Settings> {
   /// The languages that users may see.
   final List<Language> languages;
 
-  /// Reads the texts of one of the [languages].
+  /// What users may read in place of our texts of the hexagrams.
+  final List<Edition> editions;
+
+  /// Reads our texts in one of the [languages].
   final Future<Library> Function(Language language) loadTexts;
 
   /// The clock.
@@ -76,6 +80,7 @@ final class Start {
     this.settings,
     this.journal,
     this.languages,
+    this.editions,
     this.library,
   );
 
@@ -99,12 +104,21 @@ final class Start {
       WidgetsBinding.instance.platformDispatcher.locales,
       chosen: settings.language,
     );
+    final editions = visibleEditions(
+      await Library.editions(read),
+      preview: preview,
+    );
     return Start._(
       device,
       settings,
       await JournalBook.on(device),
       languages,
-      await Library.load(read, language),
+      editions,
+      await Library.load(
+        read,
+        language,
+        edition: chooseEdition(editions, settings.edition),
+      ),
     ).._read = read;
   }
 
@@ -119,6 +133,9 @@ final class Start {
 
   /// The languages that users may see.
   final List<Language> languages;
+
+  /// What users may read in place of our texts of the hexagrams.
+  final List<Edition> editions;
 
   /// The texts of the first language.
   final Library library;
@@ -185,26 +202,33 @@ class _IChingAppState extends State<IChingApp> with WidgetsBindingObserver {
 
   void _onSettings() {
     setState(() {});
-    unawaited(_useLanguage());
+    unawaited(_useTexts());
   }
 
-  Future<void> _useLanguage() async {
-    Language wanted() => chooseLanguage(
-      widget.start.languages,
-      WidgetsBinding.instance.platformDispatcher.locales,
-      chosen: _settings.language,
+  /// Reads the texts again if the user, or the phone, now wants others.
+  Future<void> _useTexts() async {
+    (Language, Edition?) wanted() => (
+      chooseLanguage(
+        widget.start.languages,
+        WidgetsBinding.instance.platformDispatcher.locales,
+        chosen: _settings.language,
+      ),
+      chooseEdition(widget.start.editions, _settings.edition),
     );
-    final language = wanted();
-    if (language.code == _library.language.code) return;
-    final library = await _loadTexts(language);
+    final (language, edition) = wanted();
+    if (language.code == _library.language.code &&
+        edition?.id == _library.edition?.id) {
+      return;
+    }
+    final library = await _loadTexts(language, edition);
     // Only if nobody changed it again meanwhile.
-    if (mounted && wanted().code == language.code) {
+    if (mounted && wanted() == (language, edition)) {
       setState(() => _library = library);
     }
   }
 
-  Future<Library> _loadTexts(Language language) =>
-      Library.load(widget.start._read, language);
+  Future<Library> _loadTexts(Language language, [Edition? edition]) =>
+      Library.load(widget.start._read, language, edition: edition);
 
   @override
   Widget build(BuildContext context) {
@@ -222,6 +246,7 @@ class _IChingAppState extends State<IChingApp> with WidgetsBindingObserver {
       journal: widget.start.journal,
       lock: _lock,
       languages: widget.start.languages,
+      editions: widget.start.editions,
       loadTexts: _loadTexts,
       now: widget.now,
       newCasting: widget.newCasting,

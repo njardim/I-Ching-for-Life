@@ -23,6 +23,8 @@ jobs:
         run: python3 -m unittest discover -s tools/source_compare
       - name: The Chinese text of the app comes from them
         run: python3 -m unittest discover -s tools/content
+      - name: The text of Legge is the one of his book
+        run: python3 -m unittest discover -s tools/legge
 
   dart:
     name: Format, analyse, test

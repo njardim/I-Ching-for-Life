@@ -15,7 +15,7 @@ These never bend. If a task conflicts with one, stop and ask.
 1. **No network, ever, inside the app.** Your build environment has full internet access; the app has none. The app opens no connection of any kind. No analytics, crash reporting, ads, remote config, remote fonts, in-app purchases or store-review prompts.
 2. **No data collection.** Readings exist only on the device and only the user sees them. They leave it only when the user presses Share or makes a backup.
 3. **The oracle is fair.** The result is decided by a cryptographically secure random source at the moment of each throw. Animation, question text, history, time and tags never influence it.
-4. **Texts are ours and faithful.** No text comes from ichingonline.net, Wilhelm/Baynes or Norton/Miller. Every text is traceable to the permitted sources (section 6).
+4. **Texts are faithful and traceable.** Ours are written from the Chinese. In place of them the user may choose an old translation in the public domain, word for word as it was printed and always under the name of its author (section 6.5). No text comes from ichingonline.net, Wilhelm/Baynes or Norton/Miller. Every text is traceable to the permitted sources (section 6).
 5. **No unvalidated language is visible to users** (section 8).
 6. **Nothing manipulative.** No streaks, points, scarcity, daily rewards or notifications that push the user to consult again.
 7. **One pure version of each language.** pt-PT, es-ES, en-GB, fr-FR and so on. Never a mixture, never a "neutral" version, never a word borrowed from another variant (section 8).
@@ -147,11 +147,11 @@ Also test:
 1. **Question (optional).** Text field, up to 500 characters. Short help: prefer "what happens if…" and "what should I see in…" to yes/no or either/or questions; ask seriously; one question at a time. Never block or judge the user's wording.
 2. **Method.** Virtual coins or real coins. Remember the last choice.
 3. **Cast.** Six throws by tap or shake. After each one, a line is brushed onto the paper, bottom to top. Include a "faster" setting, and respect the system's reduce-motion option.
-4. **Reveal.** First the hexagram, its name and the **essence** of the prevailing text (40-70 words). This is the light layer: a user can stop here with a complete answer.
+4. **Reveal.** First the hexagram, its name and the **essence** of the prevailing text (40-70 words). This is the light layer: a user can stop here with a complete answer. Who reads another edition (section 6.5) has its text here, without the essence.
 5. **Go deeper.** Four sections: **Cast hexagram · Changing lines · Transformed hexagram · Trigrams**. Each opens with the faithful rendering, then the interpretation, with the Chinese original one tap away. Three reflection questions close the reading.
 6. **Save, share or let go.** An unsaved reading stays in memory only and is never written to disk. If the user leaves without saving, ask once.
  
-Other screens: **Journal** (with backup and restore, and delete everything, at its end), **The 64 hexagrams** (browse and read), **Learn** (how it works, short history, sources), **Settings** (language, theme, sound, haptics, speed, app lock), **About and privacy**.
+Other screens: **Journal** (with backup and restore, and delete everything, at its end), **The 64 hexagrams** (browse and read), **Learn** (how it works, short history, sources), **Settings** (language, source of the hexagram texts, theme, sound, haptics, speed, app lock), **About and privacy**.
  
 The app opens straight into the question. No account, no sign-up, and an onboarding of at most three skippable screens.
  
@@ -191,8 +191,8 @@ If the user changes language, show the reading in the new language, computed fro
 | Source | Use |
 |---|---|
 | Received Chinese text of the 周易 with the Ten Wings | **The authority.** Decides every disagreement |
-| James Legge, *The Yî King*, 1882 (Sacred Books of the East, vol. 16) | Public-domain reference |
-| Richard Wilhelm, *I Ging: Das Buch der Wandlungen*, **original German edition of 1924** | Public-domain reference. Use no later edition with added material |
+| James Legge, *The Yî King*, 1882 (Sacred Books of the East, vol. 16) | Public-domain reference, and an edition that the user may choose to read (section 6.5) |
+| Richard Wilhelm, *I Ging: Das Buch der Wandlungen*, **original German edition of 1924** | Public-domain reference. Use no later edition with added material. An edition to choose in a later version (section 6.5) |
  
 **Forbidden:** the Baynes English translation, the Norton/Miller "Empower Tool" interpretations, any text from the reference site, and any other modern translation, including as inspiration for phrasing.
  
@@ -264,7 +264,7 @@ HathiTrust also holds the 1924 Jena edition (https://catalog.hathitrust.org/Reco
 The classic is terse, and Legge and Wilhelm sometimes disagree, so fidelity needs a rule that can be checked:
  
 1. **Three layers, always visually separate:** the Chinese original, the **rendering**, and the **interpretation**.
-2. **The rendering** says what the Chinese says, no more and no less. Legge's additions in brackets and Wilhelm's commentary are not the original text and must not leak into it.
+2. **The rendering** says what the Chinese says, no more and no less. Legge's additions in brackets and Wilhelm's commentary are not the original text and must not leak into ours.
 3. **The interpretation** explains the rendering in plain modern language. Each paragraph records its `basis` (for example `zh:60.6`, `legge:60.6`, `wilhelm:60.6`). A statement with no basis is deleted.
 4. **Read within the classical commentary tradition** that both translators followed. Modern philological re-readings may appear only in Learn, labelled as such.
 5. **Where Legge and Wilhelm diverge, the Chinese decides.** Log each case in `docs/divergences.md` with both readings, your choice and your reason, for the owner to review.
@@ -288,8 +288,19 @@ One JSON file per hexagram and language, validated by a schema, with a `status`:
 - Never advise on medical treatment, medication, legal steps or investments, and never tell someone to stay in a situation where they may be in danger.
 - About includes, in every language: the app cannot help with an emergency or a health or safety problem, and in those cases the reader should turn to someone they trust, a professional or local emergency services. Use no phone numbers, because they would go out of date offline.
  
+### 6.5 Other editions, by the user's choice
+
+Decided by the owner on 2027-01-01. In Settings the user chooses whose text of the hexagrams to read: **ours, the default, or that of an old translator**.
+
+- **Version 1 has ours and Legge's of 1882.** Wilhelm's comes later, translated by us from the German, never from Baynes. Adding it is a matter of files, not of code.
+- **An edition is quoted, not edited.** Every word and every mark is as printed, with the author's additions in brackets and his spelling of the names. Only the text comes in: judgement, image and lines, without his notes.
+- **An edition is in its own language** in every language of the app until somebody translates it, and the app says so there. A translation of it is literal, and passes the release gate of section 8.
+- **Our essences and readings never stand beside it.** They explain our rendering, and the two sometimes part (`docs/divergences.md`). The names of the hexagrams, the questions and the trigrams stay ours, and the app says so.
+- **The author is always named**, on the page, in what is shared, and in a saved reading, which keeps the text that was read.
+- The table of omens (6.2) is for our texts. An edition has another check: every word is compared with the scan in `sources/`.
+
 ---
- 
+
 ## 7. Visual direction
  
 Make it traditional, clean and unmistakably its own. The idea is the **scholar's desk**: paper, brush, ink, seal, three coins, and a lot of empty space.

@@ -12,6 +12,7 @@ import '../widgets/ask_once.dart';
 import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
 import '../widgets/passage.dart';
+import '../widgets/rendering_text.dart';
 import '../widgets/sheet.dart';
 import 'hexagrams.dart';
 import 'record.dart';
@@ -204,6 +205,7 @@ class ReadingBody extends StatelessWidget {
           _Prevailing(passage: passage, reading: reading),
           const SizedBox(height: 18),
         ],
+        const EditionNote(),
         ?remarks,
         const Rule(),
         const SizedBox(height: 10),

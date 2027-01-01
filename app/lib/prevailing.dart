@@ -15,7 +15,7 @@ typedef PrevailingText = ({
   /// What the original says, or null while it is not written.
   String? rendering,
 
-  /// Its interpretation.
+  /// Its interpretation, or null when the user reads another edition.
   String? essence,
 });
 
@@ -23,7 +23,8 @@ typedef PrevailingText = ({
 PrevailingText prevailingText(Passage passage, Reading reading, Library texts) {
   final phrases = texts.phrases;
   final hexagram = passage.hexagram;
-  final text = texts.hexagrams[hexagram.number];
+  final rendering = texts.renderingOf(hexagram.number);
+  final text = texts.interpretationOf(hexagram.number);
   final classic = texts.classic[hexagram.number]!;
   final n = hexagram.number;
   return switch (passage) {
@@ -32,25 +33,25 @@ PrevailingText prevailingText(Passage passage, Reading reading, Library texts) {
           ? phrases(Phrase.prevailsJudgement)
           : phrases(Phrase.prevailsTransformed, {
               'n': n,
-              'name': text?.name ?? hexagram.pinyin,
+              'name': texts.hexagrams[n]?.name ?? hexagram.pinyin,
             }),
       place: '$n.judgement',
       chinese: classic.judgement,
-      rendering: text?.judgement,
+      rendering: rendering?.judgement,
       essence: text?.essence.text,
     ),
     LineStatement(:final line) => (
       title: phrases(Phrase.prevailsLine, {'n': line}),
       place: '$n.$line',
       chinese: classic.lines[line - 1],
-      rendering: text?.lines[line - 1].rendering,
+      rendering: rendering?.lines[line - 1],
       essence: text?.lines[line - 1].essence.text,
     ),
     AllLinesStatement() => (
       title: phrases(Phrase.prevailsAllLines),
       place: '$n.all',
       chinese: classic.allLines!,
-      rendering: text?.allLines?.rendering,
+      rendering: rendering?.allLines,
       essence: text?.allLines?.essence.text,
     ),
   };

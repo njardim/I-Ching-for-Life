@@ -10,6 +10,9 @@ typedef ReadContent = Future<String> Function(String path);
 final class Library {
   Library._({
     required this.language,
+    required this.edition,
+    required this.editionWords,
+    required this.edited,
     required this.classic,
     required this.hexagrams,
     required this.trigrams,
@@ -18,8 +21,13 @@ final class Library {
     required this.phrases,
   });
 
-  /// Reads all the texts of [language].
-  static Future<Library> load(ReadContent read, Language language) async {
+  /// Reads all the texts of [language], with those of [edition] in place of our
+  /// renderings if there is one.
+  static Future<Library> load(
+    ReadContent read,
+    Language language, {
+    Edition? edition,
+  }) async {
     final code = language.code;
     Future<Json> json(String path) async =>
         jsonDecode(await read(path)) as Json;
@@ -32,12 +40,24 @@ final class Library {
     final trigrams = (await json('$code/trigrams.json'))['trigrams']! as Json;
     final notes = (await json('$code/source-notes.json'))['notes']! as Json;
     final pages = await json('$code/pages.json');
+    final editions = (await json('$code/editions.json'))['editions']! as Json;
+    final words = {
+      for (final MapEntry(key: id, :value) in editions.entries)
+        id: EditionWords.fromJson(id, value! as Json),
+    };
     final hexagrams = await Future.wait([
       for (final number in classic.keys)
         json('$code/hexagrams/${hexagramFile(number)}'),
     ]);
     return Library._(
       language: language,
+      edition: words[edition?.id],
+      editionWords: words,
+      edited: edition == null
+          ? const {}
+          : _edited(
+              await json('${edition.id}/${edition.languageFor(language)}.json'),
+            ),
       classic: classic,
       hexagrams: {
         for (final text in hexagrams.map(HexagramText.fromJson))
@@ -59,6 +79,22 @@ final class Library {
     );
   }
 
+  /// The hexagrams of the file of an edition, each with the language of all.
+  static Map<int, EditionHexagram> _edited(Json file) => {
+    for (final MapEntry(:key, :value) in (file['hexagrams']! as Json).entries)
+      int.parse(key): EditionHexagram.fromJson({
+        'language': file['language'],
+        ...value! as Json,
+      }),
+  };
+
+  /// The editions in `editions.json`, in the order they are offered. Ours is
+  /// not among them.
+  static Future<List<Edition>> editions(ReadContent read) async => [
+    for (final entry in jsonDecode(await read('editions.json')) as List)
+      Edition.fromJson(entry as Json),
+  ];
+
   /// The languages in `languages.json`, in the order they are offered.
   static Future<List<Language>> languages(ReadContent read) async => [
     for (final entry in jsonDecode(await read('languages.json')) as List)
@@ -68,6 +104,20 @@ final class Library {
   /// The language of these texts.
   final Language language;
 
+  /// The edition that the user reads in place of ours, or null for ours.
+  final EditionWords? edition;
+
+  /// What the app says of each edition, by its `id`.
+  final Map<String, EditionWords> editionWords;
+
+  /// The hexagrams of the [edition], by number.
+  final Map<int, EditionHexagram> edited;
+
+  /// The full code of the language of the renderings, which an edition may not
+  /// share with the rest.
+  String get renderingLanguage =>
+      edited.values.firstOrNull?.language ?? language.code;
+
   /// The Chinese of the 64 hexagrams, by number.
   final Map<int, ClassicHexagram> classic;
 
@@ -75,6 +125,17 @@ final class Library {
   /// [withSnapshot] some may be missing: readings saved in the versions before
   /// all were written have only the Chinese.
   final Map<int, HexagramText> hexagrams;
+
+  /// What the Chinese of a hexagram says, for who the user chose to read. Null
+  /// if a library made [withSnapshot] does not have it.
+  Rendering? renderingOf(int number) => edition == null
+      ? hexagrams[number]?.rendering
+      : edited[number]?.rendering;
+
+  /// Our texts of a hexagram if its interpretation may be shown: it explains our
+  /// rendering, and never stands beside that of somebody else.
+  HexagramText? interpretationOf(int number) =>
+      edition == null ? hexagrams[number] : null;
 
   /// The eight trigrams, by the name of the engine's `Trigram`.
   final Map<String, TrigramText> trigrams;
@@ -100,6 +161,8 @@ final class Library {
       'classic/$number': jsonEncode(classic[number]!.json),
       if (this.hexagrams[number] case final text?)
         'hexagram/$number': jsonEncode(text.json),
+      if ((edition, edited[number]) case (final edition?, final text?))
+        '${edition.id}/$number': jsonEncode(text.json),
       if (_notesOf(number) case final notes when notes.isNotEmpty)
         'notes/$number': jsonEncode(notes),
     },
@@ -112,8 +175,9 @@ final class Library {
       if (place.startsWith('$number.')) place: note,
   };
 
-  /// This library with the texts of a [snapshot] in place of its own. It has
-  /// nothing about any other hexagram.
+  /// This library with the texts of a [snapshot] in place of its own, and with
+  /// the edition that the user read then. It has nothing about any other
+  /// hexagram.
   Library withSnapshot(Map<String, String> snapshot) {
     final parts = <String, Map<String, Json>>{};
     for (final MapEntry(key: name, value: body) in snapshot.entries) {
@@ -129,8 +193,16 @@ final class Library {
           in (parts[kind] ?? const {}).entries)
         key(which): value(json),
     };
+    final edition = editionWords.values
+        .where((edition) => parts.containsKey(edition.id))
+        .firstOrNull;
     return Library._(
       language: language,
+      edition: edition,
+      editionWords: editionWords,
+      edited: edition == null
+          ? const {}
+          : read(edition.id, int.parse, EditionHexagram.fromJson),
       classic: read('classic', int.parse, ClassicHexagram.fromJson),
       hexagrams: read('hexagram', int.parse, HexagramText.fromJson),
       trigrams: read('trigram', (name) => name, TrigramText.fromJson),
