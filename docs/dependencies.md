@@ -99,4 +99,5 @@ Dependabot cannot do these, so somebody has to look:
 - **`shared_preferences`, an audio player and a shake detector.** About 250 lines of our own in
   Kotlin and Swift replace the three plugins and everything they depend on.
 - **Third-party GitHub Actions.** The workflows use only GitHub's own `actions/checkout`,
-  `actions/upload-artifact` and `github/codeql-action`, each pinned to a commit.
+  `actions/upload-artifact`, `actions/upload-pages-artifact`, `actions/deploy-pages` and
+  `github/codeql-action`, each pinned to a commit.

@@ -213,9 +213,6 @@ enum Phrase {
   eraseFailed,
   // About
   sourceNote,
-  testVersion,
-  measuredOpening,
-  measuredCast,
   version,
   // Text editing, by the names of the system
   copy,

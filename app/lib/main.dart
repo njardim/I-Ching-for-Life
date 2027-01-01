@@ -6,8 +6,7 @@ import 'package:flutter/widgets.dart';
 
 import 'app.dart';
 import 'device.dart';
-import 'language.dart';
-import 'measures.dart';
+import 'preview.dart';
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();

@@ -48,6 +48,8 @@ jobs:
       - run: flutter pub get --enforce-lockfile
       - run: flutter build ios --release --no-codesign
         working-directory: app
+      - name: Nothing of a test version in it
+        run: python3 tools/check_store_version.py app/build/ios/iphoneos/Runner.app/Frameworks/App.framework/App
 
   # The same test as on the Android phone, with our Swift and the database of iOS.
   phone:

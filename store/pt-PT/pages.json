@@ -1,0 +1,26 @@
+{
+  "language": "pt-PT",
+  "privacy": "Política de privacidade",
+  "privacyNote": "Este é o texto que está dentro da aplicação, em Acerca e privacidade.",
+  "support": "Ajuda",
+  "contact": "Falar connosco",
+  "contactText": "Escreva para {email}. Usamos o seu endereço e a sua mensagem só para lhe responder.",
+  "help": [
+    {
+      "title": "Como passo o diário para outro telemóvel?",
+      "text": "No telemóvel antigo, abra o Diário, toque em Cópia de segurança e faça uma cópia. Guarde o ficheiro onde o telemóvel novo o encontre. No novo, vá ao mesmo sítio e escolha Restaurar uma cópia. Serve também entre Android e iPhone."
+    },
+    {
+      "title": "Esqueci-me da frase-passe da cópia",
+      "text": "Sem ela ninguém consegue abrir a cópia, nem nós. Se ainda tem o diário no telemóvel, faça uma cópia nova com outra frase-passe."
+    },
+    {
+      "title": "Apaguei a aplicação. Posso recuperar as leituras?",
+      "text": "Só com uma cópia de segurança. As leituras estavam apenas no seu telemóvel, e nós nunca as recebemos."
+    },
+    {
+      "title": "Posso usar as minhas moedas?",
+      "text": "Sim. No início, escolha As minhas moedas, lance-as seis vezes e indique no ecrã o que saiu, começando pela linha de baixo."
+    }
+  ]
+}

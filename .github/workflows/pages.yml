@@ -1,0 +1,43 @@
+# Puts the privacy policy and the help on https://njardim.github.io/I-Ching-for-Life/, which is the
+# address given to the stores. It runs with each version for the stores, so that the public policy is
+# the one in the app, and by hand to correct a page. It needs, once: Settings, Pages, Source: GitHub
+# Actions.
+name: Public pages
+
+on:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+
+jobs:
+  pages:
+    name: Privacy and help
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write # GitHub Pages checks with it which workflow sends the pages.
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          sparse-checkout: |
+            content
+            store
+            tools
+      # It stops here while there is no e-mail address or no language is approved.
+      - run: python3 tools/store/build_pages.py
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: build/pages
+      - id: deploy
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

@@ -2,12 +2,25 @@ import 'dart:math' as math;
 import 'dart:ui';
 
 import 'package:flutter/scheduler.dart';
-import 'package:iching_content/iching_content.dart';
 
 import 'device.dart';
 
-/// How fast the app is on this phone, for the owner to read in About. Only test
-/// versions measure it, and it goes nowhere: see `isPreview`.
+/// Whether this is a version for the owner to test, never for a store:
+/// `flutter build apk --release --dart-define=PREVIEW=true`. It shows the
+/// languages that are not released yet, and says how fast it is.
+///
+/// Everything that only test versions have is in this file or asks this
+/// constant first, so the compiler leaves it out of the others.
+/// `tools/check_store_version.py` looks for [draftNotice] in what is built.
+const bool isPreview = bool.fromEnvironment('PREVIEW');
+
+/// What About says of a language under review. Like all the words here, only in
+/// the owner's language: nobody has to translate them.
+const String draftNotice =
+    'Versão de teste. Os textos são rascunhos por rever.';
+
+/// How fast the app is on this phone, for the owner to read in About. It goes
+/// nowhere.
 final class Measures {
   int? _started, _opened, _begun, _ended;
   final List<int> _frames = [];
@@ -52,15 +65,13 @@ final class Measures {
   }
 
   /// What was measured until now, in words.
-  List<String> words(Phrases phrases) => [
+  List<String> get words => [
     if ((_started, _opened) case (final started?, final opened?))
-      phrases(Phrase.measuredOpening, {'n': (opened - started) ~/ 1000}),
+      'Neste telemóvel, a aplicação abriu em ${(opened - started) ~/ 1000} ms.',
     if (_frames.isNotEmpty)
-      phrases(Phrase.measuredCast, {
-        'n': _frames.length,
-        'late': _frames.where((took) => took > _budget).length,
-        'worst': (_frames.reduce(math.max) / 1000).round(),
-      }),
+      'O último lançamento teve ${_frames.length} imagens. Passaram de 17 ms: '
+          '${_frames.where((took) => took > _budget).length}. A mais lenta: '
+          '${(_frames.reduce(math.max) / 1000).round()} ms.',
   ];
 }
 

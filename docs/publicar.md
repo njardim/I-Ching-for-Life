@@ -1,6 +1,7 @@
 # Publicar uma versão nova
 
-Guia para o Nuno. A primeira parte repete-se em cada versão; a segunda faz-se uma só vez.
+Guia para o Nuno. A primeira parte repete-se em cada versão; as outras fazem-se uma só vez. O que
+escrever em cada campo das lojas está em [respostas-das-lojas.md](respostas-das-lojas.md).
 
 ## Em cada versão
 
@@ -12,7 +13,8 @@ Guia para o Nuno. A primeira parte repete-se em cada versão; a segunda faz-se u
 2. **Integre no main** e espere que todas as verificações do pull request fiquem verdes. Se os dois
    números não forem iguais, há um teste que falha.
 3. **Faça os ficheiros das lojas.** No GitHub: *Actions* › *Version for the stores* › *Run
-   workflow*, com o ramo `main`. Demora perto de meia hora.
+   workflow*, com o ramo `main`. Demora perto de meia hora. Se o ficheiro tiver alguma coisa das
+   versões de teste, como as medidas de rapidez ou o aviso de rascunho, para e não envia nada.
 4. **Android.** Abra a execução que terminou e descarregue `i-ching-for-life.aab`, em *Artifacts*
    (fica lá 7 dias). Na [Play Console](https://play.google.com/console): *Testar e lançar* ›
    *Produção* › *Criar nova versão*, carregue o ficheiro, escreva as novidades e envie para revisão.
@@ -42,6 +44,12 @@ têm de ser iguais aos dos registos da empresa.
   site da empresa a funcionar e um e-mail do mesmo domínio.
 - Nas duas, é preciso declarar se a empresa é *comerciante* para a lei europeia dos serviços
   digitais. Sem isso a aplicação não aparece na União Europeia.
+
+## Uma só vez: a página de privacidade
+
+No GitHub: *Settings* › *Pages* › *Source*, escolha *GitHub Actions*. A partir daí, a página publica-se
+sozinha no passo 3. Os endereços a dar às lojas estão em
+[respostas-das-lojas.md](respostas-das-lojas.md).
 
 ## Uma só vez: as chaves
 
