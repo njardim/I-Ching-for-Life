@@ -4,8 +4,9 @@
 //     cd app && flutter test tool/draw_store_test.dart
 //
 // They go to `app/build/store/`. `docs/respostas-das-lojas.md` says where each
-// one is used. It is written as a test only because that is how Flutter draws
-// without a phone.
+// one is used. Those of the front page on GitHub go to `docs/front-page/`, and
+// can be drawn alone with `--name GitHub`. It is written as a test only because
+// that is how Flutter draws without a phone.
 import 'dart:convert';
 import 'dart:io';
 import 'dart:ui' as ui;
@@ -31,13 +32,23 @@ import 'png.dart';
 /// [wide] the app is in it, and its margins as parts of the width.
 typedef _Format = ({Size size, double wide, double side, double top});
 
+/// Where the pictures for the stores go.
+const _folder = 'build/store';
+
 /// The sizes of `docs/respostas-das-lojas.md`.
 const Map<String, _Format> _formats = {
   'iphone': (size: Size(1320, 2868), wide: 390, side: .085, top: .36),
   'ipad': (size: Size(2064, 2752), wide: 680, side: .09, top: .2),
   'android-phone': (size: Size(1080, 1920), wide: 390, side: .12, top: .3),
   'android-tablet': (size: Size(1440, 2560), wide: 680, side: .09, top: .24),
+  // Half of an iPhone, which is enough for three in a row.
+  _gitHub: (size: Size(660, 1434), wide: 390, side: .085, top: .36),
 };
+
+/// The front page on GitHub, `README.md`, which is only in English.
+const _gitHub = 'GitHub';
+const _gitHubLanguage = 'en-GB';
+const _gitHubFolder = '../docs/front-page';
 
 /// Hexagram 61 with line 2 changing: the crane that calls from the shade.
 const _crane = [
@@ -93,6 +104,9 @@ void main() {
     final [language, country] = code.split('-');
 
     for (final MapEntry(key: name, value: format) in _formats.entries) {
+      if (name == _gitHub && code != _gitHubLanguage) continue;
+      final folder = name == _gitHub ? _gitHubFolder : '$_folder/$code/$name';
+
       /// Opens the app in this language, in this size.
       Future<void> open(WidgetTester tester, [FakeDevice? device]) => openApp(
         tester,
@@ -119,7 +133,7 @@ void main() {
             (canvas) =>
                 _compose(canvas, format, image, captions[number - 1], ink),
           );
-          await _write('$code/$name/$number.png', await opaquePng(picture));
+          await _write('$folder/$number.png', await opaquePng(picture));
           image.dispose();
           picture.dispose();
         });
@@ -199,12 +213,32 @@ void main() {
       await tester.runAsync(() async {
         final picture = await _picture(
           const Size(1024, 500),
-          (canvas) => _feature(canvas, subtitle),
+          (canvas) => _feature(canvas, subtitle, Ink.day),
         );
-        await _write('$code/feature-graphic.png', await opaquePng(picture));
+        await _write(
+          '$_folder/$code/feature-graphic.png',
+          await opaquePng(picture),
+        );
       });
     });
   }
+
+  testWidgets('the top of the page on GitHub, by day and by night', (
+    tester,
+  ) async {
+    final subtitle = File('../store/$_gitHubLanguage/subtitle.txt')
+        .readAsStringSync()
+        .trim();
+    await tester.runAsync(() async {
+      for (final (name, ink) in [('day', Ink.day), ('night', Ink.night)]) {
+        final picture = await _picture(
+          const Size(2048, 1000),
+          (canvas) => _feature(canvas..scale(2), subtitle, ink),
+        );
+        await _write('$_gitHubFolder/$name.png', await opaquePng(picture));
+      }
+    });
+  });
 }
 
 /// How many pixels a point of the app takes in a picture of [format].
@@ -277,7 +311,7 @@ Future<ui.Image> _picture(Size size, void Function(Canvas) paint) {
 }
 
 Future<void> _write(String path, List<int> bytes) async {
-  final file = File('build/store/$path');
+  final file = File(path);
   await file.parent.create(recursive: true);
   await file.writeAsBytes(bytes);
 }
@@ -361,9 +395,8 @@ TextPainter _words(String text, TextStyle style, double width) {
 
 /// The picture that Google puts at the top: the name and what it is, beside
 /// the figure of hexagram 61.
-void _feature(Canvas canvas, String subtitle) {
+void _feature(Canvas canvas, String subtitle, Ink ink) {
   const size = Size(1024, 500);
-  const ink = Ink.day;
   _paper(canvas, size, ink);
   const lines = '110011';
   const width = 240.0;

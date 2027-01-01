@@ -464,3 +464,14 @@ where it says otherwise.
   of 1476 frames, 3 took more than 17 ms, and the slowest 25 ms. It is a fast phone, and the
   specification asks for one of the middle range, which is still to be measured. At 120 frames a
   second a frame has 8 ms, and this count does not see those that miss it.
+
+## 2027-01-01: the front page on GitHub
+
+Asked for by the owner: the page of the stores, in English, as `README.md`.
+
+- **It repeats the description of `store/en-GB/` word for word**, and `store_test.dart` compares them,
+  so a change in one cannot leave the other behind. It adds that the app is not in the stores yet.
+- **Its pictures are in the repository**, in `docs/front-page/`, because GitHub shows them from there:
+  the six of the iPhone at half the size, and the top of the page for the light and the dark theme
+  of GitHub. Each drawing adds 3.5 MB to the history, so draw them again only when what they show
+  has changed: `cd app && flutter test tool/draw_store_test.dart --name GitHub`.

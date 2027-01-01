@@ -70,7 +70,7 @@ take hours to come, so push finished work.
 - `docs/backup-format.md` the backup file, which Kotlin and Swift must make alike;
   `tools/backup/` has the example that both are tried with.
 - `app/lib/paint/` draws paper, ink and coins; `app/lib/device.dart` is the only door to
-  Kotlin and Swift. `app/tool/` draws the icons and the pictures for the stores,
+  Kotlin and Swift. `app/tool/` draws the icons and the pictures for the stores and `README.md`,
   `tools/fonts/` and `tools/sounds/` make the fonts and sounds.
 - `sources/` the books, never edited; provenance in `sources/README.md`.
 - `docs/source-comparison.md` **corrections the Chinese text needs before use.**

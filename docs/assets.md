@@ -17,4 +17,5 @@ shows in About, Licences.
 
 The pictures for the stores do not ship in the app. `app/tool/draw_store_test.dart` draws them from
 the app itself, with the same paper, brush and fonts and the captions of `store/`. They show no
-phone of any maker, and the questions in the journal of the pictures are invented.
+phone of any maker, and the questions in the journal of the pictures are invented. The pictures of
+the front page on GitHub, in `docs/front-page/`, come from the same place.
