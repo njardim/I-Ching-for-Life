@@ -483,13 +483,15 @@ later version. The rest is ours, for the owner to see in the pull request.
   looks like a 3 is Ʒ. Our renderings are in italics, and his too, so there his italics stand upright.
 - **How the text was read.** Two automatic readings of the scan were compared line by line: the one that
   came with the PDF and a new one, by Tesseract. Where they disagreed, and in every heading and every
-  Chinese name, the page itself was looked at. Not every page was read whole against the image, so a
-  mistake that both readings make in the same way could have escaped.
+  Chinese name, the page itself was looked at. Then six pages drawn by lot were read whole against the
+  image, with no mistake found. The others were not read whole, so a mistake that both readings make in
+  the same way could have escaped.
 - **Three tests hold it** (`tools/legge`). Every word that differs from the epub is listed in
   `differences.json`. Each of the 384 lines says its own place and whether it is divided, as in the table
   of specification 3.4. Each image names its two trigrams.
 - **The slips of the printer stay**: a bracket that never closes in 4 line 2, one that never opens in the
-  image of 13 and in 62 line 6, and the name of 20 without its accent in the image.
+  image of 13 and in 62 line 6, and the name of 20 without its accent in the image. For 38 the heading
+  has the *Kh* in italics and the text has not: the app follows the text.
 - **A saved reading keeps the edition** under a name of its own, `legge/60`, beside the texts that it
   always had. The format of the backup does not change.
 - **An edition has a status**, as a language has, and users see it only when it is `released`. Learn
