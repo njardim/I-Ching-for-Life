@@ -7,7 +7,8 @@
 
 <p align="center">
   <b>A book of wisdom, three thousand years old, to consult without hurry. Offline.</b><br>
-  For Android and iOS, in English, German and European Portuguese
+  For Android and iOS, in English and European Portuguese<br>
+  With the classic translations of James Legge, in English, and Richard Wilhelm, in German
 </p>
 
 > **In preparation.** The app is not in the App Store or on Google Play yet. The texts of the 64
@@ -37,6 +38,10 @@ With the coins on the screen, each side is decided at the moment you throw, by t
 - The Chinese original of every text, always one tap away.
 - First, what the Chinese says. Then, set apart, our interpretation and three questions to think about.
 - Short notes where the old Chinese copies differ.
+
+## Choose whose text you read
+
+The text you see first is ours. In its place you can choose a classic translation in Settings: James Legge’s in English, from 1882, or Richard Wilhelm’s in German, from 1924. You read each one as its author wrote it, without our interpretation.
 
 ## Learn
 

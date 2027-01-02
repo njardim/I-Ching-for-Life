@@ -127,6 +127,30 @@ void main() {
     }
   });
 
+  test('only the translations that are on are named', () async {
+    final editions = await Library.editions(
+      (path) => File('../../content/$path').readAsString(),
+    );
+    final texts = {
+      for (final language in languages)
+        'store/$language/description.txt': read(language, 'description'),
+      'README.md': File('../../README.md').readAsStringSync(),
+      'docs/app-review-notes.md': RegExp(r'```text\n([^`]+)\n```').firstMatch(
+        File('../../docs/app-review-notes.md').readAsStringSync(),
+      )![1]!,
+    };
+    for (final edition in editions) {
+      final name = RegExp('\\b${edition.id}\\b', caseSensitive: false);
+      for (final MapEntry(key: file, value: text) in texts.entries) {
+        expect(
+          name.hasMatch(text),
+          edition.isOn,
+          reason: '$file, and "on" of ${edition.id} in content/editions.json',
+        );
+      }
+    }
+  });
+
   test('there are as many captions in every language', () {
     expect({
       for (final language in languages)

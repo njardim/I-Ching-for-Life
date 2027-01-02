@@ -59,8 +59,11 @@ aplicação continua sem compras lá dentro.
 
 ## Direitos
 
-- **Conteúdo de terceiros:** não. As traduções são nossas e o texto chinês é do domínio público. As
-  letras têm licença livre, que a aplicação mostra em Licenças.
+- **Conteúdo de terceiros (Apple):** sim, e podemos usá-lo. Além do nosso texto, a aplicação tem o
+  chinês e as traduções de James Legge (1882) e de Richard Wilhelm (1924), todos do domínio público:
+  Legge morreu em 1897 e Wilhelm em 1930. A Apple aceita o que
+  [a lei de cada país permite usar](https://developer.apple.com/help/app-store-connect/reference/app-information/app-information).
+  As letras têm licença livre, que a aplicação mostra em Licenças.
 - **Copyright:** `2027 Cristallumnis, Lda.`, ou o ano em que for publicada.
 
 ## Imagens

@@ -38,6 +38,9 @@ site do GitHub ou pedindo ao Claude, e vale a partir da versão seguinte:
 - **Traduções** (Legge, Wilhelm): em `content/editions.json`, troque `"on": true` por `"on": false`.
   Sai das Definições e da página «As traduções», e quem a tinha escolhido passa a ler o nosso texto.
   As leituras guardadas com ela continuam a mostrar as palavras que foram lidas.
+  As lojas dão o nome às duas: antes da versão seguinte, mude também a descrição (`store/`), o
+  `README.md` e as notas para a Apple (`docs/app-review-notes.md`), e copie os textos novos para as
+  lojas. Se ficar algum para trás, um teste falha e diz qual.
 - **Línguas da aplicação**: o mesmo em `content/languages.json`. As duas listas de línguas dos
   telemóveis têm de acompanhar; se alguma ficar para trás, um teste falha e diz qual.
 
