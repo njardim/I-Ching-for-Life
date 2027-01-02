@@ -566,6 +566,8 @@ if its changing line says something good.
   are in the public domain, and the rule asks only to be allowed to use them
   ([App information](https://developer.apple.com/help/app-store-connect/reference/app-information/app-information),
   read on 2027-01-01).
+- **A translation that is turned off leaves the stores too.** `store_test.dart` compares the
+  descriptions, `README.md` and the notes for Apple with `"on"` in `content/editions.json`.
 - **The pictures stay.** They were drawn again with the German in, and only the fall of the coins in
   picture 2 was different.
 
