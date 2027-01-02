@@ -7,6 +7,7 @@ import 'package:iching/device.dart';
 import 'package:iching/screens/cast_real.dart';
 import 'package:iching/screens/cast_virtual.dart';
 import 'package:iching/screens/hexagrams.dart';
+import 'package:iching/theme.dart';
 import 'package:iching/widgets/coin_table.dart';
 import 'package:iching/widgets/controls.dart';
 import 'package:iching/widgets/hexagram.dart';
@@ -149,105 +150,160 @@ void main() {
     expect(find.text('Prevalece a linha 3'), findsOneWidget);
   });
 
-  group('the changing lines say which one prevails', () {
+  group('the lines say which change and which prevails', () {
     Future<void> open(WidgetTester tester, List<LineValue> lines) async {
       await openApp(tester, coins: lines);
       await tester.tap(find.text('Começar'));
       await tester.pumpAndSettle();
       await throwAll(tester);
       await press(tester, find.text('Ler'));
-      await press(tester, find.text('Linhas mutáveis'));
+      await press(tester, find.text('Linhas do hexagrama'));
     }
 
     const yang = LineValue.youngYang, yin = LineValue.youngYin;
     const oldYang = LineValue.oldYang, oldYin = LineValue.oldYin;
-    // The first one is always at the start of the reading.
-    final prevails = find.textContaining('Prevalece');
-    final elsewhere = find.textContaining('está no início da leitura');
     Finder passage(String place) => find.byWidgetPredicate(
       (widget) => widget is PassageText && widget.place == place,
     );
 
-    testWidgets('with one there is nothing to choose', (tester) async {
+    /// The lines of the list, from the top, as their titles name them.
+    List<String> titles(WidgetTester tester) => [
+      for (final section in tester.widgetList<FoldingSection>(
+        find.byWidgetPredicate((w) => w is FoldingSection && w.small),
+      ))
+        section.title,
+    ];
+
+    testWidgets('with one, it is the one', (tester) async {
       await open(tester, _sixtyLine3);
-      expect(prevails, findsOneWidget);
-      expect(find.text('Linha 3'), findsOneWidget);
+      expect(titles(tester), [
+        'Linha 1',
+        'Linha 2',
+        'Linha 3, muda e prevalece',
+        'Linha 4',
+        'Linha 5',
+        'Linha 6',
+      ]);
+      expect(find.text('a mudar: 3'), findsOneWidget);
+      expect(passage('60.3'), findsNWidgets(2));
     });
 
     testWidgets('with two and three', (tester) async {
       await open(tester, [yang, yin, oldYang, yin, oldYang, yin]);
-      expect(find.text('Linha 3'), findsOneWidget);
-      expect(find.text('Prevalece a linha 5'), findsNWidgets(2));
-      expect(find.text('Linha 5'), findsNothing);
-      expect(elsewhere, findsNothing);
+      expect(titles(tester), [
+        'Linha 1',
+        'Linha 2',
+        'Linha 3, muda',
+        'Linha 4',
+        'Linha 5, muda e prevalece',
+        'Linha 6',
+      ]);
+      expect(find.text('a mudar: 3 e 5'), findsOneWidget);
 
-      // The line that prevails is open, titled like the others; the one that
-      // does not prevail waits for the reader behind its title.
-      Color? colour(Finder text) {
-        final Text(:style, :textSpan) = tester.widget(text);
+      // The one that prevails is open, and the others wait for the reader.
+      expect(passage('63.5'), findsNWidgets(2));
+      for (final line in [1, 2, 3, 4, 6]) {
+        expect(passage('63.$line'), findsNothing);
+      }
+      for (final (title, place) in [
+        ('Linha 3, muda', '63.3'),
+        ('Linha 4', '63.4'),
+      ]) {
+        await press(tester, find.text(title));
+        expect(passage(place), findsOneWidget);
+        await press(tester, find.text(title));
+        expect(passage(place), findsNothing);
+      }
+      await tester.pumpWidget(const SizedBox());
+      await open(tester, [oldYang, yin, oldYang, yin, oldYang, yin]);
+      expect(titles(tester), [
+        'Linha 1, muda',
+        'Linha 2',
+        'Linha 3, muda e prevalece',
+        'Linha 4',
+        'Linha 5, muda',
+        'Linha 6',
+      ]);
+    });
+
+    testWidgets('with four or five it is one that does not change', (
+      tester,
+    ) async {
+      await open(tester, [oldYang, yin, oldYang, oldYin, oldYang, yin]);
+      expect(titles(tester), [
+        'Linha 1, muda',
+        'Linha 2',
+        'Linha 3, muda',
+        'Linha 4, muda',
+        'Linha 5, muda',
+        'Linha 6, prevalece',
+      ]);
+      expect(passage('63.6'), findsNWidgets(2));
+      // Red for a line that changes and for the one that prevails.
+      Color? colour(String text) {
+        final Text(:style, :textSpan) = tester.widget(find.text(text));
         return (style ?? textSpan?.style)?.color;
       }
 
-      expect(
-        colour(find.text('Prevalece a linha 5').last),
-        colour(find.text('Linha 3')),
-      );
-      expect(passage('63.5'), findsNWidgets(2));
-      expect(passage('63.3'), findsNothing);
-      await press(tester, find.text('Linha 3'));
-      expect(passage('63.3'), findsOneWidget);
-      await press(tester, find.text('Linha 3'));
-      expect(passage('63.3'), findsNothing);
+      final ink = Ink.of(tester.element(find.text('Linha 2')));
+      expect(colour('Linha 5, muda'), ink.red);
+      expect(colour('Linha 6, prevalece'), ink.red);
+      expect(colour('Linha 2'), ink.soft);
       await tester.pumpWidget(const SizedBox());
-      await open(tester, [oldYang, yin, oldYang, yin, oldYang, yin]);
-      expect(find.text('Prevalece a linha 3'), findsNWidgets(2));
+      await open(tester, [oldYang, yin, oldYang, oldYin, oldYang, oldYin]);
+      expect(titles(tester)[1], 'Linha 2, prevalece');
+      expect(passage('63.2'), findsNWidgets(2));
     });
 
-    testWidgets('with four or more it is none of them', (tester) async {
-      await open(tester, [oldYang, yin, oldYang, oldYin, oldYang, yin]);
-      expect(find.text('Prevalece a linha 6'), findsNWidgets(2));
-      expect(
-        find.text(
-          'É uma linha que não muda. '
-          'O texto que prevalece está no início da leitura.',
-        ),
-        findsOneWidget,
-      );
-      for (final line in [1, 3, 4, 5]) {
-        expect(find.text('Linha $line'), findsOneWidget);
-        expect(passage('63.$line'), findsNothing);
-      }
-      await tester.pumpWidget(const SizedBox());
+    testWidgets('with six it is the text of all of them', (tester) async {
       await open(tester, List.filled(6, oldYang));
-      expect(find.text('Prevalece o juízo'), findsNWidgets(2));
-      expect(find.text('E o texto das seis linhas'), findsNWidgets(2));
+      expect(titles(tester), [
+        for (var line = 1; line <= 6; line++) 'Linha $line, muda',
+        'As seis linhas',
+      ]);
       expect(passage('1.all'), findsNWidgets(2));
       for (var line = 1; line <= 6; line++) {
         expect(passage('1.$line'), findsNothing);
       }
-      expect(
-        find.text('O texto que prevalece está no início da leitura.'),
-        findsOneWidget,
-      );
+    });
+
+    testWidgets('with none they can still be read', (tester) async {
+      await open(tester, [yang, yin, yang, yin, yang, yin]);
+      expect(titles(tester), [
+        for (var line = 1; line <= 6; line++) 'Linha $line',
+      ]);
+      expect(find.textContaining('Nenhuma linha muda.'), findsOneWidget);
+      expect(find.textContaining('a mudar'), findsNothing);
+      await press(tester, find.text('Linha 1'));
+      expect(passage('63.1'), findsOneWidget);
     });
   });
 
-  testWidgets('the same rule is above the sections and above the questions', (
+  testWidgets('the same rule divides the parts of a page, with room below', (
     tester,
   ) async {
-    void hasTwoRules() {
+    /// One above the sections, one above the questions and, where there is
+    /// something to do with the page, one above the first [action].
+    void hasRules({String? action}) {
       final rules = find.byType(Rule);
-      expect(rules, findsNWidgets(2));
-      final [first, last] = [...tester.widgetList<Rule>(rules)];
-      expect(last.seed, first.seed);
+      expect(rules, findsNWidgets(action == null ? 2 : 3));
+      final seeds = tester.widgetList<Rule>(rules).map((rule) => rule.seed);
+      expect(seeds.toSet(), hasLength(1));
       final sections = find.byType(FoldingSection);
       double top(Finder finder) => tester.getTopLeft(finder).dy;
       expect(top(rules.first), lessThan(top(sections.first)));
-      expect(top(rules.last), greaterThan(top(sections.last)));
-      expect(
-        top(rules.last),
-        lessThan(top(find.text('Três perguntas para pensar'))),
-      );
+      expect(top(rules.at(1)), greaterThan(top(sections.last)));
+      // A line of text is left empty between a rule and what follows.
+      for (final (index, words) in [
+        (1, 'Três perguntas para pensar'),
+        if (action != null) (2, action),
+      ]) {
+        expect(
+          top(find.text(words)) - tester.getBottomLeft(rules.at(index)).dy,
+          inInclusiveRange(24, 32),
+          reason: words,
+        );
+      }
     }
 
     await openApp(tester, coins: _sixtyLine3);
@@ -255,9 +311,14 @@ void main() {
     await tester.pumpAndSettle();
     await throwAll(tester);
     await press(tester, find.text('Ler'));
-    hasTwoRules();
+    hasRules(action: 'Partilhar');
     await press(tester, find.text('Ver este hexagrama'));
-    hasTwoRules();
+    hasRules();
+    await goBack(tester);
+    await press(tester, find.text('Guardar'));
+    await press(tester, find.text('Guardar'));
+    expect(find.text('Editar pergunta, temas e notas'), findsOneWidget);
+    hasRules(action: 'Partilhar');
   });
 
   testWidgets('each throw is decided at the tap, before it is shown', (

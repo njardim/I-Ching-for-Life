@@ -17,7 +17,8 @@ String readingAsText(Reading reading, Library texts, {String? question}) {
   String labelled(Phrase label, String value) => '${phrases(label)}: $value';
   return [
     ?question,
-    '${unmarked(nameOf(cast, texts))} (${cast.chinese}, ${cast.pinyin})',
+    '${unmarked(nameOf(cast, texts))} '
+        '(${[cast.chinese, ?spellingOf(cast, texts)].join(', ')})',
     for (final passage in reading.prevailing)
       ...switch (prevailingText(passage, reading, texts)) {
         (

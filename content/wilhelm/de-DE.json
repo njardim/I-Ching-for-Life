@@ -4,48 +4,56 @@
   "trigrams": {
     "heaven": {
       "name": "Das Schöpferische",
+      "spelling": "Kiän",
       "page": "V",
       "image": "Himmel",
       "quality": "stark"
     },
     "earth": {
       "name": "Das Empfangende",
+      "spelling": "Kun",
       "page": "V",
       "image": "Erde",
       "quality": "hingebend"
     },
     "thunder": {
       "name": "Das Erregende",
+      "spelling": "Dschen",
       "page": "V",
       "image": "Donner",
       "quality": "bewegend"
     },
     "water": {
       "name": "Das Abgründige",
+      "spelling": "Kan",
       "page": "V",
       "image": "Wasser",
       "quality": "gefährlich"
     },
     "mountain": {
       "name": "Das Stillehalten",
+      "spelling": "Gen",
       "page": "V",
       "image": "Berg",
       "quality": "ruhend"
     },
     "wind": {
       "name": "Das Sanfte",
+      "spelling": "Sun",
       "page": "V",
       "image": "Wind, Holz",
       "quality": "eindringend"
     },
     "fire": {
       "name": "Das Haftende",
+      "spelling": "Li",
       "page": "V",
       "image": "Feuer",
       "quality": "leuchtend"
     },
     "lake": {
       "name": "Das Heitere",
+      "spelling": "Dui",
       "page": "V",
       "image": "See",
       "quality": "fröhlich"
@@ -54,6 +62,7 @@
   "hexagrams": {
     "1": {
       "name": "Das Schöpferische",
+      "spelling": "Kiän",
       "page": 1,
       "judgement": "Das Schöpferische wirkt erhabenes Gelingen,\nfördernd durch Beharrlichkeit.",
       "image": "Des Himmels Bewegung ist kraftvoll.\nSo macht der Edle sich stark und unermüdlich.",
@@ -69,6 +78,7 @@
     },
     "2": {
       "name": "Das Empfangende",
+      "spelling": "Kun",
       "page": 6,
       "judgement": "Das Empfangende wirkt erhabenes Gelingen,\nFördernd durch die Beharrlichkeit einer Stute.\nHat der Edle etwas zu unternehmen und will voraus,\nSo geht er irre; doch folgt er nach, so findet er Leitung.\nFördernd ist es, im Westen und Süden Freunde zu finden,\nIm Osten und Norden der Freunde zu entraten.\nRuhige Beharrlichkeit bringt Heil!",
       "image": "Der Zustand der Erde ist die empfangende Hingebung.\nSo trägt der Edle weiträumigen Wesens die Außenwelt.",
@@ -84,6 +94,7 @@
     },
     "3": {
       "name": "Die Anfangsschwierigkeit",
+      "spelling": "Dschun",
       "page": 10,
       "judgement": "Die Anfangsschwierigkeit wirkt erhabenes Gelingen.\nFördernd durch Beharrlichkeit.\nMan soll nichts unternehmen.\nFördernd ist es, Gehilfen einzusetzen.",
       "image": "Wolken und Donner: das Bild der Anfangsschwierigkeit.\nSo wirkt der Edle entwirrend und ordnend.",
@@ -98,6 +109,7 @@
     },
     "4": {
       "name": "Die Jugendtorheit",
+      "spelling": "Mong",
       "page": 14,
       "judgement": "Jugendtorheit hat Gelingen.\nNicht ich suche den jungen Toren,\nder junge Tor sucht mich.\nBeim ersten Orakel gebe ich Auskunft.\nFragt er zwei-, dreimal, so ist das Belästigung.\nWenn er belästigt, so gebe ich keine Auskunft.\nFördernd ist Beharrlichkeit.",
       "image": "Unten am Berg kommt ein Quell hervor, das Bild der Jugend.\nSo nährt der Edle durch gründliches Handeln seinen Charakter.",
@@ -112,6 +124,7 @@
     },
     "5": {
       "name": "Das Warten",
+      "spelling": "Sü",
       "page": 17,
       "judgement": "Das Warten.\nWenn du wahrhaftig bist, so hast du Licht und Gelingen.\nBeharrlichkeit bringt Heil.\nFördernd ist es, das große Wasser zu durchqueren.",
       "image": "Wolken steigen am Himmel auf: das Bild des Wartens.\nSo ißt und trinkt der Edle und ist heiter und guter Dinge.",
@@ -126,6 +139,7 @@
     },
     "6": {
       "name": "Der Streit",
+      "spelling": "Sung",
       "page": 20,
       "judgement": "Der Streit: Du bist wahrhaftig und wirst gehemmt.\nSorgliches Innehalten auf halbem Weg bringt Heil.\nZu Ende führen bringt Unheil.\nFördernd ist es, den großen Mann zu sehen.\nNicht fördernd ist es, das große Wasser zu durchqueren.",
       "image": "Himmel und Wasser gehen einander entgegengesetzt:\nDas Bild des Streites.\nSo überlegt der Edle bei allen Geschäften, die er tut,\nDen Anfang.",
@@ -140,6 +154,7 @@
     },
     "7": {
       "name": "Das Heer",
+      "spelling": "Schï",
       "page": 23,
       "judgement": "Das Heer braucht Beharrlichkeit und einen starken Mann.\nHeil ohne Makel.",
       "image": "Inmitten der Erde ist Wasser, das Bild des Heeres.\nSo mehrt der Edle durch Weitherzigkeit gegen\nDas Volk seine Massen.",
@@ -154,6 +169,7 @@
     },
     "8": {
       "name": "Das Zusammenhalten",
+      "spelling": "Bi",
       "page": 26,
       "judgement": "Das Zusammenhalten bringt Heil.\nErgründe das Orakel nochmals,\nOb du Erhabenheit, Dauer und Beharrlichkeit hast;\nDann ist kein Makel da.\nDie Unsicheren kommen allmählich herbei.\nWer zu spät kommt, hat Unheil.",
       "image": "Auf der Erde ist Wasser: Das Bild des Zusammenhaltens.\nSo haben die Könige der Vorzeit die einzelnen Staaten als\nLehen vergeben und mit den Lehensfürsten freundlichen\nVerkehr gepflegt.",
@@ -168,6 +184,7 @@
     },
     "9": {
       "name": "Des Kleinen Zähmungskraft",
+      "spelling": "Siau Tschu",
       "page": 29,
       "judgement": "Des Kleinen Zähmungskraft hat Gelingen.\nDichte Wolken, kein Regen von unserm westlichen Gebiet.",
       "image": "Der Wind fährt über den Himmel hin:\nDas Bild der Zähmungskraft des Kleinen.\nSo verfeinert der Edle die äußere Form seines Wesens.",
@@ -182,6 +199,7 @@
     },
     "10": {
       "name": "Das Auftreten",
+      "spelling": "Lü",
       "page": 32,
       "judgement": "Auftreten auf des Tigers Schwanz.\nEr beißt den Menschen nicht. Gelingen.",
       "image": "Oben der Himmel, unten der See: das Bild des Auftretens.\nSo unterscheidet der Edle hoch und niedrig\nUnd festigt dadurch den Sinn des Volkes.",
@@ -196,6 +214,7 @@
     },
     "11": {
       "name": "Der Friede",
+      "spelling": "Tai",
       "page": 34,
       "judgement": "Der Friede. Das Kleine geht hin, das Große kommt her.\nHeil! Gelingen!",
       "image": "Himmel und Erde vereinigen sich: das Bild des Friedens.\nSo teilt und vollendet der Herrscher\nDen Lauf von Himmel und Erde,\nFördert und ordnet die Gaben von Himmel und Erde\nUnd steht so dem Volke bei.",
@@ -210,6 +229,7 @@
     },
     "12": {
       "name": "Die Stockung",
+      "spelling": "Pi",
       "page": 38,
       "judgement": "Die Stockung.\nSchlechte Menschen sind nicht fördernd\nFür die Beharrlichkeit des Edlen.\nDas Große geht hin, das Kleine kommt herbei.",
       "image": "Himmel und Erde vereinigen sich nicht: das Bild der Stockung.\nSo zieht sich der Edle auf seinen innern Wert zurück,\nUm den Schwierigkeiten zu entgehen.\nEr läßt sich nicht durch Einkünfte ehren.",
@@ -224,6 +244,7 @@
     },
     "13": {
       "name": "Gemeinschaft mit Menschen",
+      "spelling": "Tung Jen",
       "page": 40,
       "judgement": "Gemeinschaft mit Menschen im Freien: Gelingen.\nFördernd ist es, das große Wasser zu durchqueren.\nFördernd ist des Edlen Beharrlichkeit.",
       "image": "Himmel zusammen mit Feuer:\nDas Bild der Gemeinschaft mit Menschen.\nSo gliedert der Edle die Stämme und unterscheidet die Dinge.",
@@ -238,6 +259,7 @@
     },
     "14": {
       "name": "Der Besitz von Großem",
+      "spelling": "Da Yu",
       "page": 43,
       "judgement": "Der Besitz von Großem: Erhabenes Gelingen!",
       "image": "Das Feuer am Himmel oben:\nDas Bild des Besitzes von Großem.\nSo hemmt der Edle das Böse und fördert das Gute\nUnd gehorcht so des Himmels gutem Willen.",
@@ -252,6 +274,7 @@
     },
     "15": {
       "name": "Die Bescheidenheit",
+      "spelling": "Kiän",
       "page": 46,
       "judgement": "Bescheidenheit schafft Gelingen.\nDer Edle bringt zu Ende.",
       "image": "Inmitten der Erde ist ein Berg: das Bild der Bescheidenheit.\nSo verringert der Edle, was zu viel ist,\nUnd vermehrt, was zu wenig ist.\nEr wägt die Dinge und macht sie gleich.",
@@ -266,6 +289,7 @@
     },
     "16": {
       "name": "Die Begeisterung",
+      "spelling": "Yü",
       "page": 49,
       "judgement": "Die Begeisterung. Fördernd ist es,\nGehilfen einzusetzen und Heere marschieren zu lassen.",
       "image": "Der Donner kommt aus der Erde hervorgetönt:\nDas Bild der Begeisterung.\nSo machten die alten Könige Musik,\nUm die Verdienste zu ehren,\nUnd brachten sie herrlich dem höchsten Gotte dar,\nIndem sie ihre Ahnen dazu einluden.",
@@ -280,6 +304,7 @@
     },
     "17": {
       "name": "Die Nachfolge",
+      "spelling": "Sui",
       "page": 52,
       "judgement": "Die Nachfolge hat erhabenes Gelingen.\nFördernd ist Beharrlichkeit. Kein Makel.",
       "image": "Inmitten des Sees ist der Donner: das Bild der Nachfolge.\nSo kehrt der Edle zur Zeit des Abenddunkels\nZu Erholung und Ruhe ein.",
@@ -294,6 +319,7 @@
     },
     "18": {
       "name": "Die Arbeit am Verdorbenen",
+      "spelling": "Gu",
       "page": 55,
       "judgement": "Die Arbeit am Verdorbenen hat erhabenes Gelingen.\nFördernd ist es, das große Wasser zu durchqueren.\nVor dem Anfangspunkt drei Tage,\nNach dem Anfangspunkt drei Tage.",
       "image": "Unten am Berg weht der Wind: das Bild des Verderbens.\nSo rüttelt der Edle die Leute auf und stärkt ihren Geist.",
@@ -308,6 +334,7 @@
     },
     "19": {
       "name": "Die Annäherung",
+      "spelling": "Lin",
       "page": 58,
       "judgement": "Die Annäherung hat erhabenes Gelingen.\nFördernd ist Beharrlichkeit.\nKommt der achte Monat, so gibt's Unheil.",
       "image": "Oberhalb des Sees ist die Erde: das Bild der Annäherung.\nSo ist der Edle in seiner Absicht zu lehren unerschöpflich\nUnd im Ertragen und Schützen des Volkes ohne Grenzen.",
@@ -322,6 +349,7 @@
     },
     "20": {
       "name": "Die Betrachtung (der Anblick)",
+      "spelling": "Guan",
       "page": 60,
       "judgement": "Die Betrachtung.\nDie Waschung ist geschehen, aber noch nicht die Darbringung.\nVertrauensvoll blicken sie zu ihm auf.",
       "image": "Der Wind geht über die Erde hin: das Bild der Betrachtung.\nSo besuchten die alten Könige die Weltgegenden,\nBetrachteten das Volk und spendeten Belehrung.",
@@ -336,6 +364,7 @@
     },
     "21": {
       "name": "Das Durchbeißen",
+      "spelling": "Schï Ho",
       "page": 63,
       "judgement": "Das Durchbeißen hat Gelingen.\nFördernd ist es, Gericht walten zu lassen.",
       "image": "Donner und Blitz: das Bild des Durchbeißens.\nSo festigten die früheren Könige\nDie Gesetze durch klarbestimmte Strafen.",
@@ -350,6 +379,7 @@
     },
     "22": {
       "name": "Die Anmut",
+      "spelling": "Bi",
       "page": 66,
       "judgement": "Anmut hat Gelingen.\nIm Kleinen ist es fördernd, etwas zu unternehmen.",
       "image": "Unten am Berg ist das Feuer: Das Bild der Anmut.\nSo verfährt der Edle bei der Klarstellung\nDer laufenden Angelegenheiten,\nAber er wagt es nicht, danach Streitfragen zu entscheiden.",
@@ -364,6 +394,7 @@
     },
     "23": {
       "name": "Die Zersplitterung",
+      "spelling": "Bo",
       "page": 69,
       "judgement": "Die Zersplitterung. Nicht fördernd ist es, wohin zu gehen.",
       "image": "Der Berg ruht auf der Erde: das Bild der Zersplitterung.\nSo können die Oberen nur durch reiches Spenden an die\nUnteren ihre Stellung sichern.",
@@ -378,6 +409,7 @@
     },
     "24": {
       "name": "Die Wiederkehr (die Wendezeit)",
+      "spelling": "Fu",
       "page": 71,
       "judgement": "Die Wiederkehr. Gelingen.\nAusgang und Eingang ohne Fehl.\nFreunde kommen ohne Makel.\nHin und her geht der Weg.\nAm siebten Tage kommt die Wiederkehr.\nFördernd ist es, zu haben, wohin man geht.",
       "image": "Der Donner inmitten der Erde: Das Bild der Wendezeit.\nSo schlossen die alten Könige zur Sonnwendzeit die Pässe.\nHändler und Fremdlinge wanderten nicht,\nUnd der Herrscher bereiste nicht die Gegenden.",
@@ -392,6 +424,7 @@
     },
     "25": {
       "name": "Die Unschuld (das Unerwartete)",
+      "spelling": "Wu Wang",
       "page": 74,
       "judgement": "Die Unschuld. Erhabenes Gelingen.\nFördernd ist Beharrlichkeit.\nWenn jemand nicht recht ist, so hat er Unglück,\nUnd nicht fördernd ist es, irgend etwas zu unternehmen.",
       "image": "Unter dem Himmel geht der Donner:\nAlle Dinge erlangen den Naturzustand der Unschuld.\nSo pflegten und nährten die alten Könige,\nReich an Tugend und entsprechend der Zeit, alle Wesen.",
@@ -406,6 +439,7 @@
     },
     "26": {
       "name": "Des Großen Zähmungskraft",
+      "spelling": "Da Tschu",
       "page": 76,
       "judgement": "Des Großen Zähmungskraft. Fördernd ist Beharrlichkeit.\nNicht zu Hause essen bringt Heil.\nFördernd ist es, das große Wasser zu durchqueren.",
       "image": "Der Himmel inmitten des Berges:\nDas Bild von des Großen Zähmungskraft.\nSo lernt der Edle viele Worte der Vorzeit\nUnd Taten der Vergangenheit kennen,\nUm dadurch seinen Charakter zu festigen.",
@@ -420,6 +454,7 @@
     },
     "27": {
       "name": "Die Mundwinkel (die Ernährung)",
+      "spelling": "I",
       "page": 79,
       "judgement": "Die Mundwinkel. Beharrlichkeit bringt Heil.\nSieh auf die Ernährung und womit einer selbst sucht,\nSeinen Mund zu füllen.",
       "image": "Unten am Berg ist der Donner: das Bild der Ernährung.\nSo hat der Edle acht auf seine Worte\nUnd ist mäßig im Essen und Trinken.",
@@ -434,6 +469,7 @@
     },
     "28": {
       "name": "Des Großen Übergewicht",
+      "spelling": "Da Go",
       "page": 82,
       "judgement": "Des Großen Übergewicht. Der Firstbalken biegt sich durch.\nFördernd ist es, zu haben, wohin man gehe.\nGelingen.",
       "image": "Der See geht über die Bäume weg:\nDas Bild des Übergewichts im Großen.\nSo ist der Edle, wenn er allein steht, unbesorgt,\nUnd wenn er auf die Welt verzichten mußt, unverzagt.",
@@ -448,6 +484,7 @@
     },
     "29": {
       "name": "Das Abgründige",
+      "spelling": "Kan",
       "page": 84,
       "judgement": "Das wiederholte Abgründige.\nWenn du wahrhaftig bist, so hast du im Herzen Gelingen,\nUnd was du tust, hat Erfolg.",
       "image": "Das Wasser fließt ununterbrochen und kommt ans Ziel:\nDas Bild des wiederholten Abgründigen.\nSo wandelt der Edle in dauernder Tugend\nUnd übt das Geschäft des Lehrens.",
@@ -462,6 +499,7 @@
     },
     "30": {
       "name": "Das Haftende, das Feuer",
+      "spelling": "Li",
       "page": 87,
       "judgement": "Das Haftende. Fördernd ist Beharrlichkeit.\nSie bringt Gelingen. Pflege der Kuh bringt Heil.",
       "image": "Die Helle erhebt sich zweimal: das Bild des Feuers.\nSo erleuchtet der große Mann durch Fortsetzung dieser\nHelle die vier Weltgegenden.",
@@ -476,6 +514,7 @@
     },
     "31": {
       "name": "Die Einwirkung (die Werbung)",
+      "spelling": "Hiän",
       "page": 91,
       "judgement": "Die Einwirkung. Gelingen.\nFördernd ist Beharrlichkeit.\nEin Mädchen nehmen bringt Heil.",
       "image": "Auf dem Berge ist ein See. Das Bild der Einwirkung.\nSo läßt der Edle durch Aufnahmebereitschaft die\nMenschen an sich herankommen.",
@@ -490,6 +529,7 @@
     },
     "32": {
       "name": "Die Dauer",
+      "spelling": "Hong",
       "page": 94,
       "judgement": "Gelingen. Kein Makel.\nFördernd ist Beharrlichkeit.\nFördernd ist, zu haben, wohin man gehe.",
       "image": "Donner und Wind: Das Bild der Dauer.\nSo steht der Edle fest und wandelt seine Richtung nicht.",
@@ -504,6 +544,7 @@
     },
     "33": {
       "name": "Der Rückzug",
+      "spelling": "Dun",
       "page": 96,
       "judgement": "Der Rückzug. Gelingen.\nIm Kleinen ist fördernd Beharrlichkeit.",
       "image": "Unter dem Himmel ist der Berg:\nDas Bild des Rückzugs.\nSo hält der Edle den Gemeinen fern,\nNicht zornig, sondern gemessen.",
@@ -518,6 +559,7 @@
     },
     "34": {
       "name": "Des Großen Macht",
+      "spelling": "Da Dschuang",
       "page": 99,
       "judgement": "Des Großen Macht. Fördernd ist Beharrlichkeit.",
       "image": "Der Donner ist am Himmel droben:\nDas Bild der Macht des Großen.\nSo tritt der Edle nicht auf Wege,\nDie nicht der Ordnung entsprechen.",
@@ -532,6 +574,7 @@
     },
     "35": {
       "name": "Der Fortschritt",
+      "spelling": "Dsin",
       "page": 101,
       "judgement": "Der Fortschritt:\nDer starke Fürst wird geehrt durch Pferde in großer Menge.\nAn einem Tage wird er dreimal empfangen.",
       "image": "Die Sonne steigt über die Erde empor:\nDas Bild des Fortschritts.\nSo macht der Edle selbst seine klaren Anlagen hell.",
@@ -546,6 +589,7 @@
     },
     "36": {
       "name": "Die Verfinsterung des Lichts",
+      "spelling": "Ming I",
       "page": 104,
       "judgement": "Die Verfinsterung des Lichts.\nFördernd ist es, in der Not beharrlich zu sein.",
       "image": "Das Licht ist in die Erde hineingesunken:\nDas Bild der Verfinsterung des Lichts.\nSo lebt der Edle mit der großen Menge:\nEr verhüllt seinen Schein und bleibt doch hell.",
@@ -560,6 +604,7 @@
     },
     "37": {
       "name": "Die Sippe",
+      "spelling": "Gia Jen",
       "page": 106,
       "judgement": "Die Sippe. Fördernd ist die Beharrlichkeit der Frau.",
       "image": "Der Wind kommt aus dem Feuer hervor:\nDas Bild der Sippe.\nSo hat der Edle in seinen Worten die Sache\nUnd in seinem Wandel die Dauer.",
@@ -574,6 +619,7 @@
     },
     "38": {
       "name": "Der Gegensatz",
+      "spelling": "Kui",
       "page": 110,
       "judgement": "Der Gegensatz. In kleinen Sachen Heil!",
       "image": "Oben das Feuer, unten der See:\nDas Bild des Gegensatzes.\nSo behält der Edle bei aller Gemeinschaft seine Besonderheit.",
@@ -588,6 +634,7 @@
     },
     "39": {
       "name": "Das Hemmnis",
+      "spelling": "Giän",
       "page": 112,
       "judgement": "Das Hemmnis: Fördernd ist der Südwesten.\nNicht fördernd ist der Nordosten.\nFördernd ist es, den großen Mann zu sehen.\nBeharrlichkeit ist von Heil!",
       "image": "Auf dem Berg ist das Wasser: Das Bild des Hemmnisses.\nSo wendet sich der Edle seiner eigenen Person zu\nUnd bildet seinen Charakter.",
@@ -602,6 +649,7 @@
     },
     "40": {
       "name": "Die Befreiung",
+      "spelling": "Hiä",
       "page": 115,
       "judgement": "Die Befreiung. Fördernd ist der Südwesten.\nWenn nichts mehr da ist, wohin man zu gehen hätte,\nIst das Wiederkommen von Heil.\nWenn es noch etwas gibt, wohin man gehen muß,\nDann ist Raschheit von Heil.",
       "image": "Donner und Regen erheben sich:\nDas Bild der Befreiung.\nSo verzeiht der Edle Fehler und vergibt die Schuld.",
@@ -616,6 +664,7 @@
     },
     "41": {
       "name": "Die Minderung",
+      "spelling": "Sun",
       "page": 118,
       "judgement": "Minderung verbunden mit Wahrhaftigkeit\nWirkt erhabenes Heil ohne Makel.\nMan kann darin beharrlich sein.\nFördernd ist es, etwas zu unternehmen.\nWie übt man das aus?\nZwei kleine Schüsselchen mag man benützen zum Opfer.",
       "image": "Unten am Berg ist der See: Das Bild der Minderung.\nSo bändigt der Edle seinen Zorn und hemmt seine Triebe.",
@@ -630,6 +679,7 @@
     },
     "42": {
       "name": "Die Mehrung",
+      "spelling": "I",
       "page": 121,
       "judgement": "Die Mehrung. Fördernd ist es, etwas zu unternehmen.\nFördernd ist es, das große Wasser zu durchqueren.",
       "image": "Wind und Donner: Das Bild der Mehrung.\nSo der Edle: sieht er Gutes, so ahmt er es nach,\nHat er Fehler, so legt er sie ab.",
@@ -644,6 +694,7 @@
     },
     "43": {
       "name": "Der Durchbruch (die Entschlossenheit)",
+      "spelling": "Guai",
       "page": 124,
       "judgement": "Der Durchbruch.\nEntschlossen muß man am Hof des Königs\nDie Sache bekanntmachen.\nDer Wahrheit gemäß muß sie verkündet werden. Gefahr!\nMan muß seine eigene Stadt benachrichtigen.\nNicht fördernd ist es, zu den Waffen zu greifen.\nFördernd ist es, etwas zu unternehmen.",
       "image": "Der See ist an den Himmel emporgestiegen:\nDas Bild des Durchbruchs.\nSo spendet der Edle Reichtum nach unten hin\nUnd scheut es, bei seiner Tugend zu verweilen.",
@@ -658,6 +709,7 @@
     },
     "44": {
       "name": "Das Entgegenkommen",
+      "spelling": "Gou",
       "page": 127,
       "judgement": "Das Entgegenkommen. Das Mädchen ist mächtig.\nMan soll ein solches Mädchen nicht heiraten.",
       "image": "Unter dem Himmel ist der Wind:\nDas Bild des Entgegenkommens.\nSo macht es der Fürst beim Verbreiten seiner Befehle\nUnd ihrer Verkündigung an die vier Himmelsgegenden.",
@@ -672,6 +724,7 @@
     },
     "45": {
       "name": "Die Sammlung",
+      "spelling": "Tsui",
       "page": 130,
       "judgement": "Die Sammlung. Gelingen.\nDer König naht sich seinem Tempel.\nFördernd ist es, den großen Mann zu sehen.\nDas bringt Gelingen. Fördernd ist Beharrlichkeit.\nGroße Opfer zu bringen schafft Heil.\nFördernd ist es, etwas zu unternehmen.",
       "image": "Der See ist oberhalb der Erde:\nDas Bild der Sammlung.\nSo erneuert der Edle seine Waffen,\nUm Unvorhergesehenem zu begegnen.",
@@ -686,6 +739,7 @@
     },
     "46": {
       "name": "Das Empordringen",
+      "spelling": "Schong",
       "page": 133,
       "judgement": "Das Empordringen hat erhabenes Gelingen!\nMan muß den großen Mann sehen.\nFürchte dich nicht!\nAufbruch nach Süden bringt Heil.",
       "image": "Inmitten der Erde wächst das Holz:\nDas Bild des Empordringens.\nSo häuft der Edle hingebenden Wesens Kleines,\nUm es zu Hohem und Großem zu bringen.",
@@ -700,6 +754,7 @@
     },
     "47": {
       "name": "Die Bedrängnis (die Erschöpfung)",
+      "spelling": "Kun",
       "page": 135,
       "judgement": "Die Bedrängnis. Gelingen. Beharrlichkeit.\nDer große Mann wirkt Heil. Kein Makel.\nWenn man etwas zu sagen hat, wird es nicht geglaubt.",
       "image": "Im See ist kein Wasser: das Bild der Erschöpfung.\nSo setzt der Edle sein Leben daran,\nUm seinem Willen zu folgen.",
@@ -714,6 +769,7 @@
     },
     "48": {
       "name": "Der Brunnen",
+      "spelling": "Dsing",
       "page": 138,
       "judgement": "Der Brunnen.\nMan mag die Stadt wechseln,\nAber kann nicht den Brunnen wechseln.\nEr nimmt nicht ab und nimmt nicht zu.\nSie kommen und gehen und schöpfen aus dem Brunnen.\nWenn man beinahe das Brunnenwasser erreicht hat,\nAber noch nicht mit dem Seil drunten ist\nOder seinen Krug zerbricht, so bringt das Unheil.",
       "image": "Über dem Holz ist Wasser: das Bild des Brunnens.\nSo ermuntert der Edle das Volk\nUnd ermahnt es, einander zu helfen.",
@@ -728,6 +784,7 @@
     },
     "49": {
       "name": "Die Umwälzung (die Mauserung)",
+      "spelling": "Go",
       "page": 141,
       "judgement": "Die Umwälzung.\nAm eigenen Tag, da findest du Glauben.\nErhabenes Gelingen, fördernd durch Beharrlichkeit.\nDie Reue schwindet.",
       "image": "Im See ist Feuer: das Bild der Umwälzung.\nSo ordnet der Edle die Zeitrechnung\nUnd macht die Zeiten klar.",
@@ -742,6 +799,7 @@
     },
     "50": {
       "name": "Der Tiegel",
+      "spelling": "Ding",
       "page": 144,
       "judgement": "Der Tiegel. Erhabenes Heil. Gelingen.",
       "image": "Über dem Holz ist Feuer: das Bild des Tiegels.\nSo festigt der Edle\nDurch Richtigmachung der Stellung das Schicksal.",
@@ -756,6 +814,7 @@
     },
     "51": {
       "name": "Das Erregende (das Erschüttern, der Donner)",
+      "spelling": "Dschen",
       "page": 148,
       "judgement": "Das Erschüttern bringt Gelingen.\nDas Erschüttern kommt: Hu, Hu!\nLachende Worte: Ha, Ha!\nDas Erschüttern erschreckt hundert Meilen,\nUnd er läßt nicht Opferlöffel und Kelch fallen.",
       "image": "Fortgesetzter Donner: das Bild des Erschütterns.\nSo macht der Edle unter Furcht und Zittern sein Leben recht\nUnd erforscht sich selbst.",
@@ -770,6 +829,7 @@
     },
     "52": {
       "name": "Das Stillehalten, der Berg",
+      "spelling": "Gen",
       "page": 151,
       "judgement": "Stillehalten seines Rückens,\nSo daß er seinen Leib nicht mehr empfindet.\nEr geht in seinen Hof und sieht nicht seine Menschen.\nKein Makel.",
       "image": "Zusammenstehende Berge: Das Bild des Stillehaltens.\nSo geht der Edle mit seinen Gedanken nicht über seine Lage hinaus.",
@@ -784,6 +844,7 @@
     },
     "53": {
       "name": "Die Entwicklung (allmählicher Fortschritt)",
+      "spelling": "Dsiän",
       "page": 154,
       "judgement": "Die Entwicklung. Das Mädchen wird verheiratet. Heil!\nFördernd ist Beharrlichkeit.",
       "image": "Auf dem Berge ist ein Baum: das Bild der Entwicklung.\nSo weilt der Edle in würdiger Tugend,\nUm die Sitten zu bessern.",
@@ -798,6 +859,7 @@
     },
     "54": {
       "name": "Das heiratende Mädchen",
+      "spelling": "Gui Me",
       "page": 157,
       "judgement": "Das heiratende Mädchen. Unternehmungen bringen Unheil.\nNichts, das fördernd wäre.",
       "image": "Oberhalb des Sees ist der Donner:\nDas Bild des heiratenden Mädchens.\nSo erkennt der Edle durch die Ewigkeit des Endes das Vergängliche.",
@@ -812,6 +874,7 @@
     },
     "55": {
       "name": "Die Fülle",
+      "spelling": "Fong",
       "page": 160,
       "judgement": "Die Fülle hat Gelingen.\nDer König erreicht sie.\nSei nicht traurig; du mußt sein wie die Sonne am Mittag.",
       "image": "Donner und Blitz kommen beide: das Bild der Fülle.\nSo entscheidet der Edle die Prozesse und führt die Strafen aus.",
@@ -826,6 +889,7 @@
     },
     "56": {
       "name": "Der Wanderer",
+      "spelling": "Lü",
       "page": 163,
       "judgement": "Der Wanderer. Durch Kleinheit Gelingen.\nDem Wanderer ist Beharrlichkeit von Heil.",
       "image": "Auf dem Berg ist Feuer: das Bild des Wanderers.\nSo ist der Edle klar und vorsichtig in der Anwendung von\nStrafen und verschleppt keine Streitigkeiten.",
@@ -840,6 +904,7 @@
     },
     "57": {
       "name": "Das Sanfte, das Eindringliche, der Wind",
+      "spelling": "Sun",
       "page": 165,
       "judgement": "Das Sanfte. Durch Kleines Gelingen.\nFördernd ist es, zu haben, wohin man geht.\nFördernd ist es, den großen Mann zu sehen.",
       "image": "Einander folgende Winde: das Bild des Sanft-Eindringenden.\nSo verbreitet der Edle seine Gebote\nUnd wirkt seine Geschäfte.",
@@ -854,6 +919,7 @@
     },
     "58": {
       "name": "Das Heitere, der See",
+      "spelling": "Dui",
       "page": 168,
       "judgement": "Das Heitere. Gelingen. Günstig ist Beharrlichkeit.",
       "image": "Aufeinander beruhende Seen: das Bild des Heiteren.\nSo tut sich der Edle mit seinen Freunden zusammen zur\nBesprechung und Einübung.",
@@ -868,6 +934,7 @@
     },
     "59": {
       "name": "Die Auflösung",
+      "spelling": "Huan",
       "page": 170,
       "judgement": "Die Auflösung: Gelingen. Der König naht seinem Tempel.\nFördernd ist es, das große Wasser zu durchqueren.\nFördernd ist Beharrlichkeit.",
       "image": "Der Wind fährt über das Wasser: das Bild der Auflösung.\nSo opferten die alten Könige dem Herrn und bauten Tempel.",
@@ -882,6 +949,7 @@
     },
     "60": {
       "name": "Die Beschränkung",
+      "spelling": "Dsiä",
       "page": 173,
       "judgement": "Beschränkung: Gelingen.\nBittere Beschränkung darf man nicht beharrlich üben.",
       "image": "Oberhalb des Sees ist Wasser:\nDas Bild der Beschränkung.\nSo schafft der Edle Zahl und Maß und untersucht,\nWas Tugend und rechter Wandel ist.",
@@ -896,6 +964,7 @@
     },
     "61": {
       "name": "Innere Wahrheit",
+      "spelling": "Dschung Fu",
       "page": 176,
       "judgement": "Innere Wahrheit: Schweine und Fische. Heil!\nFördernd ist es, das große Wasser zu durchqueren.\nFördernd ist Beharrlichkeit.",
       "image": "Über dem See ist der Wind:\nDas Bild der inneren Wahrheit.\nSo bespricht der Edle die Strafsachen,\nUm Hinrichtungen aufzuhalten.",
@@ -910,6 +979,7 @@
     },
     "62": {
       "name": "Des Kleinen Übergewicht",
+      "spelling": "Siau Go",
       "page": 180,
       "judgement": "Des Kleinen Übergewicht. Gelingen.\nFördernd ist Beharrlichkeit.\nMan mag kleine Dinge tun, man soll nicht große Dinge tun.\nDer fliegende Vogel bringt die Botschaft:\nEs ist nicht gut, nach oben zu streben,\nEs ist gut, unten zu bleiben. Großes Heil.",
       "image": "Auf dem Berg ist der Donner:\nDas Bild von des Kleinen Übergewicht.\nSo legt der Edle im Wandel\nDas Übergewicht auf die Ehrerbietung.\nBei Trauerfällen legt er das Übergewicht auf die Trauer.\nBei seinen Ausgaben legt er\nDas Übergewicht auf die Sparsamkeit.",
@@ -924,6 +994,7 @@
     },
     "63": {
       "name": "Nach der Vollendung",
+      "spelling": "Gi Dsi",
       "page": 183,
       "judgement": "Gelingen im Kleinen. Fördernd ist Beharrlichkeit.\nIm Anfang Heil, am Ende Wirren.",
       "image": "Das Wasser ist oberhalb des Feuers:\nDas Bild des Zustands nach der Vollendung.\nSo bedenkt der Edle das Unglück\nUnd rüstet sich im voraus dagegen.",
@@ -938,6 +1009,7 @@
     },
     "64": {
       "name": "Vor der Vollendung",
+      "spelling": "We Dsi",
       "page": 187,
       "judgement": "Vor der Vollendung: Gelingen.\nWenn aber der kleine Fuchs,\nWenn er beinahe den Übergang vollendet hat,\nMit dem Schwanz ins Wasser kommt,\nDann ist nichts, das fördernd wäre.",
       "image": "Das Feuer ist oberhalb des Wassers:\nDas Bild des Zustands vor dem Übergang.\nSo ist der Edle vorsichtig in der Unterscheidung der Dinge,\nDamit jedes auf seinen Platz kommt.",

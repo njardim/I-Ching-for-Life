@@ -11,6 +11,7 @@ import '../language.dart';
 import '../theme.dart';
 import '../widgets/ask_once.dart';
 import '../widgets/controls.dart';
+import '../widgets/passage.dart' show RuleBeforeActions;
 import '../widgets/sheet.dart';
 import '../widgets/tags.dart';
 import 'backup.dart';
@@ -182,8 +183,7 @@ class _RecordScreenState extends State<RecordScreen> {
               : Texts(library: texts, child: _Notes(remarks.notes)),
         ),
       ),
-      const SizedBox(height: 18),
-      const Rule(seed: 9),
+      const RuleBeforeActions(),
       TextAction(
         phrases(Phrase.share),
         onPressed: () => openPage<void>(

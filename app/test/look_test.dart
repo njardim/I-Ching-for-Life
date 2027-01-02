@@ -185,7 +185,7 @@ void main() {
         await press(tester, find.text('Começar'));
         await throwAll(tester);
         await press(tester, find.text('Ler'));
-        await press(tester, find.text('Linhas mutáveis'));
+        await press(tester, find.text('Linhas do hexagrama'));
         await expectPicture('changing-$paper');
       });
 

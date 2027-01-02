@@ -22,7 +22,7 @@ We know guideline 4.3(b) and built the app to be a different experience from wha
 
 4. Nothing that pulls the reader back: no notifications, streaks, points or rewards.
 
-5. A book to learn from. Learn has 16 chapters: how a hexagram is read, the eight trigrams, the history of the book and the sources we used. It says honestly that the book began as an oracle and became a book of wisdom.
+5. A book to learn from. Learn has 17 chapters: how a hexagram is read, the eight trigrams, the history of the book and the sources we used. It says honestly that the book began as an oracle and became a book of wisdom.
 
 6. A calm, original design, drawn by the app itself with brush, ink and paper, that works with VoiceOver, Reduce Motion and text at 200%.
 

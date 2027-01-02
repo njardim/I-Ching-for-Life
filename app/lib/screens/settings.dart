@@ -88,6 +88,16 @@ class SettingsScreen extends StatelessWidget {
           settings.paper,
           (paper) => settings.paper = paper,
         ),
+        const SizedBox(height: 10),
+        choices(
+          Phrase.textSize,
+          {
+            TextSize.normal: phrases(Phrase.textNormal),
+            TextSize.large: phrases(Phrase.textLarge),
+          },
+          settings.textSize,
+          (size) => settings.textSize = size,
+        ),
         const SizedBox(height: 8),
         const Rule(seed: 12),
         const SizedBox(height: 4),
