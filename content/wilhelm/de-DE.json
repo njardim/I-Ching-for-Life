@@ -1,6 +1,56 @@
 {
   "edition": "wilhelm",
   "language": "de-DE",
+  "trigrams": {
+    "heaven": {
+      "name": "Das Schöpferische",
+      "page": "V",
+      "image": "Himmel",
+      "quality": "stark"
+    },
+    "earth": {
+      "name": "Das Empfangende",
+      "page": "V",
+      "image": "Erde",
+      "quality": "hingebend"
+    },
+    "thunder": {
+      "name": "Das Erregende",
+      "page": "V",
+      "image": "Donner",
+      "quality": "bewegend"
+    },
+    "water": {
+      "name": "Das Abgründige",
+      "page": "V",
+      "image": "Wasser",
+      "quality": "gefährlich"
+    },
+    "mountain": {
+      "name": "Das Stillehalten",
+      "page": "V",
+      "image": "Berg",
+      "quality": "ruhend"
+    },
+    "wind": {
+      "name": "Das Sanfte",
+      "page": "V",
+      "image": "Wind, Holz",
+      "quality": "eindringend"
+    },
+    "fire": {
+      "name": "Das Haftende",
+      "page": "V",
+      "image": "Feuer",
+      "quality": "leuchtend"
+    },
+    "lake": {
+      "name": "Das Heitere",
+      "page": "V",
+      "image": "See",
+      "quality": "fröhlich"
+    }
+  },
   "hexagrams": {
     "1": {
       "name": "Das Schöpferische",

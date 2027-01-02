@@ -612,3 +612,32 @@ Settings, under the choice, and from the end of Learn.
 - **Baynes is named, not quoted.** What the page says comes from the notes of that edition, which
   the owner sent, and not from its text of the hexagrams.
 - **Where no edition is released the two links are hidden**, and the page with them.
+
+## 2027-01-02: a translation is chosen whole, and each one is a module (specification 6.5)
+
+Asked for by the owner after trying 0.9.0. It replaces two decisions of the day before: that the
+names and the trigrams stay ours, and that the page says whose text it is.
+
+- **The names are the author's**, in the title, the list, the journal, the reading and what is shared.
+  Legge does not translate them: in his text hexagram 1 is *Kh*ien. They are the names at the head of
+  each hexagram, and the 64 headings of Legge were looked at again on the pages. So 38 now has the
+  *Kh* in italics, as its heading has, while the text below it has not.
+- **The trigrams are the author's too**, each from the one table where he gives them all together:
+  Legge, page 32, "Fû-hsî's trigrams"; Wilhelm, volume 1, page V of the introduction. The table has
+  the name, what the trigram stands for and its quality. The names begin with a capital, as at the head
+  of the hexagrams made of the same trigram twice. What we say of a trigram above or below is our
+  interpretation, and goes as the rest of it does.
+- **What stays ours** is what they did not write: the interface, with "Judgement" and "Image", the three
+  questions, the notes on the sources, and Learn, which teaches the trigrams in our words.
+- **No note on the page.** Who chose a translation knows it. The name of the author is still in what is
+  shared, which others read, and in a saved reading whose text is not the one in use now.
+- **The rule above the questions is the one above the sections**, no longer mirrored, and the page of a
+  hexagram has it too.
+- **A module has one switch**, `"on"`, in `content/editions.json` or `content/languages.json`. A
+  section of a page that speaks of reading a translation names it in `"editions"`, and is hidden with
+  it. So Learn no longer names the two in "Our sources" as texts to choose: the page that compares them
+  does. `app/test/modules_test.dart` runs the app without each translation, without both and without
+  each language.
+- **A switch does not take the file out of the app.** If a licence ends, the folder goes too, with its
+  lines in `content/pubspec.yaml` and `content/editions.json`. A saved reading in those words then shows
+  ours, which it also keeps.

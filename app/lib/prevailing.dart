@@ -33,7 +33,7 @@ PrevailingText prevailingText(Passage passage, Reading reading, Library texts) {
           ? phrases(Phrase.prevailsJudgement)
           : phrases(Phrase.prevailsTransformed, {
               'n': n,
-              'name': texts.hexagrams[n]?.name ?? hexagram.pinyin,
+              'name': texts.nameOf(n) ?? hexagram.pinyin,
             }),
       place: '$n.judgement',
       chinese: classic.judgement,

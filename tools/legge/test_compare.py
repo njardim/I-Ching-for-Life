@@ -24,12 +24,25 @@ TRIGRAMS = {
     "000": "earth",
 }
 
+# The same trigrams in the file of the texts.
+NAMES = {
+    "111": "heaven",
+    "110": "lake",
+    "101": "fire",
+    "100": "thunder",
+    "011": "wind",
+    "010": "water",
+    "001": "mountain",
+    "000": "earth",
+}
+
 
 class LeggeTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         file = json.loads(compare.TEXT.read_text(encoding="utf-8"))
         cls.hexagrams = file["hexagrams"]
+        cls.trigrams = file["trigrams"]
         spec = (compare.ROOT / "docs" / "SPEC.md").read_text(encoding="utf-8")
         cls.figures = dict(re.findall(r"(\d+):[^\s:|]+:[^:|]+:([01]{6})", spec))
 
@@ -60,6 +73,15 @@ class LeggeTest(unittest.TestCase):
                 with self.subTest(number):
                     image = hexagram["image"].lower()
                     self.assertRegex(image, TRIGRAMS[trigram])
+
+    def test_the_table_of_the_trigrams(self):
+        # Its words stand sideways, and were copied from the page.
+        self.assertEqual(set(self.trigrams), set(NAMES.values()))
+        for figure, name in NAMES.items():
+            with self.subTest(name):
+                trigram = self.trigrams[name]
+                self.assertEqual(trigram["page"], 32)
+                self.assertRegex(trigram["image"].lower(), TRIGRAMS[figure])
 
     def test_only_what_the_printer_used(self):
         for number, hexagram in self.hexagrams.items():

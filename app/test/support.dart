@@ -203,6 +203,7 @@ Future<FakeDevice> openApp(
   List<LineValue>? coins,
   VirtualCasting Function()? newCasting,
   DateTime? now,
+  AssetBundle? bundle,
 }) async {
   device ??= FakeDevice();
   tester.view
@@ -214,7 +215,9 @@ Future<FakeDevice> openApp(
   addTearDown(tester.view.reset);
   addTearDown(tester.platformDispatcher.clearAllTestValues);
   final phone = device;
-  final start = await tester.runAsync(() => Start.load(phone, preview: true));
+  final start = await tester.runAsync(
+    () => Start.load(phone, bundle: bundle, preview: true),
+  );
   await tester.pumpWidget(
     RepaintBoundary(
       child: IChingApp(
@@ -228,6 +231,34 @@ Future<FakeDevice> openApp(
   );
   await tester.pumpAndSettle();
   return device;
+}
+
+/// A letter of our alphabet.
+final _letter = RegExp(r'\p{Script=Latin}', unicode: true);
+
+/// Expects nothing of [page] to be cut at the sides, and no word in two.
+void expectWhole(WidgetTester tester, String page) {
+  final width = tester.view.physicalSize.width / tester.view.devicePixelRatio;
+  // Nothing is cut at the sides and no word is broken in two.
+  for (final text in find.byType(RichText).evaluate()) {
+    final paragraph = text.renderObject! as RenderParagraph;
+    final own = paragraph.size.width;
+    // As it is seen: a picture to share is shown smaller than it is.
+    final left = paragraph.localToGlobal(Offset.zero).dx;
+    final right = paragraph.localToGlobal(Offset(own, 0)).dx;
+    final where = '$page: ${paragraph.text.toPlainText()}';
+    expect(left, greaterThanOrEqualTo(-.5), reason: where);
+    expect(right, lessThanOrEqualTo(width + .5), reason: where);
+    // A line of Chinese breaks after any character, whatever width the
+    // engine says that it needs.
+    if (_letter.hasMatch(paragraph.text.toPlainText())) {
+      expect(
+        paragraph.getMinIntrinsicWidth(double.infinity),
+        lessThanOrEqualTo(own + .5),
+        reason: where,
+      );
+    }
+  }
 }
 
 /// Brings [finder] into view and touches it.

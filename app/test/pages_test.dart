@@ -39,9 +39,6 @@ class _TapTargets extends MinimumTapTargetGuideline {
   }
 }
 
-/// A letter of our alphabet.
-final _letter = RegExp(r'\p{Script=Latin}', unicode: true);
-
 /// Hexagram 1 with six old lines: the longest answer there is.
 final _longest = List.filled(6, LineValue.oldYang);
 
@@ -356,26 +353,7 @@ void main() {
       );
       await visit(tester, device, words, (page) async {
         expect(tester.takeException(), isNull, reason: page);
-        // Nothing is cut at the sides and no word is broken in two.
-        for (final text in find.byType(RichText).evaluate()) {
-          final paragraph = text.renderObject! as RenderParagraph;
-          final width = paragraph.size.width;
-          // As it is seen: a picture to share is shown smaller than it is.
-          final left = paragraph.localToGlobal(Offset.zero).dx;
-          final right = paragraph.localToGlobal(Offset(width, 0)).dx;
-          final where = '$page: ${paragraph.text.toPlainText()}';
-          expect(left, greaterThanOrEqualTo(-.5), reason: where);
-          expect(right, lessThanOrEqualTo(320.5), reason: where);
-          // A line of Chinese breaks after any character, whatever width the
-          // engine says that it needs.
-          if (_letter.hasMatch(paragraph.text.toPlainText())) {
-            expect(
-              paragraph.getMinIntrinsicWidth(double.infinity),
-              lessThanOrEqualTo(width + .5),
-              reason: where,
-            );
-          }
-        }
+        expectWhole(tester, page);
       });
     });
 

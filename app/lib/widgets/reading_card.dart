@@ -78,7 +78,7 @@ class ReadingCard extends StatelessWidget {
                     place: _,
                     essence: _,
                   )) ...[
-                    Text(title, style: ink.text(17, strong: true)),
+                    Text.rich(markedSpan(title, ink.text(17, strong: true))),
                     const SizedBox(height: 4),
                     if (rendering != null)
                       RenderingText(rendering, size: 26, height: 1.24)
@@ -108,9 +108,9 @@ class ReadingCard extends StatelessWidget {
                       SmallHexagram(transformed.pattern, size: 26),
                       const SizedBox(width: 12),
                       Expanded(
-                        child: Text(
-                          nameOf(transformed, texts),
-                          style: ink.text(19, height: 1.2),
+                        child: HexagramName(
+                          transformed,
+                          ink.text(19, height: 1.2),
                         ),
                       ),
                     ],

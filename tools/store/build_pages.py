@@ -122,7 +122,7 @@ def main() -> int:
         return 1
     languages = read("content/languages.json")
     if not draft:
-        languages = [entry for entry in languages if entry["status"] == "released"]
+        languages = [e for e in languages if e["on"] and e["status"] == "released"]
         if not languages:
             print("No language is released yet.", file=sys.stderr)
             return 1

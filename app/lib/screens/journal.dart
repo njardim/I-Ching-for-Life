@@ -14,9 +14,9 @@ import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
 import '../widgets/ink_field.dart';
 import '../widgets/passage.dart';
+import '../widgets/rendering_text.dart';
 import '../widgets/sheet.dart';
 import '../widgets/tags.dart';
-import '../widgets/whole_words.dart';
 import 'backup.dart';
 import 'hexagrams.dart';
 import 'record.dart';
@@ -155,7 +155,7 @@ class _JournalScreenState extends State<JournalScreen> {
             TextAction(
               number == null
                   ? phrases(Phrase.anyHexagram)
-                  : nameOf(Hexagram.byNumber(number), texts),
+                  : unmarked(nameOf(Hexagram.byNumber(number), texts)),
               size: 19,
               onPressed: () => _choose(set),
             ),
@@ -256,7 +256,7 @@ class _Row extends StatelessWidget {
                       color: asked ? ink.ink : ink.soft,
                     ),
                   ),
-                  WholeWords(nameOf(cast, texts), ink.text(17, height: 1.35)),
+                  HexagramName(cast, ink.text(17, height: 1.35)),
                   Text(
                     phrases.date(consultation.day.asDateTime),
                     style: ink.text(17, color: ink.soft, height: 1.35),

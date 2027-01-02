@@ -9,6 +9,7 @@ import 'package:iching/screens/journal.dart';
 import 'package:iching/screens/record.dart';
 import 'package:iching/screens/save.dart';
 import 'package:iching/widgets/hexagram.dart';
+import 'package:iching/widgets/passage.dart';
 import 'package:iching_core/iching_core.dart';
 import 'package:iching_journal/iching_journal.dart';
 
@@ -399,10 +400,15 @@ void main() {
 
     /// The names of the hexagrams in the list.
     List<String> rows() => [
-      for (final text in find.byType(Text).evaluate())
-        if ((text.widget as Text).data case final data?
-            when RegExp(r'^\d+, \D+$').hasMatch(data))
-          data,
+      for (final name in find.byType(HexagramName).evaluate())
+        find
+            .descendant(
+              of: find.byWidget(name.widget),
+              matching: find.byType(RichText),
+            )
+            .evaluate()
+            .map((text) => (text.widget as RichText).text.toPlainText())
+            .single,
     ];
 
     testWidgets('by words, without minding accents', (tester) async {

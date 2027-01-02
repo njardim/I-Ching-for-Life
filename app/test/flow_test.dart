@@ -183,7 +183,11 @@ void main() {
 
       // The line that prevails is open, titled like the others; the one that
       // does not prevail waits for the reader behind its title.
-      Color? colour(Finder text) => tester.widget<Text>(text).style?.color;
+      Color? colour(Finder text) {
+        final Text(:style, :textSpan) = tester.widget(text);
+        return (style ?? textSpan?.style)?.color;
+      }
+
       expect(
         colour(find.text('Prevalece a linha 5').last),
         colour(find.text('Linha 3')),
@@ -228,26 +232,32 @@ void main() {
     });
   });
 
-  testWidgets('a rule brushed the other way comes before the questions', (
+  testWidgets('the same rule is above the sections and above the questions', (
     tester,
   ) async {
+    void hasTwoRules() {
+      final rules = find.byType(Rule);
+      expect(rules, findsNWidgets(2));
+      final [first, last] = [...tester.widgetList<Rule>(rules)];
+      expect(last.seed, first.seed);
+      final sections = find.byType(FoldingSection);
+      double top(Finder finder) => tester.getTopLeft(finder).dy;
+      expect(top(rules.first), lessThan(top(sections.first)));
+      expect(top(rules.last), greaterThan(top(sections.last)));
+      expect(
+        top(rules.last),
+        lessThan(top(find.text('Três perguntas para pensar'))),
+      );
+    }
+
     await openApp(tester, coins: _sixtyLine3);
     await tester.tap(find.text('Começar'));
     await tester.pumpAndSettle();
     await throwAll(tester);
     await press(tester, find.text('Ler'));
-    final rules = tester.widgetList<Rule>(find.byType(Rule)).toList();
-    expect([for (final rule in rules) rule.mirrored], [false, true]);
-    final mirrored = find.byWidgetPredicate((w) => w is Rule && w.mirrored);
-    final questions = find.byType(ReflectionQuestions);
-    expect(
-      tester.getBottomLeft(mirrored).dy,
-      lessThanOrEqualTo(tester.getTopLeft(questions).dy),
-    );
-    expect(
-      tester.getTopLeft(mirrored).dy,
-      greaterThan(tester.getBottomLeft(find.text('Trigramas')).dy),
-    );
+    hasTwoRules();
+    await press(tester, find.text('Ver este hexagrama'));
+    hasTwoRules();
   });
 
   testWidgets('each throw is decided at the tap, before it is shown', (

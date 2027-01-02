@@ -18,17 +18,18 @@ enum ContentStatus {
   released,
 }
 
-/// A language the app has texts for.
+/// A language the app has texts for. It is a module: see [isOn].
 @immutable
 final class Language {
   /// A language and its state.
-  const Language(this.code, this.name, this.status);
+  const Language(this.code, this.name, this.status, {this.isOn = true});
 
   /// Reads one entry of `languages.json`.
   factory Language.fromJson(Json json) => Language(
     json['code']! as String,
     json['name']! as String,
     ContentStatus.values.byName(json['status']! as String),
+    isOn: json['on']! as bool,
   );
 
   /// Its full code, always with the region: `pt-PT`, never `pt`.
@@ -40,6 +41,10 @@ final class Language {
   /// Whether users may see it.
   final ContentStatus status;
 
+  /// Whether the app offers it at all. Off, the app is as if it did not exist,
+  /// in every build, and nothing else needs to change.
+  final bool isOn;
+
   /// The language alone: `pt`.
   String get base => code.split('-').first;
 
@@ -47,17 +52,19 @@ final class Language {
   String get region => code.split('-').last;
 }
 
-/// A translation by somebody else, which the user may read in place of ours.
+/// A translation by somebody else, which the user may read in place of ours. It
+/// is a module: see [isOn].
 @immutable
 final class Edition {
   /// An edition, how far it has come and the [languages] it is in.
-  const Edition(this.id, this.status, this.languages);
+  const Edition(this.id, this.status, this.languages, {this.isOn = true});
 
   /// Reads one entry of `editions.json`.
   factory Edition.fromJson(Json json) => Edition(
     json['id']! as String,
     ContentStatus.values.byName(json['status']! as String),
     List.unmodifiable((json['languages']! as List).cast<String>()),
+    isOn: json['on']! as bool,
   );
 
   /// Its name for the settings, for the journal and for its folder: `legge`.
@@ -65,6 +72,11 @@ final class Edition {
 
   /// Whether users may see it.
   final ContentStatus status;
+
+  /// Whether the app offers it at all. Off, the app is as if it did not exist,
+  /// in every build, and nothing else needs to change. Only the readings that
+  /// were saved with its words keep them.
+  final bool isOn;
 
   /// The full codes of the languages it is in. The first is the one it was
   /// written in, for the readers whose language is not among them.
@@ -81,9 +93,7 @@ final class EditionWords {
   /// Reads one entry of `editions.json` in the folder of a language.
   EditionWords.fromJson(this.id, Json json)
     : name = json['name']! as String,
-      author = json['author']! as String,
-      about = json['about']! as String,
-      note = json['note']! as String;
+      about = json['about']! as String;
 
   /// Which edition.
   final String id;
@@ -91,14 +101,8 @@ final class EditionWords {
   /// Who wrote it and when.
   final String name;
 
-  /// Who wrote it, in one word.
-  final String author;
-
   /// What it is, for who is choosing.
   final String about;
-
-  /// What the reader must know beside its texts.
-  final String note;
 }
 
 /// What the Chinese of one hexagram says, in the words of one translator.
@@ -148,11 +152,33 @@ final class EditionHexagram {
   /// The full code of its language.
   final String language;
 
-  /// How the author writes the Chinese name.
+  /// What the author calls it: in Legge, the Chinese name as he spells it.
   final String name;
 
   /// What the Chinese says, for the author.
   final Rendering rendering;
+}
+
+/// One trigram of an [Edition], from the table of its author.
+@immutable
+final class EditionTrigram {
+  /// Reads one entry of the file of an edition, which has its `"language"`.
+  EditionTrigram.fromJson(this.json)
+    : name = json['name']! as String,
+      image = json['image']! as String,
+      quality = json['quality']! as String;
+
+  /// What it was read from.
+  final Json json;
+
+  /// What the author calls it.
+  final String name;
+
+  /// What it stands for in nature, for the author.
+  final String image;
+
+  /// Its quality, for the author.
+  final String quality;
 }
 
 /// The Chinese of one hexagram, from `classic.json`.
@@ -322,8 +348,9 @@ final class TrigramText {
 @immutable
 final class PageSection {
   /// Reads `{"title": …, "text": […]}`, with a `"figure"` if it has one, a
-  /// `"part"` if one begins with it, a `"basis"` if it teaches something and
-  /// `"compared"` if it sets the translations of a line side by side.
+  /// `"part"` if one begins with it, a `"basis"` if it teaches something,
+  /// `"compared"` if it sets the translations of a line side by side and
+  /// `"editions"` if it speaks of some.
   PageSection.fromJson(Json json)
     : part = json['part'] as String?,
       title = json['title']! as String,
@@ -336,6 +363,9 @@ final class PageSection {
         final Json compared => ComparedLine.fromJson(compared),
         _ => null,
       },
+      editions = List.unmodifiable(
+        (json['editions'] as List? ?? const []).cast<String>(),
+      ),
       basis = List.unmodifiable(
         (json['basis'] as List? ?? const []).cast<String>(),
       );
@@ -354,6 +384,10 @@ final class PageSection {
 
   /// A line that the app shows after them in every translation.
   final ComparedLine? compared;
+
+  /// The `id` of each [Edition] it speaks of. The app shows it only while it
+  /// offers all of them.
+  final List<String> editions;
 
   /// Where it comes from. Only the pages that teach something have it.
   final List<String> basis;

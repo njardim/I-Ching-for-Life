@@ -4,28 +4,33 @@ import 'package:iching_content/iching_content.dart';
 
 import 'preview.dart';
 
-/// The languages that users may see.
+/// The languages that users may see: those that are on and released.
 List<Language> visibleLanguages(
   List<Language> all, {
   bool preview = isPreview,
 }) => [
   for (final language in all)
-    if (preview || language.status == ContentStatus.released) language,
+    if (language.isOn && (preview || language.status == ContentStatus.released))
+      language,
 ];
 
-/// The editions that users may see, besides our own texts.
-List<Edition> visibleEditions(List<Edition> all, {bool preview = isPreview}) =>
-    [
-      for (final edition in all)
-        if (preview || edition.status == ContentStatus.released) edition,
-    ];
+/// The editions that users may see, besides our own texts: those that are on and
+/// released.
+List<Edition> visibleEditions(
+  List<Edition> all, {
+  bool preview = isPreview,
+}) => [
+  for (final edition in all)
+    if (edition.isOn && (preview || edition.status == ContentStatus.released))
+      edition,
+];
 
 /// The edition to use: the one [chosen] in the settings, or null for ours.
 Edition? chooseEdition(List<Edition> visible, String? chosen) =>
     visible.where((edition) => edition.id == chosen).firstOrNull;
 
 /// The language to use: the one [chosen] in the settings, or the first of the
-/// system's list that we have, or English.
+/// system's list that we have, or English, or the first while English is off.
 ///
 /// A language is matched by its name alone, so that every setting of it gets our
 /// one version: a phone in pt-BR gets pt-PT, and one in en-US gets en-GB.
@@ -44,7 +49,9 @@ Language chooseLanguage(
   }
   return visible.firstWhere(
     (language) => language.base == 'en',
-    orElse: () => throw StateError('No language is released'),
+    orElse: () => visible.isEmpty
+        ? throw StateError('No language is released')
+        : visible.first,
   );
 }
 
@@ -56,6 +63,11 @@ Locale localeOfCode(String code) {
   final [language, region] = code.split('-');
   return Locale(language, region);
 }
+
+/// The locale of the words of the edition in use among [texts], for a screen
+/// reader. Null while they are ours, in the language of everything else.
+Locale? localeOfEdition(Library texts) =>
+    texts.edition == null ? null : localeOfCode(texts.renderingLanguage);
 
 /// The texts of the language in use, for everything below.
 class Texts extends InheritedWidget {

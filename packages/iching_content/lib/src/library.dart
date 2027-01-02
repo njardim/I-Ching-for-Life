@@ -13,6 +13,7 @@ final class Library {
     required this.edition,
     required this.editionWords,
     required this.edited,
+    required this.editedTrigrams,
     required this.classic,
     required this.hexagrams,
     required this.trigrams,
@@ -49,15 +50,21 @@ final class Library {
       for (final number in classic.keys)
         json('$code/hexagrams/${hexagramFile(number)}'),
     ]);
+    final file = edition == null
+        ? const <String, Object?>{}
+        : await json('${edition.id}/${edition.languageFor(language)}.json');
     return Library._(
       language: language,
       edition: words[edition?.id],
       editionWords: words,
-      edited: edition == null
-          ? const {}
-          : _edited(
-              await json('${edition.id}/${edition.languageFor(language)}.json'),
-            ),
+      edited: {
+        for (final MapEntry(:key, :value) in _edited(file, 'hexagrams'))
+          int.parse(key): EditionHexagram.fromJson(value),
+      },
+      editedTrigrams: {
+        for (final MapEntry(:key, :value) in _edited(file, 'trigrams'))
+          key: EditionTrigram.fromJson(value),
+      },
       classic: classic,
       hexagrams: {
         for (final text in hexagrams.map(HexagramText.fromJson))
@@ -79,14 +86,15 @@ final class Library {
     );
   }
 
-  /// The hexagrams of the file of an edition, each with the language of all.
-  static Map<int, EditionHexagram> _edited(Json file) => {
-    for (final MapEntry(:key, :value) in (file['hexagrams']! as Json).entries)
-      int.parse(key): EditionHexagram.fromJson({
-        'language': file['language'],
-        ...value! as Json,
-      }),
-  };
+  /// The [kind] of texts of the [file] of an edition, if there is one, each with
+  /// the language of all.
+  static Iterable<MapEntry<String, Json>> _edited(Json file, String kind) =>
+      (file[kind] as Json? ?? const {}).entries.map(
+        (entry) => MapEntry(entry.key, {
+          'language': file['language'],
+          ...entry.value! as Json,
+        }),
+      );
 
   /// The editions in `editions.json`, in the order they are offered. Ours is
   /// not among them.
@@ -113,6 +121,9 @@ final class Library {
   /// The hexagrams of the [edition], by number.
   final Map<int, EditionHexagram> edited;
 
+  /// The trigrams of the [edition], by the name of the engine's `Trigram`.
+  final Map<String, EditionTrigram> editedTrigrams;
+
   /// The full code of the language of the renderings, which an edition may not
   /// share with the rest.
   String get renderingLanguage =>
@@ -131,6 +142,10 @@ final class Library {
   Rendering? renderingOf(int number) => edition == null
       ? hexagrams[number]?.rendering
       : edited[number]?.rendering;
+
+  /// What a hexagram is called by who the user chose to read, with the marks of
+  /// an edition. Null if a library made [withSnapshot] does not have it.
+  String? nameOf(int number) => edited[number]?.name ?? hexagrams[number]?.name;
 
   /// Our texts of a hexagram if its interpretation may be shown: it explains our
   /// rendering, and never stands beside that of somebody else.
@@ -166,9 +181,15 @@ final class Library {
       if (_notesOf(number) case final notes when notes.isNotEmpty)
         'notes/$number': jsonEncode(notes),
     },
-    for (final name in trigrams)
+    for (final name in trigrams) ...{
       'trigram/$name': jsonEncode(this.trigrams[name]!.json),
+      if ((edition, editedTrigrams[name]) case (final edition?, final text?))
+        '${edition.id}$_trigrams/$name': jsonEncode(text.json),
+    },
   };
+
+  /// What follows the `id` of an edition in the names of its trigrams.
+  static const _trigrams = '-trigram';
 
   Map<String, String> _notesOf(int number) => {
     for (final MapEntry(key: place, value: note) in sourceNotes.entries)
@@ -203,6 +224,13 @@ final class Library {
       edited: edition == null
           ? const {}
           : read(edition.id, int.parse, EditionHexagram.fromJson),
+      editedTrigrams: edition == null
+          ? const {}
+          : read(
+              '${edition.id}$_trigrams',
+              (name) => name,
+              EditionTrigram.fromJson,
+            ),
       classic: read('classic', int.parse, ClassicHexagram.fromJson),
       hexagrams: read('hexagram', int.parse, HexagramText.fromJson),
       trigrams: read('trigram', (name) => name, TrigramText.fromJson),

@@ -141,33 +141,83 @@ Future<void> main() async {
             expect(rendering.lines, hasLength(6), reason: '$number');
             expect(rendering.allLines != null, number <= 2, reason: '$number');
             expect(library.interpretationOf(number), isNull);
+            expect(library.nameOf(number), library.edited[number]!.name);
+            expect(library.nameOf(number), isNotEmpty);
             expect(library.hexagrams[number]!.questions, hasLength(3));
           }
+          expect(library.editedTrigrams.keys.toSet(), {
+            for (final trigram in Trigram.values) trigram.name,
+          });
+        }
+      });
+
+      test('calls a trigram as it calls the hexagram made of two', () async {
+        final library = await Library.load(
+          read,
+          languages.first,
+          edition: edition,
+        );
+        for (final trigram in Trigram.values) {
+          final doubled = Hexagram.all.singleWhere(
+            (hexagram) =>
+                hexagram.upper == trigram && hexagram.lower == trigram,
+          );
+          final text = library.editedTrigrams[trigram.name]!;
+          // Legge writes Khân in his table and Khan at the head of 29.
+          String plain(String name) => name.replaceAll('â', 'a');
+          expect(
+            plain(library.nameOf(doubled.number)!),
+            startsWith(plain(text.name)),
+          );
+          expect(text.image, isNotEmpty);
+          expect(text.quality, isNotEmpty);
         }
       });
 
       test('the app says what it is, in every language', () {
         for (final library in libraries.values) {
           final words = library.editionWords[edition.id]!;
-          for (final text in [words.author, words.about, words.note]) {
-            expect(text, isNotEmpty);
-          }
-          expect(words.name, contains(words.author));
-          expect(words.note, contains(words.author));
+          expect(words.name, isNotEmpty);
+          expect(words.about, contains(words.name.split(',').first));
         }
       });
     });
   }
 
-  test('what Learn says can be chosen can be chosen', () {
-    // "Our sources" names the editions, so they are released with the first
-    // language.
+  test('an edition that is on is released with the first language', () {
+    // The stores speak of them.
     if (languages.any((l) => l.status == ContentStatus.released)) {
-      for (final edition in editions) {
+      for (final edition in editions.where((edition) => edition.isOn)) {
         expect(edition.status, ContentStatus.released, reason: edition.id);
       }
     }
   });
+
+  test('at least one language is on', () {
+    expect(languages.where((language) => language.isOn), isNotEmpty);
+  });
+
+  test(
+    'only a section that is hidden with an edition speaks of reading it',
+    () {
+      for (final library in libraries.values) {
+        for (final sections in library.pages.values) {
+          for (final section in sections) {
+            expect(
+              editions.map((edition) => edition.id),
+              containsAll(section.editions),
+            );
+            // The line compared is shown for the editions that are on.
+            for (final edition in editions) {
+              if (section.title == library.editionWords[edition.id]!.name) {
+                expect(section.editions, [edition.id]);
+              }
+            }
+          }
+        }
+      }
+    },
+  );
 
   for (final language in languages) {
     group(language.code, () {

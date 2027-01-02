@@ -1,6 +1,56 @@
 {
   "edition": "legge",
   "language": "en-GB",
+  "trigrams": {
+    "heaven": {
+      "name": "_Kh_ien",
+      "page": 32,
+      "image": "Heaven, the sky.",
+      "quality": "Untiring strength; power."
+    },
+    "lake": {
+      "name": "Tui",
+      "page": 32,
+      "image": "Water, collected as in a marsh or lake.",
+      "quality": "Pleasure; complacent satisfaction."
+    },
+    "fire": {
+      "name": "Lî",
+      "page": 32,
+      "image": "Fire, as in lightning; the sun.",
+      "quality": "Brightness; elegance."
+    },
+    "thunder": {
+      "name": "_K_ăn",
+      "page": 32,
+      "image": "Thunder.",
+      "quality": "Moving, exciting power."
+    },
+    "wind": {
+      "name": "Sun",
+      "page": 32,
+      "image": "The wind; wood.",
+      "quality": "Flexibility; penetration."
+    },
+    "water": {
+      "name": "Khân",
+      "page": 32,
+      "image": "Water, as in rain, clouds, springs, streams, and defiles. The moon.",
+      "quality": "Peril; difficulty."
+    },
+    "mountain": {
+      "name": "Kăn",
+      "page": 32,
+      "image": "Hills, or mountains.",
+      "quality": "Resting; the act of arresting."
+    },
+    "earth": {
+      "name": "Khwăn",
+      "page": 32,
+      "image": "The earth.",
+      "quality": "Capaciousness; submission."
+    }
+  },
   "hexagrams": {
     "1": {
       "name": "_Kh_ien",
@@ -634,7 +684,7 @@
       ]
     },
     "38": {
-      "name": "Khwei",
+      "name": "_Kh_wei",
       "pages": {
         "text": 139,
         "image": 314

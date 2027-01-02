@@ -414,26 +414,19 @@ class News extends StatelessWidget {
 
 /// A thin brushed line between two parts of a page.
 class Rule extends StatelessWidget {
-  /// Line number [seed], brushed from left to right, or the other way if
-  /// [mirrored].
-  const Rule({this.seed = 8, this.mirrored = false, super.key});
+  /// Line number [seed].
+  const Rule({this.seed = 8, super.key});
 
   /// Which line.
   final int seed;
-
-  /// Whether it runs from right to left, closing what a rule opened above.
-  final bool mirrored;
 
   @override
   Widget build(BuildContext context) => ExcludeSemantics(
     child: SizedBox(
       height: 10,
-      child: Transform.flip(
-        flipX: mirrored,
-        child: Baked(
-          margin: 6,
-          painter: StrokePainter(Ink.of(context).ink, seed),
-        ),
+      child: Baked(
+        margin: 6,
+        painter: StrokePainter(Ink.of(context).ink, seed),
       ),
     ),
   );

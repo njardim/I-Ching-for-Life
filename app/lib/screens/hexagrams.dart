@@ -7,9 +7,7 @@ import '../theme.dart';
 import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
 import '../widgets/passage.dart';
-import '../widgets/rendering_text.dart';
 import '../widgets/sheet.dart';
-import '../widgets/whole_words.dart';
 
 /// The 64 hexagrams in the order of King Wen.
 class HexagramsScreen extends StatelessWidget {
@@ -51,7 +49,6 @@ class HexagramsScreen extends StatelessWidget {
 
   Widget _row(BuildContext context, Hexagram hexagram) {
     final ink = Ink.of(context);
-    final texts = Texts.of(context);
     return Press(
       onPressed: () => _choosing
           ? Navigator.pop(context, hexagram.number)
@@ -62,12 +59,7 @@ class HexagramsScreen extends StatelessWidget {
           children: [
             ExcludeSemantics(child: SmallHexagram(hexagram.pattern)),
             const SizedBox(width: 18),
-            Expanded(
-              child: WholeWords(
-                nameOf(hexagram, texts),
-                ink.text(21, height: 1.2),
-              ),
-            ),
+            Expanded(child: HexagramName(hexagram, ink.text(21, height: 1.2))),
             ExcludeSemantics(
               // An ornament here: the name has the room.
               child: MediaQuery.withNoTextScaling(
@@ -102,7 +94,6 @@ class HexagramScreen extends StatelessWidget {
       children: [
         HexagramHeading(hexagram: hexagram, lines: stableLines(hexagram)),
         const SizedBox(height: 22),
-        const EditionNote(),
         if (texts.interpretationOf(hexagram.number) case final text?)
           Paragraph(text.essence.text),
         const SizedBox(height: 14),
@@ -123,7 +114,6 @@ class HexagramScreen extends StatelessWidget {
           title: phrases(Phrase.trigrams),
           children: [TrigramPair(hexagram)],
         ),
-        const SizedBox(height: 14),
         if (text != null) ReflectionQuestions(text.questions),
       ],
     );

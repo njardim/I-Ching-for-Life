@@ -59,7 +59,12 @@ class TranslationsLink extends StatelessWidget {
 
 /// The sections one after the other, or, when the page has parts, the parts
 /// with their sections closed: then the page is its own index.
-List<Widget> _sections(BuildContext context, List<PageSection> sections) {
+List<Widget> _sections(BuildContext context, List<PageSection> all) {
+  final offered = AppScope.of(context).editions.map((edition) => edition.id);
+  final sections = [
+    for (final section in all)
+      if (section.editions.every(offered.contains)) section,
+  ];
   final hasParts = sections.any((section) => section.part != null);
   return [
     for (final section in sections) ...[
@@ -101,7 +106,7 @@ List<Widget> _body(PageSection section) => [
 ];
 
 /// The version in `pubspec.yaml`. A test keeps them equal.
-const String appVersion = '0.9.0';
+const String appVersion = '0.10.0';
 
 /// What the app is, privacy, safety, version and licences.
 class AboutScreen extends StatelessWidget {
