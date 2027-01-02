@@ -627,8 +627,10 @@ names and the trigrams stay ours, and that the page says whose text it is.
   the name, what the trigram stands for and its quality. The names begin with a capital, as at the head
   of the hexagrams made of the same trigram twice. What we say of a trigram above or below is our
   interpretation, and goes as the rest of it does.
-- **What stays ours** is what they did not write: the interface, with "Judgement" and "Image", the three
-  questions, the notes on the sources, and Learn, which teaches the trigrams in our words.
+- **What stays in the language of the app** is what is not the translation: the interface, the three
+  questions, the notes on the sources, and Learn, which teaches the trigrams in our words. "Judgement"
+  and "Image" are part of the interface. Wilhelm has titles for them, "Das Urteil" and "Das Bild", but
+  Legge has none, and they help who reads in a second language to find the way.
 - **No note on the page.** Who chose a translation knows it. The name of the author is still in what is
   shared, which others read, and in a saved reading whose text is not the one in use now.
 - **The rule above the questions is the one above the sections**, no longer mirrored, and the page of a
