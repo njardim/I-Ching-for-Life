@@ -2,7 +2,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/theme.dart';
-import 'package:iching/widgets/whole_words.dart';
+import 'package:iching/widgets/rendering_text.dart';
 
 import 'support.dart';
 

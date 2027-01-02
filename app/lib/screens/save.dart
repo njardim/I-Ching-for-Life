@@ -128,10 +128,7 @@ class _SaveScreenState extends State<SaveScreen> {
             ),
           ),
           const SizedBox(height: 10),
-          Text(
-            nameOf(consultation.reading.cast, texts),
-            style: ink.text(20, height: 1.3),
-          ),
+          HexagramName(consultation.reading.cast, ink.text(20, height: 1.3)),
           WhenItWas(consultation),
           const SizedBox(height: 24),
           label(Phrase.question),

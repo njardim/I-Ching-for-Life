@@ -158,7 +158,13 @@ class _RecordScreenState extends State<RecordScreen> {
           Padding(
             padding: const EdgeInsets.only(bottom: 14),
             child: Text(
-              phrases(Phrase.textThenNote),
+              [
+                phrases(Phrase.textThenNote),
+                // Another than the one in use, which the user knows.
+                if (then.edition case final edition?
+                    when edition.id != texts.edition?.id)
+                  edition.name,
+              ].join('\n'),
               style: ink.text(17, color: ink.green),
             ),
           ),

@@ -11,7 +11,7 @@ import '../paint/baked.dart';
 import '../paint/paper.dart';
 import '../theme.dart';
 import 'controls.dart';
-import 'whole_words.dart';
+import 'rendering_text.dart';
 
 /// Makes the paper once and lends it to every page below.
 class PaperMill extends StatefulWidget {
@@ -404,7 +404,7 @@ class PartTitle extends StatelessWidget {
   /// Shows [text].
   const PartTitle(this.text, {this.color, super.key});
 
-  /// The title.
+  /// The title, which may have a name with the marks of an edition.
   final String text;
 
   /// Its colour: soft, unless given.
@@ -415,9 +415,9 @@ class PartTitle extends StatelessWidget {
     final ink = Ink.of(context);
     return Semantics(
       header: true,
-      child: Text(
+      child: WholeWords(
         text,
-        style: ink.text(18, color: color ?? ink.soft, strong: true),
+        ink.text(18, color: color ?? ink.soft, strong: true),
       ),
     );
   }

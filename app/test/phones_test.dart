@@ -12,11 +12,12 @@ import 'package:iching/theme.dart';
 void main() {
   String read(String path) => File(path).readAsStringSync();
 
-  test('both phones offer the languages that exist', () {
+  test('both phones offer the languages that are on', () {
     final languages = [
-      for (final language
-          in jsonDecode(read('../content/languages.json')) as List)
-        (language as Map<String, Object?>)['code'],
+      for (final language in (jsonDecode(
+        read('../content/languages.json'),
+      ) as List).cast<Map<String, Object?>>())
+        if (language['on']! as bool) language['code'],
     ];
     expect([
       for (final match in RegExp(

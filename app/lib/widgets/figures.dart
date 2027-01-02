@@ -2,12 +2,15 @@ import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
 import 'package:iching_core/iching_core.dart';
 
+import '../app.dart';
 import '../language.dart';
 import '../paint/baked.dart';
 import '../paint/coin.dart';
 import '../theme.dart';
 import 'hexagram.dart';
 import 'passage.dart';
+import 'rendering_text.dart';
+import 'sheet.dart';
 
 /// The two sides of the coin, each with its name and what it counts.
 class CoinSides extends StatelessWidget {
@@ -250,4 +253,63 @@ class _CoinRowPainter extends CustomPainter {
   @override
   bool shouldRepaint(_CoinRowPainter old) =>
       old.pixelRatio != pixelRatio || old.ink != ink;
+}
+
+/// One line in the Chinese, in our words and in those of each edition.
+class SameLine extends StatelessWidget {
+  /// Shows [line].
+  const SameLine(this.line, {super.key});
+
+  /// Which line, with the words of the editions.
+  final ComparedLine line;
+
+  @override
+  Widget build(BuildContext context) {
+    final ink = Ink.of(context);
+    final texts = Texts.of(context);
+    final ComparedLine(:hexagram, line: number, :words) = line;
+    final style = ink.text(20, italic: true, height: 1.32);
+    Widget version(String title, TextSpan words) => Padding(
+      padding: const EdgeInsets.symmetric(vertical: 8),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          PartTitle(title),
+          const SizedBox(height: 2),
+          Text.rich(words),
+        ],
+      ),
+    );
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        version(
+          texts.phrases(Phrase.theChinese),
+          TextSpan(
+            style: ink.chinese(23),
+            children: [
+              spokenChinese(texts.classic[hexagram]!.lines[number - 1]),
+            ],
+          ),
+        ),
+        version(
+          texts.phrases(Phrase.ourText),
+          markedSpan(
+            texts.hexagrams[hexagram]!.lines[number - 1].rendering,
+            style,
+          ),
+        ),
+        for (final edition in AppScope.of(context).editions)
+          if (words[edition.id] case final words?)
+            version(
+              texts.editionWords[edition.id]!.name,
+              markedSpan(
+                words,
+                style,
+                locale: localeOfCode(edition.languageFor(texts.language)),
+              ),
+            ),
+      ],
+    );
+  }
 }

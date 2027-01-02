@@ -50,6 +50,7 @@ const _words = {
     'Índice',
     'Os 64 hexagramas',
     'Aprender',
+    'Comparar as traduções',
     'Definições',
     'Acerca e privacidade',
     'Licenças',
@@ -85,6 +86,7 @@ const _words = {
     'Contents',
     'The 64 hexagrams',
     'Learn',
+    'Compare the translations',
     'Settings',
     'About and privacy',
     'Licences',
@@ -138,6 +140,7 @@ void main() {
       contents,
       hexagrams,
       learn,
+      translations,
       settings,
       about,
       licences,
@@ -218,6 +221,11 @@ void main() {
           await look('$page, section ${i + 1}');
           await touch(title);
         }
+      }
+      if (page == learn) {
+        await touch(find.text(translations));
+        await look('the translations');
+        await back();
       }
       if (page == about) {
         await touch(find.text(licences));
@@ -345,22 +353,7 @@ void main() {
       );
       await visit(tester, device, words, (page) async {
         expect(tester.takeException(), isNull, reason: page);
-        // Nothing is cut at the sides and no word is broken in two.
-        for (final text in find.byType(RichText).evaluate()) {
-          final paragraph = text.renderObject! as RenderParagraph;
-          final width = paragraph.size.width;
-          // As it is seen: a picture to share is shown smaller than it is.
-          final left = paragraph.localToGlobal(Offset.zero).dx;
-          final right = paragraph.localToGlobal(Offset(width, 0)).dx;
-          final where = '$page: ${paragraph.text.toPlainText()}';
-          expect(left, greaterThanOrEqualTo(-.5), reason: where);
-          expect(right, lessThanOrEqualTo(320.5), reason: where);
-          expect(
-            paragraph.getMinIntrinsicWidth(double.infinity),
-            lessThanOrEqualTo(width + .5),
-            reason: where,
-          );
-        }
+        expectWhole(tester, page);
       });
     });
 

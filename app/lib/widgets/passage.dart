@@ -9,12 +9,34 @@ import 'controls.dart';
 import 'hexagram.dart';
 import 'rendering_text.dart';
 import 'sheet.dart';
-import 'whole_words.dart';
 
-/// "11, Free Flow", or the pinyin while the hexagram has no text.
+/// "11, Free Flow", or the pinyin while the hexagram has no text. The name is
+/// the one in the texts that the user reads, with the marks of an edition.
 String nameOf(Hexagram hexagram, Library texts) =>
     '${hexagram.number}, '
-    '${texts.hexagrams[hexagram.number]?.name ?? hexagram.pinyin}';
+    '${texts.nameOf(hexagram.number) ?? hexagram.pinyin}';
+
+/// The number and the name of a hexagram, on lines that break no word.
+class HexagramName extends StatelessWidget {
+  /// The name of [hexagram] in [style].
+  const HexagramName(this.hexagram, this.style, {super.key});
+
+  /// Which one.
+  final Hexagram hexagram;
+
+  /// How to write it.
+  final TextStyle style;
+
+  @override
+  Widget build(BuildContext context) {
+    final texts = Texts.of(context);
+    return WholeWords(
+      nameOf(hexagram, texts),
+      style,
+      locale: localeOfEdition(texts),
+    );
+  }
+}
 
 /// One text of the classic in its three layers, always told apart: what the
 /// Chinese says, in italics; what it means, upright; and the Chinese itself,
@@ -166,7 +188,7 @@ class HexagramHeading extends StatelessWidget {
   Widget build(BuildContext context) {
     final ink = Ink.of(context);
     final texts = Texts.of(context);
-    final text = texts.hexagrams[hexagram.number];
+    final name = texts.nameOf(hexagram.number);
     final changing = lines.any((line) => line.isChanging);
     final scale = small ? .72 : 1.0;
     final heading = Row(
@@ -213,23 +235,16 @@ class HexagramHeading extends StatelessWidget {
                   ),
                 ),
                 SizedBox(height: 8 * scale),
-                if (text != null)
-                  WholeWords(text.name, ink.text(37 * scale, height: 1.1)),
+                if (name != null)
+                  WholeWords(
+                    name,
+                    ink.text(37 * scale, height: 1.1),
+                    locale: localeOfEdition(texts),
+                  ),
                 Text(
                   '${hexagram.number}, ${hexagram.pinyin}',
                   style: ink.text(18, color: ink.soft),
                 ),
-                // The name in its texts, which is spelt in another way.
-                if ((texts.edition, texts.edited[hexagram.number]) case (
-                  final edition?,
-                  final edited?,
-                ))
-                  Text.rich(
-                    markedSpan(
-                      '${edition.author}: ${edited.name}',
-                      ink.text(18, color: ink.soft),
-                    ),
-                  ),
               ],
             ),
           ),
@@ -381,6 +396,9 @@ class TrigramPair extends StatelessWidget {
 }
 
 /// A trigram: its figure, its names, what it stands for and what it means.
+///
+/// In a hexagram it is in the words of the edition that the user reads, and then
+/// without our interpretation. Learn teaches it in ours.
 class TrigramEntry extends StatelessWidget {
   /// [trigram] as the lower or the upper one, or in both places if [place] is
   /// null.
@@ -398,6 +416,11 @@ class TrigramEntry extends StatelessWidget {
     final texts = Texts.of(context);
     final text = texts.trigrams[trigram.name]!;
     final place = this.place;
+    final edited = place == null ? null : texts.editedTrigrams[trigram.name];
+    final locale = edited == null ? null : localeOfEdition(texts);
+    final name = edited?.name ?? text.name;
+    final image = edited?.image ?? text.image;
+    final quality = edited?.quality ?? text.quality;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -412,11 +435,13 @@ class TrigramEntry extends StatelessWidget {
                 alignment: WrapAlignment.spaceBetween,
                 crossAxisAlignment: WrapCrossAlignment.center,
                 children: [
-                  Text(
-                    place == null
-                        ? text.name
-                        : texts.phrases(place, {'name': text.name}),
-                    style: ink.text(21, height: 1.25),
+                  Text.rich(
+                    markedSpan(
+                      place == null
+                          ? name
+                          : texts.phrases(place, {'name': name}),
+                      ink.text(21, height: 1.25),
+                    ),
                   ),
                   Text.rich(
                     TextSpan(
@@ -433,18 +458,25 @@ class TrigramEntry extends StatelessWidget {
           ],
         ),
         const SizedBox(height: 4),
-        Text(
-          '${text.image}; ${text.quality}',
+        Text.rich(
+          TextSpan(
+            // Who ends the first with a full stop has two sentences.
+            text: '$image${image.endsWith('.') ? '' : ';'} $quality',
+            locale: locale,
+          ),
           style: ink.text(18, color: ink.soft, italic: true),
         ),
-        if (place != Phrase.upperTrigram) Paragraph(text.lower),
-        if (place != Phrase.lowerTrigram) Paragraph(text.upper),
+        if (edited == null) ...[
+          if (place != Phrase.upperTrigram) Paragraph(text.lower),
+          if (place != Phrase.lowerTrigram) Paragraph(text.upper),
+        ],
       ],
     );
   }
 }
 
-/// The questions that close a reading.
+/// The questions that close a reading and the page of a hexagram, after a rule
+/// like the one above the sections.
 class ReflectionQuestions extends StatelessWidget {
   /// Shows [questions].
   const ReflectionQuestions(this.questions, {super.key});
@@ -458,6 +490,9 @@ class ReflectionQuestions extends StatelessWidget {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
+        const SizedBox(height: 10),
+        const Rule(),
+        const SizedBox(height: 10),
         PartTitle(
           Texts.of(context).phrases(Phrase.threeQuestions),
           color: ink.green,
@@ -489,7 +524,8 @@ class FoldingSection extends StatefulWidget {
   /// Whether it is a part inside another, titled as the texts in it are.
   final bool small;
 
-  /// A few words after it, which may be empty.
+  /// A few words after it, which may be empty, or a name with the marks of an
+  /// edition.
   final String summary;
 
   /// What it holds.
@@ -525,9 +561,9 @@ class _FoldingSectionState extends State<FoldingSection> {
                           : ink.text(21, strong: _open, height: 1.3),
                     ),
                     if (widget.summary.isNotEmpty)
-                      Text(
+                      WholeWords(
                         widget.summary,
-                        style: ink.text(18, color: ink.soft, height: 1.42),
+                        ink.text(18, color: ink.soft, height: 1.42),
                       ),
                   ],
                 ),

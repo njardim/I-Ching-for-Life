@@ -30,7 +30,7 @@ German (`docs/decisions.md`). What comes later, in the order of the specificatio
 
 - **Wilhelm in other languages**, translated by us from the German of 1924. He died in 1930, so his
   German is free where protection lasts 70 years after death. Baynes's English is not, and must not be
-  opened: the owner may ask its publisher for a licence. A translation needs `content/wilhelm/en-GB.json`
+  opened: the owner asked its publisher for a licence on 2027-01-01. A translation needs `content/wilhelm/en-GB.json`
   (or another code) and that code in `content/editions.json`. No code.
 - **Legge in Portuguese and in other languages**, literal. The same file with the code of the language,
   and that code in `content/editions.json`.

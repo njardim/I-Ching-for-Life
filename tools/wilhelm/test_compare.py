@@ -31,12 +31,25 @@ TRIGRAMS = {
     "000": "Erde",
 }
 
+# The same trigrams in the file of the texts.
+NAMES = {
+    "111": "heaven",
+    "110": "lake",
+    "101": "fire",
+    "100": "thunder",
+    "011": "wind",
+    "010": "water",
+    "001": "mountain",
+    "000": "earth",
+}
+
 
 class WilhelmTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         file = json.loads(compare.TEXT.read_text(encoding="utf-8"))
         cls.hexagrams = file["hexagrams"]
+        cls.trigrams = file["trigrams"]
         spec = (compare.ROOT / "docs" / "SPEC.md").read_text(encoding="utf-8")
         cls.figures = dict(re.findall(r"(\d+):[^\s:|]+:[^:|]+:([01]{6})", spec))
 
@@ -73,6 +86,15 @@ class WilhelmTest(unittest.TestCase):
             for trigram in (figure[:3], figure[3:]):
                 with self.subTest(number):
                     self.assertRegex(hexagram["image"], TRIGRAMS[trigram])
+
+    def test_the_table_of_the_trigrams(self):
+        # It is in the introduction, and was copied from the page.
+        self.assertEqual(set(self.trigrams), set(NAMES.values()))
+        for figure, name in NAMES.items():
+            with self.subTest(name):
+                trigram = self.trigrams[name]
+                self.assertEqual(trigram["page"], "V")
+                self.assertRegex(trigram["image"], TRIGRAMS[figure])
 
     def test_only_what_the_printer_used(self):
         for number, hexagram in self.hexagrams.items():

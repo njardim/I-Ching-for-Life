@@ -1,4 +1,4 @@
 [
-  { "code": "pt-PT", "name": "Português", "status": "draft" },
-  { "code": "en-GB", "name": "English", "status": "draft" }
+  { "code": "pt-PT", "name": "Português", "on": true, "status": "draft" },
+  { "code": "en-GB", "name": "English", "on": true, "status": "draft" }
 ]

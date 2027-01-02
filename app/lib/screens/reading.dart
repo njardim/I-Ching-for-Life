@@ -12,8 +12,8 @@ import '../widgets/ask_once.dart';
 import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
 import '../widgets/passage.dart';
-import '../widgets/rendering_text.dart';
 import '../widgets/sheet.dart';
+import '../widgets/rendering_text.dart';
 import 'hexagrams.dart';
 import 'record.dart';
 import 'save.dart';
@@ -205,7 +205,6 @@ class ReadingBody extends StatelessWidget {
           _Prevailing(passage: passage, reading: reading),
           const SizedBox(height: 18),
         ],
-        const EditionNote(),
         ?remarks,
         const Rule(),
         const SizedBox(height: 10),
@@ -254,12 +253,7 @@ class ReadingBody extends StatelessWidget {
           title: phrases(Phrase.trigrams),
           children: [TrigramPair(cast)],
         ),
-        if (questions != null) ...[
-          const SizedBox(height: 10),
-          const Rule(mirrored: true),
-          const SizedBox(height: 10),
-          ReflectionQuestions(questions),
-        ],
+        if (questions != null) ReflectionQuestions(questions),
       ],
     );
   }
@@ -282,9 +276,9 @@ class _PrevailsElsewhere extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           for (final passage in reading.prevailing)
-            Text(
+            WholeWords(
               prevailingText(passage, reading, texts).title,
-              style: ink.text(18, strong: true),
+              ink.text(18, strong: true),
             ),
           Text(
             [

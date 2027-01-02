@@ -3,15 +3,11 @@
   "editions": {
     "legge": {
       "name": "James Legge, 1882",
-      "author": "Legge",
-      "about": "A tradução de James Legge é um clássico do século XIX. Lê-se em inglês, como ele a escreveu, e sem a nossa interpretação.",
-      "note": "Tradução de James Legge, publicada em 1882, no inglês em que ele a escreveu. As palavras entre parênteses são acrescentos dele. As perguntas e os trigramas são nossos."
+      "about": "A tradução de James Legge é um clássico do século XIX. Lê-se em inglês, como ele a escreveu, com os nomes que ele dá aos hexagramas e aos trigramas, e sem a nossa interpretação."
     },
     "wilhelm": {
       "name": "Richard Wilhelm, 1924",
-      "author": "Wilhelm",
-      "about": "A tradução alemã de Richard Wilhelm é um clássico do século XX. Lê-se em alemão, como ele a escreveu, e sem a nossa interpretação.",
-      "note": "Tradução de Richard Wilhelm, publicada em 1924, no alemão em que ele a escreveu. As perguntas e os trigramas são nossos."
+      "about": "A tradução alemã de Richard Wilhelm é um clássico do século XX. Lê-se em alemão, como ele a escreveu, com os nomes que ele dá aos hexagramas e aos trigramas, e sem a nossa interpretação."
     }
   }
 }
