@@ -701,3 +701,16 @@ Asked for by the owner after trying 0.10.0.
 - **In Learn, the order of a reading and which lines count most come right after "How it works"**, as
   the owner asked. The three steps begin with a word in green and bold, which the file marks with `*`.
   As old yin is explained only further on, the rule now says that it is the sum 6.
+
+## 2027-01-02: which translations get translated, and which languages come first (specification 6.5 and 8)
+
+The owner asked where we stand, and agreed with this.
+
+- **Our text is the voice of the app in every language**, always written from the Chinese with the two
+  masters beside it. Legge and Wilhelm are documents: who chooses one wants his words, and a
+  translation of them is a translation of a translation.
+- **Wilhelm is the exception, in Portuguese and English only, after version 1.** Many look for him and
+  few read German. It is some 10,000 words for each. Both old translations in every language would add
+  some 27,000 words to the 62,000 of ours, nearly half as much again to translate and to check.
+- **Version 1 goes out in Portuguese and English**, as the specification says, before any other
+  language. A correction that the first readers bring is then made in two languages and not in sixteen.

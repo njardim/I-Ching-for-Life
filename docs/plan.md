@@ -28,12 +28,11 @@ below, chose to keep the ivory for now, and wants to return to this later.
 The owner decided on 2027-01-01 that version 1 has our texts, Legge's in English and Wilhelm's in
 German (`docs/decisions.md`). What comes later, in the order of the specification, section 6.5:
 
-- **Wilhelm in other languages**, translated by us from the German of 1924. He died in 1930, so his
-  German is free where protection lasts 70 years after death. Baynes's English is not, and must not be
-  opened: the owner asked its publisher for a licence on 2027-01-01. A translation needs `content/wilhelm/en-GB.json`
-  (or another code) and that code in `content/editions.json`. No code.
-- **Legge in Portuguese and in other languages**, literal. The same file with the code of the language,
-  and that code in `content/editions.json`.
+- **Wilhelm in Portuguese and in English**, translated by us from the German of 1924, after version
+  1 (owner, 2027-01-02). No other language gets a translation of him. He died in 1930, so his German
+  is free where protection lasts 70 years after death. Baynes's English is not, and must not be
+  opened: the owner asked its publisher for a licence on 2027-01-01. A translation needs
+  `content/wilhelm/en-GB.json` (or another code) and that code in `content/editions.json`. No code.
 - **The notes of Legge** on each hexagram, some 35,000 words. They explain his text, which today has
   no explanation in the app. They must be read against the pages first, as the text was.
 

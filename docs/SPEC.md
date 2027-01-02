@@ -292,7 +292,7 @@ One JSON file per hexagram and language, validated by a schema, with a `status`:
 
 Decided by the owner on 2027-01-01. In Settings the user chooses whose text of the hexagrams to read: **ours, the default, or that of an old translator**.
 
-- **Version 1 has ours, Legge's of 1882 and Wilhelm's of 1924**, each in the language its author wrote: English and German (owner, 2027-01-01). Translations of them come later, Wilhelm's made by us from the German, never from Baynes. Adding one is a matter of files, not of code.
+- **Version 1 has ours, Legge's of 1882 and Wilhelm's of 1924**, each in the language its author wrote: English and German (owner, 2027-01-01). After version 1 only Wilhelm is translated, into Portuguese and English, by us from the German and never from Baynes (owner, 2027-01-02). Legge stays in English, and the other languages get only our text. Adding a translation is a matter of files, not of code.
 - **An edition is quoted, not edited.** Every word and every mark is as printed, with the author's additions in brackets and his spelling of the names. Only the text comes in: names, judgement, image and lines, and his one table of the eight trigrams, without his notes or commentary. Where the author set the text as verse, as Wilhelm did, each verse keeps its line.
 - **An edition is in its own language** in every language of the app until somebody translates it, and the app says so there. A translation of it is literal, and passes the release gate of section 8.
 - **Our essences and readings never stand beside it.** They explain our rendering, and the two sometimes part (`docs/divergences.md`).
