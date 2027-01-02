@@ -160,10 +160,38 @@ class Paragraph extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Padding(
     padding: const EdgeInsets.symmetric(vertical: 5),
-    child: Text(
-      unbroken(text),
+    child: Text.rich(
+      TextSpan(
+        children: [
+          for (final (index, part) in unbroken(text).split('*').indexed)
+            TextSpan(
+              text: part,
+              style: index.isOdd
+                  ? Ink.of(context).text(
+                      18.5,
+                      height: 1.45,
+                      color: Ink.of(context).green,
+                      strong: true,
+                    )
+                  : null,
+            ),
+        ],
+      ),
       style: Ink.of(context).text(18.5, height: 1.45),
     ),
+  );
+}
+
+/// What divides a reading from what can be done with it.
+class RuleBeforeActions extends StatelessWidget {
+  /// A rule with an empty line of text on each side.
+  const RuleBeforeActions({super.key});
+
+  @override
+  Widget build(BuildContext context) => const Padding(
+    // The first action has room of its own above its words.
+    padding: EdgeInsets.only(top: 18, bottom: 16),
+    child: Rule(),
   );
 }
 
@@ -244,16 +272,17 @@ class HexagramHeading extends StatelessWidget {
                 SizedBox(height: 8 * scale),
                 if (name != null)
                   WholeWords(
-                    name,
+                    // Where the name is the Chinese one there is nothing to put
+                    // below, and the number goes with it.
+                    spelling == null ? nameOf(hexagram, texts) : name,
                     ink.text(37 * scale, height: 1.1),
                     locale: localeOfEdition(texts),
                   ),
-                Text(
-                  spelling == null
-                      ? texts.phrases(Phrase.hexagram, {'n': hexagram.number})
-                      : '${hexagram.number}, $spelling',
-                  style: ink.text(18, color: ink.soft),
-                ),
+                if (spelling != null)
+                  Text(
+                    '${hexagram.number}, $spelling',
+                    style: ink.text(18, color: ink.soft),
+                  ),
               ],
             ),
           ),

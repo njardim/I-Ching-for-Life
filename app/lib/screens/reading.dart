@@ -96,7 +96,7 @@ class ReadingScreen extends StatelessWidget {
               if (question.isNotEmpty) QuestionAsked(question),
             ],
           ),
-          const SizedBox(height: 18),
+          const RuleBeforeActions(),
           TextAction(
             phrases(Phrase.share),
             size: 20,

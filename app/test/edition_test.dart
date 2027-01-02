@@ -91,7 +91,7 @@ void main() {
     await openNine();
     expect(judgement, findsOneWidget);
     // He names it too, and the page does not say again who he is.
-    expect(find.text('Hsiâo Khû'), findsOneWidget);
+    expect(find.text('9, Hsiâo Khû'), findsOneWidget);
     expect(text(ours['name']), findsNothing);
     expect(text('Legge'), findsNothing);
     // Our interpretation explains our rendering, and not his.
@@ -132,8 +132,8 @@ void main() {
     await press(tester, find.text('Linhas do hexagrama'));
     expect(line3, findsNWidgets(2));
     await press(tester, find.text('Hexagrama transformado'));
-    expect(find.text('61, Kung Fû'), findsOneWidget);
-    expect(find.text('Kung Fû'), findsOneWidget);
+    // In the title of the section and above the text in it.
+    expect(find.text('61, Kung Fû'), findsNWidgets(2));
     final essence = ((ours['lines']! as List)[2] as Map)['essence'] as Map;
     expect(text(essence['text']), findsNothing);
   });
@@ -211,10 +211,11 @@ void main() {
     expect(text('Das Sanfte'), findsNothing);
   });
 
-  for (final (edition, below, trigram, times) in const [
+  for (final (edition, name, trigram, times) in const [
     // Legge leaves the names in Chinese: there is no other spelling to show.
-    // So its one character is over the name and beside both trigrams.
-    ('legge', 'Hexagrama 57', '巽', 3),
+    // So the number is beside the name, and the one character of 57 is over it
+    // and beside both trigrams. The section and the heading have the name.
+    ('legge', '57, Sun', '巽', 3),
     ('wilhelm', '57, Sun', '巽 Sun', 2),
   ]) {
     testWidgets('no spelling of ours is beside the names of $edition', (
@@ -229,7 +230,7 @@ void main() {
       await consult(tester);
       await press(tester, find.text('Hexagrama lançado'));
       await press(tester, find.text('Trigramas'));
-      expect(find.text(below), findsOneWidget);
+      expect(find.text(name), findsNWidgets(edition == 'legge' ? 2 : 1));
       expect(find.text(trigram, findRichText: true), findsNWidgets(times));
       expect(text('Xùn'), findsNothing);
     });
@@ -335,7 +336,7 @@ void main() {
     );
     await consult(tester);
     expect(text('Khien (represents) what is great'), findsOneWidget);
-    expect(find.text('Khien'), findsOneWidget);
+    expect(find.text('1, Khien'), findsNWidgets(2));
     expect(text('_'), findsNothing);
     await press(tester, find.text('Partilhar'));
     await press(tester, find.text('Texto'));
@@ -367,7 +368,7 @@ void main() {
     await press(tester, find.text('Ver o texto da altura'));
     await read(tester);
     expect(line3, findsOneWidget);
-    expect(find.text('Hsiâo Khû'), findsOneWidget);
+    expect(find.text('9, Hsiâo Khû'), findsNWidgets(2));
     // Here the user has another translation now, so the page says whose it is.
     expect(text('James Legge, 1882'), findsOneWidget);
     await press(tester, find.text('Ver o texto atual'));

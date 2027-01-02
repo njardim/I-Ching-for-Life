@@ -279,24 +279,31 @@ void main() {
     });
   });
 
-  testWidgets('the same rule is above the sections and above the questions', (
+  testWidgets('the same rule divides the parts of a page, with room below', (
     tester,
   ) async {
-    void hasTwoRules() {
+    /// One above the sections, one above the questions and, where there is
+    /// something to do with the page, one above the first [action].
+    void hasRules({String? action}) {
       final rules = find.byType(Rule);
-      expect(rules, findsNWidgets(2));
-      final [first, last] = [...tester.widgetList<Rule>(rules)];
-      expect(last.seed, first.seed);
+      expect(rules, findsNWidgets(action == null ? 2 : 3));
+      final seeds = tester.widgetList<Rule>(rules).map((rule) => rule.seed);
+      expect(seeds.toSet(), hasLength(1));
       final sections = find.byType(FoldingSection);
       double top(Finder finder) => tester.getTopLeft(finder).dy;
       expect(top(rules.first), lessThan(top(sections.first)));
-      expect(top(rules.last), greaterThan(top(sections.last)));
-      // A line of text is left empty between the two.
-      expect(
-        top(find.text('Três perguntas para pensar')) -
-            tester.getBottomLeft(rules.last).dy,
-        greaterThanOrEqualTo(24),
-      );
+      expect(top(rules.at(1)), greaterThan(top(sections.last)));
+      // A line of text is left empty between a rule and what follows.
+      for (final (index, words) in [
+        (1, 'Três perguntas para pensar'),
+        if (action != null) (2, action),
+      ]) {
+        expect(
+          top(find.text(words)) - tester.getBottomLeft(rules.at(index)).dy,
+          inInclusiveRange(24, 32),
+          reason: words,
+        );
+      }
     }
 
     await openApp(tester, coins: _sixtyLine3);
@@ -304,9 +311,14 @@ void main() {
     await tester.pumpAndSettle();
     await throwAll(tester);
     await press(tester, find.text('Ler'));
-    hasTwoRules();
+    hasRules(action: 'Partilhar');
     await press(tester, find.text('Ver este hexagrama'));
-    hasTwoRules();
+    hasRules();
+    await goBack(tester);
+    await press(tester, find.text('Guardar'));
+    await press(tester, find.text('Guardar'));
+    expect(find.text('Editar pergunta, temas e notas'), findsOneWidget);
+    hasRules(action: 'Partilhar');
   });
 
   testWidgets('each throw is decided at the tap, before it is shown', (

@@ -688,7 +688,16 @@ Asked for by the owner after trying 0.10.0.
   fourteenth. The picture that is shared has a fixed size and does not change. The sum stops at 200%,
   up to which the tests know that every page fits a small phone: past that only the phone enlarges.
 - **No pinyin beside a translation.** Legge does not translate the names: his name is the Chinese one,
-  so below it there is only "Hexagram 3". Wilhelm translates them, and below is the Chinese name as he
-  spells it, "3, Dschun", from his table of contents. A test compares the 64 with the hidden text of
-  the scan; the 27 that it reads wrongly were looked at on the page. The same goes for the trigrams
-  and for the text that is shared.
+  so the number goes with it, "36, Ming Î", and there is nothing below. Wilhelm translates them, and
+  below is the Chinese name as he spells it, "3, Dschun", from his table of contents. A test compares
+  the 64 with the hidden text of the scan; the 27 that it reads wrongly were looked at on the page. The
+  same goes for the trigrams and for the text that is shared.
+- **The names of Legge are those of 1882.** The Citadel paperback (copyright 1964) prints another name
+  beside each figure, such as "K'uei" for his *Kh*wei. It is not in the edition of 1882: the
+  publisher added it, in another system of spelling. The paperback also changes words of the text, as
+  "the first nine" for "the first line" in 38. So it is not a source.
+- **One rule divides a reading from what can be done with it**, with an empty line of text on each
+  side, both right after the coins and in the journal.
+- **In Learn, the order of a reading and which lines count most come right after "How it works"**, as
+  the owner asked. The three steps begin with a word in green and bold, which the file marks with `*`.
+  As old yin is explained only further on, the rule now says that it is the sum 6.

@@ -2,6 +2,7 @@ import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/device.dart';
+import 'package:iching/theme.dart';
 import 'package:iching/widgets/coin_table.dart';
 import 'package:iching/widgets/controls.dart';
 import 'package:iching/widgets/passage.dart';
@@ -409,6 +410,25 @@ void main() {
       semantics.dispose();
     });
   }
+
+  testWidgets('the three steps of a reading stand out', (tester) async {
+    await openApp(tester, size: const Size(390, 2000));
+    await press(tester, find.text('Índice'));
+    await press(tester, find.text('Aprender'));
+    await press(tester, find.text('A ordem da leitura'));
+    final ink = Ink.of(tester.element(find.text('A ordem da leitura')));
+    for (final step in const ['Primeiro', 'Segundo', 'Terceiro']) {
+      final Text(:textSpan) = tester.widget(
+        find.textContaining(RegExp('^$step, ')),
+      );
+      final word = (textSpan! as TextSpan).children!
+          .whereType<TextSpan>()
+          .singleWhere((span) => span.text == step);
+      expect(word.style!.color, ink.green);
+      expect(word.style!.fontWeight, FontWeight.w600);
+    }
+    expect(find.textContaining('*'), findsNothing);
+  });
 
   testWidgets('fits a phone on its side and a tablet', (tester) async {
     for (final size in const [Size(844, 390), Size(1024, 1366)]) {
