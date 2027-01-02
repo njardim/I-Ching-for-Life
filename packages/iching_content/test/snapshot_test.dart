@@ -57,7 +57,8 @@ Future<void> main() async {
     final legge = await Library.load(read, language, edition: edition);
     final snapshot = legge.snapshot(hexagrams: {1}, trigrams: {'heaven'});
     expect(snapshot.keys, [
-      ...['classic/1', 'hexagram/1', 'legge/1', 'trigram/heaven'],
+      ...['classic/1', 'hexagram/1', 'legge/1'],
+      ...['trigram/heaven', 'legge-trigram/heaven'],
     ]);
     // Whoever opens it later may be reading ours, or the same edition.
     for (final library in [portuguese, legge]) {
@@ -69,6 +70,8 @@ Future<void> main() async {
         contains('the use of the number nine'),
       );
       expect(then.interpretationOf(1), isNull);
+      expect(then.nameOf(1), '_Kh_ien');
+      expect(then.editedTrigrams['heaven']!.image, 'Heaven, the sky.');
       expect(then.snapshot(hexagrams: {1}, trigrams: {'heaven'}), snapshot);
     }
     final ours = portuguese.snapshot(hexagrams: {1}, trigrams: {'heaven'});
@@ -77,6 +80,8 @@ Future<void> main() async {
     expect(then.edition, isNull);
     expect(then.renderingOf(1)!.judgement, portuguese.hexagrams[1]!.judgement);
     expect(then.renderingLanguage, 'pt-PT');
+    expect(then.nameOf(1), portuguese.hexagrams[1]!.name);
+    expect(then.editedTrigrams, isEmpty);
   });
 
   test('keeps each edition under its own name', () async {

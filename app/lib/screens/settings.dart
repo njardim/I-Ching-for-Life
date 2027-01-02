@@ -10,6 +10,7 @@ import '../settings.dart';
 import '../theme.dart';
 import '../widgets/controls.dart';
 import '../widgets/sheet.dart';
+import 'pages.dart';
 
 /// What the user can change.
 class SettingsScreen extends StatelessWidget {
@@ -74,6 +75,7 @@ class SettingsScreen extends StatelessWidget {
                 style: ink.text(16.5, color: ink.soft, height: 1.35),
               ),
             ),
+          const TranslationsLink(),
           const SizedBox(height: 12),
         ],
         choices(

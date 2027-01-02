@@ -30,6 +30,20 @@ Se algo correr mal depois de publicar: na Play Console pode parar o lançamento;
 retirar a aplicação da venda. Nenhuma das lojas deixa voltar à versão anterior. A correção é sempre
 uma versão nova, com um número maior.
 
+## Ligar e desligar uma tradução
+
+Cada tradução dos hexagramas e cada língua da aplicação é um módulo com um interruptor. Muda-se no
+site do GitHub ou pedindo ao Claude, e vale a partir da versão seguinte:
+
+- **Traduções** (Legge, Wilhelm): em `content/editions.json`, troque `"on": true` por `"on": false`.
+  Sai das Definições e da página «As traduções», e quem a tinha escolhido passa a ler o nosso texto.
+  As leituras guardadas com ela continuam a mostrar as palavras que foram lidas.
+- **Línguas da aplicação**: o mesmo em `content/languages.json`. As duas listas de línguas dos
+  telemóveis têm de acompanhar; se alguma ficar para trás, um teste falha e diz qual.
+
+Desligada, a tradução não aparece, mas o ficheiro continua dentro da aplicação. Para o retirar de vez,
+por exemplo se acabar uma licença, peça ao Claude que apague também a pasta.
+
 ## Uma só vez: as contas
 
 As duas lojas pedem o número **D-U-N-S** da empresa. É gratuito, mas pode demorar até 30 dias:

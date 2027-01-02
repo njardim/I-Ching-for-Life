@@ -2,6 +2,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/widgets.dart';
 import 'package:iching_content/iching_content.dart';
 
+import '../app.dart';
 import '../app_name.dart';
 import '../language.dart';
 import '../preview.dart';
@@ -30,14 +31,40 @@ class TextScreen extends StatelessWidget {
         const SizedBox(height: 14),
         PageTitle(texts.phrases(title)),
         ..._sections(context, texts.pages[page]!),
+        if (page == ContentPage.learn) ...[
+          const SizedBox(height: 14),
+          const TranslationsLink(),
+        ],
       ],
     );
   }
 }
 
+/// Opens the page that compares the translations, where there is one to choose.
+class TranslationsLink extends StatelessWidget {
+  /// The words that open it.
+  const TranslationsLink({super.key});
+
+  @override
+  Widget build(BuildContext context) => AppScope.of(context).editions.isEmpty
+      ? const SizedBox.shrink()
+      : TextAction(
+          Texts.of(context).phrases(Phrase.compareTranslations),
+          onPressed: () => openPage<void>(
+            context,
+            const TextScreen(ContentPage.translations, Phrase.translations),
+          ),
+        );
+}
+
 /// The sections one after the other, or, when the page has parts, the parts
 /// with their sections closed: then the page is its own index.
-List<Widget> _sections(BuildContext context, List<PageSection> sections) {
+List<Widget> _sections(BuildContext context, List<PageSection> all) {
+  final offered = AppScope.of(context).editions.map((edition) => edition.id);
+  final sections = [
+    for (final section in all)
+      if (section.editions.every(offered.contains)) section,
+  ];
   final hasParts = sections.any((section) => section.part != null);
   return [
     for (final section in sections) ...[
@@ -75,10 +102,11 @@ List<Widget> _body(PageSection section) => [
     PageFigure.trigrams => const EightTrigrams(),
     PageFigure.linePlaces => const LinePlaces(),
   },
+  if (section.compared case final line?) SameLine(line),
 ];
 
 /// The version in `pubspec.yaml`. A test keeps them equal.
-const String appVersion = '0.8.0';
+const String appVersion = '0.10.0';
 
 /// What the app is, privacy, safety, version and licences.
 class AboutScreen extends StatelessWidget {

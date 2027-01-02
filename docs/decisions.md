@@ -604,3 +604,58 @@ for later. The English of Cary F. Baynes is not used: it is protected, and the o
   not the Jena printing of 1924. No later material was found in it, and the owner can compare a few
   pages with the Jena copy to close the doubt.
 - **Status `draft`**, like Legge: users see it only with the first released language.
+
+## 2027-01-01: one page compares the translations (specification 6.5)
+
+The owner wants users to know what they choose. *Compare the translations* opens the page from
+Settings, under the choice, and from the end of Learn.
+
+- **Line 2 of hexagram 2 stands for all.** It is short, and it shows what each translator does:
+  不習 is "without repeated efforts" in Legge, with what he adds in brackets; Wilhelm writes "Ohne
+  Absicht", without intention, which the character does not say. A test keeps the words of the page
+  equal to those of the two editions.
+- **The second example goes the other way**, so that the page is fair. Of 元亨利貞 Legge makes four
+  qualities, and says himself that the other reading, of an oracle, is possible (PDF page 93).
+  Wilhelm and ours have the oracle.
+- **What is said of each comes from his own preface or notes.** Legge: brackets and no literal
+  version (PDF pages 19 and 20), sixty-four short essays (38), divination is vain (71). Wilhelm: his
+  Chinese teacher (volume 1, PDF pages 9 and 10), a text as brief as possible (20), a book for those
+  who are not scholars (21), verse (23).
+- **It says of ours what is weak**: it is new, and no specialist in classical Chinese has reviewed
+  it. This is true today. If the owner has it reviewed, the sentence changes.
+- **Left out:** that both translators were taught by scholars of the school of Zhu Xi. It is said in
+  a review that we read, but not in `sources/`.
+- **Baynes is named, not quoted.** What the page says comes from the notes of that edition, which
+  the owner sent, and not from its text of the hexagrams.
+- **Where no edition is released the two links are hidden**, and the page with them.
+
+## 2027-01-02: a translation is chosen whole, and each one is a module (specification 6.5)
+
+Asked for by the owner after trying 0.9.0. It replaces two decisions of the day before: that the
+names and the trigrams stay ours, and that the page says whose text it is.
+
+- **The names are the author's**, in the title, the list, the journal, the reading and what is shared.
+  Legge does not translate them: in his text hexagram 1 is *Kh*ien. They are the names at the head of
+  each hexagram, and the 64 headings of Legge were looked at again on the pages. So 38 now has the
+  *Kh* in italics, as its heading has, while the text below it has not.
+- **The trigrams are the author's too**, each from the one table where he gives them all together:
+  Legge, page 32, "Fû-hsî's trigrams"; Wilhelm, volume 1, page V of the introduction. The table has
+  the name, what the trigram stands for and its quality. The names begin with a capital, as at the head
+  of the hexagrams made of the same trigram twice. What we say of a trigram above or below is our
+  interpretation, and goes as the rest of it does.
+- **What stays in the language of the app** is what is not the translation: the interface, the three
+  questions, the notes on the sources, and Learn, which teaches the trigrams in our words. "Judgement"
+  and "Image" are part of the interface. Wilhelm has titles for them, "Das Urteil" and "Das Bild", but
+  Legge has none, and they help who reads in a second language to find the way.
+- **No note on the page.** Who chose a translation knows it. The name of the author is still in what is
+  shared, which others read, and in a saved reading whose text is not the one in use now.
+- **The rule above the questions is the one above the sections**, no longer mirrored, and the page of a
+  hexagram has it too.
+- **A module has one switch**, `"on"`, in `content/editions.json` or `content/languages.json`. A
+  section of a page that speaks of reading a translation names it in `"editions"`, and is hidden with
+  it. So Learn no longer names the two in "Our sources" as texts to choose: the page that compares them
+  does. `app/test/modules_test.dart` runs the app without each translation, without both and without
+  each language.
+- **A switch does not take the file out of the app.** If a licence ends, the folder goes too, with its
+  lines in `content/pubspec.yaml` and `content/editions.json`. A saved reading in those words then shows
+  ours, which it also keeps.

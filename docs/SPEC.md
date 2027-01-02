@@ -148,10 +148,10 @@ Also test:
 2. **Method.** Virtual coins or real coins. Remember the last choice.
 3. **Cast.** Six throws by tap or shake. After each one, a line is brushed onto the paper, bottom to top. Include a "faster" setting, and respect the system's reduce-motion option.
 4. **Reveal.** First the hexagram, its name and the **essence** of the prevailing text (40-70 words). This is the light layer: a user can stop here with a complete answer. Who reads another edition (section 6.5) has its text here, without the essence.
-5. **Go deeper.** Four sections: **Cast hexagram · Changing lines · Transformed hexagram · Trigrams**. Each opens with the faithful rendering, then the interpretation, with the Chinese original one tap away. Among the changing lines, the one that prevails is open and titled like the others; a line that does not prevail shows only its title, with a plus, as it can turn the reading around and is for the reader to open. Three reflection questions close the reading, after a brushed rule that runs the other way from the one above the sections.
+5. **Go deeper.** Four sections: **Cast hexagram · Changing lines · Transformed hexagram · Trigrams**. Each opens with the faithful rendering, then the interpretation, with the Chinese original one tap away. Among the changing lines, the one that prevails is open and titled like the others; a line that does not prevail shows only its title, with a plus, as it can turn the reading around and is for the reader to open. Three reflection questions close the reading, after a brushed rule like the one above the sections. The page of a hexagram ends in the same way.
 6. **Save, share or let go.** An unsaved reading stays in memory only and is never written to disk. If the user leaves without saving, ask once.
  
-Other screens: **Journal** (with backup and restore, and delete everything, at its end), **The 64 hexagrams** (browse and read), **Learn** (how it works, short history, sources), **Settings** (language, source of the hexagram texts, theme, sound, haptics, speed, app lock), **About and privacy**.
+Other screens: **Journal** (with backup and restore, and delete everything, at its end), **The 64 hexagrams** (browse and read), **Learn** (how it works, short history, sources), **The translations** (opened from Learn and from Settings, section 6.5), **Settings** (language, source of the hexagram texts, theme, sound, haptics, speed, app lock), **About and privacy**.
  
 The app opens straight into the question. No account, no sign-up, and an onboarding of at most three skippable screens.
  
@@ -293,10 +293,14 @@ One JSON file per hexagram and language, validated by a schema, with a `status`:
 Decided by the owner on 2027-01-01. In Settings the user chooses whose text of the hexagrams to read: **ours, the default, or that of an old translator**.
 
 - **Version 1 has ours, Legge's of 1882 and Wilhelm's of 1924**, each in the language its author wrote: English and German (owner, 2027-01-01). Translations of them come later, Wilhelm's made by us from the German, never from Baynes. Adding one is a matter of files, not of code.
-- **An edition is quoted, not edited.** Every word and every mark is as printed, with the author's additions in brackets and his spelling of the names. Only the text comes in: judgement, image and lines, without his notes or commentary. Where the author set the text as verse, as Wilhelm did, each verse keeps its line.
+- **An edition is quoted, not edited.** Every word and every mark is as printed, with the author's additions in brackets and his spelling of the names. Only the text comes in: names, judgement, image and lines, and his one table of the eight trigrams, without his notes or commentary. Where the author set the text as verse, as Wilhelm did, each verse keeps its line.
 - **An edition is in its own language** in every language of the app until somebody translates it, and the app says so there. A translation of it is literal, and passes the release gate of section 8.
-- **Our essences and readings never stand beside it.** They explain our rendering, and the two sometimes part (`docs/divergences.md`). The names of the hexagrams, the questions and the trigrams stay ours, and the app says so.
-- **The author is always named**, on the page, in what is shared, and in a saved reading, which keeps the text that was read.
+- **Our essences and readings never stand beside it.** They explain our rendering, and the two sometimes part (`docs/divergences.md`).
+- **An edition is chosen whole, as a language is** (owner, 2027-01-02). Every page with a hexagram has the author's names for the hexagrams and for the trigrams, and his words for what each trigram stands for. Legge gives the names in Chinese, in his spelling, and does not translate them. What is not the translation stays in the language of the app: the interface with the titles of the parts, the three questions, Learn, and the notes on the sources.
+- **The page does not say whose text it is**: who chose it knows (owner, 2027-01-02). The author is named where somebody else may read, in what is shared, and in a saved reading shown in a text that is not the one in use. A saved reading keeps the text that was read.
+- **One page helps the user to choose** (owner, 2027-01-01). It says of each text who made it, from which language and when, its strong points and its weak ones, ours included, and shows one line in Chinese and in every text, side by side. It takes no side between the translators and claims nothing that `sources/` does not show.
+- **That page names Baynes, and never quotes.** The app may say that Cary F. Baynes translated Wilhelm's German into English, that Hellmut Wilhelm compared it with the Chinese, that it came out in 1950, and that its rights are reserved. Its text comes in only with a licence, which the owner asked for on 2027-01-01.
+- **Each edition is a module, on or off** (owner, 2027-01-02). `"on": false` in `content/editions.json` takes it out of the app in every build: out of Settings, of the page that compares them, and of what that page says of it. Nothing else changes, and who had chosen it reads ours. Only a reading saved in its words keeps them. A language of the app is a module too (section 8). A test runs the app without each one and without all editions.
 - The table of omens (6.2) is for our texts. An edition has another check: every word is compared with the scan in `sources/`.
 
 ---
@@ -349,7 +353,7 @@ How to enforce it:
  
 Chinese has two scripts, not two variants. The classic is always shown in traditional characters. Before translating the interface into Chinese, ask the owner which script to use.
  
-**Selection.** Default is **Follow system**. Go through the user's ordered list of system languages, match by language and not by region, and take the first one that is released. If nothing matches, use **English**. The user can also pick a language in Settings, listed by its own name. Support per-app language settings on both systems.
+**Selection.** Default is **Follow system**. Go through the user's ordered list of system languages, match by language and not by region, and take the first one that is released. If nothing matches, use **English**, or the first language while English is off. `"on": false` in `content/languages.json` turns a language off, and the lists of the two phones follow it. The user can also pick a language in Settings, listed by its own name. Support per-app language settings on both systems.
  
 **Release gate.** A language becomes visible only when:
  

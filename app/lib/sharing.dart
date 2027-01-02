@@ -17,7 +17,7 @@ String readingAsText(Reading reading, Library texts, {String? question}) {
   String labelled(Phrase label, String value) => '${phrases(label)}: $value';
   return [
     ?question,
-    '${nameOf(cast, texts)} (${cast.chinese}, ${cast.pinyin})',
+    '${unmarked(nameOf(cast, texts))} (${cast.chinese}, ${cast.pinyin})',
     for (final passage in reading.prevailing)
       ...switch (prevailingText(passage, reading, texts)) {
         (
@@ -27,10 +27,7 @@ String readingAsText(Reading reading, Library texts, {String? question}) {
           :final essence,
           place: _,
         ) =>
-          [
-            '$title\n${rendering == null ? chinese : unmarked(rendering)}',
-            ?essence,
-          ],
+          [unmarked('$title\n${rendering ?? chinese}'), ?essence],
       },
     ?texts.edition?.name,
     if (reading.isStable)
@@ -40,7 +37,7 @@ String readingAsText(Reading reading, Library texts, {String? question}) {
         labelled(Phrase.changingLines, phrases.list(reading.changingLines)),
         labelled(
           Phrase.transformedHexagram,
-          nameOf(reading.transformed, texts),
+          unmarked(nameOf(reading.transformed, texts)),
         ),
       ].join('\n'),
     appName,

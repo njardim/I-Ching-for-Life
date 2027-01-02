@@ -61,8 +61,8 @@ take hours to come, so push finished work.
   `app/lib/app_name.dart`.
 - `packages/iching_core` the reading engine, pure Dart: a casting gives a `Reading`. No texts in it.
 - `content/` the texts, one folder per language or edition (`legge/`, `wilhelm/`); `omens.json` and
-  `lexicon/` are for the checks. `classic.json` is generated. Users see only what `languages.json` and
-  `editions.json` call `released`, and all of it with `PREVIEW=true`, which never goes to a store.
+  `lexicon/` are for the checks. `classic.json` is generated. Users see only what is `on` and `released`
+  in `languages.json` and `editions.json`; `PREVIEW=true`, never for a store, shows all that is `on`.
 - `packages/iching_content` reads the texts; `lib/validation.dart` checks them.
 - `packages/iching_journal` the saved readings, in SQLite. A published schema never changes: add
   a step to `lib/src/schema.dart` and a test file with `tool/write_test_file.dart`.
