@@ -5,6 +5,7 @@
 
 import json
 import re
+import subprocess
 import unittest
 
 import compare
@@ -41,6 +42,21 @@ NAMES = {
     "010": "water",
     "001": "mountain",
     "000": "earth",
+}
+
+# The names of the hexagrams in Chinese, as he spells them, stand together in
+# the table of contents, on these pages of the PDF.
+CONTENTS = (305, 306)
+
+# What the hidden text of those pages has for a name that it reads wrongly.
+# Each was looked at on the page.
+MISREAD = {
+    "1": "KlAN", "5": "Sü", "7": "SCHI", "9": "smu TSCHU", "10": "Lü",
+    "11": "T.HI", "14": "D.H YU", "15": "KlAN", "16": "Yü", "17": "sm",
+    "20": "GU.HN", "21": "SCHI HO", "25": "WU W.HNG", "26": "D.H TSCHU",
+    "28": "DR GO", "29": "KM", "31": "HIAN", "34": "DR DSCHURNG",
+    "37": "Gm JEN", "38": "Kur", "39": "GIAN", "40": "HIA", "43": "GURI",
+    "53": "DSIAN", "59": "HURN", "60": "DSIA", "62": "smu GO",
 }
 
 
@@ -95,6 +111,26 @@ class WilhelmTest(unittest.TestCase):
                 trigram = self.trigrams[name]
                 self.assertEqual(trigram["page"], "V")
                 self.assertRegex(trigram["image"], TRIGRAMS[figure])
+
+    def test_the_chinese_names_are_those_of_the_table_of_contents(self):
+        first, last = map(str, CONTENTS)
+        command = ["pdftotext", "-layout", "-f", first, "-l", last, str(compare.SCAN), "-"]
+        table = subprocess.run(command, capture_output=True, text=True, check=True).stdout
+        german = r"(?:D[aei][res]|Nach|Vor|Innere|Gemeinschaft) "
+        names = re.findall(rf"^ *\d+\.? (.+?) ?[I/(f] ?(?={german})", table, re.M)
+        self.assertEqual(len(names), 64)
+        found = {}
+        for (number, hexagram), name in zip(self.hexagrams.items(), names):
+            if name != hexagram["spelling"].upper():
+                found[number] = name
+        self.assertEqual(found, MISREAD)
+
+    def test_a_trigram_is_spelt_as_the_hexagram_of_it_twice(self):
+        for figure, name in NAMES.items():
+            number = next(n for n, f in self.figures.items() if f == figure * 2)
+            with self.subTest(name):
+                spelling = self.hexagrams[number]["spelling"]
+                self.assertEqual(self.trigrams[name]["spelling"], spelling)
 
     def test_only_what_the_printer_used(self):
         for number, hexagram in self.hexagrams.items():

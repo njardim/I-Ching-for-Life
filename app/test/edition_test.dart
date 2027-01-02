@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/language.dart';
+import 'package:iching/widgets/hexagram.dart' show stableLines;
 import 'package:iching_content/iching_content.dart';
 import 'package:iching_core/iching_core.dart';
 
@@ -128,7 +129,7 @@ void main() {
     expect(text('Legge'), findsNothing);
     expect(localesOf(tester, line3), {const Locale('en', 'GB')});
 
-    await press(tester, find.text('Linhas mutáveis'));
+    await press(tester, find.text('Linhas do hexagrama'));
     expect(line3, findsNWidgets(2));
     await press(tester, find.text('Hexagrama transformado'));
     expect(find.text('61, Kung Fû'), findsOneWidget);
@@ -209,6 +210,30 @@ void main() {
     expect(text(above), findsOneWidget);
     expect(text('Das Sanfte'), findsNothing);
   });
+
+  for (final (edition, below, trigram, times) in const [
+    // Legge leaves the names in Chinese: there is no other spelling to show.
+    // So its one character is over the name and beside both trigrams.
+    ('legge', 'Hexagrama 57', '巽', 3),
+    ('wilhelm', '57, Sun', '巽 Sun', 2),
+  ]) {
+    testWidgets('no spelling of ours is beside the names of $edition', (
+      tester,
+    ) async {
+      await openApp(
+        tester,
+        device: FakeDevice({'welcomed': true, 'edition': edition}),
+        size: const Size(390, 3000),
+        coins: stableLines(Hexagram.byNumber(57)),
+      );
+      await consult(tester);
+      await press(tester, find.text('Hexagrama lançado'));
+      await press(tester, find.text('Trigramas'));
+      expect(find.text(below), findsOneWidget);
+      expect(find.text(trigram, findRichText: true), findsNWidgets(times));
+      expect(text('Xùn'), findsNothing);
+    });
+  }
 
   for (final edition in const ['legge', 'wilhelm']) {
     testWidgets('the longest names of $edition fit a small phone at 200%', (
@@ -315,7 +340,7 @@ void main() {
     await press(tester, find.text('Partilhar'));
     await press(tester, find.text('Texto'));
     await press(tester, find.text('Partilhar').last);
-    expect(phone.shared.single, startsWith('1, Khien (乾, Qián)'));
+    expect(phone.shared.single, startsWith('1, Khien (乾)\n'));
     expect(phone.shared.single, contains('\nKhien (represents)'));
   });
 

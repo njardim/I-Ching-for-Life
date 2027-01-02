@@ -661,3 +661,34 @@ names and the trigrams stay ours, and that the page says whose text it is.
 - **A switch does not take the file out of the app.** If a licence ends, the folder goes too, with its
   lines in `content/pubspec.yaml` and `content/editions.json`. A saved reading in those words then shows
   ours, which it also keeps.
+
+## 2027-01-02: the lines of a reading, the size of the text, the spelling of names (specification 4 and 6.5)
+
+Asked for by the owner after trying 0.10.0.
+
+- **A reading shows all six lines**, from 1 to 6, under "Lines of the hexagram". The one that prevails
+  is open. With four or five changes it is a line that does not change, and the old list, of the
+  changing lines only, had to send the reader back to the start of the page. Each title says what the
+  line does: "changes", "changes and prevails" or "prevails", all three in red, as the owner asked, and
+  the other lines have only their number, in a softer ink.
+- **The other lines can be read, but are not the answer.** Wilhelm says that a line at rest does not
+  count for the reading (volume 1, page 281), and six equal texts would invite the reader to pick the
+  one that pleases. Hence the difference in the titles, and a sentence in Learn.
+- **Learn has a chapter on the order of a reading**: the cast hexagram is the situation now, the lines
+  that change are the movement and the advice, and the transformed hexagram is where it tends if the
+  advice is followed. This is what Wilhelm says on the same page: the first hexagram is the starting
+  point, from which the line and the advice beside it lead to the final situation. We say "tends",
+  not "will be" (section 2).
+- **The lines are closer**, as an open one no longer leaves an empty line of text below it. A closed one
+  still takes 48 points of height, the smallest size that is easy to touch (section 7).
+- **An empty line of text stands between the last rule and the three questions**, in the reading and on
+  the page of a hexagram.
+- **Large text adds two points to every size**, on top of the size set in the phone. It is added and not
+  multiplied, as the small texts are the hard ones to read: 16.5 grows by an eighth and 28 by a
+  fourteenth. The picture that is shared has a fixed size and does not change. The sum stops at 200%,
+  up to which the tests know that every page fits a small phone: past that only the phone enlarges.
+- **No pinyin beside a translation.** Legge does not translate the names: his name is the Chinese one,
+  so below it there is only "Hexagram 3". Wilhelm translates them, and below is the Chinese name as he
+  spells it, "3, Dschun", from his table of contents. A test compares the 64 with the hidden text of
+  the scan; the 27 that it reads wrongly were looked at on the page. The same goes for the trigrams
+  and for the text that is shared.

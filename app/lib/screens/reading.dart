@@ -13,7 +13,6 @@ import '../widgets/controls.dart';
 import '../widgets/hexagram.dart';
 import '../widgets/passage.dart';
 import '../widgets/sheet.dart';
-import '../widgets/rendering_text.dart';
 import 'hexagrams.dart';
 import 'record.dart';
 import 'save.dart';
@@ -189,7 +188,6 @@ class ReadingBody extends StatelessWidget {
     final phrases = texts.phrases;
     final cast = reading.cast;
     final transformed = reading.transformed;
-    final changing = reading.changingLines;
     final questions = texts.hexagrams[cast.number]?.questions;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -214,21 +212,25 @@ class ReadingBody extends StatelessWidget {
           children: [HexagramBody(cast)],
         ),
         FoldingSection(
-          title: phrases(Phrase.changingLines),
-          summary: changing.isEmpty ? '' : phrases.list(changing),
+          title: phrases(Phrase.hexagramLines),
+          summary: reading.isStable
+              ? ''
+              : phrases(Phrase.linesThatChange, {
+                  'lines': phrases.list(reading.changingLines),
+                }),
           children: [
-            if (changing.isEmpty)
-              Text(phrases(Phrase.stable), style: ink.text(18.5))
-            else ...[
-              if (changing.length > 3) _PrevailsElsewhere(reading),
-              for (final line in changing)
-                if (reading.prevailing.contains(LineStatement(cast, line)))
-                  LinePassage(cast, line, prevails: changing.length > 1)
-                else
-                  LinePassage(cast, line, folded: true),
-            ],
+            if (reading.isStable)
+              Text(phrases(Phrase.stable), style: ink.text(18.5)),
+            for (var line = 1; line <= lineCount; line++)
+              _LineOfReading(reading, line),
             if (reading.prevailing.any((p) => p is AllLinesStatement))
-              LinePassage(cast, null),
+              FoldingSection(
+                title: phrases(Phrase.allLines),
+                small: true,
+                open: true,
+                color: ink.red,
+                children: [LinePassage(cast, null)],
+              ),
           ],
         ),
         FoldingSection(
@@ -259,37 +261,34 @@ class ReadingBody extends StatelessWidget {
   }
 }
 
-/// Says, among the lines that change, that none of them prevails, and what does.
-class _PrevailsElsewhere extends StatelessWidget {
-  const _PrevailsElsewhere(this.reading);
+/// One of the lines, by its place in the hexagram. Its title says whether it
+/// changes and whether it prevails, in red for either, and the one that prevails
+/// is open.
+class _LineOfReading extends StatelessWidget {
+  const _LineOfReading(this.reading, this.line);
 
   final Reading reading;
+  final int line;
 
   @override
   Widget build(BuildContext context) {
     final ink = Ink.of(context);
-    final texts = Texts.of(context);
-    final phrases = texts.phrases;
-    return Padding(
-      padding: const EdgeInsets.only(bottom: 16),
-      child: Column(
-        crossAxisAlignment: CrossAxisAlignment.stretch,
-        children: [
-          for (final passage in reading.prevailing)
-            WholeWords(
-              prevailingText(passage, reading, texts).title,
-              ink.text(18, strong: true),
-            ),
-          Text(
-            [
-              if (reading.prevailing.any((p) => p is LineStatement))
-                phrases(Phrase.prevailsStill),
-              phrases(Phrase.prevailsAtStart),
-            ].join(' '),
-            style: ink.text(18, color: ink.soft, height: 1.4),
-          ),
-        ],
-      ),
+    final changes = reading.lines[line - 1].isChanging;
+    final prevails = reading.prevailing.contains(
+      LineStatement(reading.cast, line),
+    );
+    final title = switch ((changes, prevails)) {
+      (true, true) => Phrase.lineChangesAndPrevails,
+      (true, false) => Phrase.lineChanges,
+      (false, true) => Phrase.linePrevails,
+      (false, false) => Phrase.line,
+    };
+    return FoldingSection(
+      title: Texts.of(context).phrases(title, {'n': line}),
+      small: true,
+      open: prevails,
+      color: changes || prevails ? ink.red : null,
+      children: [LinePassage(reading.cast, line)],
     );
   }
 }

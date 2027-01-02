@@ -139,6 +139,7 @@ final class EditionHexagram {
   EditionHexagram.fromJson(this.json)
     : language = json['language']! as String,
       name = json['name']! as String,
+      spelling = json['spelling'] as String?,
       rendering = Rendering(
         judgement: json['judgement']! as String,
         image: json['image']! as String,
@@ -155,6 +156,9 @@ final class EditionHexagram {
   /// What the author calls it: in Legge, the Chinese name as he spells it.
   final String name;
 
+  /// How the author spells the Chinese name, where [name] translates it.
+  final String? spelling;
+
   /// What the Chinese says, for the author.
   final Rendering rendering;
 }
@@ -165,6 +169,7 @@ final class EditionTrigram {
   /// Reads one entry of the file of an edition, which has its `"language"`.
   EditionTrigram.fromJson(this.json)
     : name = json['name']! as String,
+      spelling = json['spelling'] as String?,
       image = json['image']! as String,
       quality = json['quality']! as String;
 
@@ -173,6 +178,9 @@ final class EditionTrigram {
 
   /// What the author calls it.
   final String name;
+
+  /// How the author spells the Chinese name, where [name] translates it.
+  final String? spelling;
 
   /// What it stands for in nature, for the author.
   final String image;

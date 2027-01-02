@@ -264,8 +264,14 @@ class _IChingAppState extends State<IChingApp> with WidgetsBindingObserver {
             textStyle: ink.text(18),
             pageRouteBuilder: <T>(settings, builder) =>
                 SheetRoute<T>(builder, settings: settings),
-            builder: (context, child) =>
-                PaperMill(child: LockedDoor(child: child!)),
+            builder: (context, child) => MediaQuery(
+              data: MediaQuery.of(context).copyWith(
+                textScaler: _settings.textSize.on(
+                  MediaQuery.textScalerOf(context),
+                ),
+              ),
+              child: PaperMill(child: LockedDoor(child: child!)),
+            ),
             home: _settings.welcomed
                 ? const AskScreen()
                 : WelcomeScreen(onDone: () => _settings.welcomed = true),

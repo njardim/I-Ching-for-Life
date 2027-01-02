@@ -16,6 +16,12 @@ String nameOf(Hexagram hexagram, Library texts) =>
     '${hexagram.number}, '
     '${texts.nameOf(hexagram.number) ?? hexagram.pinyin}';
 
+/// How the Chinese name of [hexagram] is spelt by who the user reads. Null where
+/// the name is already that, as in Legge, who does not translate it.
+String? spellingOf(Hexagram hexagram, Library texts) => texts.edition == null
+    ? hexagram.pinyin
+    : texts.edited[hexagram.number]?.spelling;
+
 /// The number and the name of a hexagram, on lines that break no word.
 class HexagramName extends StatelessWidget {
   /// The name of [hexagram] in [style].
@@ -189,6 +195,7 @@ class HexagramHeading extends StatelessWidget {
     final ink = Ink.of(context);
     final texts = Texts.of(context);
     final name = texts.nameOf(hexagram.number);
+    final spelling = spellingOf(hexagram, texts);
     final changing = lines.any((line) => line.isChanging);
     final scale = small ? .72 : 1.0;
     final heading = Row(
@@ -242,7 +249,9 @@ class HexagramHeading extends StatelessWidget {
                     locale: localeOfEdition(texts),
                   ),
                 Text(
-                  '${hexagram.number}, ${hexagram.pinyin}',
+                  spelling == null
+                      ? texts.phrases(Phrase.hexagram, {'n': hexagram.number})
+                      : '${hexagram.number}, $spelling',
                   style: ink.text(18, color: ink.soft),
                 ),
               ],
@@ -322,29 +331,17 @@ class HexagramBody extends StatelessWidget {
   }
 }
 
-/// One line of a hexagram, or the text of all six of hexagrams 1 and 2.
+/// One line of a hexagram, or the text of all six of hexagrams 1 and 2. What
+/// opens it has its title.
 class LinePassage extends StatelessWidget {
   /// [line] of [hexagram], or its special statement when null.
-  const LinePassage(
-    this.hexagram,
-    this.line, {
-    this.prevails = false,
-    this.folded = false,
-    super.key,
-  });
+  const LinePassage(this.hexagram, this.line, {super.key});
 
   /// Which hexagram.
   final Hexagram hexagram;
 
   /// 1 to 6, or null.
   final int? line;
-
-  /// Whether to say that it is the one that prevails among several.
-  final bool prevails;
-
-  /// Whether only its title shows until it is pressed, for a line that may
-  /// change the reading but does not prevail.
-  final bool folded;
 
   @override
   Widget build(BuildContext context) {
@@ -353,13 +350,8 @@ class LinePassage extends StatelessWidget {
     final text = texts.interpretationOf(hexagram.number);
     final classic = texts.classic[hexagram.number]!;
     final line = this.line;
-    final title = line == null
-        ? texts.phrases(Phrase.allLines)
-        : texts.phrases(prevails ? Phrase.prevailsLine : Phrase.line, {
-            'n': line,
-          });
-    final passage = PassageText(
-      title: folded ? null : title,
+    return PassageText(
+      title: null,
       place: '${hexagram.number}.${line ?? 'all'}',
       chinese: line == null ? classic.allLines! : classic.lines[line - 1],
       rendering: line == null
@@ -369,10 +361,6 @@ class LinePassage extends StatelessWidget {
         ?(line == null ? text?.allLines : text?.lines[line - 1])?.essence.text,
       ],
     );
-    if (folded) {
-      return FoldingSection(title: title, small: true, children: [passage]);
-    }
-    return Padding(padding: const EdgeInsets.only(bottom: 16), child: passage);
   }
 }
 
@@ -421,6 +409,7 @@ class TrigramEntry extends StatelessWidget {
     final name = edited?.name ?? text.name;
     final image = edited?.image ?? text.image;
     final quality = edited?.quality ?? text.quality;
+    final spelling = edited == null ? trigram.pinyin : edited.spelling;
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
@@ -447,7 +436,7 @@ class TrigramEntry extends StatelessWidget {
                     TextSpan(
                       children: [
                         spokenChinese(trigram.chinese),
-                        TextSpan(text: ' ${trigram.pinyin}'),
+                        if (spelling != null) TextSpan(text: ' $spelling'),
                       ],
                     ),
                     style: ink.text(18, color: ink.soft),
@@ -492,7 +481,7 @@ class ReflectionQuestions extends StatelessWidget {
       children: [
         const SizedBox(height: 10),
         const Rule(),
-        const SizedBox(height: 10),
+        const SizedBox(height: 28),
         PartTitle(
           Texts.of(context).phrases(Phrase.threeQuestions),
           color: ink.green,
@@ -514,12 +503,20 @@ class FoldingSection extends StatefulWidget {
     required this.title,
     this.summary = '',
     this.small = false,
+    this.open = false,
+    this.color,
     required this.children,
     super.key,
   });
 
   /// Its title.
   final String title;
+
+  /// Whether it is open from the start.
+  final bool open;
+
+  /// The colour of the title of a [small] one that matters: soft, unless given.
+  final Color? color;
 
   /// Whether it is a part inside another, titled as the texts in it are.
   final bool small;
@@ -536,7 +533,7 @@ class FoldingSection extends StatefulWidget {
 }
 
 class _FoldingSectionState extends State<FoldingSection> {
-  bool _open = false;
+  late bool _open = widget.open;
 
   @override
   Widget build(BuildContext context) {
@@ -550,22 +547,30 @@ class _FoldingSectionState extends State<FoldingSection> {
           child: Row(
             children: [
               Expanded(
-                child: Wrap(
-                  spacing: 14,
-                  crossAxisAlignment: WrapCrossAlignment.end,
-                  children: [
-                    Text(
-                      widget.title,
-                      style: widget.small
-                          ? ink.text(18, color: ink.soft, strong: true)
-                          : ink.text(21, strong: _open, height: 1.3),
-                    ),
-                    if (widget.summary.isNotEmpty)
-                      WholeWords(
-                        widget.summary,
-                        ink.text(18, color: ink.soft, height: 1.42),
+                // Only where the summary goes below is the row taller for it.
+                child: Padding(
+                  padding: const EdgeInsets.symmetric(vertical: 6),
+                  child: Wrap(
+                    spacing: 14,
+                    crossAxisAlignment: WrapCrossAlignment.end,
+                    children: [
+                      Text(
+                        widget.title,
+                        style: widget.small
+                            ? ink.text(
+                                18,
+                                color: widget.color ?? ink.soft,
+                                strong: widget.color != null,
+                              )
+                            : ink.text(21, strong: _open, height: 1.3),
                       ),
-                  ],
+                      if (widget.summary.isNotEmpty)
+                        WholeWords(
+                          widget.summary,
+                          ink.text(18, color: ink.soft, height: 1.42),
+                        ),
+                    ],
+                  ),
                 ),
               ),
               const SizedBox(width: 12),
@@ -582,7 +587,7 @@ class _FoldingSectionState extends State<FoldingSection> {
           Padding(
             padding: EdgeInsets.only(
               top: widget.small ? 0 : 6,
-              bottom: widget.small ? 16 : 22,
+              bottom: widget.small ? 2 : 22,
             ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,

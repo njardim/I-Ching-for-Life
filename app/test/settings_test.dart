@@ -2,6 +2,7 @@ import 'package:flutter/services.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:iching/preview.dart';
+import 'package:iching/settings.dart';
 import 'package:iching/theme.dart';
 
 import 'support.dart';
@@ -22,6 +23,39 @@ void main() {
     expect(find.text('Qual é a sua pergunta?'), findsOneWidget);
   });
 
+  testWidgets('large letters are two points larger, all of them', (
+    tester,
+  ) async {
+    double size(String text) {
+      final found = find.text(text);
+      final Text(:style, :textSpan) = tester.widget(found);
+      final written = (style ?? textSpan?.style)!.fontSize!;
+      return MediaQuery.textScalerOf(tester.element(found)).scale(written) -
+          written;
+    }
+
+    await openApp(tester);
+    await press(tester, find.text('Índice'));
+    await press(tester, find.text('Definições'));
+    const texts = ['Definições', 'Som', 'Normal'];
+    expect(texts.map(size), everyElement(0));
+    final before = tester.getSize(find.text('Som')).height;
+    await press(tester, find.text('Grande'));
+    expect(texts.map(size), everyElement(2));
+    expect(tester.getSize(find.text('Som')).height, greaterThan(before));
+    await press(tester, find.text('Normal'));
+    expect(texts.map(size), everyElement(0));
+  });
+
+  test('large letters come on top of the size in the phone, up to twice', () {
+    const large = TextSize.large, normal = TextSize.normal;
+    expect(normal.on(const TextScaler.linear(1.5)).scale(20), 30);
+    expect(large.on(TextScaler.noScaling).scale(20), 22);
+    expect(large.on(const TextScaler.linear(1.5)).scale(20), 33);
+    expect(large.on(const TextScaler.linear(1.9)).scale(20), 40);
+    expect(large.on(const TextScaler.linear(2.5)).scale(20), 50);
+  });
+
   testWidgets('every setting is saved', (tester) async {
     final phone = await openApp(tester);
     await press(tester, find.text('Índice'));
@@ -37,11 +71,13 @@ void main() {
     ]) {
       await press(tester, find.text(name));
     }
+    await press(tester, find.text('Grande'));
     await press(tester, find.text('English'));
     expect(find.text('Settings'), findsOneWidget);
     expect(phone.saved, {
       'welcomed': true,
       'paper': 'night',
+      'textSize': 'large',
       'sound': false,
       'touch': false,
       'shake': false,
